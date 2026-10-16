@@ -1,0 +1,151 @@
+{
+  "ver": "1.0.23",
+  "importer": "image",
+  "imported": true,
+<<<<<<< HEAD
+  "uuid": "076da207-8277-41f8-b259-c8bc0eea1887",
+=======
+<<<<<<< HEAD:assets/res_game/basketBattle/effect/particle_texture.png.meta
+  "uuid": "a8044dc3-8b6b-4afe-a1df-814cafa98cc7",
+=======
+  "uuid": "076da207-8277-41f8-b259-c8bc0eea1887",
+>>>>>>> origin/zth:assets/res_game/basketBattle/texture/obstacle/img_obstacle_02.png.meta
+>>>>>>> origin/zth
+  "files": [
+    ".png",
+    ".json"
+  ],
+  "subMetas": {
+    "6c48a": {
+      "importer": "texture",
+<<<<<<< HEAD
+      "uuid": "076da207-8277-41f8-b259-c8bc0eea1887@6c48a",
+      "displayName": "img_obstacle_02",
+=======
+<<<<<<< HEAD:assets/res_game/basketBattle/effect/particle_texture.png.meta
+      "uuid": "a8044dc3-8b6b-4afe-a1df-814cafa98cc7@6c48a",
+      "displayName": "particle_texture",
+=======
+      "uuid": "076da207-8277-41f8-b259-c8bc0eea1887@6c48a",
+      "displayName": "img_obstacle_02",
+>>>>>>> origin/zth:assets/res_game/basketBattle/texture/obstacle/img_obstacle_02.png.meta
+>>>>>>> origin/zth
+      "id": "6c48a",
+      "name": "texture",
+      "userData": {
+        "wrapModeS": "clamp-to-edge",
+        "wrapModeT": "clamp-to-edge",
+<<<<<<< HEAD
+        "minfilter": "linear",
+        "magfilter": "linear",
+        "mipfilter": "none",
+        "anisotropy": 0,
+        "isUuid": true,
+        "imageUuidOrDatabaseUri": "076da207-8277-41f8-b259-c8bc0eea1887"
+=======
+        "imageUuidOrDatabaseUri": "a8044dc3-8b6b-4afe-a1df-814cafa98cc7",
+        "isUuid": true,
+        "minfilter": "linear",
+        "magfilter": "linear",
+        "mipfilter": "none",
+<<<<<<< HEAD:assets/res_game/basketBattle/effect/particle_texture.png.meta
+        "anisotropy": 0
+=======
+        "anisotropy": 0,
+        "isUuid": true,
+        "imageUuidOrDatabaseUri": "076da207-8277-41f8-b259-c8bc0eea1887"
+>>>>>>> origin/zth:assets/res_game/basketBattle/texture/obstacle/img_obstacle_02.png.meta
+>>>>>>> origin/zth
+      },
+      "ver": "1.0.21",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "f9941": {
+      "importer": "sprite-frame",
+<<<<<<< HEAD
+      "uuid": "076da207-8277-41f8-b259-c8bc0eea1887@f9941",
+      "displayName": "img_obstacle_02",
+=======
+<<<<<<< HEAD:assets/res_game/basketBattle/effect/particle_texture.png.meta
+      "uuid": "a8044dc3-8b6b-4afe-a1df-814cafa98cc7@f9941",
+      "displayName": "particle_texture",
+=======
+      "uuid": "076da207-8277-41f8-b259-c8bc0eea1887@f9941",
+      "displayName": "img_obstacle_02",
+>>>>>>> origin/zth:assets/res_game/basketBattle/texture/obstacle/img_obstacle_02.png.meta
+>>>>>>> origin/zth
+      "id": "f9941",
+      "name": "spriteFrame",
+      "userData": {
+        "trimType": "auto",
+        "trimThreshold": 1,
+        "rotated": false,
+<<<<<<< HEAD
+        "offsetX": 0,
+        "offsetY": 0,
+        "trimX": 0,
+        "trimY": 0,
+=======
+        "offsetX": 0.5,
+        "offsetY": 0.5,
+        "trimX": 1,
+        "trimY": 0,
+<<<<<<< HEAD:assets/res_game/basketBattle/effect/particle_texture.png.meta
+        "width": 47,
+        "height": 45,
+        "rawWidth": 48,
+        "rawHeight": 46,
+=======
+>>>>>>> origin/zth
+        "width": 120,
+        "height": 112,
+        "rawWidth": 120,
+        "rawHeight": 112,
+<<<<<<< HEAD
+=======
+>>>>>>> origin/zth:assets/res_game/basketBattle/texture/obstacle/img_obstacle_02.png.meta
+>>>>>>> origin/zth
+        "borderTop": 0,
+        "borderBottom": 0,
+        "borderLeft": 0,
+        "borderRight": 0,
+        "packable": true,
+        "isUuid": true,
+<<<<<<< HEAD
+        "imageUuidOrDatabaseUri": "076da207-8277-41f8-b259-c8bc0eea1887@6c48a",
+=======
+<<<<<<< HEAD:assets/res_game/basketBattle/effect/particle_texture.png.meta
+        "imageUuidOrDatabaseUri": "a8044dc3-8b6b-4afe-a1df-814cafa98cc7@6c48a",
+=======
+        "imageUuidOrDatabaseUri": "076da207-8277-41f8-b259-c8bc0eea1887@6c48a",
+>>>>>>> origin/zth:assets/res_game/basketBattle/texture/obstacle/img_obstacle_02.png.meta
+>>>>>>> origin/zth
+        "atlasUuid": ""
+      },
+      "ver": "1.0.9",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "type": "sprite-frame",
+    "fixAlphaTransparencyArtifacts": true,
+    "hasAlpha": true,
+<<<<<<< HEAD
+    "redirect": "076da207-8277-41f8-b259-c8bc0eea1887@f9941"
+=======
+<<<<<<< HEAD:assets/res_game/basketBattle/effect/particle_texture.png.meta
+    "redirect": "a8044dc3-8b6b-4afe-a1df-814cafa98cc7@f9941"
+=======
+    "redirect": "076da207-8277-41f8-b259-c8bc0eea1887@f9941"
+>>>>>>> origin/zth:assets/res_game/basketBattle/texture/obstacle/img_obstacle_02.png.meta
+>>>>>>> origin/zth
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "bundle_name": "bubbleGun",
+  "bundle_category": "SubBundle_ToyMinigame",
+  "file_count": 7,
+  "total_bytes": 61581,
+  "total_kb": 60.14,
+  "js_bytes": 2915,
+  "texture_files": 2,
+  "audio_files": 1,
+  "json_files": 2,
+  "vendor": "NextAI Global Technology Solution",
+  "assetBaseUrl": "/assets/assets/bubbleGun",
+  "localExists": true,
+  "scannedFilesCount": 7,
+  "sampleFiles": [
+    "cc.config.e0e9e.json",
+    "import/09/095c2d9ee.8e64a.json",
+    "index.e0e9e.js",
+    "native/17/17e7ea11d.d57d6.webp",
+    "native/24/24c419ea-63a8-4ea1-a9d0-7fc469489bbc.841f5.png",
+    "native/86/86f25d5c-9de5-454f-a5f9-ee16603e6701.06fad.plist",
+    "native/f9/f97c42c0-822b-43ba-96ba-7c2666284d6e.69c80.mp3"
+  ],
+  "generatedAt": "2026-10-16T11:04:37.930Z"
+}

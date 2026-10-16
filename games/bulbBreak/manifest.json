@@ -1,0 +1,42 @@
+{
+  "playId": 18,
+  "code": "bulbBreak",
+  "titleEn": "Bulb Breaker",
+  "titleVi": "Đập Vỡ Bóng Đèn Thủy Tinh",
+  "titleCn": "灯泡爆破者",
+  "bundle": "bulbBreak",
+  "maxLevels": 200,
+  "categories": [
+    "Antistress",
+    "Simulation",
+    "Broken"
+  ],
+  "recordType": "break_count",
+  "defaultSort": 20,
+  "defaultUnlocked": false,
+  "unlockKeyCost": 3,
+  "emoji": "💡",
+  "archetype": "Glass Filament Bulb Shattering & Slingshot Physics",
+  "controls": "Tap or swipe across glowing glass bulbs to shatter them into sparkling glass shards",
+  "descriptionEn": "200 formations of glowing incandescent and neon bulbs ready to shatter with crisp glass-break acoustics.",
+  "descriptionVi": "200 màn chơi đập vỡ hàng loạt bóng đèn thủy tinh phát sáng với âm thanh vỡ giòn tan.",
+  "descriptionCn": "200关灯泡爆破解压，点击或弹射击碎各式发光玻璃灯泡。",
+  "audioAssets": [
+    "/assets/assets/bulbBreak/native/0c/0c8e7912-bcd4-4c9d-a1a9-25c04fa0daa3.16db9.mp3",
+    "/assets/assets/bulbBreak/native/9b/9b25fa0f-b730-40de-bde4-d2effeec5a9e.68236.mp3",
+    "/assets/assets/bulbBreak/native/c1/c1921a95-9857-4f71-a624-c74407b60e4c.f7ebc.mp3"
+  ],
+  "textureAssets": [
+    "/assets/assets/bulbBreak/native/15/1563bec15.d7008.webp"
+  ],
+  "namespace": "com.nextai.technology.antistress.games.bulbBreak",
+  "adTestConfig": {
+    "provider": "Google AdMob Official Test Suite (NextAI Sanitized)",
+    "appId": "ca-app-pub-3940256099942544~3347511713",
+    "bannerUnitId": "ca-app-pub-3940256099942544/6300978111",
+    "interstitialUnitId": "ca-app-pub-3940256099942544/1033173712",
+    "rewardedUnitId": "ca-app-pub-3940256099942544/5224354917",
+    "nativeAdvancedUnitId": "ca-app-pub-3940256099942544/2247696110",
+    "appOpenUnitId": "ca-app-pub-3940256099942544/9257395921"
+  }
+}

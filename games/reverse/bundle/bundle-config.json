@@ -1,0 +1,17 @@
+{
+  "gameCode": "reverse",
+  "playId": 32,
+  "namespace": "com.nextai.technology.antistress.games.reverse",
+  "sourceBundle": "reverse",
+  "totalFiles": 9,
+  "textureCount": 1,
+  "audioCount": 1,
+  "jsonCount": 6,
+  "textures": [
+    "/assets/assets/reverse/native/11/11a47afe2.be495.webp"
+  ],
+  "audios": [
+    "/assets/assets/reverse/native/a7/a793f19f-6ddb-4538-af90-f1dc0e25c812.08a9a.mp3"
+  ],
+  "relativeDecompiledBase": "../../../../SOURCE/Decompiled/resources/assets/assets/reverse"
+}

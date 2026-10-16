@@ -1,0 +1,146 @@
+
+zhandan.png
+size: 286,1415
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bz_0
+  rotate: false
+  xy: 185, 155
+  size: 65, 122
+  orig: 65, 122
+  offset: 0, 0
+  index: -1
+bz_1
+  rotate: false
+  xy: 183, 3
+  size: 101, 150
+  orig: 101, 150
+  offset: 0, 0
+  index: -1
+bz_10
+  rotate: false
+  xy: 252, 155
+  size: 21, 239
+  orig: 21, 239
+  offset: 0, 0
+  index: -1
+bz_2
+  rotate: true
+  xy: 3, 9
+  size: 144, 178
+  orig: 144, 178
+  offset: 0, 0
+  index: -1
+bz_3
+  rotate: false
+  xy: 3, 155
+  size: 180, 177
+  orig: 180, 177
+  offset: 0, 0
+  index: -1
+bz_4
+  rotate: false
+  xy: 3, 698
+  size: 180, 180
+  orig: 180, 180
+  offset: 0, 0
+  index: -1
+bz_5
+  rotate: false
+  xy: 3, 516
+  size: 180, 180
+  orig: 180, 180
+  offset: 0, 0
+  index: -1
+bz_6
+  rotate: false
+  xy: 3, 334
+  size: 180, 180
+  orig: 180, 180
+  offset: 0, 0
+  index: -1
+bz_7
+  rotate: true
+  xy: 3, 880
+  size: 243, 258
+  orig: 243, 258
+  offset: 0, 0
+  index: -1
+bz_8
+  rotate: false
+  xy: 3, 1125
+  size: 267, 288
+  orig: 267, 288
+  offset: 0, 0
+  index: -1
+bz_9
+  rotate: true
+  xy: 238, 623
+  size: 182, 34
+  orig: 182, 34
+  offset: 0, 0
+  index: -1
+huo
+  rotate: false
+  xy: 262, 474
+  size: 20, 14
+  orig: 20, 14
+  offset: 0, 0
+  index: -1
+shan1
+  rotate: true
+  xy: 185, 401
+  size: 126, 55
+  orig: 126, 55
+  offset: 0, 0
+  index: -1
+shan2
+  rotate: true
+  xy: 185, 279
+  size: 120, 64
+  orig: 121, 65
+  offset: 1, 0
+  index: -1
+shan3
+  rotate: true
+  xy: 185, 623
+  size: 124, 51
+  orig: 125, 51
+  offset: 1, 0
+  index: -1
+shenti
+  rotate: false
+  xy: 185, 529
+  size: 74, 92
+  orig: 74, 92
+  offset: 0, 0
+  index: -1
+xian
+  rotate: false
+  xy: 251, 396
+  size: 29, 31
+  orig: 29, 31
+  offset: 0, 0
+  index: -1
+youyan
+  rotate: false
+  xy: 242, 429
+  size: 23, 21
+  orig: 23, 21
+  offset: 0, 0
+  index: -1
+zui
+  rotate: false
+  xy: 190, 807
+  size: 46, 21
+  orig: 47, 22
+  offset: 1, 0
+  index: -1
+zuoyan
+  rotate: false
+  xy: 242, 452
+  size: 23, 20
+  orig: 23, 20
+  offset: 0, 0
+  index: -1

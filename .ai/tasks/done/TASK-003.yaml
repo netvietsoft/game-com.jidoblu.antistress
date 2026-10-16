@@ -1,0 +1,15 @@
+schema_version: "2.1.2"
+id: "TASK-003"
+title: "Internal TypeScript + Node.js Backend (Port 1000..10000), REST APIs, CMS, Relational & OLAP DB, Asset CDN"
+owner: "Agent 2 - BACKEND"
+mode: "IMPLEMENTATION"
+design_impact: "LOW"
+status: "done"
+completed_at: "2026-10-16T17:28:00+07:00"
+dependencies: ["TASK-001"]
+files_allowed:
+  - "CONVERT/Backend/**"
+verification:
+  brand_clean_check: "PASS (0 legacy brand strings)"
+  ad_test_key_check: "PASS (100% Google AdMob Official Test IDs)"
+  tests_passed: true

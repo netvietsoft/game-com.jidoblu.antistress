@@ -1,0 +1,20 @@
+{
+  "bundle_name": "en",
+  "bundle_category": "Core_UI_System",
+  "file_count": 2,
+  "total_bytes": 803,
+  "total_kb": 0.78,
+  "js_bytes": 597,
+  "texture_files": 0,
+  "audio_files": 0,
+  "json_files": 1,
+  "vendor": "NextAI Global Technology Solution",
+  "assetBaseUrl": "/assets/assets/en",
+  "localExists": true,
+  "scannedFilesCount": 2,
+  "sampleFiles": [
+    "cc.config.3786e.json",
+    "index.3786e.js"
+  ],
+  "generatedAt": "2026-10-16T11:04:37.987Z"
+}

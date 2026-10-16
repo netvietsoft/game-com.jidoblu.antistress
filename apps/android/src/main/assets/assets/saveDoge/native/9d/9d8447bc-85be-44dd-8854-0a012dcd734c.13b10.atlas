@@ -1,0 +1,83 @@
+
+mifeng.png
+size: 222,271
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+liekai1
+  rotate: true
+  xy: 93, 97
+  size: 21, 36
+  orig: 21, 36
+  offset: 0, 0
+  index: -1
+liekai2
+  rotate: false
+  xy: 92, 120
+  size: 21, 38
+  orig: 21, 38
+  offset: 0, 0
+  index: -1
+shangchi
+  rotate: true
+  xy: 115, 139
+  size: 19, 21
+  orig: 19, 21
+  offset: 0, 0
+  index: -1
+shenti
+  rotate: true
+  xy: 68, 115
+  size: 43, 22
+  orig: 43, 22
+  offset: 0, 0
+  index: -1
+xiachi
+  rotate: true
+  xy: 68, 96
+  size: 17, 23
+  orig: 17, 23
+  offset: 0, 0
+  index: -1
+yanwu1
+  rotate: true
+  xy: 130, 2
+  size: 92, 84
+  orig: 92, 84
+  offset: 0, 0
+  index: -1
+yanwu2
+  rotate: false
+  xy: 2, 97
+  size: 64, 61
+  orig: 64, 61
+  offset: 0, 0
+  index: -1
+yanwu3
+  rotate: true
+  xy: 141, 96
+  size: 83, 78
+  orig: 83, 78
+  offset: 0, 0
+  index: -1
+yanwu4
+  rotate: false
+  xy: 2, 3
+  size: 126, 91
+  orig: 126, 91
+  offset: 0, 0
+  index: -1
+yanwu5
+  rotate: true
+  xy: 141, 181
+  size: 88, 79
+  orig: 88, 79
+  offset: 0, 0
+  index: -1
+yanwu6
+  rotate: false
+  xy: 2, 160
+  size: 137, 109
+  orig: 137, 110
+  offset: 0, 1
+  index: -1

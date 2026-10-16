@@ -1,0 +1,42 @@
+{
+  "gameCode": "gunSimulator",
+  "playId": 48,
+  "namespace": "com.nextai.technology.antistress.games.gunSimulator",
+  "sourceBundle": "gunSimulator",
+  "totalFiles": 97,
+  "textureCount": 23,
+  "audioCount": 15,
+  "jsonCount": 48,
+  "textures": [
+    "/assets/assets/gunSimulator/native/00/00389833-281f-44d7-9fb5-27bf30dc4b1c.8da1d.webp",
+    "/assets/assets/gunSimulator/native/04/04ee1e39-02bf-462a-a83b-542a7b92b130.ebacd.webp",
+    "/assets/assets/gunSimulator/native/11/1178e797-2a49-431e-99cb-b21f759f5ba4.037c7.webp",
+    "/assets/assets/gunSimulator/native/12/12a86580d.cdf66.webp",
+    "/assets/assets/gunSimulator/native/1c/1c20c95f2.de683.webp",
+    "/assets/assets/gunSimulator/native/1e/1eef7c025.171e6.webp",
+    "/assets/assets/gunSimulator/native/1e/1efa42b80.89572.webp",
+    "/assets/assets/gunSimulator/native/1f/1f7c85b01.1183b.webp",
+    "/assets/assets/gunSimulator/native/20/203a5f04-5b4c-4544-97de-1ab3022f70a2.5a674.webp",
+    "/assets/assets/gunSimulator/native/4c/4ce8b58b-7436-4d7d-a41a-af427f2d5085.2f59a.webp",
+    "/assets/assets/gunSimulator/native/55/55b4644b-dfa8-4718-a24e-0f019e944c0f.408ce.webp",
+    "/assets/assets/gunSimulator/native/6b/6b388f84-b5e9-477e-926d-97014de35792.22ef6.webp",
+    "/assets/assets/gunSimulator/native/75/75f20887-cb5c-4649-afbe-ae75734ca46c.31d36.webp",
+    "/assets/assets/gunSimulator/native/7d/7d8f9b89-4fd1-4c9f-a3ab-38ec7cded7ca.cea68.png",
+    "/assets/assets/gunSimulator/native/9c/9c1eb921-a725-4bf3-a7ab-915e03f4de2e.48221.webp"
+  ],
+  "audios": [
+    "/assets/assets/gunSimulator/native/03/03ef8a09-2598-488a-ac5c-47fb835206c6.6d2d2.mp3",
+    "/assets/assets/gunSimulator/native/04/0471d0b0-f56a-437e-9e0c-72fd8ea2ef8d.36782.mp3",
+    "/assets/assets/gunSimulator/native/1a/1a7f22a0-2e5d-4b7c-bee8-2f196585c9f0.0a66b.mp3",
+    "/assets/assets/gunSimulator/native/30/30054703-3898-4a45-baf7-b943d468f122.701bc.mp3",
+    "/assets/assets/gunSimulator/native/32/3286cd93-cd7d-43a2-913c-f245ca1c8091.e9271.mp3",
+    "/assets/assets/gunSimulator/native/4b/4b59d44d-9e46-4ab9-a1e2-500cc7abec51.a8e95.mp3",
+    "/assets/assets/gunSimulator/native/4f/4fba8253-d614-4489-94ef-ec3eddf6c19f.81b79.mp3",
+    "/assets/assets/gunSimulator/native/60/604c02a4-59f0-4071-bd8f-53c697c81211.7e94c.mp3",
+    "/assets/assets/gunSimulator/native/70/707904aa-a8b2-457c-809b-7f6d44123557.9ec3d.mp3",
+    "/assets/assets/gunSimulator/native/80/8042d0d7-b37e-4f47-aa98-6f766c918301.90d44.mp3",
+    "/assets/assets/gunSimulator/native/8b/8bb0c491-44b2-4c4c-8cb4-4be0f0d8218c.a404f.mp3",
+    "/assets/assets/gunSimulator/native/9a/9a631ed8-70c4-418c-8841-979710602e34.8d789.mp3"
+  ],
+  "relativeDecompiledBase": "../../../../SOURCE/Decompiled/resources/assets/assets/gunSimulator"
+}

@@ -1,0 +1,15 @@
+schema_version: "2.1.2"
+id: "TASK-005"
+title: "Google AdMob Official Test Keys Engine, 9-Tier eCPM Waterfall Simulator & Sandbox Billing (20 SKUs)"
+owner: "Agent 5 - PAYMENT"
+mode: "IMPLEMENTATION"
+design_impact: "LOW"
+status: "done"
+completed_at: "2026-10-16T17:28:00+07:00"
+dependencies: ["TASK-001"]
+files_allowed:
+  - "CONVERT/apps/android/src/main/java/com/nextai/technology/antistress/sdk/**"
+verification:
+  brand_clean_check: "PASS (0 legacy brand strings)"
+  ad_test_key_check: "PASS (100% Google AdMob Official Test IDs)"
+  tests_passed: true

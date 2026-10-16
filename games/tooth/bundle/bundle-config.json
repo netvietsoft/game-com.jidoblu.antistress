@@ -1,0 +1,24 @@
+{
+  "gameCode": "tooth",
+  "playId": 30,
+  "namespace": "com.nextai.technology.antistress.games.tooth",
+  "sourceBundle": "tooth",
+  "totalFiles": 23,
+  "textureCount": 7,
+  "audioCount": 2,
+  "jsonCount": 13,
+  "textures": [
+    "/assets/assets/tooth/native/15/155420790.12931.webp",
+    "/assets/assets/tooth/native/15/15f1899bb.6c396.webp",
+    "/assets/assets/tooth/native/19/19c721662.2ec13.webp",
+    "/assets/assets/tooth/native/1a/1a1e367a4.f44c4.webp",
+    "/assets/assets/tooth/native/1c/1c8351f36.93cd9.webp",
+    "/assets/assets/tooth/native/1d/1debd7521.d3a24.webp",
+    "/assets/assets/tooth/native/1e/1e60460c8.ceecb.webp"
+  ],
+  "audios": [
+    "/assets/assets/tooth/native/7e/7eb6c42c-d334-406f-be42-5fc19bcc365a.2c087.mp3",
+    "/assets/assets/tooth/native/90/90511de1-bde6-4471-b5cc-45c82425d22a.a285a.mp3"
+  ],
+  "relativeDecompiledBase": "../../../../SOURCE/Decompiled/resources/assets/assets/tooth"
+}

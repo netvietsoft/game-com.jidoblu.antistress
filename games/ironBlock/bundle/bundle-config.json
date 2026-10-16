@@ -1,0 +1,17 @@
+{
+  "gameCode": "ironBlock",
+  "playId": 20,
+  "namespace": "com.nextai.technology.antistress.games.ironBlock",
+  "sourceBundle": "feCube",
+  "totalFiles": 10,
+  "textureCount": 1,
+  "audioCount": 1,
+  "jsonCount": 7,
+  "textures": [
+    "/assets/assets/feCube/native/18/18b9cc430.dc549.webp"
+  ],
+  "audios": [
+    "/assets/assets/feCube/native/93/93144415-134a-4c9d-8c36-9541c98f67f4.53bf3.mp3"
+  ],
+  "relativeDecompiledBase": "../../../../SOURCE/Decompiled/resources/assets/assets/feCube"
+}

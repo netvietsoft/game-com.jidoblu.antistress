@@ -1,0 +1,51 @@
+{
+  "playId": 5,
+  "code": "colorDrawLink",
+  "titleEn": "Color Matching",
+  "titleVi": "Nối Điểm Cùng Màu",
+  "titleCn": "颜色配对",
+  "bundle": "colorDrawLink",
+  "maxLevels": 61,
+  "categories": [
+    "Lv",
+    "DrawLine",
+    "Manipulate",
+    "Color"
+  ],
+  "recordType": "level",
+  "defaultSort": 22,
+  "defaultUnlocked": false,
+  "unlockKeyCost": 3,
+  "emoji": "🎨",
+  "archetype": "Flow-Free Grid Color Pipe Connection Puzzle",
+  "controls": "Drag from a colored dot to its matching pair without intersecting other color pipes",
+  "descriptionEn": "61 grid logic levels where you connect matching colored nodes and fill 100% of the board without crossing paths.",
+  "descriptionVi": "61 cấp độ nối các cặp điểm cùng màu sao cho lấp đầy bảng mà không cắt ngang nhau.",
+  "descriptionCn": "61关颜色连线解谜，连接相同颜色的端点并填满整个网格且互不交叉。",
+  "audioAssets": [
+    "/assets/assets/colorDrawLink/native/7b/7b83eab7-2645-4edf-a041-df39d5cff706.8f892.mp3",
+    "/assets/assets/colorDrawLink/native/be/be552a9a-2782-4cfc-92ab-4f848839c71a.eb14b.mp3"
+  ],
+  "textureAssets": [
+    "/assets/assets/colorDrawLink/native/1c/1c487a53-3228-4dee-9b92-6b9220807317.fe3c0.webp",
+    "/assets/assets/colorDrawLink/native/3d/3d061187-1755-483a-9cb8-731dd6f1e905.89613.webp",
+    "/assets/assets/colorDrawLink/native/55/5505d00b-a869-4bf5-9821-0c7180ed9a21.0b610.webp",
+    "/assets/assets/colorDrawLink/native/61/6116b600-830c-4ca4-94af-ba5588fe2032.9c070.webp",
+    "/assets/assets/colorDrawLink/native/65/651e3004-57a0-4a86-9be9-36d42bb33782.6ff7f.webp",
+    "/assets/assets/colorDrawLink/native/77/77955af5-4670-49ee-8d51-114e576cdb03.854f8.webp",
+    "/assets/assets/colorDrawLink/native/7d/7d8f9b89-4fd1-4c9f-a3ab-38ec7cded7ca.cea68.png",
+    "/assets/assets/colorDrawLink/native/8b/8bfd8fee-fac5-4250-8164-6fd8904e1898.d67a9.webp",
+    "/assets/assets/colorDrawLink/native/bd/bdd3c471-e426-4326-95da-a603f0e244e9.8a943.webp",
+    "/assets/assets/colorDrawLink/native/c8/c8df0291-956e-4759-8074-03d1ccc4c3a9.c5a1e.webp"
+  ],
+  "namespace": "com.nextai.technology.antistress.games.colorDrawLink",
+  "adTestConfig": {
+    "provider": "Google AdMob Official Test Suite (NextAI Sanitized)",
+    "appId": "ca-app-pub-3940256099942544~3347511713",
+    "bannerUnitId": "ca-app-pub-3940256099942544/6300978111",
+    "interstitialUnitId": "ca-app-pub-3940256099942544/1033173712",
+    "rewardedUnitId": "ca-app-pub-3940256099942544/5224354917",
+    "nativeAdvancedUnitId": "ca-app-pub-3940256099942544/2247696110",
+    "appOpenUnitId": "ca-app-pub-3940256099942544/9257395921"
+  }
+}

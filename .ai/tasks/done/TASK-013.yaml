@@ -1,0 +1,19 @@
+schema_version: "2.1.2"
+id: "TASK-013"
+title: "Workspace Standard V2.1.2 Documentation, Project Memory (PROJECT_ERROR.md, ACQUIREMENTS.md), UPDATETODOS.md & Tasksrequiring.md"
+owner: "Agent 12 - DOCUMENTATION"
+mode: "IMPLEMENTATION"
+design_impact: "NONE"
+status: "done"
+completed_at: "2026-10-16T17:28:00+07:00"
+dependencies: ["TASK-001", "TASK-006", "TASK-007"]
+files_allowed:
+  - "CONVERT/*.md"
+  - "CONVERT/.ai/**"
+  - "CONVERT/.agents/**"
+  - "CONVERT/Docs/**"
+  - "VAN-HANH/*.md"
+verification:
+  brand_clean_check: "PASS (0 legacy brand strings)"
+  ad_test_key_check: "PASS (100% Google AdMob Official Test IDs)"
+  tests_passed: true

@@ -1,0 +1,31 @@
+{
+  "gameCode": "hammerTheNails",
+  "playId": 41,
+  "namespace": "com.nextai.technology.antistress.games.hammerTheNails",
+  "sourceBundle": "hammerTheNails",
+  "totalFiles": 36,
+  "textureCount": 12,
+  "audioCount": 4,
+  "jsonCount": 14,
+  "textures": [
+    "/assets/assets/hammerTheNails/native/10/106817b1-8474-4e36-818a-61ef4c27f8c8.02fd1.webp",
+    "/assets/assets/hammerTheNails/native/15/15ad2bfc-4fc9-487e-9c0b-3b30d579f9e0.9f76c.webp",
+    "/assets/assets/hammerTheNails/native/1f/1f2e78f2-e58a-4b6e-bc09-008eb9313f5b.d2b8e.webp",
+    "/assets/assets/hammerTheNails/native/2d/2d5c8ff1-0ad3-4fad-a166-955ad89d4a85.d7849.webp",
+    "/assets/assets/hammerTheNails/native/86/868b4c8e-8bbc-4c0a-8f48-2c9a1d1631f8.522e3.webp",
+    "/assets/assets/hammerTheNails/native/88/8859b016-5e95-4c57-bad8-9cf273d01254.a2e8f.webp",
+    "/assets/assets/hammerTheNails/native/8b/8b6c5208-a861-47cb-8f31-5e4252a47b96.b4723.webp",
+    "/assets/assets/hammerTheNails/native/8e/8e69c03f-89b1-47c7-a654-ba1a65ea9144.2eb27.webp",
+    "/assets/assets/hammerTheNails/native/cf/cf5a7036-6472-4f74-8f85-a499c283d103.39e18.webp",
+    "/assets/assets/hammerTheNails/native/dd/ddc155b1-0152-4217-816f-0282d56c16a8.e7d75.webp",
+    "/assets/assets/hammerTheNails/native/e3/e37dbbb3-569c-40f4-8f8b-c06dc37d917c.d2c06.webp",
+    "/assets/assets/hammerTheNails/native/f3/f39f2002-cd80-46ea-9c38-343fd2438764.9ae24.webp"
+  ],
+  "audios": [
+    "/assets/assets/hammerTheNails/native/3e/3eb1bce0-fa48-4c1e-bf95-c4655b0e9300.d27b6.mp3",
+    "/assets/assets/hammerTheNails/native/6a/6a58fde4-5938-4cee-8b47-33131e0e9ac9.a618b.mp3",
+    "/assets/assets/hammerTheNails/native/6e/6e3ef140-5c14-4140-87c8-7a1f4d98b7ef.520c2.mp3",
+    "/assets/assets/hammerTheNails/native/e0/e0a97234-d7ee-40de-82bc-bd0f356fa290.81e5d.mp3"
+  ],
+  "relativeDecompiledBase": "../../../../SOURCE/Decompiled/resources/assets/assets/hammerTheNails"
+}

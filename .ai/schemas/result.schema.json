@@ -1,0 +1,40 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "NextAI V2.1.2 Handoff Result Schema",
+  "type": "object",
+  "required": [
+    "handoff_id",
+    "task_id",
+    "agent",
+    "status",
+    "artifacts_produced",
+    "verification"
+  ],
+  "properties": {
+    "handoff_id": {
+      "type": "string"
+    },
+    "task_id": {
+      "type": "string"
+    },
+    "agent": {
+      "type": "string"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "COMPLETED",
+        "FAILED"
+      ]
+    },
+    "artifacts_produced": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "verification": {
+      "type": "object"
+    }
+  }
+}

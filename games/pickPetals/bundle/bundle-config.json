@@ -1,0 +1,17 @@
+{
+  "gameCode": "pickPetals",
+  "playId": 25,
+  "namespace": "com.nextai.technology.antistress.games.pickPetals",
+  "sourceBundle": "pickPetals",
+  "totalFiles": 7,
+  "textureCount": 1,
+  "audioCount": 1,
+  "jsonCount": 3,
+  "textures": [
+    "/assets/assets/pickPetals/native/1e/1ea018af0.2582b.webp"
+  ],
+  "audios": [
+    "/assets/assets/pickPetals/native/39/399b31ec-65df-47e0-94db-0cf38fe91f4f.d2a58.mp3"
+  ],
+  "relativeDecompiledBase": "../../../../SOURCE/Decompiled/resources/assets/assets/pickPetals"
+}

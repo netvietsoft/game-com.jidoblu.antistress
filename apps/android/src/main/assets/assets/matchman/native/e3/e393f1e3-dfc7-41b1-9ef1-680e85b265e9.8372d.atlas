@@ -1,0 +1,125 @@
+
+baozha.png
+size: 699,533
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bz_0
+  rotate: true
+  xy: 440, 1
+  size: 65, 122
+  orig: 65, 122
+  offset: 0, 0
+  index: -1
+bz_1
+  rotate: true
+  xy: 440, 68
+  size: 101, 150
+  orig: 101, 150
+  offset: 0, 0
+  index: -1
+bz_10
+  rotate: false
+  xy: 633, 294
+  size: 21, 239
+  orig: 21, 239
+  offset: 0, 0
+  index: -1
+bz_11
+  rotate: false
+  xy: 592, 35
+  size: 101, 134
+  orig: 101, 134
+  offset: 0, 0
+  index: -1
+bz_2
+  rotate: true
+  xy: 260, 28
+  size: 144, 178
+  orig: 144, 178
+  offset: 0, 0
+  index: -1
+bz_3
+  rotate: false
+  xy: 269, 174
+  size: 180, 177
+  orig: 180, 177
+  offset: 0, 0
+  index: -1
+bz_4
+  rotate: false
+  xy: 269, 353
+  size: 180, 180
+  orig: 180, 180
+  offset: 0, 0
+  index: -1
+bz_5
+  rotate: false
+  xy: 451, 353
+  size: 180, 180
+  orig: 180, 180
+  offset: 0, 0
+  index: -1
+bz_6
+  rotate: false
+  xy: 451, 171
+  size: 180, 180
+  orig: 180, 180
+  offset: 0, 0
+  index: -1
+bz_7
+  rotate: true
+  xy: 0, 0
+  size: 243, 258
+  orig: 243, 258
+  offset: 0, 0
+  index: -1
+bz_8
+  rotate: false
+  xy: 0, 245
+  size: 267, 288
+  orig: 267, 288
+  offset: 0, 0
+  index: -1
+bz_9
+  rotate: true
+  xy: 656, 351
+  size: 182, 34
+  orig: 182, 34
+  offset: 0, 0
+  index: -1
+fire0001
+  rotate: true
+  xy: 656, 307
+  size: 42, 32
+  orig: 42, 32
+  offset: 0, 0
+  index: -1
+fire0002
+  rotate: true
+  xy: 633, 250
+  size: 42, 32
+  orig: 42, 32
+  offset: 0, 0
+  index: -1
+fire0003
+  rotate: true
+  xy: 633, 206
+  size: 42, 32
+  orig: 42, 32
+  offset: 0, 0
+  index: -1
+fire0004
+  rotate: false
+  xy: 633, 172
+  size: 42, 32
+  orig: 42, 32
+  offset: 0, 0
+  index: -1
+fire0005
+  rotate: true
+  xy: 667, 263
+  size: 42, 32
+  orig: 42, 32
+  offset: 0, 0
+  index: -1

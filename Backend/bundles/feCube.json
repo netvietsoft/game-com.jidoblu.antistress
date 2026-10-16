@@ -1,0 +1,28 @@
+{
+  "bundle_name": "feCube",
+  "bundle_category": "SubBundle_ToyMinigame",
+  "file_count": 10,
+  "total_bytes": 40452,
+  "total_kb": 39.5,
+  "js_bytes": 4163,
+  "texture_files": 1,
+  "audio_files": 1,
+  "json_files": 7,
+  "vendor": "NextAI Global Technology Solution",
+  "assetBaseUrl": "/assets/assets/feCube",
+  "localExists": true,
+  "scannedFilesCount": 10,
+  "sampleFiles": [
+    "cc.config.04dfe.json",
+    "import/01/01a26925f.3623f.json",
+    "import/08/08b9cc430.69cb9.json",
+    "import/18/18b9cc430.535fe.json",
+    "import/18/18b9cc430@6c48a.d6194.json",
+    "import/23/230f2c91-761f-444a-9946-59eff858e085@f9941.52531.json",
+    "import/98/98822572-e598-453a-b9cf-8a3cd7e5ef78@f9941.56ec0.json",
+    "index.04dfe.js",
+    "native/18/18b9cc430.dc549.webp",
+    "native/93/93144415-134a-4c9d-8c36-9541c98f67f4.53bf3.mp3"
+  ],
+  "generatedAt": "2026-10-16T11:04:37.988Z"
+}

@@ -1,0 +1,96 @@
+openapi: 3.0.3
+info:
+  title: NextAI Antistress Internal Backend, CMS & OLAP API
+  version: 5.4.0-nextai
+  description: >
+    Self-hosted TypeScript + Node.js API replacing all external cloud, telemetry,
+    remote config, asset delivery, and billing verification endpoints for
+    com.nextai.technology.antistress.
+servers:
+  - url: http://localhost:4173
+    description: Default Auto-Discovered Port in range 1000..10000
+paths:
+  /api/v1/health:
+    get:
+      summary: Health check, active port, and OLTP/OLAP database statistics
+      responses:
+        '200':
+          description: Server healthy
+  /api/v1/catalog/games:
+    get:
+      summary: List all 55 catalog entries (48 playable games + 7 NextAI discovery cards)
+      responses:
+        '200':
+          description: Array of catalog items with unlock costs and category tags
+  /api/v1/catalog/bundles:
+    get:
+      summary: List all 70 asset bundles (4,642 files, 63.18 MB)
+      responses:
+        '200':
+          description: Array of asset bundle manifests
+  /api/v1/config/remote:
+    get:
+      summary: Fetch 31 RemoteConfig keys and Google AdMob Official Test placements
+      responses:
+        '200':
+          description: RemoteConfig key-value map and ad placements
+  /api/v1/profile/{userId}:
+    get:
+      summary: Fetch 60-attribute NextAiUserModel profile state
+      parameters:
+        - in: path
+          name: userId
+          required: true
+          schema:
+            type: string
+      responses:
+        '200':
+          description: Player profile state
+  /api/v1/profile/{userId}/sync:
+    post:
+      summary: Sync dirty-map state mutations (nextai_ee/*)
+      parameters:
+        - in: path
+          name: userId
+          required: true
+          schema:
+            type: string
+      responses:
+        '200':
+          description: Updated profile state
+  /api/v1/economy/unlock-game:
+    post:
+      summary: Unlock a game using Keys (LIST_UNLOCK_RES[max(1, sort - 30 + 3)]) or Rewarded Ad
+      responses:
+        '200':
+          description: Unlock result and updated key balance
+  /api/v1/economy/recommend-weight:
+    post:
+      summary: Update category recommendation weights using round_0.1(W_action / max(1, k))
+      responses:
+        '200':
+          description: Updated game recommendation weights
+  /api/v1/gacha/draw:
+    post:
+      summary: Execute deterministic 90-card Gacha draw with Pity [6, 6, 4] and WildCard tokens
+      responses:
+        '200':
+          description: Drawn card, duplicate token delta, and updated pity counters
+  /api/v1/iap/verify:
+    post:
+      summary: Verify sandbox IAP or VIP subscription receipt and record in fact_iap_transactions
+      responses:
+        '200':
+          description: Verified entitlement and dynamic UTC expiration timestamp
+  /api/v1/telemetry/batch:
+    post:
+      summary: Ingest client telemetry events into fact_telemetry_events and OLAP star schema
+      responses:
+        '200':
+          description: Ingestion acknowledgement
+  /api/v1/olap/summary:
+    get:
+      summary: Query OLAP Star-Schema cubes (Games, Cohorts, Revenue, Ad Waterfall, Gacha)
+      responses:
+        '200':
+          description: Aggregated OLAP metrics

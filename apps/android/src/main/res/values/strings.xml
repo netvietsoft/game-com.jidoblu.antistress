@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">NextAI Antistress Toys</string>
+    <string name="nextai_brand_title">NextAI Technology &amp; Global Solutions</string>
+    <string name="nextai_package_id">com.nextai.technology.antistress</string>
+    <string name="nextai_channel_id">nextai_global_10393</string>
+
+    <!-- Google AdMob Official Test IDs ONLY -->
+    <string name="admob_test_app_id" translatable="false">ca-app-pub-3940256099942544~3347511713</string>
+    <string name="admob_test_banner_id" translatable="false">ca-app-pub-3940256099942544/6300978111</string>
+    <string name="admob_test_interstitial_id" translatable="false">ca-app-pub-3940256099942544/1033173712</string>
+    <string name="admob_test_native_id" translatable="false">ca-app-pub-3940256099942544/2247696110</string>
+    <string name="admob_test_rewarded_id" translatable="false">ca-app-pub-3940256099942544/5224354917</string>
+    <string name="admob_test_app_open_id" translatable="false">ca-app-pub-3940256099942544/9257395921</string>
+</resources>

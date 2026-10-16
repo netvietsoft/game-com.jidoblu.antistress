@@ -1,0 +1,18 @@
+{
+  "gameCode": "policeGame",
+  "playId": 28,
+  "namespace": "com.nextai.technology.antistress.games.policeGame",
+  "sourceBundle": "policeGame",
+  "totalFiles": 35,
+  "textureCount": 2,
+  "audioCount": 1,
+  "jsonCount": 30,
+  "textures": [
+    "/assets/assets/policeGame/native/1b/1bcb13210.7dc86.webp",
+    "/assets/assets/policeGame/native/bc/bcfd56ed-e28f-4208-ba6c-e0cf51c914b4.e4532.webp"
+  ],
+  "audios": [
+    "/assets/assets/policeGame/native/5c/5c328bee-4059-4c9d-84bb-274731135190.21b48.mp3"
+  ],
+  "relativeDecompiledBase": "../../../../SOURCE/Decompiled/resources/assets/assets/policeGame"
+}

@@ -1,0 +1,40 @@
+{
+  "playId": 22,
+  "code": "fingerSpinner",
+  "titleEn": "Finger Spinner",
+  "titleVi": "Con Quay Fidget Spinner",
+  "titleCn": "指尖陀螺",
+  "bundle": "fingerSpinner",
+  "maxLevels": 1,
+  "categories": [
+    "Antistress",
+    "Simulation",
+    "Release"
+  ],
+  "recordType": "time_seconds",
+  "defaultSort": 37,
+  "defaultUnlocked": false,
+  "unlockKeyCost": 77,
+  "emoji": "🌀",
+  "archetype": "High-RPM Angular Momentum Fidget Spinner",
+  "controls": "Swipe rapidly around the spinner arms to accelerate RPM and switch neon metallic skins",
+  "descriptionEn": "Flick to spin precision ball-bearing fidget spinners past 5,000 RPM with strobe blur and neon trails.",
+  "descriptionVi": "Vuốt mạnh để quay con quay Fidget Spinner đạt tốc độ hàng ngàn vòng/phút với hiệu ứng neon.",
+  "descriptionCn": "高转速指尖陀螺模拟器，滑动加速突破5000转并解锁炫彩光轨皮肤。",
+  "audioAssets": [
+    "/assets/assets/fingerSpinner/native/55/5503ff9f-bc38-42c9-9258-19e873d2623d.d2a58.mp3"
+  ],
+  "textureAssets": [
+    "/assets/assets/fingerSpinner/native/1a/1a06f0a06.1ad87.webp"
+  ],
+  "namespace": "com.nextai.technology.antistress.games.fingerSpinner",
+  "adTestConfig": {
+    "provider": "Google AdMob Official Test Suite (NextAI Sanitized)",
+    "appId": "ca-app-pub-3940256099942544~3347511713",
+    "bannerUnitId": "ca-app-pub-3940256099942544/6300978111",
+    "interstitialUnitId": "ca-app-pub-3940256099942544/1033173712",
+    "rewardedUnitId": "ca-app-pub-3940256099942544/5224354917",
+    "nativeAdvancedUnitId": "ca-app-pub-3940256099942544/2247696110",
+    "appOpenUnitId": "ca-app-pub-3940256099942544/9257395921"
+  }
+}

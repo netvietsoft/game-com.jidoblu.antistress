@@ -1,0 +1,18 @@
+{
+  "gameCode": "bubbleGun",
+  "playId": 24,
+  "namespace": "com.nextai.technology.antistress.games.bubbleGun",
+  "sourceBundle": "bubbleGun",
+  "totalFiles": 7,
+  "textureCount": 2,
+  "audioCount": 1,
+  "jsonCount": 2,
+  "textures": [
+    "/assets/assets/bubbleGun/native/17/17e7ea11d.d57d6.webp",
+    "/assets/assets/bubbleGun/native/24/24c419ea-63a8-4ea1-a9d0-7fc469489bbc.841f5.png"
+  ],
+  "audios": [
+    "/assets/assets/bubbleGun/native/f9/f97c42c0-822b-43ba-96ba-7c2666284d6e.69c80.mp3"
+  ],
+  "relativeDecompiledBase": "../../../../SOURCE/Decompiled/resources/assets/assets/bubbleGun"
+}

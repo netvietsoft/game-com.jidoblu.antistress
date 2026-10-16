@@ -1,0 +1,31 @@
+{
+  "gameCode": "cutRadish",
+  "playId": 15,
+  "namespace": "com.nextai.technology.antistress.games.cutRadish",
+  "sourceBundle": "cutRadish",
+  "totalFiles": 52,
+  "textureCount": 18,
+  "audioCount": 1,
+  "jsonCount": 31,
+  "textures": [
+    "/assets/assets/cutRadish/native/14/1445a14f2.d4163.webp",
+    "/assets/assets/cutRadish/native/14/14d89f46b.731b4.webp",
+    "/assets/assets/cutRadish/native/17/173dabf21.a4577.webp",
+    "/assets/assets/cutRadish/native/17/17db8d796.5f0c8.webp",
+    "/assets/assets/cutRadish/native/18/18f84d376.19220.webp",
+    "/assets/assets/cutRadish/native/18/18fb3c763.af668.webp",
+    "/assets/assets/cutRadish/native/19/19216a18d.54a78.webp",
+    "/assets/assets/cutRadish/native/19/193a3d113.479d3.webp",
+    "/assets/assets/cutRadish/native/1b/1b314521b.0733f.webp",
+    "/assets/assets/cutRadish/native/1b/1b9f7a9fd.8c8e5.webp",
+    "/assets/assets/cutRadish/native/1d/1d7f8fac6.43ba8.webp",
+    "/assets/assets/cutRadish/native/1d/1de404921.7b38b.webp",
+    "/assets/assets/cutRadish/native/24/24c419ea-63a8-4ea1-a9d0-7fc469489bbc.841f5.png",
+    "/assets/assets/cutRadish/native/50/50cc41cc-1900-4243-8106-888ff8b4f598.33e39.webp",
+    "/assets/assets/cutRadish/native/66/668a2880-37cb-48d1-bdc5-4f55d35deda5.a442a.webp"
+  ],
+  "audios": [
+    "/assets/assets/cutRadish/native/4f/4f97bb5c-0aa4-4355-9015-2f32e6fe5ae5.47e55.mp3"
+  ],
+  "relativeDecompiledBase": "../../../../SOURCE/Decompiled/resources/assets/assets/cutRadish"
+}

@@ -1,0 +1,53 @@
+{
+  "playId": 34,
+  "code": "piano",
+  "titleEn": "Piano",
+  "titleVi": "Đàn Piano & Nhịp Điệu Âm Nhạc",
+  "titleCn": "钢琴",
+  "bundle": "piano",
+  "maxLevels": 1,
+  "categories": [
+    "Antistress",
+    "Music",
+    "Simulation"
+  ],
+  "recordType": "time_seconds",
+  "defaultSort": 31,
+  "defaultUnlocked": false,
+  "unlockKeyCost": 20,
+  "emoji": "🎹",
+  "archetype": "Polyphonic Grand Piano Keyboard & Falling Rhythm Notes",
+  "controls": "Tap white and black piano keys or activate Auto Melody Guide to play classic relaxing tunes",
+  "descriptionEn": "Full grand piano keyboard with rich acoustic harmonics plus guided falling-note melody mode.",
+  "descriptionVi": "Đàn Piano đa âm sắc kết hợp chế độ nốt nhạc rơi giúp bạn dễ dàng chơi những bản nhạc êm dịu.",
+  "descriptionCn": "多八度钢琴键盘模拟器，支持自由弹奏与下落音符跟弹模式。",
+  "audioAssets": [
+    "/assets/assets/piano/native/17/17bc6dfc-236f-4709-9e2c-ccedb338eafc.86dc3.mp3",
+    "/assets/assets/piano/native/1d/1d801764-c046-4d59-b150-8d32927981b1.cbfbd.mp3",
+    "/assets/assets/piano/native/2e/2ed175ea-a970-40a3-9ebf-6ba21161e019.d535e.mp3",
+    "/assets/assets/piano/native/38/389df92a-8643-4c59-8847-4260f7103a71.06e04.mp3",
+    "/assets/assets/piano/native/5f/5f44384e-f7da-414a-8148-175d8c15c455.f6650.mp3",
+    "/assets/assets/piano/native/61/61546ffe-2076-4686-92cb-681bf53fda13.59672.mp3",
+    "/assets/assets/piano/native/64/64598fab-5456-412e-aeb1-2672b39b1958.d786a.mp3",
+    "/assets/assets/piano/native/b0/b0e1dd9f-a623-4829-8826-497848283d3a.24619.mp3",
+    "/assets/assets/piano/native/d8/d84d63b4-a18f-4e85-828e-c3d849438bc0.d78cb.mp3",
+    "/assets/assets/piano/native/e2/e2de7b60-4bba-4b67-b7a6-973a9b3b3edc.b0928.mp3",
+    "/assets/assets/piano/native/e4/e4f38a32-fd60-44e9-b0dd-d15571de0b3c.b345d.mp3",
+    "/assets/assets/piano/native/e8/e87715c0-bb73-4481-b421-c028454cc49f.33a9a.mp3"
+  ],
+  "textureAssets": [
+    "/assets/assets/piano/native/12/121b56e90.4658e.webp",
+    "/assets/assets/piano/native/5c/5c041e0f-5511-4486-9b9f-7618c06777c4.effd1.webp",
+    "/assets/assets/piano/native/fc/fc1d2d30-d195-439c-8ceb-8f5a7f30b3cc.dc4d2.webp"
+  ],
+  "namespace": "com.nextai.technology.antistress.games.piano",
+  "adTestConfig": {
+    "provider": "Google AdMob Official Test Suite (NextAI Sanitized)",
+    "appId": "ca-app-pub-3940256099942544~3347511713",
+    "bannerUnitId": "ca-app-pub-3940256099942544/6300978111",
+    "interstitialUnitId": "ca-app-pub-3940256099942544/1033173712",
+    "rewardedUnitId": "ca-app-pub-3940256099942544/5224354917",
+    "nativeAdvancedUnitId": "ca-app-pub-3940256099942544/2247696110",
+    "appOpenUnitId": "ca-app-pub-3940256099942544/9257395921"
+  }
+}

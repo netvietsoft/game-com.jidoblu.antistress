@@ -1,0 +1,42 @@
+{
+  "gameCode": "blockBlast",
+  "playId": 13,
+  "namespace": "com.nextai.technology.antistress.games.blockBlast",
+  "sourceBundle": "blockBlast",
+  "totalFiles": 210,
+  "textureCount": 67,
+  "audioCount": 24,
+  "jsonCount": 96,
+  "textures": [
+    "/assets/assets/blockBlast/native/04/04b5ec9f-ae79-4d0c-aec3-dc1b4faad6cf.23898.png",
+    "/assets/assets/blockBlast/native/16/164b89190.30070.webp",
+    "/assets/assets/blockBlast/native/1f/1f808eef-ba73-438b-9c1c-b259750c819e.2c641.png",
+    "/assets/assets/blockBlast/native/1f/1fba04c0-3ceb-4f69-9a3a-d87a76b2fa27.b8388.webp",
+    "/assets/assets/blockBlast/native/20/207bc7fc-b71d-4459-a887-7266a47311e6.f8634.webp",
+    "/assets/assets/blockBlast/native/25/252c5b99-5824-4d8a-81e2-add0e2b4c259.5172a.png",
+    "/assets/assets/blockBlast/native/28/28085851-4bc9-40ee-9c62-bad038e07da8.ff169.webp",
+    "/assets/assets/blockBlast/native/29/298b4ef7-0a0e-4754-a410-0cbdbda4d1be.e20cd.png",
+    "/assets/assets/blockBlast/native/2b/2b945028-1024-4745-866c-abe646fb0af2.8bc1b.webp",
+    "/assets/assets/blockBlast/native/2b/2bccfa60-f834-4958-af08-5c447cbf3e67.17606.webp",
+    "/assets/assets/blockBlast/native/3b/3baa81ef-887f-404d-85c3-9285f1b0ab7c.198c4.webp",
+    "/assets/assets/blockBlast/native/3c/3c4e2b03-6477-4733-9556-9b5cf8c9e899.65a32.png",
+    "/assets/assets/blockBlast/native/41/4193b1d6-cb87-41a6-91ac-ad8bef95a497.26eaa.webp",
+    "/assets/assets/blockBlast/native/44/44738924-24dc-4bc6-82aa-1261e30389b0.6517b.png",
+    "/assets/assets/blockBlast/native/48/485fe6c5-68e1-4b5c-9950-1140241cfe50.0102c.webp"
+  ],
+  "audios": [
+    "/assets/assets/blockBlast/native/0e/0e60fe57-b61c-44de-8fb3-ff6cf04203d2.35b0e.mp3",
+    "/assets/assets/blockBlast/native/20/202da058-0b14-4792-b740-54052a466d59.d8506.mp3",
+    "/assets/assets/blockBlast/native/22/228e95eb-d45a-42ba-b682-e27bd17e2b58.adf36.mp3",
+    "/assets/assets/blockBlast/native/2e/2e8fbbb5-1f20-4953-8523-ee7d720ea5f5.1d209.mp3",
+    "/assets/assets/blockBlast/native/34/34069288-e237-42f0-a6d5-5752286daca0.1198c.mp3",
+    "/assets/assets/blockBlast/native/39/39e02ca6-9e7a-4be6-8a60-f9ebddfb92d0.113c0.mp3",
+    "/assets/assets/blockBlast/native/43/431d89a1-d14f-421d-91ee-3fbc7f7161ec.6fa1f.mp3",
+    "/assets/assets/blockBlast/native/48/484b435f-89f3-4027-8006-6d8e39aca8da.60bf8.mp3",
+    "/assets/assets/blockBlast/native/5a/5acfb62f-2ee5-463a-9c2f-24390439d12d.20ffa.mp3",
+    "/assets/assets/blockBlast/native/61/61c4c9a2-db05-44c0-ab7c-742404a58bcb.6fc18.mp3",
+    "/assets/assets/blockBlast/native/68/68a18662-6fdc-4164-b6f8-af551a40902a.56dab.mp3",
+    "/assets/assets/blockBlast/native/71/71fe5864-3b2c-4fbf-a8ee-a83f9dced007.f695b.mp3"
+  ],
+  "relativeDecompiledBase": "../../../../SOURCE/Decompiled/resources/assets/assets/blockBlast"
+}

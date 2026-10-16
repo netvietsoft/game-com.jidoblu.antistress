@@ -1,0 +1,24 @@
+{
+  "gameCode": "crushBall",
+  "playId": 38,
+  "namespace": "com.nextai.technology.antistress.games.crushBall",
+  "sourceBundle": "crushBall",
+  "totalFiles": 46,
+  "textureCount": 1,
+  "audioCount": 8,
+  "jsonCount": 34,
+  "textures": [
+    "/assets/assets/crushBall/native/13/133b2cf05.afc24.webp"
+  ],
+  "audios": [
+    "/assets/assets/crushBall/native/0d/0d0d2522-4dff-4abf-9b4a-30009965df09.766ca.wav",
+    "/assets/assets/crushBall/native/27/274f3c90-3c6f-4929-9139-557edd4dba5a.3d0f3.wav",
+    "/assets/assets/crushBall/native/35/35f0f8b9-4012-417b-94a4-808dcd885063.6fc8e.mp3",
+    "/assets/assets/crushBall/native/37/370e0397-8393-4682-9502-ee9cd509a538.9e9dd.mp3",
+    "/assets/assets/crushBall/native/69/69874157-4a2e-4319-810b-266aa885dc78.f9edb.wav",
+    "/assets/assets/crushBall/native/c4/c4ea438b-b730-4551-b8ba-2be60aa2a556.a75b5.wav",
+    "/assets/assets/crushBall/native/cd/cd1e9f83-3d62-4027-ba2a-21631b0298c2.f0037.wav",
+    "/assets/assets/crushBall/native/e3/e3d84d6c-6235-407f-807a-74cfafaba495.66daa.wav"
+  ],
+  "relativeDecompiledBase": "../../../../SOURCE/Decompiled/resources/assets/assets/crushBall"
+}

@@ -1,0 +1,6 @@
+# NextAI Antistress Workspace Rules (.clinerules - Standard V2.1.2)
+1. Always inspect PROJECT_ERROR.md and ACQUIREMENTS.md before modifying code.
+2. Enforce 100% NextAI branding (com.nextai.technology.antistress). Zero legacy brand strings are permitted inside CONVERT/.
+3. Enforce 100% Google AdMob Official Test IDs (ca-app-pub-3940256099942544~3347511713).
+4. Keep all 48 modular games in CONVERT/games/ and the unified HTML5 Web Portal in CONVERT/apps/web/ synchronized with the 55-entry catalog.
+5. Backend in CONVERT/Backend/ must dynamically bind a free port in 1000..10000 (default 4173) and maintain both Relational (OLTP) and Star-Schema (OLAP) tables.

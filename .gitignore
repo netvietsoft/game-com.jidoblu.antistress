@@ -1,0 +1,24 @@
+# Gradle & Android
+.gradle/
+build/
+apps/android/build/
+apps/android/.cxx/
+local.properties
+*.apk
+*.aab
+*.ap_
+*.dex
+
+# Node.js Backend
+node_modules/
+Backend/node_modules/
+Backend/dist/
+Backend/.runtime-port
+*.log
+
+# IDEs & OS
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db

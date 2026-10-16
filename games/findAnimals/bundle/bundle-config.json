@@ -1,0 +1,39 @@
+{
+  "gameCode": "findAnimals",
+  "playId": 44,
+  "namespace": "com.nextai.technology.antistress.games.findAnimals",
+  "sourceBundle": "findAnimals",
+  "totalFiles": 194,
+  "textureCount": 64,
+  "audioCount": 9,
+  "jsonCount": 110,
+  "textures": [
+    "/assets/assets/findAnimals/native/02/026d5b2a-d8c0-42b9-8de8-aef3ef7c3bb1.32aae.webp",
+    "/assets/assets/findAnimals/native/03/039216f2-33c7-4294-882b-02c995cec95d.295ba.webp",
+    "/assets/assets/findAnimals/native/07/07e67536-3a27-4012-ad50-45d2d90b3359.4b8ea.webp",
+    "/assets/assets/findAnimals/native/10/10720273-c79e-4edc-8e33-fbbfd1d3f420.4119f.webp",
+    "/assets/assets/findAnimals/native/13/135a9ad6c.30b48.webp",
+    "/assets/assets/findAnimals/native/14/1473ac758.fc225.webp",
+    "/assets/assets/findAnimals/native/17/176fcfc7-a230-465a-98bc-f7fbca34b642.77beb.webp",
+    "/assets/assets/findAnimals/native/1a/1af586109.98a8a.webp",
+    "/assets/assets/findAnimals/native/22/2260a38c-efab-4b26-99f9-71727adb1939.2eeba.webp",
+    "/assets/assets/findAnimals/native/26/26f489df-c720-4f67-9eed-4bd467ead63c.6dbe5.webp",
+    "/assets/assets/findAnimals/native/27/27f15f6a-9383-4fad-be90-6d0e58be6d32.7796f.webp",
+    "/assets/assets/findAnimals/native/2f/2fa99ebe-00a8-4ffc-aed5-6da0cbbd13e1.89552.webp",
+    "/assets/assets/findAnimals/native/30/30835d7c-3586-4d18-8d75-bd29d337be1d.6e8af.webp",
+    "/assets/assets/findAnimals/native/31/31fbd29a-525a-44ad-a5b4-f6f0e6eacdf3.5eead.webp",
+    "/assets/assets/findAnimals/native/3b/3bd191fc-a1ae-4ed5-bc11-5f233bf6823f.037f1.webp"
+  ],
+  "audios": [
+    "/assets/assets/findAnimals/native/29/29373c32-943e-450d-91c1-8e53f2328c6c.1fba3.mp3",
+    "/assets/assets/findAnimals/native/35/354f4b94-2775-46b1-acfc-eafb33e97905.3498d.mp3",
+    "/assets/assets/findAnimals/native/89/89b319b8-66c3-41af-899a-86e529c21452.ab86e.mp3",
+    "/assets/assets/findAnimals/native/8f/8f48d678-69d9-4659-9e27-74cb9ec77651.3db04.mp3",
+    "/assets/assets/findAnimals/native/9e/9ea0ecd5-536e-406b-b689-171ca3d18ab8.70c75.mp3",
+    "/assets/assets/findAnimals/native/a5/a5799b04-62e1-4d29-9f75-c24e62858515.21b48.mp3",
+    "/assets/assets/findAnimals/native/a7/a70fbe55-7c9d-489c-89a9-50ba141053a4.58ef2.mp3",
+    "/assets/assets/findAnimals/native/bc/bc3edc15-d1cd-4a66-9f30-e0040b37fe34.88d4c.mp3",
+    "/assets/assets/findAnimals/native/fb/fbdcecfc-7ffa-4170-b42d-de64d3aa5238.ec596.mp3"
+  ],
+  "relativeDecompiledBase": "../../../../SOURCE/Decompiled/resources/assets/assets/findAnimals"
+}

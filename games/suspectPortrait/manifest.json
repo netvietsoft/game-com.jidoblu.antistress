@@ -1,0 +1,46 @@
+{
+  "playId": 8,
+  "code": "suspectPortrait",
+  "titleEn": "Looking Suspects",
+  "titleVi": "Phác Họa Chân Dung Nghi Phạm",
+  "titleCn": "寻找嫌疑犯",
+  "bundle": "suspect",
+  "maxLevels": 1,
+  "categories": [
+    "Challenge",
+    "Cops"
+  ],
+  "recordType": "catch_count",
+  "defaultSort": 12,
+  "defaultUnlocked": false,
+  "unlockKeyCost": 3,
+  "emoji": "🕵️",
+  "archetype": "Police Witness Sketch & Suspect Lineup Identification",
+  "controls": "Memorize the witness portrait traits (hair, glasses, expression, hat) and tap the matching suspect",
+  "descriptionEn": "Compare the police witness composite sketch against the suspect lineup to arrest the right culprit!",
+  "descriptionVi": "Quan sát bức phác họa của nhân chứng và指认 đúng nghi phạm trong hàng đối질.",
+  "descriptionCn": "根据目击者提供的特征画像，在嫌疑人队列中找出真正的罪犯！",
+  "audioAssets": [
+    "/assets/assets/suspect/native/37/37e132e5-d3a3-4b58-ad09-ba8080b5df69.818cb.mp3",
+    "/assets/assets/suspect/native/6a/6ac15267-ab75-46ef-97d8-4f37ab688fef.1bb28.mp3",
+    "/assets/assets/suspect/native/9b/9b61f53b-8bce-4360-a8b0-0e2a59a986e3.8f892.mp3"
+  ],
+  "textureAssets": [
+    "/assets/assets/suspect/native/11/114cb7d82.3369e.webp",
+    "/assets/assets/suspect/native/14/14b3ae9ed.17dbf.webp",
+    "/assets/assets/suspect/native/14/14b4899d9.ac815.webp",
+    "/assets/assets/suspect/native/1e/1e6dafb68.7737e.webp",
+    "/assets/assets/suspect/native/1f/1f9cb3fcb.dddce.webp",
+    "/assets/assets/suspect/native/7d/7d8f9b89-4fd1-4c9f-a3ab-38ec7cded7ca.cea68.png"
+  ],
+  "namespace": "com.nextai.technology.antistress.games.suspectPortrait",
+  "adTestConfig": {
+    "provider": "Google AdMob Official Test Suite (NextAI Sanitized)",
+    "appId": "ca-app-pub-3940256099942544~3347511713",
+    "bannerUnitId": "ca-app-pub-3940256099942544/6300978111",
+    "interstitialUnitId": "ca-app-pub-3940256099942544/1033173712",
+    "rewardedUnitId": "ca-app-pub-3940256099942544/5224354917",
+    "nativeAdvancedUnitId": "ca-app-pub-3940256099942544/2247696110",
+    "appOpenUnitId": "ca-app-pub-3940256099942544/9257395921"
+  }
+}

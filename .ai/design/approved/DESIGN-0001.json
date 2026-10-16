@@ -1,0 +1,17 @@
+{
+  "design_id": "DESIGN-0001",
+  "status": "APPROVED",
+  "approved_by": "Agent 11 - DESIGNER & Agent 0 - CEO",
+  "approved_at": "2026-10-16T17:10:00+07:00",
+  "package_id": "com.nextai.technology.antistress",
+  "resolution": "1080x1920",
+  "tokens_file": "design/approved/DESIGN-0001/design_tokens.json",
+  "specs_file": "design/approved/DESIGN-0001/UI_Screen_Specs.md",
+  "visual_qa_file": "design/approved/DESIGN-0001/visual_qa_report.json",
+  "covered_surfaces": [
+    "Android Jetpack Compose Toy Shelf & 56 ViewType Modals",
+    "48 Interactive Antistress Toys & Casual/Challenge Mini-Games",
+    "Unified HTML5 Web Game Portal (CONVERT/apps/web/)",
+    "Backend CMS Live Operations Dashboard (CONVERT/Backend/)"
+  ]
+}

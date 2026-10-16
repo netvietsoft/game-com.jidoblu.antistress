@@ -1,0 +1,32 @@
+{
+  "gameCode": "dart",
+  "playId": 43,
+  "namespace": "com.nextai.technology.antistress.games.dart",
+  "sourceBundle": "dart",
+  "totalFiles": 48,
+  "textureCount": 12,
+  "audioCount": 5,
+  "jsonCount": 25,
+  "textures": [
+    "/assets/assets/dart/native/11/11235a5f7.0d8ce.webp",
+    "/assets/assets/dart/native/13/13105d004.ffc21.webp",
+    "/assets/assets/dart/native/13/135db7928.261c6.webp",
+    "/assets/assets/dart/native/14/143d85de1.c3707.webp",
+    "/assets/assets/dart/native/15/15c5fd595.42ed8.webp",
+    "/assets/assets/dart/native/17/178b37175.3d17d.webp",
+    "/assets/assets/dart/native/17/17c26c898.b528b.webp",
+    "/assets/assets/dart/native/18/180159617.0b466.webp",
+    "/assets/assets/dart/native/19/197427dd4.74ede.webp",
+    "/assets/assets/dart/native/1c/1c17d163b.bd5f7.webp",
+    "/assets/assets/dart/native/1e/1e801c3c6.ab92f.webp",
+    "/assets/assets/dart/native/39/399fabb5-3aef-4f05-bf93-bec604f20081.facbd.webp"
+  ],
+  "audios": [
+    "/assets/assets/dart/native/45/45a311bb-f779-4346-a058-784d397ab3cf.3b670.mp3",
+    "/assets/assets/dart/native/4c/4cf03b34-1ac6-4ade-bf53-839457eb086f.b03b5.mp3",
+    "/assets/assets/dart/native/dd/dd8d9c99-9cb9-4b10-b101-ca8dc3bc38bd.2fcf9.mp3",
+    "/assets/assets/dart/native/e5/e5e70c54-c9ee-431a-9d1d-e4daf17c744f.99898.mp3",
+    "/assets/assets/dart/native/ea/eaab3e5c-3ef7-41ad-9f0c-eae90739e34b.892f7.mp3"
+  ],
+  "relativeDecompiledBase": "../../../../SOURCE/Decompiled/resources/assets/assets/dart"
+}

@@ -1,0 +1,42 @@
+{
+  "gameCode": "cutRoadToilet",
+  "playId": 46,
+  "namespace": "com.nextai.technology.antistress.games.cutRoadToilet",
+  "sourceBundle": "none",
+  "totalFiles": 0,
+  "textureCount": 0,
+  "audioCount": 0,
+  "jsonCount": 0,
+  "textures": [
+    "/assets/assets/UI_2/native/03/03088621-abce-4df5-8169-159d0e3abd3a.598c7.webp",
+    "/assets/assets/UI_2/native/03/03b33d70-4f55-41f3-858e-a55006e5b286.6983c.webp",
+    "/assets/assets/UI_2/native/05/05d16576-9e88-4ee4-832b-248ddf3cd661.e228a.webp",
+    "/assets/assets/UI_2/native/09/09494a46-8d1b-49b9-ad1d-94decfb5ae57.ac6f6.webp",
+    "/assets/assets/UI_2/native/0a/0adf20e8-5992-4bf9-a56f-d7d0d00acef9.c151d.webp",
+    "/assets/assets/UI_2/native/0d/0da38c3e-78ae-446f-bdc3-b1047f8cb4aa.1a771.webp",
+    "/assets/assets/UI_2/native/11/11a3571fe.87fa3.webp",
+    "/assets/assets/UI_2/native/12/12a8e7a5e.a2211.webp",
+    "/assets/assets/UI_2/native/12/12ec433d2.d13d9.webp",
+    "/assets/assets/UI_2/native/13/130ab4cd7.b9919.webp",
+    "/assets/assets/UI_2/native/13/13330f010.d0b62.webp",
+    "/assets/assets/UI_2/native/13/13535946e.157ed.webp",
+    "/assets/assets/UI_2/native/13/13df02b78.3be5a.webp",
+    "/assets/assets/UI_2/native/14/143f8c775.9d2d4.webp",
+    "/assets/assets/UI_2/native/14/14507a302.01c4a.webp"
+  ],
+  "audios": [
+    "/assets/assets/UI_2/native/05/05c82bc7-cfae-4fcd-b663-5f3cac95d8df.e1a44.mp3",
+    "/assets/assets/UI_2/native/14/14384c7f-1cf0-40c5-9d20-8630bd8e3a63.0d683.mp3",
+    "/assets/assets/UI_2/native/29/291efd53-64c7-4355-88b1-cb07da0ba9ba.b4fc0.mp3",
+    "/assets/assets/UI_2/native/2a/2ae67c42-37cb-49e8-972a-f479a3839af8.451f3.mp3",
+    "/assets/assets/UI_2/native/36/36f7dac5-f428-4de0-9004-654030527f89.b397f.mp3",
+    "/assets/assets/UI_2/native/6f/6ffb1630-a383-4bfb-9161-af2ab5803780.4ba19.mp3",
+    "/assets/assets/UI_2/native/73/73b86a83-cfc6-4e0e-a094-df70d206a894.a238b.mp3",
+    "/assets/assets/UI_2/native/73/73e1f31f-700b-41e3-a0c2-87930765d1b0.8e1f6.mp3",
+    "/assets/assets/UI_2/native/7d/7dc38751-3599-4bcb-94e3-1c3ff00553e0.0afb6.mp3",
+    "/assets/assets/UI_2/native/b7/b73b67c2-490c-443a-ad40-1dbb1e1d2201.9d530.mp3",
+    "/assets/assets/UI_2/native/bb/bbbaed3a-88a5-4e59-8546-4162d55bd143.79192.mp3",
+    "/assets/assets/UI_2/native/c5/c5189f67-a1a6-403e-9138-0d425ef1ef30.ba4eb.mp3"
+  ],
+  "relativeDecompiledBase": "../../../../SOURCE/Decompiled/resources/assets/assets/none"
+}

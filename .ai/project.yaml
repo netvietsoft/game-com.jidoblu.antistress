@@ -1,0 +1,36 @@
+schema_version: "2.1.2"
+project:
+  name: "NextAI Antistress Toy Shelf & Casual Puzzle Collection"
+  package_id: "com.nextai.technology.antistress"
+  brand_tokens:
+    - "next"
+    - "nextai"
+    - "next.ai"
+    - "nextai.solution"
+    - "nextai.technology"
+    - "nextai.global"
+    - "nextaiglobal"
+    - "nextaitechnology"
+    - "nextaisolution"
+  version_name: "5.4.0-nextai"
+  version_code: 10400
+  platforms:
+    android:
+      language: "Kotlin"
+      ui_framework: "Jetpack Compose + Hybrid Simulation Canvas"
+      min_sdk: 24
+      target_sdk: 35
+      compile_sdk: 35
+    backend:
+      language: "TypeScript"
+      runtime: "Node.js + Express + better-sqlite3"
+      port_range: "1000..10000"
+      default_port: 4173
+    web_portal:
+      path: "apps/web"
+      games_hub_path: "games"
+  test_device:
+    model: "SAMSUNG Galaxy A50"
+    adb_endpoint: "192.168.1.2:35977"
+    pairing_port: 28721
+    pairing_code: "741742"

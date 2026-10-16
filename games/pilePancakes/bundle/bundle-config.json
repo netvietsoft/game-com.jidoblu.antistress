@@ -1,0 +1,18 @@
+{
+  "gameCode": "pilePancakes",
+  "playId": 9,
+  "namespace": "com.nextai.technology.antistress.games.pilePancakes",
+  "sourceBundle": "flodCake",
+  "totalFiles": 11,
+  "textureCount": 1,
+  "audioCount": 2,
+  "jsonCount": 7,
+  "textures": [
+    "/assets/assets/flodCake/native/15/15f886e06.22a5f.webp"
+  ],
+  "audios": [
+    "/assets/assets/flodCake/native/12/124a55cd-e994-440c-a985-a22478d7a41d.eb14b.mp3",
+    "/assets/assets/flodCake/native/51/51036570-89cf-47f8-bb1f-9068993857eb.b10e5.mp3"
+  ],
+  "relativeDecompiledBase": "../../../../SOURCE/Decompiled/resources/assets/assets/flodCake"
+}

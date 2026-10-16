@@ -1,0 +1,104 @@
+
+yx_shitou.png
+size: 693,74
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+s_1
+  rotate: true
+  xy: 484, 19
+  size: 53, 43
+  orig: 53, 43
+  offset: 0, 0
+  index: -1
+s_10
+  rotate: true
+  xy: 340, 8
+  size: 64, 49
+  orig: 66, 49
+  offset: 2, 0
+  index: -1
+s_11
+  rotate: true
+  xy: 596, 22
+  size: 50, 32
+  orig: 50, 32
+  offset: 0, 0
+  index: -1
+s_12
+  rotate: true
+  xy: 630, 35
+  size: 37, 36
+  orig: 37, 36
+  offset: 0, 0
+  index: -1
+s_13
+  rotate: true
+  xy: 158, 5
+  size: 67, 64
+  orig: 68, 64
+  offset: 0, 0
+  index: -1
+s_14
+  rotate: true
+  xy: 668, 44
+  size: 28, 23
+  orig: 28, 23
+  offset: 0, 0
+  index: -1
+s_2
+  rotate: true
+  xy: 529, 24
+  size: 48, 38
+  orig: 48, 38
+  offset: 0, 0
+  index: -1
+s_3
+  rotate: false
+  xy: 3, 5
+  size: 76, 67
+  orig: 76, 70
+  offset: 0, 3
+  index: -1
+s_4
+  rotate: true
+  xy: 569, 4
+  size: 68, 25
+  orig: 68, 25
+  offset: 0, 0
+  index: -1
+s_5
+  rotate: true
+  xy: 224, 8
+  size: 64, 55
+  orig: 64, 55
+  offset: 0, 0
+  index: -1
+s_6
+  rotate: false
+  xy: 391, 15
+  size: 50, 57
+  orig: 50, 57
+  offset: 0, 0
+  index: -1
+s_7
+  rotate: true
+  xy: 81, 12
+  size: 60, 75
+  orig: 60, 75
+  offset: 0, 0
+  index: -1
+s_8
+  rotate: false
+  xy: 443, 3
+  size: 39, 69
+  orig: 39, 69
+  offset: 0, 0
+  index: -1
+s_9
+  rotate: false
+  xy: 281, 14
+  size: 57, 58
+  orig: 58, 58
+  offset: 1, 0
+  index: -1

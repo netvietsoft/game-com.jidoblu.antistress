@@ -1,0 +1,24 @@
+System.register("chunks:///_virtual/bulb_content.ts",["cc","./AudioEngine.ts","./EventManager.ts","./EnumData.ts","./playListData.ts","./PlatformManager.ts","./ModelManager.ts","./bulbBreakMain.ts","./SubGameVIewModel.ts"],(function(t){"use strict";var e,n,s,i,o,a,c,r,h,l,u,p,d,m,f,v;return{setters:[function(t){e=t.cclegacy,n=t.Component,s=t.Node,i=t.Sprite,o=t.UITransform,a=t.SpriteFrame,c=t.isValid,r=t._decorator},function(t){h=t.AudioEngine},function(t){l=t.default},function(t){u=t.GameEvent},function(t){p=t.PlayName},function(t){d=t.PlatformManager},function(t){m=t.ModelManager},function(t){f=t.bulbBreakMain},function(t){v=t.SubGameVIewModel}],execute:function(){var g;e._RF.push({},"23c52Ly38VDjYD7dledAb/P","bulb_content",void 0);const{ccclass:M,property:T}=r;t("Bulb_content",M("Bulb_content")(g=class extends n{constructor(...t){super(...t),this.concaveList=[],this.level=0,this.pressMax=0,this.pressCount=0,this._canPlayEftTime=.05,this._eftTime=0}onLoad(){}onDisable(){this.node.off(s.EventType.TOUCH_START,this.touchMoveEvent,this),this.node.off(s.EventType.TOUCH_MOVE,this.touchMoveEvent,this),this.setRecord()}setRecord(){let t=m.UserModel.gameMap[p.bulbBreak].records[0]||0;m.UserModel.gameMap[p.bulbBreak].records[0]=t+this.pressCount}update(t){this._eftTime+=t,this._eftTime>=1e3&&(this._eftTime=this._canPlayEftTime)}onEnable(){this.level=parseInt(this.node.name.split("_")[1]),this.concaveList=[];let t=this.node.getComponentsInChildren(i);this.pressMax=t.length;for(let e=0;e<t.length;e++)this.concaveList.push(t[e].node);this.node.on(s.EventType.TOUCH_START,this.touchMoveEvent,this),this.node.on(s.EventType.TOUCH_MOVE,this.touchMoveEvent,this)}touchMoveEvent(t){let e=t.getUILocation();for(let t=0;t<this.concaveList.length;t++)if(this.concaveList[t].getComponent(o).getBoundingBoxToWorld().contains(e)){var n;let e=this.concaveList[t],s=null==(n=e.getComponent(i).spriteFrame)?void 0:n.name;this.pressCount++,this.scheduleOnce((async()=>{let t=v.getGameBundleName(p.bulbBreak)+":texture/"+s+"_b/spriteFrame",n=await f.getInstance().load(t,a);n&&c(n)&&(e.getComponent(i).spriteFrame=n)})),f.getInstance().countLayout.string=this.pressCount.toString(),d.getInstance().phoneVibrate(10),this._eftTime>=this._canPlayEftTime&&(h.getInstance().playEffectRandom(f.getInstance().clips),this._eftTime=0),this.concaveList.splice(t,1),l.emit(u.UPDATE_PROGRESS,this.pressCount/this.pressMax,this.pressCount),this.concaveList.length<=0&&this.scheduleOnce((()=>{f.getInstance().winCall()}),.5)}}})||g);e._RF.pop()}}}));
+
+System.register("chunks:///_virtual/bulbBreak",["./bulbBreakMain.ts","./bulb_content.ts"],(function(){"use strict";return{setters:[null,null],execute:function(){}}}));
+
+System.register("chunks:///_virtual/bulbBreakMain.ts",["./rollupPluginModLoBabelHelpers.js","cc","./EventManager.ts","./EnumData.ts","./playListData.ts","./gameplayBase.ts","./ModelManager.ts","./bulb_content.ts","./SubGameVIewModel.ts"],(function(e){"use strict";var t,a,n,i,o,l,r,u,s,c,p,b,m,y,d;return{setters:[function(e){t=e.applyDecoratedDescriptor,a=e.initializerDefineProperty},function(e){n=e.cclegacy,i=e.LabelComponent,o=e.AudioClip,l=e._decorator,r=e.Layout},function(e){u=e.default},function(e){s=e.GameEvent},function(e){c=e.PlayName,p=e.playListData},function(e){b=e.gameplayBase},function(e){m=e.ModelManager},function(e){y=e.Bulb_content},function(e){d=e.SubGameVIewModel}],execute:function(){var f,g,h,M,L,v,B;n._RF.push({},"41eedHF/zZCV7kSi7P/y4JJ","bulbBreakMain",void 0);const{ccclass:S,property:k}=l;e("bulbBreakMain",(f=S("bulbBreakMain"),g=k(i),h=k([o]),f((v=t((L=class extends b{constructor(...e){super(...e),a(this,"countLayout",v,this),a(this,"clips",B,this),this.count=0,this.playName=c.bulbBreak}showGameInit(){this.countLayout.string=(m.UserModel.gameMap[c.bulbBreak].records[0]||0)+"",u.emit(s.UPDATE_PROGRESS,0,0)}onLoadInit(){}initLevelCall(e){e.getComponent(y)||e.addComponent(y);let t=e.getComponentsInChildren(r);for(let e=0;e<t.length;e++)t[e].enabled=!1}initLevelSort(){p[this.playName].levelSort=d.createLevelSort(p[this.playName].maxLevelNum,1)}}).prototype,"countLayout",[g],{configurable:!0,enumerable:!0,writable:!0,initializer:null}),B=t(L.prototype,"clips",[h],{configurable:!0,enumerable:!0,writable:!0,initializer:null}),M=L))||M));n._RF.pop()}}}));
+
+(function(r) {
+  r('virtual:///prerequisite-imports/bulbBreak', 'chunks:///_virtual/bulbBreak'); 
+})(function(mid, cid) {
+    System.register(mid, [cid], function (_export, _context) {
+    return {
+        setters: [function(_m) {
+            var _exportObj = {};
+
+            for (var _key in _m) {
+              if (_key !== "default" && _key !== "__esModule") _exportObj[_key] = _m[_key];
+            }
+      
+            _export(_exportObj);
+        }],
+        execute: function () { }
+    };
+    });
+});

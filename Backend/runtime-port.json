@@ -1,0 +1,10 @@
+{
+  "port": 3188,
+  "host": "http://localhost:3188",
+  "cmsUrl": "http://localhost:3188/cms",
+  "healthUrl": "http://localhost:3188/api/v1/health",
+  "webGamesUrl": "http://localhost:3188/web-games",
+  "standaloneGamesUrl": "http://localhost:3188/games",
+  "updatedAt": "2026-10-16T11:04:38.180Z",
+  "vendor": "NextAI Global Technology Solution"
+}

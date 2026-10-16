@@ -1,0 +1,42 @@
+{
+  "playId": 33,
+  "code": "mazeRuler",
+  "titleEn": "Maze",
+  "titleVi": "Mê Cung Xoay Lăn Bi",
+  "titleCn": "迷宫",
+  "bundle": "mazeRuler",
+  "maxLevels": 25,
+  "categories": [
+    "Lv",
+    "Manipulate",
+    "Simulation"
+  ],
+  "recordType": "level",
+  "defaultSort": 25,
+  "defaultUnlocked": false,
+  "unlockKeyCost": 3,
+  "emoji": "🌀",
+  "archetype": "Rotary Ring Labyrinth & Gravity Marble Maze",
+  "controls": "Drag left/right or use rotation buttons to spin the circular maze rings so the ball reaches the center",
+  "descriptionEn": "25 levels of rotating concentric labyrinth rings to guide the gravity marble into the core.",
+  "descriptionVi": "25 cấp độ xoay vòng mê cung đồng tâm để dẫn viên bi sắt lọt qua các khe cửa về tâm.",
+  "descriptionCn": "25关旋转圆环迷宫，转动迷宫轮盘引导重力小球穿过缺口抵达中心。",
+  "audioAssets": [
+    "/assets/assets/mazeRuler/native/48/488ad4fe-1679-4c4e-a253-1c9fa33550a8.fc8d2.mp3"
+  ],
+  "textureAssets": [
+    "/assets/assets/mazeRuler/native/15/15fab4520.9dc34.webp",
+    "/assets/assets/mazeRuler/native/1b/1b892bad9.444b4.webp",
+    "/assets/assets/mazeRuler/native/f9/f9c103f1-5c7a-4210-8700-47e7f8f2205c.7ac97.webp"
+  ],
+  "namespace": "com.nextai.technology.antistress.games.mazeRuler",
+  "adTestConfig": {
+    "provider": "Google AdMob Official Test Suite (NextAI Sanitized)",
+    "appId": "ca-app-pub-3940256099942544~3347511713",
+    "bannerUnitId": "ca-app-pub-3940256099942544/6300978111",
+    "interstitialUnitId": "ca-app-pub-3940256099942544/1033173712",
+    "rewardedUnitId": "ca-app-pub-3940256099942544/5224354917",
+    "nativeAdvancedUnitId": "ca-app-pub-3940256099942544/2247696110",
+    "appOpenUnitId": "ca-app-pub-3940256099942544/9257395921"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "gameCode": "slideBall",
+  "playId": 7,
+  "namespace": "com.nextai.technology.antistress.games.slideBall",
+  "sourceBundle": "slideBall",
+  "totalFiles": 54,
+  "textureCount": 8,
+  "audioCount": 4,
+  "jsonCount": 31,
+  "textures": [
+    "/assets/assets/slideBall/native/11/11bdc4b0-64a8-4eb7-a2a7-9fb9e233e977.65417.png",
+    "/assets/assets/slideBall/native/15/158e7e52-3220-4cd7-9694-713e0e6e8278.7661e.png",
+    "/assets/assets/slideBall/native/17/17c90a5e5.f6d5a.webp",
+    "/assets/assets/slideBall/native/1c/1cd1e6be2.c2512.webp",
+    "/assets/assets/slideBall/native/7d/7d8f9b89-4fd1-4c9f-a3ab-38ec7cded7ca.cea68.png",
+    "/assets/assets/slideBall/native/90/90e889d4-20fa-4026-bf6e-80912db119d1.54024.webp",
+    "/assets/assets/slideBall/native/af/af380fd1-7b5e-426b-a203-63e2683bd230.2190f.webp",
+    "/assets/assets/slideBall/native/bd/bd1bcaba-bd7d-4a71-b143-997c882383e4.17df6.png"
+  ],
+  "audios": [
+    "/assets/assets/slideBall/native/24/241d45ea-82e2-4daa-8bd8-88f7a013f512.81f1d.mp3",
+    "/assets/assets/slideBall/native/88/88964e64-5a83-4a59-a471-49d92b4a0984.fb529.mp3",
+    "/assets/assets/slideBall/native/92/9219604a-9a52-4a78-8565-6d69abba0846.b46f9.mp3",
+    "/assets/assets/slideBall/native/9f/9f4a23c5-91ed-467b-a113-7c48cae1917e.cb671.mp3"
+  ],
+  "relativeDecompiledBase": "../../../../SOURCE/Decompiled/resources/assets/assets/slideBall"
+}

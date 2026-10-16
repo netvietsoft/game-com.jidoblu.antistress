@@ -1,0 +1,29 @@
+{
+  "bundle_name": "flodCake",
+  "bundle_category": "SubBundle_ToyMinigame",
+  "file_count": 11,
+  "total_bytes": 70927,
+  "total_kb": 69.26,
+  "js_bytes": 10026,
+  "texture_files": 1,
+  "audio_files": 2,
+  "json_files": 7,
+  "vendor": "NextAI Global Technology Solution",
+  "assetBaseUrl": "/assets/assets/flodCake",
+  "localExists": true,
+  "scannedFilesCount": 11,
+  "sampleFiles": [
+    "cc.config.94202.json",
+    "import/05/05f886e06.1808f.json",
+    "import/06/066e10eec.0c26d.json",
+    "import/15/15f886e06.1a393.json",
+    "import/15/15f886e06@6c48a.3d903.json",
+    "import/23/230f2c91-761f-444a-9946-59eff858e085@f9941.52531.json",
+    "import/c0/c0cf7da8-c62e-4ffe-812b-c53370ca029f.db5a3.json",
+    "index.94202.js",
+    "native/12/124a55cd-e994-440c-a985-a22478d7a41d.eb14b.mp3",
+    "native/15/15f886e06.22a5f.webp",
+    "native/51/51036570-89cf-47f8-bb1f-9068993857eb.b10e5.mp3"
+  ],
+  "generatedAt": "2026-10-16T11:04:38.001Z"
+}

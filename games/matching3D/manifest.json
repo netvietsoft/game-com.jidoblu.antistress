@@ -1,0 +1,59 @@
+{
+  "playId": 14,
+  "code": "matching3D",
+  "titleEn": "Matching 3D",
+  "titleVi": "Ghép Đôi Đồ Vật 3D",
+  "titleCn": "3D消消消",
+  "bundle": "matching3D",
+  "maxLevels": 49,
+  "categories": [
+    "Lv",
+    "Antistress",
+    "Eliminate"
+  ],
+  "recordType": "level",
+  "defaultSort": 99,
+  "defaultUnlocked": false,
+  "unlockKeyCost": 480,
+  "emoji": "🧸",
+  "archetype": "3D Shaded Toy Pair/Triple Collection Table Puzzle",
+  "controls": "Tap matching 3D toys on the table to collect pairs before the timer expires",
+  "descriptionEn": "49 levels of sorting and matching 3D-rendered toys, fruits, and gadgets with Magnet and Shuffle boosters.",
+  "descriptionVi": "49 màn chơi tìm và ghép các món đồ chơi 3D giống nhau trên bàn trước khi hết giờ.",
+  "descriptionCn": "49关3D物品配对消除，在杂乱桌面中找出成对玩具清空全场。",
+  "audioAssets": [
+    "/assets/assets/matching3D/native/62/626fbb9e-3be1-46dc-94cc-aefedb616f44.afff0.mp3",
+    "/assets/assets/matching3D/native/70/705959e9-f7c3-4832-8f40-87702fd0b2cb.ef71e.mp3",
+    "/assets/assets/matching3D/native/7a/7ad31a87-e305-4b49-937e-0624f3751876.3e090.mp3",
+    "/assets/assets/matching3D/native/9b/9bafb3a6-1f69-49e3-8baf-7fb366bd90bb.1c175.mp3",
+    "/assets/assets/matching3D/native/a5/a50bacb4-a934-42e3-af2f-ba7cb9a1cd27.68984.mp3",
+    "/assets/assets/matching3D/native/c8/c8ca9344-41b2-46e9-abc2-f4e55d79eb66.37863.mp3"
+  ],
+  "textureAssets": [
+    "/assets/assets/matching3D/native/00/00799cc1-df3f-4848-a944-e5984c23a6ed.9f4bd.webp",
+    "/assets/assets/matching3D/native/12/12c0e5080.68a5c.webp",
+    "/assets/assets/matching3D/native/2a/2a4cc5b7-ceb2-487d-84e6-30802ab2988c.b9bb8.webp",
+    "/assets/assets/matching3D/native/3a/3a01587a-52f2-47e1-acb8-98d73a6fbfb2.6f5d2.webp",
+    "/assets/assets/matching3D/native/3a/3a3a1d0a-38e7-4620-9dfb-9f63b9297afa.7e6f9.webp",
+    "/assets/assets/matching3D/native/3f/3f3783a0-13d7-4929-9a83-614c5a8bbdc2.1652a.webp",
+    "/assets/assets/matching3D/native/49/4966162f-6bf9-4a7a-9dd4-9bcbdc9a740c.7bb5f.webp",
+    "/assets/assets/matching3D/native/6c/6ce5edac-bb01-42eb-b03c-4edf2692d1e3.11708.webp",
+    "/assets/assets/matching3D/native/79/791c265f-f3c9-4ded-8a55-d1eab6a563da.af4eb.webp",
+    "/assets/assets/matching3D/native/7d/7d8f9b89-4fd1-4c9f-a3ab-38ec7cded7ca.cea68.png",
+    "/assets/assets/matching3D/native/8e/8e47ae2a-7982-4d57-a431-40138c125ef4.8fc92.webp",
+    "/assets/assets/matching3D/native/9b/9b0eea2f-201c-4132-aa38-f72b5cc00e5b.5db1e.webp",
+    "/assets/assets/matching3D/native/9d/9db21058-8d1e-4294-b5cd-f1ebae9ff63d.92b94.webp",
+    "/assets/assets/matching3D/native/b3/b3d48c1e-7397-40b8-bd28-6f2b6a4abeaf.822f3.webp",
+    "/assets/assets/matching3D/native/ba/baf7c20d-7091-4185-9b3a-848964e79be6.25000.webp"
+  ],
+  "namespace": "com.nextai.technology.antistress.games.matching3D",
+  "adTestConfig": {
+    "provider": "Google AdMob Official Test Suite (NextAI Sanitized)",
+    "appId": "ca-app-pub-3940256099942544~3347511713",
+    "bannerUnitId": "ca-app-pub-3940256099942544/6300978111",
+    "interstitialUnitId": "ca-app-pub-3940256099942544/1033173712",
+    "rewardedUnitId": "ca-app-pub-3940256099942544/5224354917",
+    "nativeAdvancedUnitId": "ca-app-pub-3940256099942544/2247696110",
+    "appOpenUnitId": "ca-app-pub-3940256099942544/9257395921"
+  }
+}

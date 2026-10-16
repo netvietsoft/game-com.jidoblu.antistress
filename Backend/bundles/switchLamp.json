@@ -1,0 +1,24 @@
+{
+  "bundle_name": "switchLamp",
+  "bundle_category": "SubBundle_ToyMinigame",
+  "file_count": 6,
+  "total_bytes": 92932,
+  "total_kb": 90.75,
+  "js_bytes": 3263,
+  "texture_files": 2,
+  "audio_files": 1,
+  "json_files": 2,
+  "vendor": "NextAI Global Technology Solution",
+  "assetBaseUrl": "/assets/assets/switchLamp",
+  "localExists": true,
+  "scannedFilesCount": 6,
+  "sampleFiles": [
+    "cc.config.2d200.json",
+    "import/03/03e87594f.2c376.json",
+    "index.2d200.js",
+    "native/12/129506f51.cc141.webp",
+    "native/13/13690d7cb.a519a.webp",
+    "native/c9/c92fdfc8-9a1e-4cfc-8e7e-955569d11578.990c3.mp3"
+  ],
+  "generatedAt": "2026-10-16T11:04:38.122Z"
+}

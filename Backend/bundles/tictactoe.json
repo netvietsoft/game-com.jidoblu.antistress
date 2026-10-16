@@ -1,0 +1,27 @@
+{
+  "bundle_name": "tictactoe",
+  "bundle_category": "SubBundle_ToyMinigame",
+  "file_count": 9,
+  "total_bytes": 349204,
+  "total_kb": 341.02,
+  "js_bytes": 23902,
+  "texture_files": 2,
+  "audio_files": 2,
+  "json_files": 3,
+  "vendor": "NextAI Global Technology Solution",
+  "assetBaseUrl": "/assets/assets/tictactoe",
+  "localExists": true,
+  "scannedFilesCount": 9,
+  "sampleFiles": [
+    "cc.config.6ef1f.json",
+    "import/01/013ae3539.3ba33.json",
+    "import/e6/e6803b9b-a826-44a6-95b5-93f9d555e922.34761.bin",
+    "import/e6/e6803b9b-a826-44a6-95b5-93f9d555e922.34761.json",
+    "index.6ef1f.js",
+    "native/1b/1beebf229.2c6cb.webp",
+    "native/5d/5dab02ca-3f0b-4952-8d0a-d7d4b01ca2ce.37863.mp3",
+    "native/7d/7d8f9b89-4fd1-4c9f-a3ab-38ec7cded7ca.cea68.png",
+    "native/ef/ef1a6739-40dd-4945-8682-c1bcddca9607.9eb61.mp3"
+  ],
+  "generatedAt": "2026-10-16T11:04:38.165Z"
+}

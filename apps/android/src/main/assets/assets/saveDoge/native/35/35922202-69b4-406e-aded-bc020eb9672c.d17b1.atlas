@@ -1,0 +1,48 @@
+
+siwang_texiao.png
+size: 211,298
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+yanwu1
+  rotate: false
+  xy: 3, 7
+  size: 92, 84
+  orig: 92, 84
+  offset: 0, 0
+  index: -1
+yanwu2
+  rotate: false
+  xy: 142, 178
+  size: 64, 61
+  orig: 64, 61
+  offset: 0, 0
+  index: -1
+yanwu3
+  rotate: true
+  xy: 131, 93
+  size: 83, 78
+  orig: 83, 78
+  offset: 0, 0
+  index: -1
+yanwu4
+  rotate: false
+  xy: 3, 93
+  size: 126, 91
+  orig: 126, 91
+  offset: 0, 0
+  index: -1
+yanwu5
+  rotate: true
+  xy: 97, 3
+  size: 88, 79
+  orig: 88, 79
+  offset: 0, 0
+  index: -1
+yanwu6
+  rotate: false
+  xy: 3, 186
+  size: 137, 110
+  orig: 137, 110
+  offset: 0, 0
+  index: -1

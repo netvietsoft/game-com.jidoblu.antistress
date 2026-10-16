@@ -1,0 +1,41 @@
+{
+  "playId": 35,
+  "code": "crossRiver",
+  "titleEn": "Cross River",
+  "titleVi": "Giải Đố Qua Sông",
+  "titleCn": "过河高手",
+  "bundle": "crossRiver",
+  "maxLevels": 2,
+  "categories": [
+    "Challenge",
+    "Brainstorm"
+  ],
+  "recordType": "level",
+  "defaultSort": 32,
+  "defaultUnlocked": false,
+  "unlockKeyCost": 28,
+  "emoji": "🚣",
+  "archetype": "Classic River Crossing Boat Logic Puzzle",
+  "controls": "Tap passengers to load/unload the boat, then tap ROW BOAT to cross without forbidden pairings",
+  "descriptionEn": "Solve the classic Wolf, Sheep, and Cabbage river crossing riddle and the Midnight Torch Bridge puzzle!",
+  "descriptionVi": "Giải bài toán kinh điển đưa Sói, Cừu và Bắp Cải qua sông an toàn trên chiếc thuyền nhỏ.",
+  "descriptionCn": "经典狼羊菜过河逻辑解谜，合理安排船只载客顺序安全渡河。",
+  "audioAssets": [
+    "/assets/assets/crossRiver/native/5e/5e650cf4-e288-43b2-a0ed-6bc13011242a.8f892.mp3"
+  ],
+  "textureAssets": [
+    "/assets/assets/crossRiver/native/1a/1a188ab8a.3ce2c.webp",
+    "/assets/assets/crossRiver/native/7d/7d8f9b89-4fd1-4c9f-a3ab-38ec7cded7ca.cea68.png",
+    "/assets/assets/crossRiver/native/b4/b45b8c77-f747-4f3e-9b17-cfb468d86adb.8172a.webp"
+  ],
+  "namespace": "com.nextai.technology.antistress.games.crossRiver",
+  "adTestConfig": {
+    "provider": "Google AdMob Official Test Suite (NextAI Sanitized)",
+    "appId": "ca-app-pub-3940256099942544~3347511713",
+    "bannerUnitId": "ca-app-pub-3940256099942544/6300978111",
+    "interstitialUnitId": "ca-app-pub-3940256099942544/1033173712",
+    "rewardedUnitId": "ca-app-pub-3940256099942544/5224354917",
+    "nativeAdvancedUnitId": "ca-app-pub-3940256099942544/2247696110",
+    "appOpenUnitId": "ca-app-pub-3940256099942544/9257395921"
+  }
+}

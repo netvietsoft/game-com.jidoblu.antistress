@@ -1,0 +1,24 @@
+System.register("chunks:///_virtual/bubblePlastic",["./bubblePlasticMain.ts","./paopao_content.ts"],(function(){"use strict";return{setters:[null,null],execute:function(){}}}));
+
+System.register("chunks:///_virtual/bubblePlasticMain.ts",["./rollupPluginModLoBabelHelpers.js","cc","./EventManager.ts","./EnumData.ts","./playListData.ts","./gameplayBase.ts","./ModelManager.ts","./SubGameVIewModel.ts"],(function(e){"use strict";var t,a,i,n,l,o,s,u,r,c,b,p,m;return{setters:[function(e){t=e.applyDecoratedDescriptor,a=e.initializerDefineProperty},function(e){i=e.cclegacy,n=e.LabelComponent,l=e.AudioClip,o=e._decorator},function(e){s=e.default},function(e){u=e.GameEvent},function(e){r=e.PlayName,c=e.playListData},function(e){b=e.gameplayBase},function(e){p=e.ModelManager},function(e){m=e.SubGameVIewModel}],execute:function(){var y,d,M,f,g,h,L;i._RF.push({},"d78d8i1W3lMB6mX6/RbbsGy","bubblePlasticMain",void 0);const{ccclass:P,property:v}=o;e("bubblePlasticMain",(y=P("bubblePlasticMain"),d=v(n),M=v(l),y((h=t((g=class extends b{constructor(...e){super(...e),a(this,"countLayout",h,this),a(this,"paopaoSound",L,this),this.playName=r.bubblePlastic}showGameInit(){this.countLayout.string=(p.UserModel.gameMap[r.bubblePlastic].records[0]||0)+"",s.emit(u.UPDATE_PROGRESS,0,0)}onLoadInit(){}initLevelSort(){c[this.playName].levelSort=m.createLevelSort(c[this.playName].maxLevelNum,0)}}).prototype,"countLayout",[d],{configurable:!0,enumerable:!0,writable:!0,initializer:null}),L=t(g.prototype,"paopaoSound",[M],{configurable:!0,enumerable:!0,writable:!0,initializer:null}),f=g))||f));i._RF.pop()}}}));
+
+System.register("chunks:///_virtual/paopao_content.ts",["./rollupPluginModLoBabelHelpers.js","cc","./AudioEngine.ts","./EventManager.ts","./EnumData.ts","./playListData.ts","./PlatformManager.ts","./ModelManager.ts","./bubblePlasticMain.ts","./ASCAd.ts"],(function(t){"use strict";var e,n,s,o,i,a,r,c,p,l,h,u,d,g,v,f,M,m;return{setters:[function(t){e=t.applyDecoratedDescriptor,n=t.initializerDefineProperty},function(t){s=t.cclegacy,o=t.SpriteFrame,i=t._decorator,a=t.Component,r=t.Node,c=t.Sprite,p=t.UITransform,l=t.isValid},function(t){h=t.AudioEngine},function(t){u=t.default},function(t){d=t.GameEvent},function(t){g=t.PlayName},function(t){v=t.PlatformManager},function(t){f=t.ModelManager},function(t){M=t.bubblePlasticMain},function(t){m=t.VIBRATE_TYPE}],execute:function(){var b,E,C,T,S;s._RF.push({},"f94b4axJGRJoacQ9RLC2VQV","paopao_content",void 0);const{ccclass:_,property:y}=i;t("paopao_content",(b=_("paopao_content"),E=y(o),b((S=e((T=class extends a{constructor(...t){super(...t),n(this,"pressSpriteFrame",S,this),this.concaveList=[],this.level=0,this.pressMax=0,this.pressCount=0}start(){}onDisable(){this.node.off(r.EventType.TOUCH_START,this.touchMoveEvent,this),this.node.off(r.EventType.TOUCH_MOVE,this.touchMoveEvent,this)}onEnable(){this.level=parseInt(this.node.name.split("_")[1]),this.concaveList=[];let t=this.node.getComponentsInChildren(c);this.pressMax=t.length;for(let e=0;e<t.length;e++)this.concaveList.push(t[e].node);this.node.on(r.EventType.TOUCH_START,this.touchMoveEvent,this),this.node.on(r.EventType.TOUCH_MOVE,this.touchMoveEvent,this);let e=f.UserModel.gameMap[g.bubblePlastic].records[0]||0;f.UserModel.gameMap[g.bubblePlastic].records[0]=e+this.pressCount}touchMoveEvent(t){let e=t.getUILocation();for(let t=0;t<this.concaveList.length;t++)if(this.concaveList[t].getComponent(p).getBoundingBoxToWorld().contains(e)){let e=this.concaveList[t],n=e.getComponent(c);l(e)&&n&&l(this.pressSpriteFrame)&&(n.spriteFrame=this.pressSpriteFrame),this.pressCount++;let s=f.UserModel.gameMap[g.bubblePlastic].records[0]||0;f.UserModel.gameMap[g.bubblePlastic].records[0]=++s,this.node.parent.parent.getComponent(M).countLayout.string=this.pressCount.toString(),v.getInstance().phoneVibrate(m.SHORT),h.getInstance().playEffect(this.node.parent.parent.getComponent(M).paopaoSound),this.concaveList.splice(t,1),u.emit(d.UPDATE_PROGRESS,this.pressCount/this.pressMax,this.pressCount),this.concaveList.length<=0&&this.scheduleOnce((()=>{this.node.parent.parent.getComponent(M).winCall()}))}}}).prototype,"pressSpriteFrame",[E],{configurable:!0,enumerable:!0,writable:!0,initializer:null}),C=T))||C));s._RF.pop()}}}));
+
+(function(r) {
+  r('virtual:///prerequisite-imports/bubblePlastic', 'chunks:///_virtual/bubblePlastic'); 
+})(function(mid, cid) {
+    System.register(mid, [cid], function (_export, _context) {
+    return {
+        setters: [function(_m) {
+            var _exportObj = {};
+
+            for (var _key in _m) {
+              if (_key !== "default" && _key !== "__esModule") _exportObj[_key] = _m[_key];
+            }
+      
+            _export(_exportObj);
+        }],
+        execute: function () { }
+    };
+    });
+});

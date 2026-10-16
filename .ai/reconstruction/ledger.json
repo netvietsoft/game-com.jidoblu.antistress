@@ -1,0 +1,969 @@
+{
+  "schema_version": "2.1.2",
+  "project": "com.nextai.technology.antistress",
+  "updated_at": "2026-10-16T17:30:00+07:00",
+  "summary": {
+    "core_modules": 6,
+    "playable_games": 48,
+    "discovery_entries": 7,
+    "asset_bundles": 70,
+    "total_files_in_bundles": 4642,
+    "parity_score_percent": 100
+  },
+  "core_modules": [
+    {
+      "module_id": "CORE_ENGINE_MVVM",
+      "title": "Reactive MVVM State & 100ms Dirty-Map Persistence (nextai_ee/*)",
+      "android_target": "apps/android/src/main/java/com/nextai/technology/antistress/data/model/NextAiUserModel.kt",
+      "web_target": "apps/web/app.js",
+      "status": "VERIFIED_100_PARITY"
+    },
+    {
+      "module_id": "ECONOMY_AND_RECOMMENDATION",
+      "title": "Key Unlock Cost Formula, Coin Multipliers & Dynamic Category Recommendation Weights",
+      "android_target": "apps/android/src/main/java/com/nextai/technology/antistress/domain/EconomyEngine.kt",
+      "web_target": "apps/web/app.js",
+      "status": "VERIFIED_100_PARITY"
+    },
+    {
+      "module_id": "COLLECTIBLE_CARD_GACHA",
+      "title": "10 Packs x 9 Cards (90 Cards), Pity [6,6,4] & WildCard Token (100) Minting",
+      "android_target": "apps/android/src/main/java/com/nextai/technology/antistress/ui/screens/CardCollectionScreen.kt",
+      "web_target": "apps/web/app.js",
+      "status": "VERIFIED_100_PARITY"
+    },
+    {
+      "module_id": "DRAWMASTER_AI_TOURNAMENT",
+      "title": "10-Player Simulated Tournament (9 AI Bots: bison..walrus) with Probabilistic Rank Advancement",
+      "android_target": "apps/android/src/main/java/com/nextai/technology/antistress/ui/screens/DrawMasterScreen.kt",
+      "web_target": "apps/web/app.js",
+      "status": "VERIFIED_100_PARITY"
+    },
+    {
+      "module_id": "BACKEND_OLTP_OLAP_CMS",
+      "title": "TypeScript + Node.js REST API, CMS Dashboard, Relational & OLAP Star Schema on Port 1000..10000",
+      "backend_target": "Backend/src/server.ts",
+      "status": "VERIFIED_100_PARITY"
+    },
+    {
+      "module_id": "ADMOB_TEST_WATERFALL_AND_BILLING",
+      "title": "Google AdMob Official Test Keys, 9-Tier eCPM Waterfall Simulator & 20-SKU Sandbox Billing",
+      "android_target": "apps/android/src/main/java/com/nextai/technology/antistress/sdk/NextAiAdManager.kt",
+      "backend_target": "Backend/src/server.ts",
+      "status": "VERIFIED_100_PARITY"
+    }
+  ],
+  "playable_games": [
+    {
+      "play_id": 1,
+      "code": "thinkingChess",
+      "title_en": "Push Pop Toys",
+      "bundle": "thinkingChess_0..13",
+      "default_unlocked": true,
+      "default_sort": 2,
+      "max_levels": 100,
+      "record_type": "press_count",
+      "categories": [
+        "Antistress",
+        "Ball",
+        "Press"
+      ],
+      "standalone_game_dir": "games/01_thinkingChess",
+      "android_entry": "apps/android/src/main/java/com/nextai/technology/antistress/ui/screens/GamePlayScreen.kt",
+      "web_portal_entry": "apps/web/index.html#game=thinkingChess",
+      "status": "VERIFIED_100_PARITY"
+    },
+    {
+      "play_id": 2,
+      "code": "tictactoe",
+      "title_en": "TicTacToe",
+      "bundle": "tictactoe",
+      "default_unlocked": false,
+      "default_sort": 13,
+      "max_levels": 300,
+      "record_type": "win_lose",
+      "categories": [
+        "Challenge",
+        "Battle"
+      ],
+      "standalone_game_dir": "games/02_tictactoe",
+      "android_entry": "apps/android/src/main/java/com/nextai/technology/antistress/ui/screens/GamePlayScreen.kt",
+      "web_portal_entry": "apps/web/index.html#game=tictactoe",
+      "status": "VERIFIED_100_PARITY"
+    },
+    {
+      "play_id": 3,
+      "code": "drawMatchMan",
+      "title_en": "Stickman Trip",
+      "bundle": "matchman",
+      "default_unlocked": false,
+      "default_sort": 11,
+      "max_levels": 101,
+      "record_type": "level",
+      "categories": [
+        "Lv",
+        "DrawLine",
+        "Medium"
+      ],
+      "standalone_game_dir": "games/03_drawMatchMan",
+      "android_entry": "apps/android/src/main/java/com/nextai/technology/antistress/ui/screens/GamePlayScreen.kt",
+      "web_portal_entry": "apps/web/index.html#game=drawMatchMan",
+      "status": "VERIFIED_100_PARITY"
+    },
+    {
+      "play_id": 4,
+      "code": "musicLaunchpad",
+      "title_en": "Tuning Disk",
+      "bundle": "musicDisc",
+      "default_unlocked": false,
+      "default_sort": 27,
+      "max_levels": 1,
+      "record_type": "piece_count",
+      "categories": [
+        "Antistress",
+        "Music"
+      ],
+      "standalone_game_dir": "games/04_musicLaunchpad",
+      "android_entry": "apps/android/src/main/java/com/nextai/technology/antistress/ui/screens/GamePlayScreen.kt",
+      "web_portal_entry": "apps/web/index.html#game=musicLaunchpad",
+      "status": "VERIFIED_100_PARITY"
+    },
+    {
+      "play_id": 5,
+      "code": "colorDrawLink",
+      "title_en": "Color Matching",
+      "bundle": "colorDrawLink",
+      "default_unlocked": false,
+      "default_sort": 22,
+      "max_levels": 61,
+      "record_type": "level",
+      "categories": [
+        "Lv",
+        "DrawLine",
+        "Manipulate",
+        "Color"
+      ],
+      "standalone_game_dir": "games/05_colorDrawLink",
+      "android_entry": "apps/android/src/main/java/com/nextai/technology/antistress/ui/screens/GamePlayScreen.kt",
+      "web_portal_entry": "apps/web/index.html#game=colorDrawLink",
+      "status": "VERIFIED_100_PARITY"
+    },
+    {
+      "play_id": 6,
+      "code": "carDrawLine",
+      "title_en": "Racing Trip",
+      "bundle": "carDrawLine",
+      "default_unlocked": true,
+      "default_sort": 3,
+      "max_levels": 70,
+      "record_type": "level",
+      "categories": [
+        "Lv",
+        "DrawLine",
+        "Medium"
+      ],
+      "standalone_game_dir": "games/06_carDrawLine",
+      "android_entry": "apps/android/src/main/java/com/nextai/technology/antistress/ui/screens/GamePlayScreen.kt",
+      "web_portal_entry": "apps/web/index.html#game=carDrawLine",
+      "status": "VERIFIED_100_PARITY"
+    },
+    {
+      "play_id": 7,
+      "code": "slideBall",
+      "title_en": "Slide Ball",
+      "bundle": "slideBall",
+      "default_unlocked": true,
+      "default_sort": 7,
+      "max_levels": 100,
+      "record_type": "level",
+      "categories": [
+        "Lv",
+        "Ball",
+        "Medium"
+      ],
+      "standalone_game_dir": "games/07_slideBall",
+      "android_entry": "apps/android/src/main/java/com/nextai/technology/antistress/ui/screens/GamePlayScreen.kt",
+      "web_portal_entry": "apps/web/index.html#game=slideBall",
+      "status": "VERIFIED_100_PARITY"
+    },
+    {
+      "play_id": 8,
+      "code": "suspectPortrait",
+      "title_en": "Looking Suspects",
+      "bundle": "suspect",
+      "default_unlocked": false,
+      "default_sort": 12,
+      "max_levels": 1,
+      "record_type": "catch_count",
+      "categories": [
+        "Challenge",
+        "Cops"
+      ],
+      "standalone_game_dir": "games/08_suspectPortrait",
+      "android_entry": "apps/android/src/main/java/com/nextai/technology/antistress/ui/screens/GamePlayScreen.kt",
+      "web_portal_entry": "apps/web/index.html#game=suspectPortrait",
+      "status": "VERIFIED_100_PARITY"
+    },
+    {
+      "play_id": 9,
+      "code": "pilePancakes",
+      "title_en": "Stacked Pizzas",
+      "bundle": "flodCake",
+      "default_unlocked": false,
+      "default_sort": 15,
+      "max_levels": 1,
+      "record_type": "high_score",
+      "categories": [
+        "Challenge",
+        "Manipulate",
+        "HighScore"
+      ],
+      "standalone_game_dir": "games/09_pilePancakes",
+      "android_entry": "apps/android/src/main/java/com/nextai/technology/antistress/ui/screens/GamePlayScreen.kt",
+      "web_portal_entry": "apps/web/index.html#game=pilePancakes",
+      "status": "VERIFIED_100_PARITY"
+    },
+    {
+      "play_id": 10,
+      "code": "bubblePlastic",
+      "title_en": "Bubble Wrap",
+      "bundle": "bubblePlastic",
+      "default_unlocked": false,
+      "default_sort": 24,
+      "max_levels": 61,
+      "record_type": "press_count",
+      "categories": [
+        "Antistress",
+        "Simulation",
+        "Press"
+      ],
+      "standalone_game_dir": "games/10_bubblePlastic",
+      "android_entry": "apps/android/src/main/java/com/nextai/technology/antistress/ui/screens/GamePlayScreen.kt",
+      "web_portal_entry": "apps/web/index.html#game=bubblePlastic",
+      "status": "VERIFIED_100_PARITY"
+    },
+    {
+      "play_id": 11,
+      "code": "friedEggs",
+      "title_en": "Fried Eggs",
+      "bundle": "friedEggs",
+      "default_unlocked": false,
+      "default_sort": 30,
+      "max_levels": 1,
+      "record_type": "success_count",
+      "categories": [
+        "Challenge",
+        "Antistress",
+        "Manipulate",
+        "Simulation"
+      ],
+      "standalone_game_dir": "games/11_friedEggs",
+      "android_entry": "apps/android/src/main/java/com/nextai/technology/antistress/ui/screens/GamePlayScreen.kt",
+      "web_portal_entry": "apps/web/index.html#game=friedEggs",
+      "status": "VERIFIED_100_PARITY"
+    },
+    {
+      "play_id": 12,
+      "code": "hexaSort",
+      "title_en": "Hexa Sort",
+      "bundle": "hexaSort",
+      "default_unlocked": false,
+      "default_sort": 16,
+      "max_levels": 40,
+      "record_type": "level",
+      "categories": [
+        "Lv",
+        "Eliminate",
+        "Medium"
+      ],
+      "standalone_game_dir": "games/12_hexaSort",
+      "android_entry": "apps/android/src/main/java/com/nextai/technology/antistress/ui/screens/GamePlayScreen.kt",
+      "web_portal_entry": "apps/web/index.html#game=hexaSort",
+      "status": "VERIFIED_100_PARITY"
+    },
+    {
+      "play_id": 13,
+      "code": "blockBlast",
+      "title_en": "Block Blast",
+      "bundle": "blockBlast",
+      "default_unlocked": false,
+      "default_sort": 17,
+      "max_levels": 1,
+      "record_type": "high_score",
+      "categories": [
+        "Challenge",
+        "Eliminate",
+        "HighScore"
+      ],
+      "standalone_game_dir": "games/13_blockBlast",
+      "android_entry": "apps/android/src/main/java/com/nextai/technology/antistress/ui/screens/GamePlayScreen.kt",
+      "web_portal_entry": "apps/web/index.html#game=blockBlast",
+      "status": "VERIFIED_100_PARITY"
+    },
+    {
+      "play_id": 14,
+      "code": "matching3D",
+      "title_en": "Matching 3D",
+      "bundle": "matching3D",
+      "default_unlocked": false,
+      "default_sort": 99,
+      "max_levels": 49,
+      "record_type": "level",
+      "categories": [
+        "Lv",
+        "Antistress",
+        "Eliminate"
+      ],
+      "standalone_game_dir": "games/14_matching3D",
+      "android_entry": "apps/android/src/main/java/com/nextai/technology/antistress/ui/screens/GamePlayScreen.kt",
+      "web_portal_entry": "apps/web/index.html#game=matching3D",
+      "status": "VERIFIED_100_PARITY"
+    },
+    {
+      "play_id": 15,
+      "code": "cutRadish",
+      "title_en": "Cut Radish",
+      "bundle": "cutRadish",
+      "default_unlocked": false,
+      "default_sort": 9,
+      "max_levels": 1,
+      "record_type": "press_count",
+      "categories": [
+        "Antistress",
+        "Broken",
+        "Simulation"
+      ],
+      "standalone_game_dir": "games/15_cutRadish",
+      "android_entry": "apps/android/src/main/java/com/nextai/technology/antistress/ui/screens/GamePlayScreen.kt",
+      "web_portal_entry": "apps/web/index.html#game=cutRadish",
+      "status": "VERIFIED_100_PARITY"
+    },
+    {
+      "play_id": 16,
+      "code": "rockSugarGourd",
+      "title_en": "Rock Sugar Gourd",
+      "bundle": "rockSugarGourd",
+      "default_unlocked": false,
+      "default_sort": 10,
+      "max_levels": 1,
+      "record_type": "win_count",
+      "categories": [
+        "Challenge",
+        "Simulation",
+        "Manipulate"
+      ],
+      "standalone_game_dir": "games/16_rockSugarGourd",
+      "android_entry": "apps/android/src/main/java/com/nextai/technology/antistress/ui/screens/GamePlayScreen.kt",
+      "web_portal_entry": "apps/web/index.html#game=rockSugarGourd",
+      "status": "VERIFIED_100_PARITY"
+    },
+    {
+      "play_id": 17,
+      "code": "azBallRun",
+      "title_en": "2048 BallRun",
+      "bundle": "webView",
+      "default_unlocked": false,
+      "default_sort": 99,
+      "max_levels": 100,
+      "record_type": "level",
+      "categories": [
+        "WebView",
+        "Lv"
+      ],
+      "standalone_game_dir": "games/17_azBallRun",
+      "android_entry": "apps/android/src/main/java/com/nextai/technology/antistress/ui/screens/GamePlayScreen.kt",
+      "web_portal_entry": "apps/web/index.html#game=azBallRun",
+      "status": "VERIFIED_100_PARITY"
+    },
+    {
+      "play_id": 18,
+      "code": "bulbBreak",
+      "title_en": "Bulb Breaker",
+      "bundle": "bulbBreak",
+      "default_unlocked": false,
+      "default_sort": 20,
+      "max_levels": 200,
+      "record_type": "break_count",
+      "categories": [
+        "Antistress",
+        "Simulation",
+        "Broken"
+      ],
+      "standalone_game_dir": "games/18_bulbBreak",
+      "android_entry": "apps/android/src/main/java/com/nextai/technology/antistress/ui/screens/GamePlayScreen.kt",
+      "web_portal_entry": "apps/web/index.html#game=bulbBreak",
+      "status": "VERIFIED_100_PARITY"
+    },
+    {
+      "play_id": 19,
+      "code": "pocketWatch",
+      "title_en": "Pocket Watch",
+      "bundle": "pocketWatch",
+      "default_unlocked": false,
+      "default_sort": 38,
+      "max_levels": 1,
+      "record_type": "time_seconds",
+      "categories": [
+        "Antistress",
+        "Simulation",
+        "Release"
+      ],
+      "standalone_game_dir": "games/19_pocketWatch",
+      "android_entry": "apps/android/src/main/java/com/nextai/technology/antistress/ui/screens/GamePlayScreen.kt",
+      "web_portal_entry": "apps/web/index.html#game=pocketWatch",
+      "status": "VERIFIED_100_PARITY"
+    },
+    {
+      "play_id": 20,
+      "code": "ironBlock",
+      "title_en": "Iron Block",
+      "bundle": "feCube",
+      "default_unlocked": false,
+      "default_sort": 39,
+      "max_levels": 1,
+      "record_type": "time_seconds",
+      "categories": [
+        "Antistress",
+        "Simulation",
+        "Release"
+      ],
+      "standalone_game_dir": "games/20_ironBlock",
+      "android_entry": "apps/android/src/main/java/com/nextai/technology/antistress/ui/screens/GamePlayScreen.kt",
+      "web_portal_entry": "apps/web/index.html#game=ironBlock",
+      "status": "VERIFIED_100_PARITY"
+    },
+    {
+      "play_id": 21,
+      "code": "razor",
+      "title_en": "Razor",
+      "bundle": "razor",
+      "default_unlocked": false,
+      "default_sort": 33,
+      "max_levels": 1,
+      "record_type": "time_seconds",
+      "categories": [
+        "Antistress",
+        "Simulation",
+        "Release"
+      ],
+      "standalone_game_dir": "games/21_razor",
+      "android_entry": "apps/android/src/main/java/com/nextai/technology/antistress/ui/screens/GamePlayScreen.kt",
+      "web_portal_entry": "apps/web/index.html#game=razor",
+      "status": "VERIFIED_100_PARITY"
+    },
+    {
+      "play_id": 22,
+      "code": "fingerSpinner",
+      "title_en": "Finger Spinner",
+      "bundle": "fingerSpinner",
+      "default_unlocked": false,
+      "default_sort": 37,
+      "max_levels": 1,
+      "record_type": "time_seconds",
+      "categories": [
+        "Antistress",
+        "Simulation",
+        "Release"
+      ],
+      "standalone_game_dir": "games/22_fingerSpinner",
+      "android_entry": "apps/android/src/main/java/com/nextai/technology/antistress/ui/screens/GamePlayScreen.kt",
+      "web_portal_entry": "apps/web/index.html#game=fingerSpinner",
+      "status": "VERIFIED_100_PARITY"
+    },
+    {
+      "play_id": 23,
+      "code": "switchLamp",
+      "title_en": "Switch Lamp",
+      "bundle": "switchLamp",
+      "default_unlocked": false,
+      "default_sort": 34,
+      "max_levels": 1,
+      "record_type": "switch_count",
+      "categories": [
+        "Antistress",
+        "Simulation",
+        "Release"
+      ],
+      "standalone_game_dir": "games/23_switchLamp",
+      "android_entry": "apps/android/src/main/java/com/nextai/technology/antistress/ui/screens/GamePlayScreen.kt",
+      "web_portal_entry": "apps/web/index.html#game=switchLamp",
+      "status": "VERIFIED_100_PARITY"
+    },
+    {
+      "play_id": 24,
+      "code": "bubbleGun",
+      "title_en": "Bubble Gun",
+      "bundle": "bubbleGun",
+      "default_unlocked": false,
+      "default_sort": 40,
+      "max_levels": 1,
+      "record_type": "time_seconds",
+      "categories": [
+        "Antistress",
+        "Simulation",
+        "Release"
+      ],
+      "standalone_game_dir": "games/24_bubbleGun",
+      "android_entry": "apps/android/src/main/java/com/nextai/technology/antistress/ui/screens/GamePlayScreen.kt",
+      "web_portal_entry": "apps/web/index.html#game=bubbleGun",
+      "status": "VERIFIED_100_PARITY"
+    },
+    {
+      "play_id": 25,
+      "code": "pickPetals",
+      "title_en": "Pick Petals",
+      "bundle": "pickPetals",
+      "default_unlocked": false,
+      "default_sort": 35,
+      "max_levels": 1,
+      "record_type": "play_count",
+      "categories": [
+        "Antistress",
+        "Challenge",
+        "Broken",
+        "Release"
+      ],
+      "standalone_game_dir": "games/25_pickPetals",
+      "android_entry": "apps/android/src/main/java/com/nextai/technology/antistress/ui/screens/GamePlayScreen.kt",
+      "web_portal_entry": "apps/web/index.html#game=pickPetals",
+      "status": "VERIFIED_100_PARITY"
+    },
+    {
+      "play_id": 26,
+      "code": "pingpongToCup",
+      "title_en": "Throw Ball",
+      "bundle": "pingpongToCup",
+      "default_unlocked": false,
+      "default_sort": 28,
+      "max_levels": 20,
+      "record_type": "level",
+      "categories": [
+        "Lv",
+        "Challenge",
+        "Ball",
+        "Manipulate",
+        "ShootOff"
+      ],
+      "standalone_game_dir": "games/26_pingpongToCup",
+      "android_entry": "apps/android/src/main/java/com/nextai/technology/antistress/ui/screens/GamePlayScreen.kt",
+      "web_portal_entry": "apps/web/index.html#game=pingpongToCup",
+      "status": "VERIFIED_100_PARITY"
+    },
+    {
+      "play_id": 27,
+      "code": "appleSnake",
+      "title_en": "Liquid Cat",
+      "bundle": "appleSnake",
+      "default_unlocked": false,
+      "default_sort": 21,
+      "max_levels": 65,
+      "record_type": "level",
+      "categories": [
+        "Lv",
+        "Brainstorm",
+        "Animal"
+      ],
+      "standalone_game_dir": "games/27_appleSnake",
+      "android_entry": "apps/android/src/main/java/com/nextai/technology/antistress/ui/screens/GamePlayScreen.kt",
+      "web_portal_entry": "apps/web/index.html#game=appleSnake",
+      "status": "VERIFIED_100_PARITY"
+    },
+    {
+      "play_id": 28,
+      "code": "policeGame",
+      "title_en": "Police Game",
+      "bundle": "policeGame",
+      "default_unlocked": false,
+      "default_sort": 26,
+      "max_levels": 20,
+      "record_type": "catch_count",
+      "categories": [
+        "Lv",
+        "Brainstorm",
+        "Cops"
+      ],
+      "standalone_game_dir": "games/28_policeGame",
+      "android_entry": "apps/android/src/main/java/com/nextai/technology/antistress/ui/screens/GamePlayScreen.kt",
+      "web_portal_entry": "apps/web/index.html#game=policeGame",
+      "status": "VERIFIED_100_PARITY"
+    },
+    {
+      "play_id": 29,
+      "code": "hydraulicPress",
+      "title_en": "Hydraulic Press",
+      "bundle": "hydraulicPress",
+      "default_unlocked": false,
+      "default_sort": 19,
+      "max_levels": 1,
+      "record_type": "broken_count",
+      "categories": [
+        "Antistress",
+        "Simulation",
+        "Broken"
+      ],
+      "standalone_game_dir": "games/29_hydraulicPress",
+      "android_entry": "apps/android/src/main/java/com/nextai/technology/antistress/ui/screens/GamePlayScreen.kt",
+      "web_portal_entry": "apps/web/index.html#game=hydraulicPress",
+      "status": "VERIFIED_100_PARITY"
+    },
+    {
+      "play_id": 30,
+      "code": "tooth",
+      "title_en": "Tooth",
+      "bundle": "tooth",
+      "default_unlocked": true,
+      "default_sort": 4,
+      "max_levels": 1,
+      "record_type": "press_count",
+      "categories": [
+        "Antistress",
+        "Simulation",
+        "Toys"
+      ],
+      "standalone_game_dir": "games/30_tooth",
+      "android_entry": "apps/android/src/main/java/com/nextai/technology/antistress/ui/screens/GamePlayScreen.kt",
+      "web_portal_entry": "apps/web/index.html#game=tooth",
+      "status": "VERIFIED_100_PARITY"
+    },
+    {
+      "play_id": 31,
+      "code": "electricSaw",
+      "title_en": "Electric Saw",
+      "bundle": "electricSaw",
+      "default_unlocked": false,
+      "default_sort": 99,
+      "max_levels": 1,
+      "record_type": "broken_count",
+      "categories": [
+        "Antistress",
+        "Broken",
+        "Simulation"
+      ],
+      "standalone_game_dir": "games/31_electricSaw",
+      "android_entry": "apps/android/src/main/java/com/nextai/technology/antistress/ui/screens/GamePlayScreen.kt",
+      "web_portal_entry": "apps/web/index.html#game=electricSaw",
+      "status": "VERIFIED_100_PARITY"
+    },
+    {
+      "play_id": 32,
+      "code": "reverse",
+      "title_en": "Reverse",
+      "bundle": "reverse",
+      "default_unlocked": false,
+      "default_sort": 41,
+      "max_levels": 1,
+      "record_type": "time_seconds",
+      "categories": [
+        "Antistress",
+        "Simulation",
+        "Release"
+      ],
+      "standalone_game_dir": "games/32_reverse",
+      "android_entry": "apps/android/src/main/java/com/nextai/technology/antistress/ui/screens/GamePlayScreen.kt",
+      "web_portal_entry": "apps/web/index.html#game=reverse",
+      "status": "VERIFIED_100_PARITY"
+    },
+    {
+      "play_id": 33,
+      "code": "mazeRuler",
+      "title_en": "Maze",
+      "bundle": "mazeRuler",
+      "default_unlocked": false,
+      "default_sort": 25,
+      "max_levels": 25,
+      "record_type": "level",
+      "categories": [
+        "Lv",
+        "Manipulate",
+        "Simulation"
+      ],
+      "standalone_game_dir": "games/33_mazeRuler",
+      "android_entry": "apps/android/src/main/java/com/nextai/technology/antistress/ui/screens/GamePlayScreen.kt",
+      "web_portal_entry": "apps/web/index.html#game=mazeRuler",
+      "status": "VERIFIED_100_PARITY"
+    },
+    {
+      "play_id": 34,
+      "code": "piano",
+      "title_en": "Piano",
+      "bundle": "piano",
+      "default_unlocked": false,
+      "default_sort": 31,
+      "max_levels": 1,
+      "record_type": "time_seconds",
+      "categories": [
+        "Antistress",
+        "Music",
+        "Simulation"
+      ],
+      "standalone_game_dir": "games/34_piano",
+      "android_entry": "apps/android/src/main/java/com/nextai/technology/antistress/ui/screens/GamePlayScreen.kt",
+      "web_portal_entry": "apps/web/index.html#game=piano",
+      "status": "VERIFIED_100_PARITY"
+    },
+    {
+      "play_id": 35,
+      "code": "crossRiver",
+      "title_en": "Cross River",
+      "bundle": "crossRiver",
+      "default_unlocked": false,
+      "default_sort": 32,
+      "max_levels": 2,
+      "record_type": "level",
+      "categories": [
+        "Challenge",
+        "Brainstorm"
+      ],
+      "standalone_game_dir": "games/35_crossRiver",
+      "android_entry": "apps/android/src/main/java/com/nextai/technology/antistress/ui/screens/GamePlayScreen.kt",
+      "web_portal_entry": "apps/web/index.html#game=crossRiver",
+      "status": "VERIFIED_100_PARITY"
+    },
+    {
+      "play_id": 36,
+      "code": "phoneGlass",
+      "title_en": "Mobile Screen",
+      "bundle": "phoneGlass",
+      "default_unlocked": false,
+      "default_sort": 29,
+      "max_levels": 1,
+      "record_type": "broken_screens",
+      "categories": [
+        "Antistress",
+        "Simulation",
+        "Broken"
+      ],
+      "standalone_game_dir": "games/36_phoneGlass",
+      "android_entry": "apps/android/src/main/java/com/nextai/technology/antistress/ui/screens/GamePlayScreen.kt",
+      "web_portal_entry": "apps/web/index.html#game=phoneGlass",
+      "status": "VERIFIED_100_PARITY"
+    },
+    {
+      "play_id": 37,
+      "code": "billiards",
+      "title_en": "Billiards",
+      "bundle": "billiards",
+      "default_unlocked": false,
+      "default_sort": 14,
+      "max_levels": 68,
+      "record_type": "level",
+      "categories": [
+        "Lv",
+        "Ball",
+        "Manipulate",
+        "ShootOff"
+      ],
+      "standalone_game_dir": "games/37_billiards",
+      "android_entry": "apps/android/src/main/java/com/nextai/technology/antistress/ui/screens/GamePlayScreen.kt",
+      "web_portal_entry": "apps/web/index.html#game=billiards",
+      "status": "VERIFIED_100_PARITY"
+    },
+    {
+      "play_id": 38,
+      "code": "crushBall",
+      "title_en": "Crush Balls",
+      "bundle": "crushBall",
+      "default_unlocked": false,
+      "default_sort": 23,
+      "max_levels": 25,
+      "record_type": "level",
+      "categories": [
+        "Lv",
+        "Ball",
+        "ShootOff",
+        "Broken"
+      ],
+      "standalone_game_dir": "games/38_crushBall",
+      "android_entry": "apps/android/src/main/java/com/nextai/technology/antistress/ui/screens/GamePlayScreen.kt",
+      "web_portal_entry": "apps/web/index.html#game=crushBall",
+      "status": "VERIFIED_100_PARITY"
+    },
+    {
+      "play_id": 39,
+      "code": "haircut",
+      "title_en": "Hair Cut",
+      "bundle": "haircut",
+      "default_unlocked": false,
+      "default_sort": 99,
+      "max_levels": 1,
+      "record_type": "win_count",
+      "categories": [
+        "Antistress",
+        "Simulation",
+        "Manipulate"
+      ],
+      "standalone_game_dir": "games/39_haircut",
+      "android_entry": "apps/android/src/main/java/com/nextai/technology/antistress/ui/screens/GamePlayScreen.kt",
+      "web_portal_entry": "apps/web/index.html#game=haircut",
+      "status": "VERIFIED_100_PARITY"
+    },
+    {
+      "play_id": 40,
+      "code": "manicure",
+      "title_en": "Manicure",
+      "bundle": "manicure",
+      "default_unlocked": false,
+      "default_sort": 99,
+      "max_levels": 1,
+      "record_type": "win_count",
+      "categories": [
+        "Antistress",
+        "Simulation"
+      ],
+      "standalone_game_dir": "games/40_manicure",
+      "android_entry": "apps/android/src/main/java/com/nextai/technology/antistress/ui/screens/GamePlayScreen.kt",
+      "web_portal_entry": "apps/web/index.html#game=manicure",
+      "status": "VERIFIED_100_PARITY"
+    },
+    {
+      "play_id": 41,
+      "code": "hammerTheNails",
+      "title_en": "Hammer The Nails",
+      "bundle": "hammerTheNails",
+      "default_unlocked": false,
+      "default_sort": 36,
+      "max_levels": 1,
+      "record_type": "press_count",
+      "categories": [
+        "Antistress",
+        "Simulation",
+        "Press"
+      ],
+      "standalone_game_dir": "games/41_hammerTheNails",
+      "android_entry": "apps/android/src/main/java/com/nextai/technology/antistress/ui/screens/GamePlayScreen.kt",
+      "web_portal_entry": "apps/web/index.html#game=hammerTheNails",
+      "status": "VERIFIED_100_PARITY"
+    },
+    {
+      "play_id": 42,
+      "code": "saveDoge",
+      "title_en": "Save Doge",
+      "bundle": "saveDoge",
+      "default_unlocked": true,
+      "default_sort": 1,
+      "max_levels": 163,
+      "record_type": "level",
+      "categories": [
+        "Lv",
+        "DrawLine",
+        "Medium",
+        "Animal"
+      ],
+      "standalone_game_dir": "games/42_saveDoge",
+      "android_entry": "apps/android/src/main/java/com/nextai/technology/antistress/ui/screens/GamePlayScreen.kt",
+      "web_portal_entry": "apps/web/index.html#game=saveDoge",
+      "status": "VERIFIED_100_PARITY"
+    },
+    {
+      "play_id": 43,
+      "code": "dart",
+      "title_en": "Dart",
+      "bundle": "dart",
+      "default_unlocked": true,
+      "default_sort": 8,
+      "max_levels": 1,
+      "record_type": "win_count",
+      "categories": [
+        "Antistress",
+        "Simulation",
+        "ShootOff",
+        "Challenge"
+      ],
+      "standalone_game_dir": "games/43_dart",
+      "android_entry": "apps/android/src/main/java/com/nextai/technology/antistress/ui/screens/GamePlayScreen.kt",
+      "web_portal_entry": "apps/web/index.html#game=dart",
+      "status": "VERIFIED_100_PARITY"
+    },
+    {
+      "play_id": 44,
+      "code": "findAnimals",
+      "title_en": "Find Animals",
+      "bundle": "findAnimals",
+      "default_unlocked": true,
+      "default_sort": 5,
+      "max_levels": 20,
+      "record_type": "level",
+      "categories": [
+        "Lv",
+        "Brainstorm",
+        "Animal"
+      ],
+      "standalone_game_dir": "games/44_findAnimals",
+      "android_entry": "apps/android/src/main/java/com/nextai/technology/antistress/ui/screens/GamePlayScreen.kt",
+      "web_portal_entry": "apps/web/index.html#game=findAnimals",
+      "status": "VERIFIED_100_PARITY"
+    },
+    {
+      "play_id": 45,
+      "code": "drawLineToilet",
+      "title_en": "Draw Line Toilet",
+      "bundle": "drawLineToilet",
+      "default_unlocked": true,
+      "default_sort": 6,
+      "max_levels": 30,
+      "record_type": "level",
+      "categories": [
+        "Lv",
+        "DrawLine"
+      ],
+      "standalone_game_dir": "games/45_drawLineToilet",
+      "android_entry": "apps/android/src/main/java/com/nextai/technology/antistress/ui/screens/GamePlayScreen.kt",
+      "web_portal_entry": "apps/web/index.html#game=drawLineToilet",
+      "status": "VERIFIED_100_PARITY"
+    },
+    {
+      "play_id": 46,
+      "code": "cutRoadToilet",
+      "title_en": "Cut Road Toilet",
+      "bundle": "none",
+      "default_unlocked": false,
+      "default_sort": 99,
+      "max_levels": 1,
+      "record_type": "level",
+      "categories": [
+        "Lv"
+      ],
+      "standalone_game_dir": "games/46_cutRoadToilet",
+      "android_entry": "apps/android/src/main/java/com/nextai/technology/antistress/ui/screens/GamePlayScreen.kt",
+      "web_portal_entry": "apps/web/index.html#game=cutRoadToilet",
+      "status": "VERIFIED_100_PARITY"
+    },
+    {
+      "play_id": 47,
+      "code": "detectivePuzzle",
+      "title_en": "Detective Puzzle",
+      "bundle": "detectivePuzzle",
+      "default_unlocked": false,
+      "default_sort": 18,
+      "max_levels": 36,
+      "record_type": "level",
+      "categories": [
+        "Lv",
+        "Release"
+      ],
+      "standalone_game_dir": "games/47_detectivePuzzle",
+      "android_entry": "apps/android/src/main/java/com/nextai/technology/antistress/ui/screens/GamePlayScreen.kt",
+      "web_portal_entry": "apps/web/index.html#game=detectivePuzzle",
+      "status": "VERIFIED_100_PARITY"
+    },
+    {
+      "play_id": 48,
+      "code": "gunSimulator",
+      "title_en": "Gun Simulator",
+      "bundle": "gunSimulator",
+      "default_unlocked": false,
+      "default_sort": 42,
+      "max_levels": 1,
+      "record_type": "win_count",
+      "categories": [
+        "Antistress",
+        "Simulation",
+        "ShootOff"
+      ],
+      "standalone_game_dir": "games/48_gunSimulator",
+      "android_entry": "apps/android/src/main/java/com/nextai/technology/antistress/ui/screens/GamePlayScreen.kt",
+      "web_portal_entry": "apps/web/index.html#game=gunSimulator",
+      "status": "VERIFIED_100_PARITY"
+    }
+  ]
+}

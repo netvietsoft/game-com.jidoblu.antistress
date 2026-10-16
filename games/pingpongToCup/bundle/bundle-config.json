@@ -1,0 +1,17 @@
+{
+  "gameCode": "pingpongToCup",
+  "playId": 26,
+  "namespace": "com.nextai.technology.antistress.games.pingpongToCup",
+  "sourceBundle": "pingpongToCup",
+  "totalFiles": 10,
+  "textureCount": 1,
+  "audioCount": 1,
+  "jsonCount": 7,
+  "textures": [
+    "/assets/assets/pingpongToCup/native/14/14180ce20.c387f.webp"
+  ],
+  "audios": [
+    "/assets/assets/pingpongToCup/native/93/93e20a81-46c4-426d-9143-a13962edce2b.3fabf.mp3"
+  ],
+  "relativeDecompiledBase": "../../../../SOURCE/Decompiled/resources/assets/assets/pingpongToCup"
+}

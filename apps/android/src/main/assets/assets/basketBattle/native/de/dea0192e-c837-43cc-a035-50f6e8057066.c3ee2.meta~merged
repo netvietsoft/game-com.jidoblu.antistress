@@ -1,0 +1,140 @@
+{
+  "ver": "1.0.23",
+  "importer": "image",
+  "imported": true,
+<<<<<<< HEAD
+<<<<<<< HEAD:assets/res_game/basketBattle/goal_01/3.png.meta
+  "uuid": "c31b7c53-ab8e-4539-80a4-d6797b700183",
+=======
+  "uuid": "b1ecb413-f8d7-4075-adcb-4481a7388c55",
+>>>>>>> origin/zth:assets/res_game/basketBattle/goal_01/4.png.meta
+=======
+  "uuid": "c31b7c53-ab8e-4539-80a4-d6797b700183",
+>>>>>>> origin/zth
+  "files": [
+    ".png",
+    ".json"
+  ],
+  "subMetas": {
+    "6c48a": {
+      "importer": "texture",
+<<<<<<< HEAD
+<<<<<<< HEAD:assets/res_game/basketBattle/goal_01/3.png.meta
+      "uuid": "c31b7c53-ab8e-4539-80a4-d6797b700183@6c48a",
+      "displayName": "3",
+=======
+      "uuid": "b1ecb413-f8d7-4075-adcb-4481a7388c55@6c48a",
+      "displayName": "4",
+>>>>>>> origin/zth:assets/res_game/basketBattle/goal_01/4.png.meta
+=======
+      "uuid": "c31b7c53-ab8e-4539-80a4-d6797b700183@6c48a",
+      "displayName": "3",
+>>>>>>> origin/zth
+      "id": "6c48a",
+      "name": "texture",
+      "userData": {
+        "wrapModeS": "clamp-to-edge",
+        "wrapModeT": "clamp-to-edge",
+        "minfilter": "linear",
+        "magfilter": "linear",
+        "mipfilter": "none",
+        "anisotropy": 0,
+        "isUuid": true,
+<<<<<<< HEAD
+<<<<<<< HEAD:assets/res_game/basketBattle/goal_01/3.png.meta
+        "imageUuidOrDatabaseUri": "c31b7c53-ab8e-4539-80a4-d6797b700183"
+=======
+        "imageUuidOrDatabaseUri": "b1ecb413-f8d7-4075-adcb-4481a7388c55"
+>>>>>>> origin/zth:assets/res_game/basketBattle/goal_01/4.png.meta
+=======
+        "imageUuidOrDatabaseUri": "c31b7c53-ab8e-4539-80a4-d6797b700183"
+>>>>>>> origin/zth
+      },
+      "ver": "1.0.21",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "f9941": {
+      "importer": "sprite-frame",
+<<<<<<< HEAD
+<<<<<<< HEAD:assets/res_game/basketBattle/goal_01/3.png.meta
+      "uuid": "c31b7c53-ab8e-4539-80a4-d6797b700183@f9941",
+      "displayName": "3",
+=======
+      "uuid": "b1ecb413-f8d7-4075-adcb-4481a7388c55@f9941",
+      "displayName": "4",
+>>>>>>> origin/zth:assets/res_game/basketBattle/goal_01/4.png.meta
+=======
+      "uuid": "c31b7c53-ab8e-4539-80a4-d6797b700183@f9941",
+      "displayName": "3",
+>>>>>>> origin/zth
+      "id": "f9941",
+      "name": "spriteFrame",
+      "userData": {
+        "trimType": "auto",
+        "trimThreshold": 1,
+        "rotated": false,
+        "offsetX": 0,
+        "offsetY": 0,
+        "trimX": 0,
+        "trimY": 0,
+<<<<<<< HEAD
+<<<<<<< HEAD:assets/res_game/basketBattle/goal_01/3.png.meta
+=======
+>>>>>>> origin/zth
+        "width": 115,
+        "height": 81,
+        "rawWidth": 115,
+        "rawHeight": 81,
+<<<<<<< HEAD
+=======
+        "width": 111,
+        "height": 122,
+        "rawWidth": 111,
+        "rawHeight": 122,
+>>>>>>> origin/zth:assets/res_game/basketBattle/goal_01/4.png.meta
+=======
+>>>>>>> origin/zth
+        "borderTop": 0,
+        "borderBottom": 0,
+        "borderLeft": 0,
+        "borderRight": 0,
+        "packable": true,
+        "isUuid": true,
+<<<<<<< HEAD
+<<<<<<< HEAD:assets/res_game/basketBattle/goal_01/3.png.meta
+        "imageUuidOrDatabaseUri": "c31b7c53-ab8e-4539-80a4-d6797b700183@6c48a",
+=======
+        "imageUuidOrDatabaseUri": "b1ecb413-f8d7-4075-adcb-4481a7388c55@6c48a",
+>>>>>>> origin/zth:assets/res_game/basketBattle/goal_01/4.png.meta
+=======
+        "imageUuidOrDatabaseUri": "c31b7c53-ab8e-4539-80a4-d6797b700183@6c48a",
+>>>>>>> origin/zth
+        "atlasUuid": ""
+      },
+      "ver": "1.0.9",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "type": "sprite-frame",
+    "fixAlphaTransparencyArtifacts": true,
+    "hasAlpha": true,
+<<<<<<< HEAD
+<<<<<<< HEAD:assets/res_game/basketBattle/goal_01/3.png.meta
+    "redirect": "c31b7c53-ab8e-4539-80a4-d6797b700183@f9941"
+=======
+    "redirect": "b1ecb413-f8d7-4075-adcb-4481a7388c55@f9941"
+>>>>>>> origin/zth:assets/res_game/basketBattle/goal_01/4.png.meta
+=======
+    "redirect": "c31b7c53-ab8e-4539-80a4-d6797b700183@f9941"
+>>>>>>> origin/zth
+  }
+}

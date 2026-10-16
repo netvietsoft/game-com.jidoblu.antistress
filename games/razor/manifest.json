@@ -1,0 +1,40 @@
+{
+  "playId": 21,
+  "code": "razor",
+  "titleEn": "Razor",
+  "titleVi": "Tông Đơ & Dao Cạo Râu Điện",
+  "titleCn": "剃须刀",
+  "bundle": "razor",
+  "maxLevels": 1,
+  "categories": [
+    "Antistress",
+    "Simulation",
+    "Release"
+  ],
+  "recordType": "time_seconds",
+  "defaultSort": 33,
+  "defaultUnlocked": false,
+  "unlockKeyCost": 37,
+  "emoji": "🪒",
+  "archetype": "Electric Beard Trimmer Buzz & Shaving Canvas Simulator",
+  "controls": "Toggle the power switch and drag the vibrating razor across the beard follicles to shave clean",
+  "descriptionEn": "Realistic electric trimmer with continuous motor hum, contact pitch shift, haptic buzz, and beard shaving.",
+  "descriptionVi": "Mô phỏng tông đơ điện rung thực tế, kéo qua khuôn mặt để cạo sạch râu cực đã tay.",
+  "descriptionCn": "真实电动剃须刀模拟，开启电源体验高频震动反馈与刮胡子乐趣。",
+  "audioAssets": [
+    "/assets/assets/razor/native/fb/fb346c2b-4445-438b-87e5-319b092c31d0.278c5.mp3"
+  ],
+  "textureAssets": [
+    "/assets/assets/razor/native/4e/4e71fccb-5dbb-49fe-a0aa-beebaafe3383.b91bd.webp"
+  ],
+  "namespace": "com.nextai.technology.antistress.games.razor",
+  "adTestConfig": {
+    "provider": "Google AdMob Official Test Suite (NextAI Sanitized)",
+    "appId": "ca-app-pub-3940256099942544~3347511713",
+    "bannerUnitId": "ca-app-pub-3940256099942544/6300978111",
+    "interstitialUnitId": "ca-app-pub-3940256099942544/1033173712",
+    "rewardedUnitId": "ca-app-pub-3940256099942544/5224354917",
+    "nativeAdvancedUnitId": "ca-app-pub-3940256099942544/2247696110",
+    "appOpenUnitId": "ca-app-pub-3940256099942544/9257395921"
+  }
+}

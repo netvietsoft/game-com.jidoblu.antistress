@@ -1,0 +1,28 @@
+{
+  "bundle_name": "pingpongToCup",
+  "bundle_category": "SubBundle_ToyMinigame",
+  "file_count": 10,
+  "total_bytes": 58348,
+  "total_kb": 56.98,
+  "js_bytes": 6437,
+  "texture_files": 1,
+  "audio_files": 1,
+  "json_files": 7,
+  "vendor": "NextAI Global Technology Solution",
+  "assetBaseUrl": "/assets/assets/pingpongToCup",
+  "localExists": true,
+  "scannedFilesCount": 10,
+  "sampleFiles": [
+    "cc.config.c09ac.json",
+    "import/04/04180ce20.7b243.json",
+    "import/0f/0fe52ecaa.17ab2.json",
+    "import/14/14180ce20.0e7f7.json",
+    "import/14/14180ce20@6c48a.16b3e.json",
+    "import/23/230f2c91-761f-444a-9946-59eff858e085@f9941.52531.json",
+    "import/e3/e37e14d3-9456-4d56-a837-86f03575cd5e.279a7.json",
+    "index.c09ac.js",
+    "native/14/14180ce20.c387f.webp",
+    "native/93/93e20a81-46c4-426d-9143-a13962edce2b.3fabf.mp3"
+  ],
+  "generatedAt": "2026-10-16T11:04:38.089Z"
+}

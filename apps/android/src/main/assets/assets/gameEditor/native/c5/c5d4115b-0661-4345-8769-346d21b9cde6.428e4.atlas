@@ -1,0 +1,97 @@
+
+zhizhu.png
+size: 120,121
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+shenti
+  rotate: false
+  xy: 3, 40
+  size: 56, 79
+  orig: 56, 79
+  offset: 0, 0
+  index: -1
+tui1
+  rotate: true
+  xy: 61, 41
+  size: 42, 18
+  orig: 114, 37
+  offset: 72, 19
+  index: -1
+tui2
+  rotate: true
+  xy: 66, 79
+  size: 40, 21
+  orig: 40, 21
+  offset: 0, 0
+  index: -1
+tui3
+  rotate: true
+  xy: 88, 42
+  size: 38, 15
+  orig: 38, 15
+  offset: 0, 0
+  index: -1
+tui4
+  rotate: 270
+  xy: 94, 78
+  size: 24, 21
+  orig: 24, 21
+  offset: 0, 0
+  index: -1
+tui5
+  rotate: true
+  xy: 83, 83
+  size: 37, 16
+  orig: 39, 16
+  offset: 0, 0
+  index: -1
+tui6
+  rotate: true
+  xy: 73, 8
+  size: 40, 20
+  orig: 40, 20
+  offset: 0, 0
+  index: -1
+tui7
+  rotate: 270
+  xy: 87, 4
+  size: 38, 15
+  orig: 38, 15
+  offset: 0, 0
+  index: -1
+tui8
+  rotate: 270
+  xy: 96, 5
+  size: 25, 21
+  orig: 25, 21
+  offset: 0, 0
+  index: -1
+youyan
+  rotate: false
+  xy: 3, 4
+  size: 37, 34
+  orig: 37, 34
+  offset: 0, 0
+  index: -1
+youyanzhu
+  rotate: false
+  xy: 75, 52
+  size: 10, 10
+  orig: 10, 10
+  offset: 0, 0
+  index: -1
+zuoyan
+  rotate: true
+  xy: 42, 8
+  size: 30, 29
+  orig: 30, 29
+  offset: 0, 0
+  index: -1
+zuoyanzhu
+  rotate: false
+  xy: 105, 32
+  size: 10, 10
+  orig: 10, 10
+  offset: 0, 0
+  index: -1

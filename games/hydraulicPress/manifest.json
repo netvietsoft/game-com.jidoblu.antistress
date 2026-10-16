@@ -1,0 +1,58 @@
+{
+  "playId": 29,
+  "code": "hydraulicPress",
+  "titleEn": "Hydraulic Press",
+  "titleVi": "Máy Ép Thủy Lực 100 Tấn",
+  "titleCn": "液压机",
+  "bundle": "hydraulicPress",
+  "maxLevels": 1,
+  "categories": [
+    "Antistress",
+    "Simulation",
+    "Broken"
+  ],
+  "recordType": "broken_count",
+  "defaultSort": 19,
+  "defaultUnlocked": false,
+  "unlockKeyCost": 3,
+  "emoji": "⚙️",
+  "archetype": "100-Ton Industrial Hydraulic Press Crushing Simulator",
+  "controls": "Select an item (Rubber Duck, Bowling Ball, Clock, Diamond) and hold CRUSH to flatten it",
+  "descriptionEn": "Activate the 100-ton industrial hydraulic press to flatten rubber ducks, alarm clocks, and diamonds!",
+  "descriptionVi": "Vận hành máy ép thủy lực 100 tấn nghiền nát vịt cao su, đồng hồ báo thức và kim cương.",
+  "descriptionCn": "百吨重型液压机模拟，将橡皮鸭、闹钟、保龄球与钻石瞬间压扁粉碎！",
+  "audioAssets": [
+    "/assets/assets/hydraulicPress/native/00/002213d4-f2ea-4871-87aa-eb4bc5e71fd7.09379.mp3",
+    "/assets/assets/hydraulicPress/native/11/11f7667b-79d9-43a8-a8a9-4c3a6580da8d.7da8b.mp3",
+    "/assets/assets/hydraulicPress/native/12/122c0898-51d9-4cb0-b15b-926a0d3975c3.aefd9.mp3",
+    "/assets/assets/hydraulicPress/native/4a/4a9dcca1-2cf9-4a43-ba79-d7fc822a78e9.32848.mp3",
+    "/assets/assets/hydraulicPress/native/64/644cb4eb-db58-4159-a975-6b2e4dcefda2.20f72.mp3",
+    "/assets/assets/hydraulicPress/native/65/65878cfd-9292-4690-8b53-291dbd452ed0.52068.mp3",
+    "/assets/assets/hydraulicPress/native/88/887032ca-6510-4d2d-a2a9-309298c63c3e.46ff4.mp3",
+    "/assets/assets/hydraulicPress/native/95/95b6780e-4b85-445c-8b0d-de53bfb03d6e.e0a97.mp3",
+    "/assets/assets/hydraulicPress/native/a9/a96baefd-6c72-45db-b1fd-bb904dc80db9.a46c4.mp3",
+    "/assets/assets/hydraulicPress/native/b4/b43b2df6-8cb2-4d55-9966-ba1642b86f24.5f205.mp3",
+    "/assets/assets/hydraulicPress/native/bd/bd3c080a-bfa4-413f-a829-70faeee6d066.ad667.mp3",
+    "/assets/assets/hydraulicPress/native/c8/c8c448b0-4204-4588-8908-2b06feecef2f.cc1e1.mp3"
+  ],
+  "textureAssets": [
+    "/assets/assets/hydraulicPress/native/03/03fd01bc-11d4-46ca-a3f9-9f14ebf2a72c.9eeef.webp",
+    "/assets/assets/hydraulicPress/native/11/1160d82e8.9aad0.webp",
+    "/assets/assets/hydraulicPress/native/11/118bece67.235b9.webp",
+    "/assets/assets/hydraulicPress/native/16/1685e6af0.184a2.webp",
+    "/assets/assets/hydraulicPress/native/1f/1f1cf3461.7a209.webp",
+    "/assets/assets/hydraulicPress/native/42/42baa35c-fca5-4fb0-ad60-f3dd301d218a.80700.webp",
+    "/assets/assets/hydraulicPress/native/7b/7b97fc4f-d3ef-449e-b4bd-5f061255bbaa.8e161.webp",
+    "/assets/assets/hydraulicPress/native/d7/d7e8f2f8-2040-47b8-a6e6-857d852364c4.4655b.webp"
+  ],
+  "namespace": "com.nextai.technology.antistress.games.hydraulicPress",
+  "adTestConfig": {
+    "provider": "Google AdMob Official Test Suite (NextAI Sanitized)",
+    "appId": "ca-app-pub-3940256099942544~3347511713",
+    "bannerUnitId": "ca-app-pub-3940256099942544/6300978111",
+    "interstitialUnitId": "ca-app-pub-3940256099942544/1033173712",
+    "rewardedUnitId": "ca-app-pub-3940256099942544/5224354917",
+    "nativeAdvancedUnitId": "ca-app-pub-3940256099942544/2247696110",
+    "appOpenUnitId": "ca-app-pub-3940256099942544/9257395921"
+  }
+}

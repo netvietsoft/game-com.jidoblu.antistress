@@ -1,0 +1,27 @@
+
+mifeng.png
+size: 86,50
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+shangchi
+  rotate: true
+  xy: 60, 3
+  size: 19, 24
+  orig: 19, 24
+  offset: 0, 0
+  index: -1
+shenti
+  rotate: false
+  xy: 3, 6
+  size: 55, 42
+  orig: 55, 42
+  offset: 0, 0
+  index: -1
+xiachi
+  rotate: true
+  xy: 60, 24
+  size: 24, 21
+  orig: 24, 21
+  offset: 0, 0
+  index: -1

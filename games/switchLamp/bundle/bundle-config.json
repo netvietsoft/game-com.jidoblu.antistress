@@ -1,0 +1,18 @@
+{
+  "gameCode": "switchLamp",
+  "playId": 23,
+  "namespace": "com.nextai.technology.antistress.games.switchLamp",
+  "sourceBundle": "switchLamp",
+  "totalFiles": 6,
+  "textureCount": 2,
+  "audioCount": 1,
+  "jsonCount": 2,
+  "textures": [
+    "/assets/assets/switchLamp/native/12/129506f51.cc141.webp",
+    "/assets/assets/switchLamp/native/13/13690d7cb.a519a.webp"
+  ],
+  "audios": [
+    "/assets/assets/switchLamp/native/c9/c92fdfc8-9a1e-4cfc-8e7e-955569d11578.990c3.mp3"
+  ],
+  "relativeDecompiledBase": "../../../../SOURCE/Decompiled/resources/assets/assets/switchLamp"
+}

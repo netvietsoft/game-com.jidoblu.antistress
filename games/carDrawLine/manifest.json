@@ -1,0 +1,41 @@
+{
+  "playId": 6,
+  "code": "carDrawLine",
+  "titleEn": "Racing Trip",
+  "titleVi": "Vẽ Đường Đua Xe",
+  "titleCn": "画线汽车",
+  "bundle": "carDrawLine",
+  "maxLevels": 70,
+  "categories": [
+    "Lv",
+    "DrawLine",
+    "Medium"
+  ],
+  "recordType": "level",
+  "defaultSort": 3,
+  "defaultUnlocked": true,
+  "unlockKeyCost": 0,
+  "emoji": "🏎️",
+  "archetype": "Draw-Road Vehicle Suspension Physics Puzzle",
+  "controls": "Draw a continuous road ramp across gaps, then tap GO to drive the car to the finish line",
+  "descriptionEn": "70 levels of drawing custom ink roads and ramps to drive your physics car over canyons and mines.",
+  "descriptionVi": "70 màn chơi vẽ đường dốc vượt địa hình đưa siêu xe về đích an toàn.",
+  "descriptionCn": "70关画线越野赛车，绘制专属道路跨越鸿沟抵达终点。",
+  "audioAssets": [
+    "/assets/assets/carDrawLine/native/ef/ef00443d-51f5-4a31-b490-6ea1cfe2dba9.affd6.mp3",
+    "/assets/assets/carDrawLine/native/fe/fe18a3a4-03b9-4b61-bd86-e3ae7e7f1b5a.9eb61.mp3"
+  ],
+  "textureAssets": [
+    "/assets/assets/carDrawLine/native/14/14529d1f6.ceeeb.webp"
+  ],
+  "namespace": "com.nextai.technology.antistress.games.carDrawLine",
+  "adTestConfig": {
+    "provider": "Google AdMob Official Test Suite (NextAI Sanitized)",
+    "appId": "ca-app-pub-3940256099942544~3347511713",
+    "bannerUnitId": "ca-app-pub-3940256099942544/6300978111",
+    "interstitialUnitId": "ca-app-pub-3940256099942544/1033173712",
+    "rewardedUnitId": "ca-app-pub-3940256099942544/5224354917",
+    "nativeAdvancedUnitId": "ca-app-pub-3940256099942544/2247696110",
+    "appOpenUnitId": "ca-app-pub-3940256099942544/9257395921"
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "playId": 4,
+  "code": "musicLaunchpad",
+  "titleEn": "Tuning Disk",
+  "titleVi": "Bàn DJ & Đĩa Nhạc Điện Tử",
+  "titleCn": "音乐打击器",
+  "bundle": "musicDisc",
+  "maxLevels": 1,
+  "categories": [
+    "Antistress",
+    "Music"
+  ],
+  "recordType": "piece_count",
+  "defaultSort": 27,
+  "defaultUnlocked": false,
+  "unlockKeyCost": 3,
+  "emoji": "🎧",
+  "archetype": "12-Pad Electronic Launchpad & Scratch Turntable Mixer",
+  "controls": "Tap the 12 neon beat/synth pads, scratch the vinyl turntable, and adjust BPM/pitch",
+  "descriptionEn": "Electronic DJ launchpad and vinyl scratch turntable powered by 91 multi-track beat loops and WebAudio synth pads.",
+  "descriptionVi": "Bàn DJ 12 phím neon kết hợp đĩa than xoay và bộ trộn âm thanh điện tử sống động.",
+  "descriptionCn": "DJ黑胶搓盘与12键电子音乐打击垫，内置真实律动音轨与频谱可视化。",
+  "audioAssets": [
+    "/assets/assets/musicDisc/native/00/0059dcba-5b7f-4dcf-afbc-5a4d1806a613.bd70b.mp3",
+    "/assets/assets/musicDisc/native/01/01a92bcb-2460-4a19-a382-96251c8b2578.2fb2f.mp3",
+    "/assets/assets/musicDisc/native/01/01b348c8-50f9-45f0-a965-c9e0c4b0dd52.d2160.mp3",
+    "/assets/assets/musicDisc/native/03/03bb9423-4999-4db1-bede-35eea9d7a863.db154.mp3",
+    "/assets/assets/musicDisc/native/07/0706d855-4dec-4b00-9caa-67d604d57df3.ed5d1.mp3",
+    "/assets/assets/musicDisc/native/07/07087ae9-05dd-43bb-9e08-0b46ff364ab2.14476.mp3",
+    "/assets/assets/musicDisc/native/0d/0d1c54a5-dcf9-4824-a285-cf252e6ed12f.80fe8.mp3",
+    "/assets/assets/musicDisc/native/11/11803e58-c354-41e3-bde6-24fc03ef24ea.2cef0.mp3",
+    "/assets/assets/musicDisc/native/12/122c9ff1-f5a3-4352-97d5-b4ceb2e8cb06.f9675.mp3",
+    "/assets/assets/musicDisc/native/17/17959959-98b2-4640-8a2a-960ce14a7a38.51f84.mp3",
+    "/assets/assets/musicDisc/native/1a/1aa51b89-c177-4964-9701-2d86b485e4b0.69782.mp3",
+    "/assets/assets/musicDisc/native/1c/1c45f8e3-392c-493e-aaa9-4c362d77032a.85350.mp3"
+  ],
+  "textureAssets": [
+    "/assets/assets/musicDisc/native/06/06512833-6df0-42fc-82d1-cbfc27a96852.f3383.webp",
+    "/assets/assets/musicDisc/native/16/16599be8e.b9317.webp",
+    "/assets/assets/musicDisc/native/6d/6dd47326-9877-4fd7-95dc-c1e66bca0b81.d86c4.webp",
+    "/assets/assets/musicDisc/native/77/77884da9-91f7-4911-b6c1-242591c69754.b2660.webp",
+    "/assets/assets/musicDisc/native/7d/7d8f9b89-4fd1-4c9f-a3ab-38ec7cded7ca.cea68.png",
+    "/assets/assets/musicDisc/native/cc/ccfa16f1-4085-4b1d-b55f-8e3710396b7d.bc981.webp"
+  ],
+  "namespace": "com.nextai.technology.antistress.games.musicLaunchpad",
+  "adTestConfig": {
+    "provider": "Google AdMob Official Test Suite (NextAI Sanitized)",
+    "appId": "ca-app-pub-3940256099942544~3347511713",
+    "bannerUnitId": "ca-app-pub-3940256099942544/6300978111",
+    "interstitialUnitId": "ca-app-pub-3940256099942544/1033173712",
+    "rewardedUnitId": "ca-app-pub-3940256099942544/5224354917",
+    "nativeAdvancedUnitId": "ca-app-pub-3940256099942544/2247696110",
+    "appOpenUnitId": "ca-app-pub-3940256099942544/9257395921"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "NextAI V2.1.2 Technical Acquirement Schema",
+  "type": "object",
+  "required": [
+    "acquirement_id",
+    "status",
+    "title",
+    "pattern"
+  ],
+  "properties": {
+    "acquirement_id": {
+      "type": "string",
+      "pattern": "^ACQ-[0-9]{8}-[0-9]{3}$"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "DRAFT",
+        "VALIDATED",
+        "STANDARD"
+      ]
+    },
+    "title": {
+      "type": "string"
+    },
+    "pattern": {
+      "type": "string"
+    }
+  }
+}

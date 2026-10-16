@@ -1,0 +1,43 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "NextAI V2.1.2 Design Gate Package Schema",
+  "type": "object",
+  "required": [
+    "design_id",
+    "status",
+    "package_id",
+    "resolution",
+    "tokens_file",
+    "specs_file",
+    "visual_qa_file"
+  ],
+  "properties": {
+    "design_id": {
+      "type": "string",
+      "pattern": "^DESIGN-[0-9]{4}$"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "DRAFT",
+        "APPROVED",
+        "SUPERSEDED"
+      ]
+    },
+    "package_id": {
+      "type": "string"
+    },
+    "resolution": {
+      "type": "string"
+    },
+    "tokens_file": {
+      "type": "string"
+    },
+    "specs_file": {
+      "type": "string"
+    },
+    "visual_qa_file": {
+      "type": "string"
+    }
+  }
+}

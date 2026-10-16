@@ -1,0 +1,25 @@
+{
+  "bundle_name": "razor",
+  "bundle_category": "SubBundle_ToyMinigame",
+  "file_count": 7,
+  "total_bytes": 45212,
+  "total_kb": 44.15,
+  "js_bytes": 3192,
+  "texture_files": 1,
+  "audio_files": 1,
+  "json_files": 3,
+  "vendor": "NextAI Global Technology Solution",
+  "assetBaseUrl": "/assets/assets/razor",
+  "localExists": true,
+  "scannedFilesCount": 7,
+  "sampleFiles": [
+    "cc.config.a10cd.json",
+    "import/03/033a2bbb4.aca92.json",
+    "import/ce/ce7276f5-2e33-47d5-bb64-1f6bc0d432c0.7cbc2.bin",
+    "import/ce/ce7276f5-2e33-47d5-bb64-1f6bc0d432c0.7cbc2.json",
+    "index.a10cd.js",
+    "native/4e/4e71fccb-5dbb-49fe-a0aa-beebaafe3383.b91bd.webp",
+    "native/fb/fb346c2b-4445-438b-87e5-319b092c31d0.278c5.mp3"
+  ],
+  "generatedAt": "2026-10-16T11:04:38.093Z"
+}

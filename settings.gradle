@@ -1,0 +1,2 @@
+rootProject.name = "NextAI_Antistress_Suite"
+include ':apps:android'

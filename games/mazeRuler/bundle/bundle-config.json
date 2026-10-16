@@ -1,0 +1,19 @@
+{
+  "gameCode": "mazeRuler",
+  "playId": 33,
+  "namespace": "com.nextai.technology.antistress.games.mazeRuler",
+  "sourceBundle": "mazeRuler",
+  "totalFiles": 42,
+  "textureCount": 3,
+  "audioCount": 1,
+  "jsonCount": 34,
+  "textures": [
+    "/assets/assets/mazeRuler/native/15/15fab4520.9dc34.webp",
+    "/assets/assets/mazeRuler/native/1b/1b892bad9.444b4.webp",
+    "/assets/assets/mazeRuler/native/f9/f9c103f1-5c7a-4210-8700-47e7f8f2205c.7ac97.webp"
+  ],
+  "audios": [
+    "/assets/assets/mazeRuler/native/48/488ad4fe-1679-4c4e-a253-1c9fa33550a8.fc8d2.mp3"
+  ],
+  "relativeDecompiledBase": "../../../../SOURCE/Decompiled/resources/assets/assets/mazeRuler"
+}

@@ -1,0 +1,50 @@
+{
+  "playId": 7,
+  "code": "slideBall",
+  "titleEn": "Slide Ball",
+  "titleVi": "Trượt Ô Lăn Bóng",
+  "titleCn": "滑动球球",
+  "bundle": "slideBall",
+  "maxLevels": 100,
+  "categories": [
+    "Lv",
+    "Ball",
+    "Medium"
+  ],
+  "recordType": "level",
+  "defaultSort": 7,
+  "defaultUnlocked": true,
+  "unlockKeyCost": 0,
+  "emoji": "🎱",
+  "archetype": "Sliding Tile Channel Path Puzzle",
+  "controls": "Tap or drag wooden track tiles into the empty space to connect Start to Goal",
+  "descriptionEn": "100 sliding tile puzzles where you align straight and curved pipe channels to roll the steel ball home.",
+  "descriptionVi": "100 cấp độ trượt các ô đường ống gỗ để dẫn bóng thép lăn vào lỗ đích.",
+  "descriptionCn": "100关滑动拼图解谜，移动轨道方块连通起点与终点让钢球顺利滚入。",
+  "audioAssets": [
+    "/assets/assets/slideBall/native/24/241d45ea-82e2-4daa-8bd8-88f7a013f512.81f1d.mp3",
+    "/assets/assets/slideBall/native/88/88964e64-5a83-4a59-a471-49d92b4a0984.fb529.mp3",
+    "/assets/assets/slideBall/native/92/9219604a-9a52-4a78-8565-6d69abba0846.b46f9.mp3",
+    "/assets/assets/slideBall/native/9f/9f4a23c5-91ed-467b-a113-7c48cae1917e.cb671.mp3"
+  ],
+  "textureAssets": [
+    "/assets/assets/slideBall/native/11/11bdc4b0-64a8-4eb7-a2a7-9fb9e233e977.65417.png",
+    "/assets/assets/slideBall/native/15/158e7e52-3220-4cd7-9694-713e0e6e8278.7661e.png",
+    "/assets/assets/slideBall/native/17/17c90a5e5.f6d5a.webp",
+    "/assets/assets/slideBall/native/1c/1cd1e6be2.c2512.webp",
+    "/assets/assets/slideBall/native/7d/7d8f9b89-4fd1-4c9f-a3ab-38ec7cded7ca.cea68.png",
+    "/assets/assets/slideBall/native/90/90e889d4-20fa-4026-bf6e-80912db119d1.54024.webp",
+    "/assets/assets/slideBall/native/af/af380fd1-7b5e-426b-a203-63e2683bd230.2190f.webp",
+    "/assets/assets/slideBall/native/bd/bd1bcaba-bd7d-4a71-b143-997c882383e4.17df6.png"
+  ],
+  "namespace": "com.nextai.technology.antistress.games.slideBall",
+  "adTestConfig": {
+    "provider": "Google AdMob Official Test Suite (NextAI Sanitized)",
+    "appId": "ca-app-pub-3940256099942544~3347511713",
+    "bannerUnitId": "ca-app-pub-3940256099942544/6300978111",
+    "interstitialUnitId": "ca-app-pub-3940256099942544/1033173712",
+    "rewardedUnitId": "ca-app-pub-3940256099942544/5224354917",
+    "nativeAdvancedUnitId": "ca-app-pub-3940256099942544/2247696110",
+    "appOpenUnitId": "ca-app-pub-3940256099942544/9257395921"
+  }
+}

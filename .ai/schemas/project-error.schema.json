@@ -1,0 +1,49 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "NextAI V2.1.2 Project Error Schema",
+  "type": "object",
+  "required": [
+    "error_id",
+    "status",
+    "severity",
+    "root_cause",
+    "remediation",
+    "verification",
+    "prevention_rule"
+  ],
+  "properties": {
+    "error_id": {
+      "type": "string",
+      "pattern": "^ERR-[0-9]{8}-[0-9]{3}$"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "OPEN",
+        "IN_PROGRESS",
+        "RESOLVED"
+      ]
+    },
+    "severity": {
+      "type": "string",
+      "enum": [
+        "LOW",
+        "MEDIUM",
+        "HIGH",
+        "CRITICAL"
+      ]
+    },
+    "root_cause": {
+      "type": "string"
+    },
+    "remediation": {
+      "type": "string"
+    },
+    "verification": {
+      "type": "string"
+    },
+    "prevention_rule": {
+      "type": "string"
+    }
+  }
+}

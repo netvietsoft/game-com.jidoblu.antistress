@@ -1,0 +1,40 @@
+{
+  "playId": 32,
+  "code": "reverse",
+  "titleEn": "Reverse",
+  "titleVi": "Vuốt Vảy Cá Đổi Màu Sequin",
+  "titleCn": "逆鳞",
+  "bundle": "reverse",
+  "maxLevels": 1,
+  "categories": [
+    "Antistress",
+    "Simulation",
+    "Release"
+  ],
+  "recordType": "time_seconds",
+  "defaultSort": 41,
+  "defaultUnlocked": false,
+  "unlockKeyCost": 120,
+  "emoji": "🐟",
+  "archetype": "Reversible Sequin / Iridescent Fish Scale Brushing Canvas",
+  "controls": "Swipe your finger in any direction to flip the two-tone shimmering scales and draw patterns",
+  "descriptionEn": "Brush your hand across hundreds of reversible iridescent fish scales and metallic sequins.",
+  "descriptionVi": "Vuốt tay qua lớp vảy cá/kim sa đổi màu lấp lánh để tạo hình nghệ thuật và nghe tiếng sột soạt.",
+  "descriptionCn": "双色亮片与逆鳞抚摸模拟，手指划过即可翻转鳞片绘制图案。",
+  "audioAssets": [
+    "/assets/assets/reverse/native/a7/a793f19f-6ddb-4538-af90-f1dc0e25c812.08a9a.mp3"
+  ],
+  "textureAssets": [
+    "/assets/assets/reverse/native/11/11a47afe2.be495.webp"
+  ],
+  "namespace": "com.nextai.technology.antistress.games.reverse",
+  "adTestConfig": {
+    "provider": "Google AdMob Official Test Suite (NextAI Sanitized)",
+    "appId": "ca-app-pub-3940256099942544~3347511713",
+    "bannerUnitId": "ca-app-pub-3940256099942544/6300978111",
+    "interstitialUnitId": "ca-app-pub-3940256099942544/1033173712",
+    "rewardedUnitId": "ca-app-pub-3940256099942544/5224354917",
+    "nativeAdvancedUnitId": "ca-app-pub-3940256099942544/2247696110",
+    "appOpenUnitId": "ca-app-pub-3940256099942544/9257395921"
+  }
+}

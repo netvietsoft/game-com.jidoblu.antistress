@@ -1,0 +1,47 @@
+{
+  "playId": 30,
+  "code": "tooth",
+  "titleEn": "Tooth",
+  "titleVi": "Khám Răng Cá Sấu Cắn Tay",
+  "titleCn": "咬手指",
+  "bundle": "tooth",
+  "maxLevels": 1,
+  "categories": [
+    "Antistress",
+    "Simulation",
+    "Toys"
+  ],
+  "recordType": "press_count",
+  "defaultSort": 4,
+  "defaultUnlocked": true,
+  "unlockKeyCost": 0,
+  "emoji": "🐊",
+  "archetype": "Crocodile Dentist Roulette Trap Toy",
+  "controls": "Tap unpressed crocodile teeth one by one — watch out for the randomized sore trap tooth!",
+  "descriptionEn": "Classic Crocodile Dentist party toy — press teeth down one by one until the jaws snap shut!",
+  "descriptionVi": "Trò chơi khám răng cá sấu kinh điển — nhấn từng chiếc răng và hồi hộp tránh chiếc răng đau!",
+  "descriptionCn": "经典鳄鱼拔牙轮盘玩具，逐个按下牙齿看谁会触发鳄鱼大嘴合拢！",
+  "audioAssets": [
+    "/assets/assets/tooth/native/7e/7eb6c42c-d334-406f-be42-5fc19bcc365a.2c087.mp3",
+    "/assets/assets/tooth/native/90/90511de1-bde6-4471-b5cc-45c82425d22a.a285a.mp3"
+  ],
+  "textureAssets": [
+    "/assets/assets/tooth/native/15/155420790.12931.webp",
+    "/assets/assets/tooth/native/15/15f1899bb.6c396.webp",
+    "/assets/assets/tooth/native/19/19c721662.2ec13.webp",
+    "/assets/assets/tooth/native/1a/1a1e367a4.f44c4.webp",
+    "/assets/assets/tooth/native/1c/1c8351f36.93cd9.webp",
+    "/assets/assets/tooth/native/1d/1debd7521.d3a24.webp",
+    "/assets/assets/tooth/native/1e/1e60460c8.ceecb.webp"
+  ],
+  "namespace": "com.nextai.technology.antistress.games.tooth",
+  "adTestConfig": {
+    "provider": "Google AdMob Official Test Suite (NextAI Sanitized)",
+    "appId": "ca-app-pub-3940256099942544~3347511713",
+    "bannerUnitId": "ca-app-pub-3940256099942544/6300978111",
+    "interstitialUnitId": "ca-app-pub-3940256099942544/1033173712",
+    "rewardedUnitId": "ca-app-pub-3940256099942544/5224354917",
+    "nativeAdvancedUnitId": "ca-app-pub-3940256099942544/2247696110",
+    "appOpenUnitId": "ca-app-pub-3940256099942544/9257395921"
+  }
+}

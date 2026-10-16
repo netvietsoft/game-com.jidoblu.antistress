@@ -1,0 +1,42 @@
+{
+  "gameCode": "hexaSort",
+  "playId": 12,
+  "namespace": "com.nextai.technology.antistress.games.hexaSort",
+  "sourceBundle": "hexaSort",
+  "totalFiles": 117,
+  "textureCount": 17,
+  "audioCount": 13,
+  "jsonCount": 72,
+  "textures": [
+    "/assets/assets/hexaSort/native/0a/0a3e126f-bb64-4a28-9a07-313db0497419.af797.webp",
+    "/assets/assets/hexaSort/native/1d/1de083878.ccf1f.webp",
+    "/assets/assets/hexaSort/native/2c/2cfa0c99-2517-4c3c-a78b-16530775eaab.41e48.webp",
+    "/assets/assets/hexaSort/native/34/34e358f4-0d1f-452d-9e01-fe86be2c2367.563f4.webp",
+    "/assets/assets/hexaSort/native/4f/4f0a18f5-7c5e-4cb8-8942-290f09aa2c66.e746a.webp",
+    "/assets/assets/hexaSort/native/55/55a4e1c4-5354-45c1-80da-b97739a400da.306fa.webp",
+    "/assets/assets/hexaSort/native/6f/6fda0884-0846-41c5-be61-f706aa06ba9b.24007.webp",
+    "/assets/assets/hexaSort/native/70/70cf4bc5-12d5-4f65-be6b-c145e5a96ef6.c6856.webp",
+    "/assets/assets/hexaSort/native/78/78eb5b79-4d07-4f51-aa0a-1f6fd1370c5f.5abb8.webp",
+    "/assets/assets/hexaSort/native/a6/a6a55806-a12c-4ab5-920d-54d0c69e5eca.4738d.webp",
+    "/assets/assets/hexaSort/native/ad/ad690722-baf9-4574-8767-e02ac44b947f.f83b3.webp",
+    "/assets/assets/hexaSort/native/af/af99e48e-a410-4c53-b9e2-7849ec8257b3.646fa.webp",
+    "/assets/assets/hexaSort/native/b9/b929cb09-4979-4f71-815c-c28ab9d9bff8.c4acb.webp",
+    "/assets/assets/hexaSort/native/cd/cda33da4-7a3d-4a94-98f3-70688bc9d5d9.8e2c1.webp",
+    "/assets/assets/hexaSort/native/ce/ce26da0f-7953-4acf-a602-5f417dac2d45.ca058.webp"
+  ],
+  "audios": [
+    "/assets/assets/hexaSort/native/06/069b32db-580d-4895-8926-7683c1130362.646c1.mp3",
+    "/assets/assets/hexaSort/native/3f/3f22fb0e-f03b-42a1-bf77-8fab9898f107.c68d4.mp3",
+    "/assets/assets/hexaSort/native/44/44886815-4876-4def-a0a0-9bff913802a1.1d397.mp3",
+    "/assets/assets/hexaSort/native/59/59de8f44-66ca-4431-8004-01a0994de748.908e8.mp3",
+    "/assets/assets/hexaSort/native/5f/5f2ced88-e7c5-4583-a351-574aa0f23d8c.b5b12.mp3",
+    "/assets/assets/hexaSort/native/68/6857f788-fe64-466d-8121-e03f5f319ea8.f89de.mp3",
+    "/assets/assets/hexaSort/native/81/81ee4c07-5300-4ab1-b4c6-755399105082.bb7f0.mp3",
+    "/assets/assets/hexaSort/native/8e/8e8827e5-ec7a-48f0-b733-4367feeb5193.9adb2.mp3",
+    "/assets/assets/hexaSort/native/a5/a5e2e4fd-3771-4ce6-bf3a-94c6f563d614.01cc6.mp3",
+    "/assets/assets/hexaSort/native/c8/c849c697-0d52-4474-92b8-9a6077d8896a.e5521.mp3",
+    "/assets/assets/hexaSort/native/cc/cc62733b-77bd-438e-b7bc-471a1242ba88.8ae9e.mp3",
+    "/assets/assets/hexaSort/native/d2/d290b501-8b82-41f9-9bbb-f4ae9f85b53b.bb7f0.mp3"
+  ],
+  "relativeDecompiledBase": "../../../../SOURCE/Decompiled/resources/assets/assets/hexaSort"
+}

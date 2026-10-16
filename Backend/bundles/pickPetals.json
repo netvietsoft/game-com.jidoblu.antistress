@@ -1,0 +1,25 @@
+{
+  "bundle_name": "pickPetals",
+  "bundle_category": "SubBundle_ToyMinigame",
+  "file_count": 7,
+  "total_bytes": 80558,
+  "total_kb": 78.67,
+  "js_bytes": 4303,
+  "texture_files": 1,
+  "audio_files": 1,
+  "json_files": 3,
+  "vendor": "NextAI Global Technology Solution",
+  "assetBaseUrl": "/assets/assets/pickPetals",
+  "localExists": true,
+  "scannedFilesCount": 7,
+  "sampleFiles": [
+    "cc.config.e5625.json",
+    "import/05/0583806f-42d3-4057-ac87-40d5c4d43fc7.66941.bin",
+    "import/05/0583806f-42d3-4057-ac87-40d5c4d43fc7.66941.json",
+    "import/0e/0ec947433.9c3c8.json",
+    "index.e5625.js",
+    "native/1e/1ea018af0.2582b.webp",
+    "native/39/399b31ec-65df-47e0-94db-0cf38fe91f4f.d2a58.mp3"
+  ],
+  "generatedAt": "2026-10-16T11:04:38.088Z"
+}

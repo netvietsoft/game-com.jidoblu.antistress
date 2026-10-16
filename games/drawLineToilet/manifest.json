@@ -1,0 +1,60 @@
+{
+  "playId": 45,
+  "code": "drawLineToilet",
+  "titleEn": "Draw Line Toilet",
+  "titleVi": "Vẽ Đường Tìm Nhà Vệ Sinh",
+  "titleCn": "画线找厕所",
+  "bundle": "drawLineToilet",
+  "maxLevels": 30,
+  "categories": [
+    "Lv",
+    "DrawLine"
+  ],
+  "recordType": "level",
+  "defaultSort": 6,
+  "defaultUnlocked": true,
+  "unlockKeyCost": 0,
+  "emoji": "🚽",
+  "archetype": "Dual-Character Non-Intersecting Path Drawing Puzzle",
+  "controls": "Draw a blue path from the Boy to the Blue WC and a red path from the Girl to the Red WC without crossing",
+  "descriptionEn": "30 urgent path-drawing puzzles — guide both characters to their matching restrooms without colliding!",
+  "descriptionVi": "30 màn chơi vẽ đường dẫn chàng trai và cô gái tới đúng nhà vệ sinh mà không va vào nhau!",
+  "descriptionCn": "30关画线找厕所，为男孩与女孩分别规划互不碰撞的路线火速冲向洗手间！",
+  "audioAssets": [
+    "/assets/assets/drawLineToilet/native/08/08ab58a9-9f36-4fb6-9791-50556dfc2e17.e5a96.mp3",
+    "/assets/assets/drawLineToilet/native/10/109689ef-2327-474d-bff8-a26047f6bc36.7b2a3.mp3",
+    "/assets/assets/drawLineToilet/native/16/162a26d0-f71a-4c69-9b0b-b1bf9b05056d.bcf62.mp3",
+    "/assets/assets/drawLineToilet/native/76/7697d8ae-344d-4188-babc-eb98122efde3.61a4e.mp3",
+    "/assets/assets/drawLineToilet/native/90/9090ba2e-8f71-4693-836a-a95ba3dc3082.55f0f.mp3",
+    "/assets/assets/drawLineToilet/native/b5/b58dbbb6-aa74-4c16-b5db-ac5f24fbdb5b.f506a.mp3",
+    "/assets/assets/drawLineToilet/native/c6/c67e8e25-2021-40bf-b0e9-4272df7630d8.fa9d2.mp3",
+    "/assets/assets/drawLineToilet/native/e5/e531d7da-98c9-43bf-ba2d-ce9e1e3ff5d1.9a73d.mp3"
+  ],
+  "textureAssets": [
+    "/assets/assets/drawLineToilet/native/00/00717d11-f2ed-4979-b6de-eacacc94a681.9c5cb.webp",
+    "/assets/assets/drawLineToilet/native/01/01a2b883-660d-41e1-9505-667bc16518dc.e9536.webp",
+    "/assets/assets/drawLineToilet/native/02/0246d8d6-010a-4194-b9cf-a615026cff59.76f2b.webp",
+    "/assets/assets/drawLineToilet/native/02/02e27474-8f73-4de7-b4ea-2fbfba569e26.63e55.webp",
+    "/assets/assets/drawLineToilet/native/04/04dd8a40-dd6e-4c79-8bf2-8c17c29ca515.9d650.webp",
+    "/assets/assets/drawLineToilet/native/07/07cc7736-6484-451a-87a6-10e8f6360e8e.d18a9.webp",
+    "/assets/assets/drawLineToilet/native/09/09cca1ad-f47e-4bc4-b4cc-46cc60630df6.1b1d0.webp",
+    "/assets/assets/drawLineToilet/native/0b/0b564e80-912b-4f22-836a-cffa7dd5e3b2.93244.webp",
+    "/assets/assets/drawLineToilet/native/0b/0be59e7e-a8ea-4bb3-a756-39c28bbf258e.df933.webp",
+    "/assets/assets/drawLineToilet/native/0f/0f50222f-f345-4b5e-9f1f-8355bcf6fe62.81292.webp",
+    "/assets/assets/drawLineToilet/native/0f/0fc3af33-0118-4fef-9ac2-f0f06d0fd450.fbce3.webp",
+    "/assets/assets/drawLineToilet/native/1c/1cf9ef89-c6b3-4359-8bf4-2bd0319bcfa8.20c28.webp",
+    "/assets/assets/drawLineToilet/native/1e/1e8060c1-07c5-4328-a9eb-89d1185f402c.07cd7.webp",
+    "/assets/assets/drawLineToilet/native/25/25368303-47c8-49da-90f7-0f0e5720f782.58e81.webp",
+    "/assets/assets/drawLineToilet/native/25/25b1f51f-c479-4cab-a5d3-87185949a35d.9d6e6.webp"
+  ],
+  "namespace": "com.nextai.technology.antistress.games.drawLineToilet",
+  "adTestConfig": {
+    "provider": "Google AdMob Official Test Suite (NextAI Sanitized)",
+    "appId": "ca-app-pub-3940256099942544~3347511713",
+    "bannerUnitId": "ca-app-pub-3940256099942544/6300978111",
+    "interstitialUnitId": "ca-app-pub-3940256099942544/1033173712",
+    "rewardedUnitId": "ca-app-pub-3940256099942544/5224354917",
+    "nativeAdvancedUnitId": "ca-app-pub-3940256099942544/2247696110",
+    "appOpenUnitId": "ca-app-pub-3940256099942544/9257395921"
+  }
+}

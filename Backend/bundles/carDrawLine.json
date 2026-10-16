@@ -1,0 +1,28 @@
+{
+  "bundle_name": "carDrawLine",
+  "bundle_category": "SubBundle_ToyMinigame",
+  "file_count": 10,
+  "total_bytes": 170219,
+  "total_kb": 166.23,
+  "js_bytes": 16668,
+  "texture_files": 1,
+  "audio_files": 2,
+  "json_files": 4,
+  "vendor": "NextAI Global Technology Solution",
+  "assetBaseUrl": "/assets/assets/carDrawLine",
+  "localExists": true,
+  "scannedFilesCount": 10,
+  "sampleFiles": [
+    "cc.config.c3358.json",
+    "import/0e/0ee2bd585.ecd66.json",
+    "import/7f/7f174bdc-0ee2-4b8c-bee4-e5b44a147378.7db20.bin",
+    "import/7f/7f174bdc-0ee2-4b8c-bee4-e5b44a147378.7db20.json",
+    "import/fb/fbf8906a-b077-42f2-92dd-828dd8ecb1f3.05b06.bin",
+    "import/fb/fbf8906a-b077-42f2-92dd-828dd8ecb1f3.05b06.json",
+    "index.c3358.js",
+    "native/14/14529d1f6.ceeeb.webp",
+    "native/ef/ef00443d-51f5-4a31-b490-6ea1cfe2dba9.affd6.mp3",
+    "native/fe/fe18a3a4-03b9-4b61-bd86-e3ae7e7f1b5a.9eb61.mp3"
+  ],
+  "generatedAt": "2026-10-16T11:04:37.952Z"
+}

@@ -1,0 +1,17 @@
+{
+  "gameCode": "bubblePlastic",
+  "playId": 10,
+  "namespace": "com.nextai.technology.antistress.games.bubblePlastic",
+  "sourceBundle": "bubblePlastic",
+  "totalFiles": 70,
+  "textureCount": 1,
+  "audioCount": 1,
+  "jsonCount": 67,
+  "textures": [
+    "/assets/assets/bubblePlastic/native/16/1667d5382.8994b.webp"
+  ],
+  "audios": [
+    "/assets/assets/bubblePlastic/native/f0/f029e31e-d9e8-455c-bfea-f7926002f3de.57bce.mp3"
+  ],
+  "relativeDecompiledBase": "../../../../SOURCE/Decompiled/resources/assets/assets/bubblePlastic"
+}

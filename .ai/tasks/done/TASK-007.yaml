@@ -1,0 +1,16 @@
+schema_version: "2.1.2"
+id: "TASK-007"
+title: "Dedicated Modular Games Directory (CONVERT/games/ with 48 Individual Self-Contained Game Packages) & Unified HTML5 Web Game Portal (CONVERT/apps/web/)"
+owner: "Agent 3 - FRONTEND"
+mode: "IMPLEMENTATION"
+design_impact: "HIGH"
+status: "done"
+completed_at: "2026-10-16T17:28:00+07:00"
+dependencies: ["TASK-002", "TASK-003"]
+files_allowed:
+  - "CONVERT/games/**"
+  - "CONVERT/apps/web/**"
+verification:
+  brand_clean_check: "PASS (0 legacy brand strings)"
+  ad_test_key_check: "PASS (100% Google AdMob Official Test IDs)"
+  tests_passed: true

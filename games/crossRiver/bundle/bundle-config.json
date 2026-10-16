@@ -1,0 +1,19 @@
+{
+  "gameCode": "crossRiver",
+  "playId": 35,
+  "namespace": "com.nextai.technology.antistress.games.crossRiver",
+  "sourceBundle": "crossRiver",
+  "totalFiles": 12,
+  "textureCount": 3,
+  "audioCount": 1,
+  "jsonCount": 7,
+  "textures": [
+    "/assets/assets/crossRiver/native/1a/1a188ab8a.3ce2c.webp",
+    "/assets/assets/crossRiver/native/7d/7d8f9b89-4fd1-4c9f-a3ab-38ec7cded7ca.cea68.png",
+    "/assets/assets/crossRiver/native/b4/b45b8c77-f747-4f3e-9b17-cfb468d86adb.8172a.webp"
+  ],
+  "audios": [
+    "/assets/assets/crossRiver/native/5e/5e650cf4-e288-43b2-a0ed-6bc13011242a.8f892.mp3"
+  ],
+  "relativeDecompiledBase": "../../../../SOURCE/Decompiled/resources/assets/assets/crossRiver"
+}

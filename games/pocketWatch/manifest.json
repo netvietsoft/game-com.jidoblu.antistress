@@ -1,0 +1,40 @@
+{
+  "playId": 19,
+  "code": "pocketWatch",
+  "titleEn": "Pocket Watch",
+  "titleVi": "Đồng Hồ Quả Quýt Thôi Miên",
+  "titleCn": "催眠怀表",
+  "bundle": "pocketWatch",
+  "maxLevels": 1,
+  "categories": [
+    "Antistress",
+    "Simulation",
+    "Release"
+  ],
+  "recordType": "time_seconds",
+  "defaultSort": 38,
+  "defaultUnlocked": false,
+  "unlockKeyCost": 88,
+  "emoji": "⏱️",
+  "archetype": "Swinging Pendulum Pocket Watch & Tick-Tock ASMR",
+  "controls": "Drag or tap the golden pocket watch to swing the pendulum and toggle hypnotic spiral mode",
+  "descriptionEn": "Relax with a swinging vintage gold pocket watch, realistic pendulum damping, and soothing tick-tock ASMR.",
+  "descriptionVi": "Thư giãn cùng chiếc đồng hồ quả quýt đung đưa nhịp nhàng và âm thanh tích tắc êm dịu.",
+  "descriptionCn": "复古黄金怀表钟摆模拟，伴随清脆滴答声享受视觉与听觉催眠放松。",
+  "audioAssets": [
+    "/assets/assets/pocketWatch/native/c9/c98afcd3-b8fa-427a-a52f-00bf82ae4493.20531.mp3"
+  ],
+  "textureAssets": [
+    "/assets/assets/pocketWatch/native/1b/1bb1b5c90.3f8ad.webp"
+  ],
+  "namespace": "com.nextai.technology.antistress.games.pocketWatch",
+  "adTestConfig": {
+    "provider": "Google AdMob Official Test Suite (NextAI Sanitized)",
+    "appId": "ca-app-pub-3940256099942544~3347511713",
+    "bannerUnitId": "ca-app-pub-3940256099942544/6300978111",
+    "interstitialUnitId": "ca-app-pub-3940256099942544/1033173712",
+    "rewardedUnitId": "ca-app-pub-3940256099942544/5224354917",
+    "nativeAdvancedUnitId": "ca-app-pub-3940256099942544/2247696110",
+    "appOpenUnitId": "ca-app-pub-3940256099942544/9257395921"
+  }
+}

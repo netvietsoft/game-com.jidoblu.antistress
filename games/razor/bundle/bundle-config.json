@@ -1,0 +1,17 @@
+{
+  "gameCode": "razor",
+  "playId": 21,
+  "namespace": "com.nextai.technology.antistress.games.razor",
+  "sourceBundle": "razor",
+  "totalFiles": 7,
+  "textureCount": 1,
+  "audioCount": 1,
+  "jsonCount": 3,
+  "textures": [
+    "/assets/assets/razor/native/4e/4e71fccb-5dbb-49fe-a0aa-beebaafe3383.b91bd.webp"
+  ],
+  "audios": [
+    "/assets/assets/razor/native/fb/fb346c2b-4445-438b-87e5-319b092c31d0.278c5.mp3"
+  ],
+  "relativeDecompiledBase": "../../../../SOURCE/Decompiled/resources/assets/assets/razor"
+}

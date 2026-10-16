@@ -1,0 +1,20 @@
+{
+  "bundle_name": "electricSaw",
+  "bundle_category": "SubBundle_ToyMinigame",
+  "file_count": 2,
+  "total_bytes": 839,
+  "total_kb": 0.82,
+  "js_bytes": 624,
+  "texture_files": 0,
+  "audio_files": 0,
+  "json_files": 1,
+  "vendor": "NextAI Global Technology Solution",
+  "assetBaseUrl": "/assets/assets/electricSaw",
+  "localExists": true,
+  "scannedFilesCount": 2,
+  "sampleFiles": [
+    "cc.config.759f3.json",
+    "index.759f3.js"
+  ],
+  "generatedAt": "2026-10-16T11:04:37.986Z"
+}

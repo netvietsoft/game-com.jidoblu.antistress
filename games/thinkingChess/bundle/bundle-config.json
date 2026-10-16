@@ -1,0 +1,39 @@
+{
+  "gameCode": "thinkingChess",
+  "playId": 1,
+  "namespace": "com.nextai.technology.antistress.games.thinkingChess",
+  "sourceBundle": "thinkingChess_0..13",
+  "totalFiles": 48,
+  "textureCount": 35,
+  "audioCount": 9,
+  "jsonCount": 2,
+  "textures": [
+    "/assets/assets/thinkingChess_0/native/00/00a32a9d-2e54-44ba-8fd5-c9898deb0da0.a04cd.webp",
+    "/assets/assets/thinkingChess_0/native/05/055a2b99-b862-4083-abcf-bd2005e38a40.c9044.webp",
+    "/assets/assets/thinkingChess_0/native/11/1137eba34.73022.webp",
+    "/assets/assets/thinkingChess_0/native/13/133c1382f.4bcf5.webp",
+    "/assets/assets/thinkingChess_0/native/18/182b915af.a926b.webp",
+    "/assets/assets/thinkingChess_0/native/18/18bf47294.e7eec.webp",
+    "/assets/assets/thinkingChess_0/native/1a/1a184c0fe.c91fd.webp",
+    "/assets/assets/thinkingChess_0/native/1b/1b312f6e6.7d479.webp",
+    "/assets/assets/thinkingChess_0/native/2a/2afb33f0-fe13-4edb-8cfb-9a8e32ec1832.72d0b.webp",
+    "/assets/assets/thinkingChess_0/native/2c/2c4da2ef-76b4-43e6-9467-48287c790daf.5142d.webp",
+    "/assets/assets/thinkingChess_1/native/00/00a6a824-92c4-44b9-bc65-1a1a60a83af7.67f47.webp",
+    "/assets/assets/thinkingChess_1/native/01/01b2a9bd-ab1b-4c15-9e05-df3b7021d681.28b41.webp",
+    "/assets/assets/thinkingChess_1/native/08/0875e6e5-724e-4d9f-8d02-217f1adfc725.aff64.webp",
+    "/assets/assets/thinkingChess_1/native/0b/0bbf1cfe-c5d2-4389-bc82-1ffa2e654ffe.27ab0.webp",
+    "/assets/assets/thinkingChess_1/native/0d/0d6f40ea-12da-4337-acb2-33f20a034de2.1ef4d.webp"
+  ],
+  "audios": [
+    "/assets/assets/thinkingChess_0/native/07/07460412-d653-42ec-98aa-17ba327bf02a.35e81.wav",
+    "/assets/assets/thinkingChess_0/native/1b/1bc8c363-67e7-4df6-8b11-d53193ac408e.12662.wav",
+    "/assets/assets/thinkingChess_0/native/61/61185fe1-00c0-42a9-987e-fb6838896a37.6e515.wav",
+    "/assets/assets/thinkingChess_0/native/6d/6dd2cb73-0648-4c17-97b5-73238f247260.1fa49.wav",
+    "/assets/assets/thinkingChess_0/native/78/78b00c9b-8f24-4d25-96e1-52fb0c6fa17d.6f414.wav",
+    "/assets/assets/thinkingChess_0/native/9a/9a5d0b97-9b21-4274-b336-42193d4e3521.a6f39.wav",
+    "/assets/assets/thinkingChess_0/native/b7/b7ddf1b6-a375-4f3e-9f56-31b337fab3c8.58083.wav",
+    "/assets/assets/thinkingChess_0/native/c6/c664f25d-ce1f-4592-be92-9406bc027343.d2a58.mp3",
+    "/assets/assets/thinkingChess_0/native/c6/c682583b-5512-42ae-bc17-b85a766b1cc8.e5ecf.wav"
+  ],
+  "relativeDecompiledBase": "../../../../SOURCE/Decompiled/resources/assets/assets/thinkingChess_0"
+}

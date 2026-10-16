@@ -1,0 +1,19 @@
+{
+  "gameCode": "tictactoe",
+  "playId": 2,
+  "namespace": "com.nextai.technology.antistress.games.tictactoe",
+  "sourceBundle": "tictactoe",
+  "totalFiles": 9,
+  "textureCount": 2,
+  "audioCount": 2,
+  "jsonCount": 3,
+  "textures": [
+    "/assets/assets/tictactoe/native/1b/1beebf229.2c6cb.webp",
+    "/assets/assets/tictactoe/native/7d/7d8f9b89-4fd1-4c9f-a3ab-38ec7cded7ca.cea68.png"
+  ],
+  "audios": [
+    "/assets/assets/tictactoe/native/5d/5dab02ca-3f0b-4952-8d0a-d7d4b01ca2ce.37863.mp3",
+    "/assets/assets/tictactoe/native/ef/ef1a6739-40dd-4945-8682-c1bcddca9607.9eb61.mp3"
+  ],
+  "relativeDecompiledBase": "../../../../SOURCE/Decompiled/resources/assets/assets/tictactoe"
+}

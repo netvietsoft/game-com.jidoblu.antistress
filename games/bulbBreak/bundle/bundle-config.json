@@ -1,0 +1,19 @@
+{
+  "gameCode": "bulbBreak",
+  "playId": 18,
+  "namespace": "com.nextai.technology.antistress.games.bulbBreak",
+  "sourceBundle": "bulbBreak",
+  "totalFiles": 211,
+  "textureCount": 1,
+  "audioCount": 3,
+  "jsonCount": 206,
+  "textures": [
+    "/assets/assets/bulbBreak/native/15/1563bec15.d7008.webp"
+  ],
+  "audios": [
+    "/assets/assets/bulbBreak/native/0c/0c8e7912-bcd4-4c9d-a1a9-25c04fa0daa3.16db9.mp3",
+    "/assets/assets/bulbBreak/native/9b/9b25fa0f-b730-40de-bde4-d2effeec5a9e.68236.mp3",
+    "/assets/assets/bulbBreak/native/c1/c1921a95-9857-4f71-a624-c74407b60e4c.f7ebc.mp3"
+  ],
+  "relativeDecompiledBase": "../../../../SOURCE/Decompiled/resources/assets/assets/bulbBreak"
+}

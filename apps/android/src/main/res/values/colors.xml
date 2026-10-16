@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Cocos UI_2 Palette from design_tokens.json -->
+    <color name="shelf_bg_top">#FFF9F0</color>
+    <color name="shelf_bg_bottom">#F3E8D8</color>
+    <color name="header_bar">#FFFFFF</color>
+    <color name="bottom_nav_bg">#FFFFFF</color>
+    <color name="primary_accent">#FF6B4A</color>
+    <color name="secondary_accent">#FFB800</color>
+    <color name="relax_teal">#2EC4B6</color>
+    <color name="challenge_purple">#8338EC</color>
+    <color name="casual_blue">#3A86FF</color>
+    <color name="success_green">#09C64C</color>
+    <color name="coin_gold">#FFC928</color>
+    <color name="key_cyan">#4CC9F0</color>
+    <color name="vip_crown">#FF9F1C</color>
+    <color name="text_primary">#2B2D42</color>
+    <color name="text_secondary">#6C757D</color>
+    <color name="lock_shadow">#8D8D8D</color>
+
+    <!-- Card Pack Shadow Colors -->
+    <color name="pack_puppet">#69CCE4</color>
+    <color name="pack_food">#DB485E</color>
+    <color name="pack_furniture">#09C64C</color>
+    <color name="pack_marine_life">#E71BBA</color>
+    <color name="pack_plant">#D96F1A</color>
+    <color name="pack_car">#EA765C</color>
+    <color name="pack_animal">#D25A0E</color>
+    <color name="pack_produce">#1BBF00</color>
+    <color name="pack_gun">#E1871D</color>
+    <color name="pack_ball">#E43732</color>
+
+    <!-- Native Ad Overlay Colors -->
+    <color name="native_ad_bg">#FFFFFF</color>
+    <color name="native_ad_headline">#212121</color>
+    <color name="native_ad_body">#757575</color>
+    <color name="native_ad_cta_bg">#1A73E8</color>
+</resources>

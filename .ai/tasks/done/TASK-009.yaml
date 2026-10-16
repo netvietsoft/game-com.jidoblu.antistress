@@ -1,0 +1,17 @@
+schema_version: "2.1.2"
+id: "TASK-009"
+title: "Bug Remediation & Source Debt Fix (Enum 994 Collision, RecommendWeight NaN Filter, Expired Timestamps)"
+owner: "Agent 7 - FIXER"
+mode: "IMPLEMENTATION"
+design_impact: "NONE"
+status: "done"
+completed_at: "2026-10-16T17:28:00+07:00"
+dependencies: ["TASK-006", "TASK-007", "TASK-008"]
+files_allowed:
+  - "CONVERT/apps/**"
+  - "CONVERT/Backend/**"
+  - "CONVERT/games/**"
+verification:
+  brand_clean_check: "PASS (0 legacy brand strings)"
+  ad_test_key_check: "PASS (100% Google AdMob Official Test IDs)"
+  tests_passed: true

@@ -1,0 +1,41 @@
+{
+  "playId": 2,
+  "code": "tictactoe",
+  "titleEn": "TicTacToe",
+  "titleVi": "Cờ Ca-rô TicTacToe",
+  "titleCn": "井字棋",
+  "bundle": "tictactoe",
+  "maxLevels": 300,
+  "categories": [
+    "Challenge",
+    "Battle"
+  ],
+  "recordType": "win_lose",
+  "defaultSort": 13,
+  "defaultUnlocked": false,
+  "unlockKeyCost": 3,
+  "emoji": "❌",
+  "archetype": "Grid Strategy Board (3x3, 4x4, 5x5) vs Minimax AI / 2P",
+  "controls": "Tap any empty grid cell to place X or O; switch between AI and 2-Player modes",
+  "descriptionEn": "300 levels of neon TicTacToe across 3x3, 4x4, and 5x5 boards against adaptive Minimax AI or local 2-player.",
+  "descriptionVi": "300 cấp độ cờ Ca-rô trên bàn 3x3, 4x4, 5x5 đấu với AI thông minh hoặc 2 người chơi.",
+  "descriptionCn": "300关霓虹井字棋挑战，支持3x3、4x4、5x5棋盘与AI或双人对战。",
+  "audioAssets": [
+    "/assets/assets/tictactoe/native/5d/5dab02ca-3f0b-4952-8d0a-d7d4b01ca2ce.37863.mp3",
+    "/assets/assets/tictactoe/native/ef/ef1a6739-40dd-4945-8682-c1bcddca9607.9eb61.mp3"
+  ],
+  "textureAssets": [
+    "/assets/assets/tictactoe/native/1b/1beebf229.2c6cb.webp",
+    "/assets/assets/tictactoe/native/7d/7d8f9b89-4fd1-4c9f-a3ab-38ec7cded7ca.cea68.png"
+  ],
+  "namespace": "com.nextai.technology.antistress.games.tictactoe",
+  "adTestConfig": {
+    "provider": "Google AdMob Official Test Suite (NextAI Sanitized)",
+    "appId": "ca-app-pub-3940256099942544~3347511713",
+    "bannerUnitId": "ca-app-pub-3940256099942544/6300978111",
+    "interstitialUnitId": "ca-app-pub-3940256099942544/1033173712",
+    "rewardedUnitId": "ca-app-pub-3940256099942544/5224354917",
+    "nativeAdvancedUnitId": "ca-app-pub-3940256099942544/2247696110",
+    "appOpenUnitId": "ca-app-pub-3940256099942544/9257395921"
+  }
+}

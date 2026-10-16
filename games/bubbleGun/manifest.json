@@ -1,0 +1,41 @@
+{
+  "playId": 24,
+  "code": "bubbleGun",
+  "titleEn": "Bubble Gun",
+  "titleVi": "Súng Bắn Bong Bóng Xà Phòng",
+  "titleCn": "泡泡枪",
+  "bundle": "bubbleGun",
+  "maxLevels": 1,
+  "categories": [
+    "Antistress",
+    "Simulation",
+    "Release"
+  ],
+  "recordType": "time_seconds",
+  "defaultSort": 40,
+  "defaultUnlocked": false,
+  "unlockKeyCost": 110,
+  "emoji": "🫧",
+  "archetype": "Continuous Iridescent Soap Bubble Blower & Popper",
+  "controls": "Hold the trigger or drag across the screen to blow streams of rainbow bubbles; tap bubbles to pop",
+  "descriptionEn": "Pull the trigger on the electric bubble blaster to fill the sky with shimmering rainbow soap bubbles.",
+  "descriptionVi": "Nhấn giữ cò súng để thổi hàng trăm bong bóng xà phòng bảy sắc cầu vồng bay lơ lửng.",
+  "descriptionCn": "七彩电动泡泡枪，按住扳机喷射漫天彩虹肥皂泡并点击戳破。",
+  "audioAssets": [
+    "/assets/assets/bubbleGun/native/f9/f97c42c0-822b-43ba-96ba-7c2666284d6e.69c80.mp3"
+  ],
+  "textureAssets": [
+    "/assets/assets/bubbleGun/native/17/17e7ea11d.d57d6.webp",
+    "/assets/assets/bubbleGun/native/24/24c419ea-63a8-4ea1-a9d0-7fc469489bbc.841f5.png"
+  ],
+  "namespace": "com.nextai.technology.antistress.games.bubbleGun",
+  "adTestConfig": {
+    "provider": "Google AdMob Official Test Suite (NextAI Sanitized)",
+    "appId": "ca-app-pub-3940256099942544~3347511713",
+    "bannerUnitId": "ca-app-pub-3940256099942544/6300978111",
+    "interstitialUnitId": "ca-app-pub-3940256099942544/1033173712",
+    "rewardedUnitId": "ca-app-pub-3940256099942544/5224354917",
+    "nativeAdvancedUnitId": "ca-app-pub-3940256099942544/2247696110",
+    "appOpenUnitId": "ca-app-pub-3940256099942544/9257395921"
+  }
+}

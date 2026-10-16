@@ -1,0 +1,41 @@
+{
+  "playId": 9,
+  "code": "pilePancakes",
+  "titleEn": "Stacked Pizzas",
+  "titleVi": "Xếp Tháp Bánh Pizza",
+  "titleCn": "披萨塔",
+  "bundle": "flodCake",
+  "maxLevels": 1,
+  "categories": [
+    "Challenge",
+    "Manipulate",
+    "HighScore"
+  ],
+  "recordType": "high_score",
+  "defaultSort": 15,
+  "defaultUnlocked": false,
+  "unlockKeyCost": 3,
+  "emoji": "🍕",
+  "archetype": "Swinging Crane Tower Balance High-Score Game",
+  "controls": "Tap anywhere to release the swinging pizza/pancake layer onto the tower",
+  "descriptionEn": "Drop sizzling pizzas and pancakes from a swinging crane to build the tallest balanced tower possible.",
+  "descriptionVi": "Canh chuẩn thời điểm thả từng chiếc bánh pizza từ cần cẩu để xếp tháp cao kỷ lục.",
+  "descriptionCn": "找准时机放下摇摆的披萨与煎饼，堆叠出最高的不倒美食塔。",
+  "audioAssets": [
+    "/assets/assets/flodCake/native/12/124a55cd-e994-440c-a985-a22478d7a41d.eb14b.mp3",
+    "/assets/assets/flodCake/native/51/51036570-89cf-47f8-bb1f-9068993857eb.b10e5.mp3"
+  ],
+  "textureAssets": [
+    "/assets/assets/flodCake/native/15/15f886e06.22a5f.webp"
+  ],
+  "namespace": "com.nextai.technology.antistress.games.pilePancakes",
+  "adTestConfig": {
+    "provider": "Google AdMob Official Test Suite (NextAI Sanitized)",
+    "appId": "ca-app-pub-3940256099942544~3347511713",
+    "bannerUnitId": "ca-app-pub-3940256099942544/6300978111",
+    "interstitialUnitId": "ca-app-pub-3940256099942544/1033173712",
+    "rewardedUnitId": "ca-app-pub-3940256099942544/5224354917",
+    "nativeAdvancedUnitId": "ca-app-pub-3940256099942544/2247696110",
+    "appOpenUnitId": "ca-app-pub-3940256099942544/9257395921"
+  }
+}

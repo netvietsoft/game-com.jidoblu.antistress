@@ -1,0 +1,50 @@
+{
+  "playId": 37,
+  "code": "billiards",
+  "titleEn": "Billiards",
+  "titleVi": "Bi-a Lỗ 8 Bóng",
+  "titleCn": "台球",
+  "bundle": "billiards",
+  "maxLevels": 68,
+  "categories": [
+    "Lv",
+    "Ball",
+    "Manipulate",
+    "ShootOff"
+  ],
+  "recordType": "level",
+  "defaultSort": 14,
+  "defaultUnlocked": false,
+  "unlockKeyCost": 3,
+  "emoji": "🎱",
+  "archetype": "2D Pool Table Cue Physics & Trick-Shot Levels",
+  "controls": "Drag back from the white cue ball to aim and set shot power, then release to strike",
+  "descriptionEn": "68 billiards puzzle levels with realistic cushion restitution, aim reflection guides, and 6 pockets.",
+  "descriptionVi": "68 cấp độ Bi-a giải đố với đường ngắm phản xạ chuẩn xác và vật lý va chạm chân thực.",
+  "descriptionCn": "68关花式台球解谜，拖拽球杆瞄准反弹路线将目标球全部击入袋中。",
+  "audioAssets": [
+    "/assets/assets/billiards/native/31/31385f09-1d2c-4d14-8a24-fccdb00645b1.e9192.mp3",
+    "/assets/assets/billiards/native/b2/b29ba676-eeeb-4bf4-b704-b01eafe5b0ed.b1616.mp3",
+    "/assets/assets/billiards/native/b8/b87966eb-2610-49f8-a852-fd9cd6993ebd.3aade.mp3",
+    "/assets/assets/billiards/native/db/db8b8478-1501-4f27-955d-bbf2f0f5d706.787b8.mp3"
+  ],
+  "textureAssets": [
+    "/assets/assets/billiards/native/19/1930e8820.2b548.webp",
+    "/assets/assets/billiards/native/49/4905ff96-7e07-4ed6-8d79-533da500c771.5bceb.webp",
+    "/assets/assets/billiards/native/6f/6f284ddb-0ae9-4975-9760-0ede8c850bce.0cd18.webp",
+    "/assets/assets/billiards/native/96/9652e374-1e29-41a6-955b-dc3757538e2c.03ddb.webp",
+    "/assets/assets/billiards/native/9c/9cf6697d-4581-4dc5-a475-aafb652a8945.112ff.webp",
+    "/assets/assets/billiards/native/a4/a46905fb-3f18-47ea-aaa9-c1afe57b058f.4b867.webp",
+    "/assets/assets/billiards/native/f6/f6015728-5d1b-4637-9c98-b8055c9447fa.7fd58.webp"
+  ],
+  "namespace": "com.nextai.technology.antistress.games.billiards",
+  "adTestConfig": {
+    "provider": "Google AdMob Official Test Suite (NextAI Sanitized)",
+    "appId": "ca-app-pub-3940256099942544~3347511713",
+    "bannerUnitId": "ca-app-pub-3940256099942544/6300978111",
+    "interstitialUnitId": "ca-app-pub-3940256099942544/1033173712",
+    "rewardedUnitId": "ca-app-pub-3940256099942544/5224354917",
+    "nativeAdvancedUnitId": "ca-app-pub-3940256099942544/2247696110",
+    "appOpenUnitId": "ca-app-pub-3940256099942544/9257395921"
+  }
+}

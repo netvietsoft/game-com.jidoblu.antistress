@@ -1,0 +1,40 @@
+{
+  "gameCode": "appleSnake",
+  "playId": 27,
+  "namespace": "com.nextai.technology.antistress.games.appleSnake",
+  "sourceBundle": "appleSnake",
+  "totalFiles": 57,
+  "textureCount": 13,
+  "audioCount": 12,
+  "jsonCount": 29,
+  "textures": [
+    "/assets/assets/appleSnake/native/11/11d46cbfa.9375f.webp",
+    "/assets/assets/appleSnake/native/14/14d1b06f3.e5676.webp",
+    "/assets/assets/appleSnake/native/16/16a632429.47f95.webp",
+    "/assets/assets/appleSnake/native/17/17c64b641.9135d.webp",
+    "/assets/assets/appleSnake/native/18/180aed50e.10344.webp",
+    "/assets/assets/appleSnake/native/18/181fb3b90.06c96.webp",
+    "/assets/assets/appleSnake/native/18/18da81294.c9cfa.webp",
+    "/assets/assets/appleSnake/native/18/18fb2c440.486fa.webp",
+    "/assets/assets/appleSnake/native/1c/1c4d1c448.3bee1.webp",
+    "/assets/assets/appleSnake/native/1d/1d242f932.a3929.webp",
+    "/assets/assets/appleSnake/native/1d/1dea46c96.d1247.webp",
+    "/assets/assets/appleSnake/native/7d/7d8f9b89-4fd1-4c9f-a3ab-38ec7cded7ca.cea68.png",
+    "/assets/assets/appleSnake/native/d6/d6e09668-3095-48f4-ad72-9f203cfb09a4.8acbb.webp"
+  ],
+  "audios": [
+    "/assets/assets/appleSnake/native/1b/1b61bc41-63ff-45bd-bf39-1c8408c39385.b7218.mp3",
+    "/assets/assets/appleSnake/native/4d/4d837901-7da2-49e2-bb6a-5bee4278142a.af335.mp3",
+    "/assets/assets/appleSnake/native/51/51488ae0-9dd6-44eb-9a4e-55b856eda64d.07d3d.mp3",
+    "/assets/assets/appleSnake/native/55/55a79c17-8780-4cee-a58b-21aacab96c2c.1d6b7.mp3",
+    "/assets/assets/appleSnake/native/60/60d4d113-5ac5-4407-8cdf-d540677ac942.5a062.mp3",
+    "/assets/assets/appleSnake/native/8a/8ac175ee-8fe5-4cea-b75f-16014feab55c.d0d1c.mp3",
+    "/assets/assets/appleSnake/native/93/93e3dea4-b4bf-47ac-a9c2-0c8690829dde.f3070.mp3",
+    "/assets/assets/appleSnake/native/a0/a074a8e6-a437-4e52-81d0-15a8995f3957.55825.mp3",
+    "/assets/assets/appleSnake/native/b5/b5f45e73-0357-46c4-a797-851f8f6c4259.4fe5c.mp3",
+    "/assets/assets/appleSnake/native/b9/b9a06b5a-ac27-4cd7-b187-079b8eb026a3.df1b2.mp3",
+    "/assets/assets/appleSnake/native/d2/d23de80f-775d-4edb-a361-de9874d63339.d4de3.mp3",
+    "/assets/assets/appleSnake/native/d5/d568da35-b2d0-4ce9-a30a-6c5f7508af5a.53545.mp3"
+  ],
+  "relativeDecompiledBase": "../../../../SOURCE/Decompiled/resources/assets/assets/appleSnake"
+}

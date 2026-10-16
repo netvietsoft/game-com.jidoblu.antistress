@@ -1,0 +1,27 @@
+{
+  "bundle_name": "reverse",
+  "bundle_category": "SubBundle_ToyMinigame",
+  "file_count": 9,
+  "total_bytes": 55631,
+  "total_kb": 54.33,
+  "js_bytes": 6600,
+  "texture_files": 1,
+  "audio_files": 1,
+  "json_files": 6,
+  "vendor": "NextAI Global Technology Solution",
+  "assetBaseUrl": "/assets/assets/reverse",
+  "localExists": true,
+  "scannedFilesCount": 9,
+  "sampleFiles": [
+    "cc.config.42e05.json",
+    "import/01/01a47afe2.972f6.json",
+    "import/03/039d7bf86.ccb8e.json",
+    "import/11/11a47afe2.15c36.json",
+    "import/11/11a47afe2@6c48a.ea36f.json",
+    "import/23/230f2c91-761f-444a-9946-59eff858e085@f9941.52531.json",
+    "index.42e05.js",
+    "native/11/11a47afe2.be495.webp",
+    "native/a7/a793f19f-6ddb-4538-af90-f1dc0e25c812.08a9a.mp3"
+  ],
+  "generatedAt": "2026-10-16T11:04:38.097Z"
+}

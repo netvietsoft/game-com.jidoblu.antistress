@@ -1,0 +1,41 @@
+{
+  "playId": 25,
+  "code": "pickPetals",
+  "titleEn": "Pick Petals",
+  "titleVi": "Bứt Cánh Hoa Bói Tình Yêu",
+  "titleCn": "摘花瓣",
+  "bundle": "pickPetals",
+  "maxLevels": 1,
+  "categories": [
+    "Antistress",
+    "Challenge",
+    "Broken",
+    "Release"
+  ],
+  "recordType": "play_count",
+  "defaultSort": 35,
+  "defaultUnlocked": false,
+  "unlockKeyCost": 55,
+  "emoji": "🌼",
+  "archetype": "Flower Petal Plucking Physics (\"Loves Me / Loves Me Not\")",
+  "controls": "Tap or drag outward on each flower petal to pluck it until the final petal reveals your answer",
+  "descriptionEn": "Pluck vibrant daisy and rose petals one by one as they flutter away in the breeze.",
+  "descriptionVi": "Bứt từng cánh hoa cúc trắng theo nhịp \"Yêu / Không Yêu\" bay theo làn gió nhẹ.",
+  "descriptionCn": "浪漫摘花瓣占卜，一片片摘下雏菊花瓣看它们随风飘落。",
+  "audioAssets": [
+    "/assets/assets/pickPetals/native/39/399b31ec-65df-47e0-94db-0cf38fe91f4f.d2a58.mp3"
+  ],
+  "textureAssets": [
+    "/assets/assets/pickPetals/native/1e/1ea018af0.2582b.webp"
+  ],
+  "namespace": "com.nextai.technology.antistress.games.pickPetals",
+  "adTestConfig": {
+    "provider": "Google AdMob Official Test Suite (NextAI Sanitized)",
+    "appId": "ca-app-pub-3940256099942544~3347511713",
+    "bannerUnitId": "ca-app-pub-3940256099942544/6300978111",
+    "interstitialUnitId": "ca-app-pub-3940256099942544/1033173712",
+    "rewardedUnitId": "ca-app-pub-3940256099942544/5224354917",
+    "nativeAdvancedUnitId": "ca-app-pub-3940256099942544/2247696110",
+    "appOpenUnitId": "ca-app-pub-3940256099942544/9257395921"
+  }
+}

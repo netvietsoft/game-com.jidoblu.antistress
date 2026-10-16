@@ -1,0 +1,39 @@
+{
+  "gameCode": "drawMatchMan",
+  "playId": 3,
+  "namespace": "com.nextai.technology.antistress.games.drawMatchMan",
+  "sourceBundle": "matchman",
+  "totalFiles": 184,
+  "textureCount": 155,
+  "audioCount": 9,
+  "jsonCount": 9,
+  "textures": [
+    "/assets/assets/matchman/native/00/00134d1d-1931-46b8-bd54-156e430e4de3.8d803.webp",
+    "/assets/assets/matchman/native/02/02ca4e42-f762-435d-b762-72ce11677eb0.c621a.webp",
+    "/assets/assets/matchman/native/05/057e9035-0204-4d12-96fa-23da988d228b.b20aa.webp",
+    "/assets/assets/matchman/native/07/0733c091-3a41-4183-94c9-71381c2588d6.95ac8.webp",
+    "/assets/assets/matchman/native/0a/0a1655e6-4306-48a0-95a7-d2bd42334fda.660b1.webp",
+    "/assets/assets/matchman/native/0c/0caefe90-4344-4972-8696-e4da12f9a932.9735c.webp",
+    "/assets/assets/matchman/native/0e/0ec89690-7356-4505-ab0a-33a3f63a00e2.9fdb3.webp",
+    "/assets/assets/matchman/native/11/118871f5a.09ff8.webp",
+    "/assets/assets/matchman/native/12/123b83b6c.b4d1b.webp",
+    "/assets/assets/matchman/native/12/127f61c03.6edef.webp",
+    "/assets/assets/matchman/native/12/12b70b918.aad6a.webp",
+    "/assets/assets/matchman/native/12/12d65b6af.f50c9.webp",
+    "/assets/assets/matchman/native/13/131b51b66.8c737.webp",
+    "/assets/assets/matchman/native/13/1330c43c0.752eb.webp",
+    "/assets/assets/matchman/native/13/134056405.202f5.webp"
+  ],
+  "audios": [
+    "/assets/assets/matchman/native/01/01ee7543-ccf2-4338-8322-f1c6bc134c44.e6a65.mp3",
+    "/assets/assets/matchman/native/07/0792bdfc-712d-47a6-8953-74391bd0bc0a.03946.mp3",
+    "/assets/assets/matchman/native/1f/1fced2fa-8b2f-429c-afad-87ca0e1cd5ea.9eb61.mp3",
+    "/assets/assets/matchman/native/27/2741460c-d3b3-4059-ae19-1d97d61f4431.1a61d.mp3",
+    "/assets/assets/matchman/native/34/34a7ee06-487c-41c0-afc1-7689f3107dec.5442b.mp3",
+    "/assets/assets/matchman/native/4d/4dc7a6aa-34c3-42af-8755-845896c753b6.327ff.mp3",
+    "/assets/assets/matchman/native/7d/7db7dbff-5a28-4997-8599-95af040c0485.2513a.mp3",
+    "/assets/assets/matchman/native/83/830963df-f037-47a8-a77a-167eb909e857.c563b.mp3",
+    "/assets/assets/matchman/native/b3/b3db9bf6-5746-41f1-b436-57335f191445.a6d09.mp3"
+  ],
+  "relativeDecompiledBase": "../../../../SOURCE/Decompiled/resources/assets/assets/matchman"
+}

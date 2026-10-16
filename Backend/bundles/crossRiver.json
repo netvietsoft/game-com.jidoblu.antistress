@@ -1,0 +1,30 @@
+{
+  "bundle_name": "crossRiver",
+  "bundle_category": "SubBundle_ToyMinigame",
+  "file_count": 12,
+  "total_bytes": 144561,
+  "total_kb": 141.17,
+  "js_bytes": 12633,
+  "texture_files": 3,
+  "audio_files": 1,
+  "json_files": 7,
+  "vendor": "NextAI Global Technology Solution",
+  "assetBaseUrl": "/assets/assets/crossRiver",
+  "localExists": true,
+  "scannedFilesCount": 12,
+  "sampleFiles": [
+    "cc.config.3d2bc.json",
+    "import/08/08202de69.74fc5.json",
+    "import/0a/0a188ab8a.87679.json",
+    "import/0c/0ca03f00d.795e8.json",
+    "import/0e/0e6763bc0.6f7cd.json",
+    "import/72/72ce15b3-d243-4a13-8dae-daadd02e9fcb.8671e.json",
+    "import/99/99670b48-e07e-4eec-a5b8-0da789e16bdd.9b435.json",
+    "index.3d2bc.js",
+    "native/1a/1a188ab8a.3ce2c.webp",
+    "native/5e/5e650cf4-e288-43b2-a0ed-6bc13011242a.8f892.mp3",
+    "native/7d/7d8f9b89-4fd1-4c9f-a3ab-38ec7cded7ca.cea68.png",
+    "native/b4/b45b8c77-f747-4f3e-9b17-cfb468d86adb.8172a.webp"
+  ],
+  "generatedAt": "2026-10-16T11:04:37.955Z"
+}

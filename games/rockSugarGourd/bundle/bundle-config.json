@@ -1,0 +1,36 @@
+{
+  "gameCode": "rockSugarGourd",
+  "playId": 16,
+  "namespace": "com.nextai.technology.antistress.games.rockSugarGourd",
+  "sourceBundle": "rockSugarGourd",
+  "totalFiles": 53,
+  "textureCount": 17,
+  "audioCount": 0,
+  "jsonCount": 35,
+  "textures": [
+    "/assets/assets/rockSugarGourd/native/11/110510c44.90d7e.webp",
+    "/assets/assets/rockSugarGourd/native/11/11eab13e3.4c117.webp",
+    "/assets/assets/rockSugarGourd/native/15/15f74176b.9e55d.webp",
+    "/assets/assets/rockSugarGourd/native/16/16500d588.840d0.webp",
+    "/assets/assets/rockSugarGourd/native/16/1659b42ed.b9674.webp",
+    "/assets/assets/rockSugarGourd/native/1a/1a1cbfd9c.3f6c5.webp",
+    "/assets/assets/rockSugarGourd/native/1a/1acbc09a9.35d79.webp",
+    "/assets/assets/rockSugarGourd/native/1b/1b5e3c926.f30b8.webp",
+    "/assets/assets/rockSugarGourd/native/1c/1c295f1ef.6fcd3.webp",
+    "/assets/assets/rockSugarGourd/native/1d/1d5054faa.43e87.webp",
+    "/assets/assets/rockSugarGourd/native/1d/1de7ee6d2.98474.webp",
+    "/assets/assets/rockSugarGourd/native/1e/1ebb9ba1c.553bc.webp",
+    "/assets/assets/rockSugarGourd/native/1e/1ede1ff9a.f8293.webp",
+    "/assets/assets/rockSugarGourd/native/1e/1eec01c8b.effaa.webp",
+    "/assets/assets/rockSugarGourd/native/1e/1eec23a20.eae2e.webp"
+  ],
+  "audios": [
+    "/assets/assets/audio/native/06/060b50f3-a24e-46f0-944f-5e9ec8d70475.93b45.wav",
+    "/assets/assets/audio/native/09/0907ccca-363f-4959-8ceb-b7c6a39f70e8.ada42.wav",
+    "/assets/assets/audio/native/2e/2ea443d5-ad23-43e6-aa80-9dd9f2b30b55.ab05b.mp3",
+    "/assets/assets/audio/native/33/33ac4150-8345-461e-b811-f0df056ef2db.5afeb.wav",
+    "/assets/assets/audio/native/46/468d1e58-8c84-42c5-b338-3f59af5b3493.a6d09.mp3",
+    "/assets/assets/audio/native/68/68facbe8-8788-4591-9375-ec923d49b46d.65fea.mp3"
+  ],
+  "relativeDecompiledBase": "../../../../SOURCE/Decompiled/resources/assets/assets/rockSugarGourd"
+}

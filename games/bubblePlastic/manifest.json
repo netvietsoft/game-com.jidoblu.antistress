@@ -1,0 +1,40 @@
+{
+  "playId": 10,
+  "code": "bubblePlastic",
+  "titleEn": "Bubble Wrap",
+  "titleVi": "Bóp Xốp Bong Bóng Khí",
+  "titleCn": "按压泡泡膜",
+  "bundle": "bubblePlastic",
+  "maxLevels": 61,
+  "categories": [
+    "Antistress",
+    "Simulation",
+    "Press"
+  ],
+  "recordType": "press_count",
+  "defaultSort": 24,
+  "defaultUnlocked": false,
+  "unlockKeyCost": 3,
+  "emoji": "📦",
+  "archetype": "Plastic Air Bubble Sheet Popping ASMR Simulator",
+  "controls": "Tap individual air bubbles or swipe across the plastic sheet for rapid-fire pops",
+  "descriptionEn": "61 sheets of crisp plastic bubble wrap with realistic air-pocket pop acoustics and chain-swipe mode.",
+  "descriptionVi": "61 tấm màng xốp hơi với tiếng nổ lách tách cực kỳ thư giãn khi chạm hoặc vuốt nhanh.",
+  "descriptionCn": "61张真实感充气泡泡膜，支持单点按压与滑动连环捏爆ASMR。",
+  "audioAssets": [
+    "/assets/assets/bubblePlastic/native/f0/f029e31e-d9e8-455c-bfea-f7926002f3de.57bce.mp3"
+  ],
+  "textureAssets": [
+    "/assets/assets/bubblePlastic/native/16/1667d5382.8994b.webp"
+  ],
+  "namespace": "com.nextai.technology.antistress.games.bubblePlastic",
+  "adTestConfig": {
+    "provider": "Google AdMob Official Test Suite (NextAI Sanitized)",
+    "appId": "ca-app-pub-3940256099942544~3347511713",
+    "bannerUnitId": "ca-app-pub-3940256099942544/6300978111",
+    "interstitialUnitId": "ca-app-pub-3940256099942544/1033173712",
+    "rewardedUnitId": "ca-app-pub-3940256099942544/5224354917",
+    "nativeAdvancedUnitId": "ca-app-pub-3940256099942544/2247696110",
+    "appOpenUnitId": "ca-app-pub-3940256099942544/9257395921"
+  }
+}

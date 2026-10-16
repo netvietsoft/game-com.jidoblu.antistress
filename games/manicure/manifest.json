@@ -1,0 +1,51 @@
+{
+  "playId": 40,
+  "code": "manicure",
+  "titleEn": "Manicure",
+  "titleVi": "Tiệm Sơn & Đính Đá Móng Tay",
+  "titleCn": "美甲",
+  "bundle": "manicure",
+  "maxLevels": 1,
+  "categories": [
+    "Antistress",
+    "Simulation"
+  ],
+  "recordType": "win_count",
+  "defaultSort": 99,
+  "defaultUnlocked": false,
+  "unlockKeyCost": 480,
+  "emoji": "💅",
+  "archetype": "Nail Polish Color Brush & Gem Sticker Studio",
+  "controls": "Pick a nail polish color or diamond gem and paint/tap across the 5 fingernails",
+  "descriptionEn": "Design glamorous manicures with glossy nail polish shades, glitter coats, and sparkling gems.",
+  "descriptionVi": "Sơn móng tay nghệ thuật với bộ sưu tập màu sơn bóng và đính đá lấp lánh.",
+  "descriptionCn": "精致美甲沙龙，涂抹亮泽甲油并点缀闪耀水钻贴纸。",
+  "audioAssets": [
+    "/assets/assets/audio/native/06/060b50f3-a24e-46f0-944f-5e9ec8d70475.93b45.wav",
+    "/assets/assets/audio/native/09/0907ccca-363f-4959-8ceb-b7c6a39f70e8.ada42.wav",
+    "/assets/assets/audio/native/2e/2ea443d5-ad23-43e6-aa80-9dd9f2b30b55.ab05b.mp3",
+    "/assets/assets/audio/native/33/33ac4150-8345-461e-b811-f0df056ef2db.5afeb.wav",
+    "/assets/assets/audio/native/46/468d1e58-8c84-42c5-b338-3f59af5b3493.a6d09.mp3",
+    "/assets/assets/audio/native/68/68facbe8-8788-4591-9375-ec923d49b46d.65fea.mp3"
+  ],
+  "textureAssets": [
+    "/assets/assets/UI_2/native/03/03088621-abce-4df5-8169-159d0e3abd3a.598c7.webp",
+    "/assets/assets/UI_2/native/03/03b33d70-4f55-41f3-858e-a55006e5b286.6983c.webp",
+    "/assets/assets/UI_2/native/05/05d16576-9e88-4ee4-832b-248ddf3cd661.e228a.webp",
+    "/assets/assets/UI_2/native/09/09494a46-8d1b-49b9-ad1d-94decfb5ae57.ac6f6.webp",
+    "/assets/assets/UI_2/native/0a/0adf20e8-5992-4bf9-a56f-d7d0d00acef9.c151d.webp",
+    "/assets/assets/UI_2/native/0d/0da38c3e-78ae-446f-bdc3-b1047f8cb4aa.1a771.webp",
+    "/assets/assets/UI_2/native/11/11a3571fe.87fa3.webp",
+    "/assets/assets/UI_2/native/12/12a8e7a5e.a2211.webp"
+  ],
+  "namespace": "com.nextai.technology.antistress.games.manicure",
+  "adTestConfig": {
+    "provider": "Google AdMob Official Test Suite (NextAI Sanitized)",
+    "appId": "ca-app-pub-3940256099942544~3347511713",
+    "bannerUnitId": "ca-app-pub-3940256099942544/6300978111",
+    "interstitialUnitId": "ca-app-pub-3940256099942544/1033173712",
+    "rewardedUnitId": "ca-app-pub-3940256099942544/5224354917",
+    "nativeAdvancedUnitId": "ca-app-pub-3940256099942544/2247696110",
+    "appOpenUnitId": "ca-app-pub-3940256099942544/9257395921"
+  }
+}

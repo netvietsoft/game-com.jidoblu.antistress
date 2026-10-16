@@ -1,0 +1,15 @@
+schema_version: "2.1.2"
+id: "TASK-004"
+title: "Internal API Integration, RemoteConfig Sync, Telemetry & On-Demand Asset Bundle Client"
+owner: "Agent 4 - INTEGRATION/API"
+mode: "IMPLEMENTATION"
+design_impact: "NONE"
+status: "done"
+completed_at: "2026-10-16T17:28:00+07:00"
+dependencies: ["TASK-001", "TASK-003"]
+files_allowed:
+  - "CONVERT/apps/android/src/main/java/com/nextai/technology/antistress/data/remote/**"
+verification:
+  brand_clean_check: "PASS (0 legacy brand strings)"
+  ad_test_key_check: "PASS (100% Google AdMob Official Test IDs)"
+  tests_passed: true

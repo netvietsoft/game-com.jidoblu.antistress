@@ -1,0 +1,21 @@
+{
+  "bundle_name": "internal",
+  "bundle_category": "Core_UI_System",
+  "file_count": 3,
+  "total_bytes": 1251580,
+  "total_kb": 1222.25,
+  "js_bytes": 615,
+  "texture_files": 0,
+  "audio_files": 0,
+  "json_files": 2,
+  "vendor": "NextAI Global Technology Solution",
+  "assetBaseUrl": "/assets/assets/internal",
+  "localExists": true,
+  "scannedFilesCount": 3,
+  "sampleFiles": [
+    "cc.config.aef0e.json",
+    "import/05/0512f4e6d.fd28c.json",
+    "index.aef0e.js"
+  ],
+  "generatedAt": "2026-10-16T11:04:38.045Z"
+}

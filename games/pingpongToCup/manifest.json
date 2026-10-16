@@ -1,0 +1,42 @@
+{
+  "playId": 26,
+  "code": "pingpongToCup",
+  "titleEn": "Throw Ball",
+  "titleVi": "Ném Bóng Bàn Vào Cốc",
+  "titleCn": "投中小球",
+  "bundle": "pingpongToCup",
+  "maxLevels": 20,
+  "categories": [
+    "Lv",
+    "Challenge",
+    "Ball",
+    "Manipulate",
+    "ShootOff"
+  ],
+  "recordType": "level",
+  "defaultSort": 28,
+  "defaultUnlocked": false,
+  "unlockKeyCost": 3,
+  "emoji": "🏓",
+  "archetype": "Trajectory Bounce Ping-Pong Trick Shot Puzzle",
+  "controls": "Drag to aim the dotted trajectory arc and release to bounce the ping-pong ball into the red cup",
+  "descriptionEn": "20 trick-shot levels where you bank ping-pong balls off tables and walls into red party cups.",
+  "descriptionVi": "20 màn chơi căn góc ném bóng bàn nảy qua các bậc tường rơi chuẩn xác vào chiếc cốc đỏ.",
+  "descriptionCn": "20关乒乓球花式投杯，调整抛物线借助墙壁反弹将小球投入红杯。",
+  "audioAssets": [
+    "/assets/assets/pingpongToCup/native/93/93e20a81-46c4-426d-9143-a13962edce2b.3fabf.mp3"
+  ],
+  "textureAssets": [
+    "/assets/assets/pingpongToCup/native/14/14180ce20.c387f.webp"
+  ],
+  "namespace": "com.nextai.technology.antistress.games.pingpongToCup",
+  "adTestConfig": {
+    "provider": "Google AdMob Official Test Suite (NextAI Sanitized)",
+    "appId": "ca-app-pub-3940256099942544~3347511713",
+    "bannerUnitId": "ca-app-pub-3940256099942544/6300978111",
+    "interstitialUnitId": "ca-app-pub-3940256099942544/1033173712",
+    "rewardedUnitId": "ca-app-pub-3940256099942544/5224354917",
+    "nativeAdvancedUnitId": "ca-app-pub-3940256099942544/2247696110",
+    "appOpenUnitId": "ca-app-pub-3940256099942544/9257395921"
+  }
+}

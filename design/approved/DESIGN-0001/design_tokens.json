@@ -1,0 +1,112 @@
+{
+  "meta": {
+    "project_name": "NextAI Antistress Toy Shelf & Casual Puzzle Collection",
+    "apk_package": "com.nextai.technology.antistress",
+    "brand_ecosystem": [
+      "next",
+      "nextai",
+      "next.ai",
+      "nextai.solution",
+      "nextai.technology",
+      "nextai.global",
+      "nextaiglobal",
+      "nextaitechnology",
+      "nextaisolution"
+    ],
+    "version": "5.4.0-nextai (10400)",
+    "engine": "Kotlin + Jetpack Compose + NextAI Hybrid Simulation Canvas",
+    "design_resolution": {
+      "width": 1080,
+      "height": 1920,
+      "fitWidth": true,
+      "fitHeight": false,
+      "orientation": "portrait"
+    },
+    "custom_layers": {
+      "UI_AD": 32768,
+      "GAME_2D": 131072,
+      "UI_Top": 524288
+    }
+  },
+  "colors": {
+    "nextai_ui2_palette": {
+      "shelf_bg_top": "#FFF9F0",
+      "shelf_bg_bottom": "#F3E8D8",
+      "header_bar": "#FFFFFF",
+      "bottom_nav_bg": "#FFFFFF",
+      "primary_accent": "#FF6B4A",
+      "secondary_accent": "#FFB800",
+      "relax_teal": "#2EC4B6",
+      "challenge_purple": "#8338EC",
+      "casual_blue": "#3A86FF",
+      "success_green": "#09C64C",
+      "coin_gold": "#FFC928",
+      "key_cyan": "#4CC9F0",
+      "vip_crown": "#FF9F1C",
+      "text_primary": "#2B2D42",
+      "text_secondary": "#6C757D",
+      "lock_shadow": "#8D8D8D"
+    },
+    "card_pack_shadows": {
+      "PUPPET": "#69CCE4",
+      "FOOD": "#DB485E",
+      "FURNITURE": "#09C64C",
+      "MARINE_LIFE": "#E71BBA",
+      "PLANT": "#D96F1A",
+      "CAR": "#EA765C",
+      "ANIMAL": "#D25A0E",
+      "PRODUCE": "#1BBF00",
+      "GUN": "#E1871D",
+      "BALL": "#E43732"
+    },
+    "game_card_color_sort": [
+      6,
+      0,
+      2,
+      4,
+      7,
+      3,
+      1,
+      5
+    ],
+    "android_native_ad_overlay": {
+      "card_background": "#FFFFFF",
+      "headline_text": "#212121",
+      "body_text": "#757575",
+      "badge_text": "#757575",
+      "cta_button_bg": "#1A73E8",
+      "cta_button_text": "#FFFFFF"
+    }
+  },
+  "typography": {
+    "primary_font": "NextAI Rounded Sans / System Bold Rounded",
+    "scale": {
+      "hero_title": "42px",
+      "panel_header": "34px",
+      "game_card_title": "26px",
+      "body_label": "22px",
+      "badge_caption": "18px",
+      "native_ad_headline": "15sp",
+      "native_ad_body": "12sp",
+      "native_ad_badge": "10sp"
+    }
+  },
+  "spacing_and_layout": {
+    "top_bar_height_px": 180,
+    "game_item_card_height_px": 450,
+    "game_item_gap_px": 35,
+    "new_user_end_space_px": 150,
+    "horizontal_swipe_threshold_ratio": 0.15,
+    "native_ad_icon_dp": 48,
+    "native_ad_cta_height_dp": 48,
+    "native_ad_close_btn_dp": 28
+  },
+  "animation_timings": {
+    "panel_open_fake_win10_quad_sec": 0.2,
+    "panel_close_fake_win10_sec": 0.3,
+    "tab_swipe_transition_sec": 0.2,
+    "list_stagger_delay_per_item_sec": 0.08,
+    "list_item_enter_duration_sec": 0.35,
+    "easing_curve": "backOut (overshoot s = 1.00158)"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "gameCode": "carDrawLine",
+  "playId": 6,
+  "namespace": "com.nextai.technology.antistress.games.carDrawLine",
+  "sourceBundle": "carDrawLine",
+  "totalFiles": 10,
+  "textureCount": 1,
+  "audioCount": 2,
+  "jsonCount": 4,
+  "textures": [
+    "/assets/assets/carDrawLine/native/14/14529d1f6.ceeeb.webp"
+  ],
+  "audios": [
+    "/assets/assets/carDrawLine/native/ef/ef00443d-51f5-4a31-b490-6ea1cfe2dba9.affd6.mp3",
+    "/assets/assets/carDrawLine/native/fe/fe18a3a4-03b9-4b61-bd86-e3ae7e7f1b5a.9eb61.mp3"
+  ],
+  "relativeDecompiledBase": "../../../../SOURCE/Decompiled/resources/assets/assets/carDrawLine"
+}

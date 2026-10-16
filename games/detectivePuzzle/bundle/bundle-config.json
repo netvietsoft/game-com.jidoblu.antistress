@@ -1,0 +1,40 @@
+{
+  "gameCode": "detectivePuzzle",
+  "playId": 47,
+  "namespace": "com.nextai.technology.antistress.games.detectivePuzzle",
+  "sourceBundle": "detectivePuzzle",
+  "totalFiles": 57,
+  "textureCount": 22,
+  "audioCount": 10,
+  "jsonCount": 22,
+  "textures": [
+    "/assets/assets/detectivePuzzle/native/07/07ae4bd4-0aa9-441e-b564-c6b639015606.95a15.webp",
+    "/assets/assets/detectivePuzzle/native/12/1216dd923.ea2fb.webp",
+    "/assets/assets/detectivePuzzle/native/14/14488d724.58ab4.webp",
+    "/assets/assets/detectivePuzzle/native/19/19359771-c099-425e-9e9b-9b9ec364a746.986f7.webp",
+    "/assets/assets/detectivePuzzle/native/1a/1a1f577ae.fd34e.webp",
+    "/assets/assets/detectivePuzzle/native/22/22219caa-a840-44f9-bb4f-a7e39e5705a7.530f0.webp",
+    "/assets/assets/detectivePuzzle/native/24/24c9e5fa-8056-4a03-a8b0-2bf028693390.87a4a.webp",
+    "/assets/assets/detectivePuzzle/native/26/26ae3c57-0322-4206-b133-962842bedc14.5f974.webp",
+    "/assets/assets/detectivePuzzle/native/2f/2f032f8f-8793-4137-8081-cbb4777217bb.3295c.webp",
+    "/assets/assets/detectivePuzzle/native/3f/3ff5d473-d06d-49e1-be14-e94c460b8e87.9ebf6.webp",
+    "/assets/assets/detectivePuzzle/native/45/45c59a9f-57e5-47fa-86bf-5a89e45790db.0694e.webp",
+    "/assets/assets/detectivePuzzle/native/54/546e67a9-4145-4673-b7b9-be94a497047d.bbb97.webp",
+    "/assets/assets/detectivePuzzle/native/57/5773940c-1a40-4922-947c-fc7b08e75f4f.acd4f.webp",
+    "/assets/assets/detectivePuzzle/native/60/602b589c-bbbf-4a39-925c-558b13003bf0.0addc.webp",
+    "/assets/assets/detectivePuzzle/native/64/64018189-1b34-4d8d-931b-2e202c203636.a5e8c.webp"
+  ],
+  "audios": [
+    "/assets/assets/detectivePuzzle/native/00/003e92a0-c208-4858-ba4a-b751ecd9af2a.a618b.mp3",
+    "/assets/assets/detectivePuzzle/native/1e/1e5099dc-bf42-4acf-8e37-502ff6204921.347d3.mp3",
+    "/assets/assets/detectivePuzzle/native/24/249cb02c-323b-42b0-95ed-0e085fdda26c.7449b.mp3",
+    "/assets/assets/detectivePuzzle/native/52/52b00414-36a5-464d-a5a6-6759156f0e4f.0d026.mp3",
+    "/assets/assets/detectivePuzzle/native/96/96172acb-cbb4-4cfd-bc75-5bd2c7b7465a.f339e.mp3",
+    "/assets/assets/detectivePuzzle/native/b1/b1026fed-2991-4dc0-8fa4-b61d9d57e442.cae09.mp3",
+    "/assets/assets/detectivePuzzle/native/b3/b359210a-ab53-4638-a199-51e16ea91f56.ab05b.mp3",
+    "/assets/assets/detectivePuzzle/native/c3/c3ca8946-a3fb-4a06-b169-26bdfae0cbba.4e2d0.mp3",
+    "/assets/assets/detectivePuzzle/native/c7/c7faf493-0f7b-45ee-8fdc-0d2392483a40.4e03c.mp3",
+    "/assets/assets/detectivePuzzle/native/e7/e7b5ab1c-07fb-43d7-8282-2b7f412e693f.fba6d.mp3"
+  ],
+  "relativeDecompiledBase": "../../../../SOURCE/Decompiled/resources/assets/assets/detectivePuzzle"
+}

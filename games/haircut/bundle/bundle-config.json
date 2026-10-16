@@ -1,0 +1,35 @@
+{
+  "gameCode": "haircut",
+  "playId": 39,
+  "namespace": "com.nextai.technology.antistress.games.haircut",
+  "sourceBundle": "haircut",
+  "totalFiles": 305,
+  "textureCount": 142,
+  "audioCount": 5,
+  "jsonCount": 148,
+  "textures": [
+    "/assets/assets/haircut/native/00/00a3b086-b1f0-42d1-8f19-e840351db6af.939ac.webp",
+    "/assets/assets/haircut/native/07/07b1a134-18ee-43c1-8457-fa9301a2a636.8439d.webp",
+    "/assets/assets/haircut/native/08/084bf205-e895-41bc-b23b-e1ae70aa4bdb.afb54.webp",
+    "/assets/assets/haircut/native/08/084c0dfd-1192-49bc-af1c-0d1e784b2681.03062.webp",
+    "/assets/assets/haircut/native/0d/0d0fb9d2-5d1f-41ae-895d-237784a38676.b5f12.webp",
+    "/assets/assets/haircut/native/0d/0dce7227-5058-4226-9fad-c34481b4d7ea.0aa5a.webp",
+    "/assets/assets/haircut/native/0e/0eb3b97f-34c8-4df8-a8be-3180d2f8b04f.b3d70.webp",
+    "/assets/assets/haircut/native/0f/0fd7ae23-5623-4b4d-ad78-7da38273a49a.e1b1a.webp",
+    "/assets/assets/haircut/native/10/10be088f-ea22-4007-ae0f-35898b69ca2c.0c534.webp",
+    "/assets/assets/haircut/native/13/13537820-75f8-4057-8ab9-48d940897bd8.0a44b.webp",
+    "/assets/assets/haircut/native/15/153e5ad9-6565-4df4-a23e-8fa8b48e59fc.31e18.webp",
+    "/assets/assets/haircut/native/15/157c1446-adcc-45c7-bb2c-f8d8be83fe45.cc0a6.webp",
+    "/assets/assets/haircut/native/18/180d37559.83ffb.webp",
+    "/assets/assets/haircut/native/18/18439665-7ce1-43f1-a4a4-a127fe00aaaa.3d5e4.webp",
+    "/assets/assets/haircut/native/1a/1a3aab86-9983-45a0-b69a-a9a668b006db.1409c.webp"
+  ],
+  "audios": [
+    "/assets/assets/haircut/native/3f/3f248822-4746-4ea4-a037-88f7edb0d8d7.7bad9.mp3",
+    "/assets/assets/haircut/native/5e/5e86f2d3-cb59-491a-935a-6ea35bea5273.2c9f1.mp3",
+    "/assets/assets/haircut/native/60/60bc8a87-76a9-439a-b53c-b80ac25c5cec.842ac.mp3",
+    "/assets/assets/haircut/native/80/80a79565-736e-4353-91d8-4b52a891b739.7e8fa.mp3",
+    "/assets/assets/haircut/native/83/8373b5d7-63dd-43ae-a6b6-e6edcf92edc7.cb5d6.mp3"
+  ],
+  "relativeDecompiledBase": "../../../../SOURCE/Decompiled/resources/assets/assets/haircut"
+}

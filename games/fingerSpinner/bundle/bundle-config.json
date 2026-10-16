@@ -1,0 +1,17 @@
+{
+  "gameCode": "fingerSpinner",
+  "playId": 22,
+  "namespace": "com.nextai.technology.antistress.games.fingerSpinner",
+  "sourceBundle": "fingerSpinner",
+  "totalFiles": 5,
+  "textureCount": 1,
+  "audioCount": 1,
+  "jsonCount": 2,
+  "textures": [
+    "/assets/assets/fingerSpinner/native/1a/1a06f0a06.1ad87.webp"
+  ],
+  "audios": [
+    "/assets/assets/fingerSpinner/native/55/5503ff9f-bc38-42c9-9258-19e873d2623d.d2a58.mp3"
+  ],
+  "relativeDecompiledBase": "../../../../SOURCE/Decompiled/resources/assets/assets/fingerSpinner"
+}

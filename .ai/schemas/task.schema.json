@@ -1,0 +1,51 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "NextAI V2.1.2 Task Schema",
+  "type": "object",
+  "required": [
+    "id",
+    "title",
+    "owner",
+    "mode",
+    "design_impact",
+    "status"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^TASK-[0-9]{3}$"
+    },
+    "title": {
+      "type": "string"
+    },
+    "owner": {
+      "type": "string"
+    },
+    "mode": {
+      "type": "string",
+      "enum": [
+        "DESIGN",
+        "IMPLEMENTATION",
+        "REVIEW"
+      ]
+    },
+    "design_impact": {
+      "type": "string",
+      "enum": [
+        "NONE",
+        "LOW",
+        "MEDIUM",
+        "HIGH"
+      ]
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "ready",
+        "in_progress",
+        "done",
+        "blocked"
+      ]
+    }
+  }
+}

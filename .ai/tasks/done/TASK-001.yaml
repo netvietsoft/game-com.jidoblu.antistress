@@ -1,0 +1,18 @@
+schema_version: "2.1.2"
+id: "TASK-001"
+title: "System Architecture, OpenAPI 3.0, Relational & OLAP Schema, ADRs"
+owner: "Agent 1 - ARCHITECT"
+mode: "IMPLEMENTATION"
+design_impact: "NONE"
+status: "done"
+completed_at: "2026-10-16T17:28:00+07:00"
+dependencies: []
+files_allowed:
+  - "CONVERT/Docs/Architecture/**"
+  - "CONVERT/Docs/ADR/**"
+  - "CONVERT/Docs/Contracts/**"
+  - "CONVERT/Docs/Reconstruction/**"
+verification:
+  brand_clean_check: "PASS (0 legacy brand strings)"
+  ad_test_key_check: "PASS (100% Google AdMob Official Test IDs)"
+  tests_passed: true

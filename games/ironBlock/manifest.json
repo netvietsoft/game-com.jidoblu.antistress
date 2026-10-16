@@ -1,0 +1,40 @@
+{
+  "playId": 20,
+  "code": "ironBlock",
+  "titleEn": "Iron Block",
+  "titleVi": "Khối Sắt Trọng Lực Va Chạm",
+  "titleCn": "重力方块",
+  "bundle": "feCube",
+  "maxLevels": 1,
+  "categories": [
+    "Antistress",
+    "Simulation",
+    "Release"
+  ],
+  "recordType": "time_seconds",
+  "defaultSort": 39,
+  "defaultUnlocked": false,
+  "unlockKeyCost": 99,
+  "emoji": "🧊",
+  "archetype": "Metallic Magnetic Cube Rigid-Body Collision Box",
+  "controls": "Drag anywhere or click gravity buttons to toss and slam the brushed-steel cubes together",
+  "descriptionEn": "Tumble and clink 12 heavy brushed-iron magnetic cubes inside a wooden tray with metallic impact audio.",
+  "descriptionVi": "Lắc và kéo 12 khối sắt từ tính va chạm vào nhau tạo âm thanh kim loại đanh gọn.",
+  "descriptionCn": "重金属铁块碰撞盒，拖动或改变重力方向聆听清脆悦耳的金属撞击声。",
+  "audioAssets": [
+    "/assets/assets/feCube/native/93/93144415-134a-4c9d-8c36-9541c98f67f4.53bf3.mp3"
+  ],
+  "textureAssets": [
+    "/assets/assets/feCube/native/18/18b9cc430.dc549.webp"
+  ],
+  "namespace": "com.nextai.technology.antistress.games.ironBlock",
+  "adTestConfig": {
+    "provider": "Google AdMob Official Test Suite (NextAI Sanitized)",
+    "appId": "ca-app-pub-3940256099942544~3347511713",
+    "bannerUnitId": "ca-app-pub-3940256099942544/6300978111",
+    "interstitialUnitId": "ca-app-pub-3940256099942544/1033173712",
+    "rewardedUnitId": "ca-app-pub-3940256099942544/5224354917",
+    "nativeAdvancedUnitId": "ca-app-pub-3940256099942544/2247696110",
+    "appOpenUnitId": "ca-app-pub-3940256099942544/9257395921"
+  }
+}

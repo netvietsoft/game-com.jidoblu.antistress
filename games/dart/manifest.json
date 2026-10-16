@@ -1,0 +1,56 @@
+{
+  "playId": 43,
+  "code": "dart",
+  "titleEn": "Dart",
+  "titleVi": "Ném Phi Tiêu Hồng Tâm 301",
+  "titleCn": "飞镖",
+  "bundle": "dart",
+  "maxLevels": 1,
+  "categories": [
+    "Antistress",
+    "Simulation",
+    "ShootOff",
+    "Challenge"
+  ],
+  "recordType": "win_count",
+  "defaultSort": 8,
+  "defaultUnlocked": true,
+  "unlockKeyCost": 0,
+  "emoji": "🎯",
+  "archetype": "Moving Reticle Bullseye Dartboard Challenge",
+  "controls": "Tap when the swaying crosshair aligns over the bullseye or triple ring to throw your dart",
+  "descriptionEn": "Compete in 301 & Bullseye dart challenges with wind drift, triple-ring multipliers, and thud acoustics.",
+  "descriptionVi": "Tranh tài ném phi tiêu hồng tâm với tâm ngắm dao động theo gió và tính điểm chuẩn quốc tế.",
+  "descriptionCn": "飞镖靶心挑战赛，克服风向晃动瞄准红心与三倍区投出制胜一镖。",
+  "audioAssets": [
+    "/assets/assets/dart/native/45/45a311bb-f779-4346-a058-784d397ab3cf.3b670.mp3",
+    "/assets/assets/dart/native/4c/4cf03b34-1ac6-4ade-bf53-839457eb086f.b03b5.mp3",
+    "/assets/assets/dart/native/dd/dd8d9c99-9cb9-4b10-b101-ca8dc3bc38bd.2fcf9.mp3",
+    "/assets/assets/dart/native/e5/e5e70c54-c9ee-431a-9d1d-e4daf17c744f.99898.mp3",
+    "/assets/assets/dart/native/ea/eaab3e5c-3ef7-41ad-9f0c-eae90739e34b.892f7.mp3"
+  ],
+  "textureAssets": [
+    "/assets/assets/dart/native/11/11235a5f7.0d8ce.webp",
+    "/assets/assets/dart/native/13/13105d004.ffc21.webp",
+    "/assets/assets/dart/native/13/135db7928.261c6.webp",
+    "/assets/assets/dart/native/14/143d85de1.c3707.webp",
+    "/assets/assets/dart/native/15/15c5fd595.42ed8.webp",
+    "/assets/assets/dart/native/17/178b37175.3d17d.webp",
+    "/assets/assets/dart/native/17/17c26c898.b528b.webp",
+    "/assets/assets/dart/native/18/180159617.0b466.webp",
+    "/assets/assets/dart/native/19/197427dd4.74ede.webp",
+    "/assets/assets/dart/native/1c/1c17d163b.bd5f7.webp",
+    "/assets/assets/dart/native/1e/1e801c3c6.ab92f.webp",
+    "/assets/assets/dart/native/39/399fabb5-3aef-4f05-bf93-bec604f20081.facbd.webp"
+  ],
+  "namespace": "com.nextai.technology.antistress.games.dart",
+  "adTestConfig": {
+    "provider": "Google AdMob Official Test Suite (NextAI Sanitized)",
+    "appId": "ca-app-pub-3940256099942544~3347511713",
+    "bannerUnitId": "ca-app-pub-3940256099942544/6300978111",
+    "interstitialUnitId": "ca-app-pub-3940256099942544/1033173712",
+    "rewardedUnitId": "ca-app-pub-3940256099942544/5224354917",
+    "nativeAdvancedUnitId": "ca-app-pub-3940256099942544/2247696110",
+    "appOpenUnitId": "ca-app-pub-3940256099942544/9257395921"
+  }
+}
