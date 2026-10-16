@@ -15,28 +15,107 @@
   ],
   "recordType": "level",
   "defaultSort": 28,
-  "defaultUnlocked": false,
+  "defaultUnlocked": true,
   "unlockKeyCost": 3,
   "emoji": "🏓",
+  "paletteIndex": 0,
   "archetype": "Trajectory Bounce Ping-Pong Trick Shot Puzzle",
   "controls": "Drag to aim the dotted trajectory arc and release to bounce the ping-pong ball into the red cup",
   "descriptionEn": "20 trick-shot levels where you bank ping-pong balls off tables and walls into red party cups.",
   "descriptionVi": "20 màn chơi căn góc ném bóng bàn nảy qua các bậc tường rơi chuẩn xác vào chiếc cốc đỏ.",
   "descriptionCn": "20关乒乓球花式投杯，调整抛物线借助墙壁反弹将小球投入红杯。",
-  "audioAssets": [
-    "/assets/assets/pingpongToCup/native/93/93e20a81-46c4-426d-9143-a13962edce2b.3fabf.mp3"
-  ],
+  "namespace": "com.nextai.technology.antistress.games.pingpongToCup",
+  "standaloneUrl": "/games/pingpongToCup/index.html",
+  "portalHashUrl": "#game=pingpongToCup",
   "textureAssets": [
+    "/assets/assets/UI_2/native/1c/1cffff90-c4f4-493d-8129-83f52143629d.660bb.webp",
     "/assets/assets/pingpongToCup/native/14/14180ce20.c387f.webp"
   ],
-  "namespace": "com.nextai.technology.antistress.games.pingpongToCup",
-  "adTestConfig": {
-    "provider": "Google AdMob Official Test Suite (NextAI Sanitized)",
-    "appId": "ca-app-pub-3940256099942544~3347511713",
-    "bannerUnitId": "ca-app-pub-3940256099942544/6300978111",
-    "interstitialUnitId": "ca-app-pub-3940256099942544/1033173712",
-    "rewardedUnitId": "ca-app-pub-3940256099942544/5224354917",
-    "nativeAdvancedUnitId": "ca-app-pub-3940256099942544/2247696110",
-    "appOpenUnitId": "ca-app-pub-3940256099942544/9257395921"
-  }
+  "audioAssets": [
+    "/assets/assets/pingpongToCup/native/93/93e20a81-46c4-426d-9143-a13962edce2b.3fabf.mp3",
+    "/assets/assets/audio/native/06/060b50f3-a24e-46f0-944f-5e9ec8d70475.93b45.wav",
+    "/assets/assets/audio/native/09/0907ccca-363f-4959-8ceb-b7c6a39f70e8.ada42.wav",
+    "/assets/assets/audio/native/2e/2ea443d5-ad23-43e6-aa80-9dd9f2b30b55.ab05b.mp3",
+    "/assets/assets/audio/native/33/33ac4150-8345-461e-b811-f0df056ef2db.5afeb.wav",
+    "/assets/assets/audio/native/46/468d1e58-8c84-42c5-b338-3f59af5b3493.a6d09.mp3"
+  ],
+  "bundleTotalFiles": 10,
+  "iconUrl": "/assets/assets/UI_2/native/1c/1cffff90-c4f4-493d-8129-83f52143629d.660bb.webp",
+  "spriteFrames": [
+    {
+      "name": "Cup",
+      "rect": {
+        "x": 45,
+        "y": 382,
+        "width": 285,
+        "height": 361
+      },
+      "originalSize": {
+        "width": 289,
+        "height": 362
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/pingpongToCup/native/14/14180ce20.c387f.webp"
+    },
+    {
+      "name": "Ball",
+      "rect": {
+        "x": 45,
+        "y": 749,
+        "width": 168,
+        "height": 168
+      },
+      "originalSize": {
+        "width": 168,
+        "height": 168
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/pingpongToCup/native/14/14180ce20.c387f.webp"
+    },
+    {
+      "name": "line",
+      "rect": {
+        "x": 3,
+        "y": 3,
+        "width": 967,
+        "height": 36
+      },
+      "originalSize": {
+        "width": 967,
+        "height": 36
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/pingpongToCup/native/14/14180ce20.c387f.webp"
+    },
+    {
+      "name": "Inside",
+      "rect": {
+        "x": 45,
+        "y": 3,
+        "width": 285,
+        "height": 373
+      },
+      "originalSize": {
+        "width": 285,
+        "height": 373
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/pingpongToCup/native/14/14180ce20.c387f.webp"
+    },
+    {
+      "name": "beijing",
+      "rect": {
+        "x": 3,
+        "y": 3,
+        "width": 540,
+        "height": 851
+      },
+      "originalSize": {
+        "width": 540,
+        "height": 851
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/resources/native/16/164db102b.460f7.webp"
+    }
+  ]
 }

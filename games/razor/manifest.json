@@ -13,28 +13,62 @@
   ],
   "recordType": "time_seconds",
   "defaultSort": 33,
-  "defaultUnlocked": false,
+  "defaultUnlocked": true,
   "unlockKeyCost": 37,
   "emoji": "🪒",
+  "paletteIndex": 7,
   "archetype": "Electric Beard Trimmer Buzz & Shaving Canvas Simulator",
   "controls": "Toggle the power switch and drag the vibrating razor across the beard follicles to shave clean",
   "descriptionEn": "Realistic electric trimmer with continuous motor hum, contact pitch shift, haptic buzz, and beard shaving.",
   "descriptionVi": "Mô phỏng tông đơ điện rung thực tế, kéo qua khuôn mặt để cạo sạch râu cực đã tay.",
   "descriptionCn": "真实电动剃须刀模拟，开启电源体验高频震动反馈与刮胡子乐趣。",
-  "audioAssets": [
-    "/assets/assets/razor/native/fb/fb346c2b-4445-438b-87e5-319b092c31d0.278c5.mp3"
-  ],
+  "namespace": "com.nextai.technology.antistress.games.razor",
+  "standaloneUrl": "/games/razor/index.html",
+  "portalHashUrl": "#game=razor",
   "textureAssets": [
+    "/assets/assets/UI_2/native/b3/b3d37461-5b84-4539-ac8f-e0ddbfe6d7f4.2ffe4.webp",
     "/assets/assets/razor/native/4e/4e71fccb-5dbb-49fe-a0aa-beebaafe3383.b91bd.webp"
   ],
-  "namespace": "com.nextai.technology.antistress.games.razor",
-  "adTestConfig": {
-    "provider": "Google AdMob Official Test Suite (NextAI Sanitized)",
-    "appId": "ca-app-pub-3940256099942544~3347511713",
-    "bannerUnitId": "ca-app-pub-3940256099942544/6300978111",
-    "interstitialUnitId": "ca-app-pub-3940256099942544/1033173712",
-    "rewardedUnitId": "ca-app-pub-3940256099942544/5224354917",
-    "nativeAdvancedUnitId": "ca-app-pub-3940256099942544/2247696110",
-    "appOpenUnitId": "ca-app-pub-3940256099942544/9257395921"
-  }
+  "audioAssets": [
+    "/assets/assets/razor/native/fb/fb346c2b-4445-438b-87e5-319b092c31d0.278c5.mp3",
+    "/assets/assets/audio/native/06/060b50f3-a24e-46f0-944f-5e9ec8d70475.93b45.wav",
+    "/assets/assets/audio/native/09/0907ccca-363f-4959-8ceb-b7c6a39f70e8.ada42.wav",
+    "/assets/assets/audio/native/2e/2ea443d5-ad23-43e6-aa80-9dd9f2b30b55.ab05b.mp3",
+    "/assets/assets/audio/native/33/33ac4150-8345-461e-b811-f0df056ef2db.5afeb.wav",
+    "/assets/assets/audio/native/46/468d1e58-8c84-42c5-b338-3f59af5b3493.a6d09.mp3"
+  ],
+  "bundleTotalFiles": 7,
+  "iconUrl": "/assets/assets/UI_2/native/b3/b3d37461-5b84-4539-ac8f-e0ddbfe6d7f4.2ffe4.webp",
+  "spriteFrames": [
+    {
+      "name": "beijing",
+      "rect": {
+        "x": 3,
+        "y": 3,
+        "width": 540,
+        "height": 851
+      },
+      "originalSize": {
+        "width": 540,
+        "height": 851
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/resources/native/16/164db102b.460f7.webp"
+    },
+    {
+      "name": "tuizi",
+      "rect": {
+        "x": 1,
+        "y": 1,
+        "width": 213,
+        "height": 662
+      },
+      "originalSize": {
+        "width": 215,
+        "height": 663
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/resources/native/16/164db102b.460f7.webp"
+    }
+  ]
 }

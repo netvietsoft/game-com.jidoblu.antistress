@@ -99,7 +99,7 @@
           <div id="activeGameTitle" style="font-weight:900;font-size:14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">Push Pop Toys</div>
           <div id="activeGameSub" style="font-size:10px;color:#94A3B8;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">com.nextai.technology.antistress</div>
         </div>
-        <a id="activeGameStandaloneLink" href="../../games/thinkingChess/index.html" class="btn-green" style="text-decoration:none;">Folder ↗</a>
+        <a id="activeGameStandaloneLink" href="/games/thinkingChess/index.html" class="btn-green" style="text-decoration:none;">Folder ↗</a>
       </div>
       <div class="game-stage" id="gameStage"></div>
     </div>
@@ -112,21 +112,22 @@
 
   <!-- Right-Side Desktop Companion Directory & Modular Games Inspector -->
   <aside class="companion-panel">
-    <div style="display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid rgba(255,255,255,0.1);padding-bottom:10px;">
+    <div style="display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid rgba(255,255,255,0.1);padding-bottom:10px;flex-wrap:wrap;gap:8px;">
       <div>
         <div style="font-size:17px;font-weight:900;color:#FF6B4A;">NextAI Modular 48-Game Directory</div>
         <div style="font-size:11.5px;color:#94A3B8;">
-          Package: <code>com.nextai.technology.antistress</code> • AdMob Test ID: <code>ca-app-pub-3940256099942544~3347511713</code>
+          Package: <code>com.nextai.technology.antistress</code> • 70 Bundles • 1,575 Textures • 3,808 Sprites • 342 Audio
         </div>
       </div>
-      <div style="display:flex;gap:8px;">
-        <button class="btn-green" onclick="NextAIApp.unlockAllDebug()">🔓 Unlock All 48</button>
-        <a href="../../games/catalog.json" target="_blank" class="btn-blue" style="text-decoration:none;">📄 catalog.json</a>
+      <div style="display:flex;gap:8px;flex-wrap:wrap;">
+        <a href="/cms" class="btn-primary" style="text-decoration:none;">📊 Admin CMS</a>
+        <a href="/games/" class="btn-green" style="text-decoration:none;">📁 48 Folders</a>
+        <a href="/games/catalog.json" target="_blank" class="btn-blue" style="text-decoration:none;">📄 catalog.json</a>
       </div>
     </div>
 
     <div style="font-size:12px;color:#CBD5E1;line-height:1.45;">
-      Click any game below to play directly inside the unified portal, or click <b>Folder ↗</b> to launch its dedicated standalone HTML5 module inside <code>CONVERT/games/&lt;game_code&gt;/index.html</code>.
+      Click any game below (or on the mobile shelf) to play immediately with real bundle textures, Cocos SpriteFrames & audio, or click <b>Folder ↗</b> to open its standalone module at <code>/games/&lt;game_code&gt;/index.html</code>.
     </div>
 
     <div id="companionGameGrid" style="display:grid;grid-template-columns:repeat(2,1fr);gap:8px;overflow-y:auto;padding-right:4px;"></div>

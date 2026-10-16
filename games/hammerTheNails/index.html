@@ -1,10 +1,10 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="vi">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
-  <title>🔨 Hammer The Nails (Đóng Đinh Gỗ Chuẩn Xác) — NextAI Standalone Game #41</title>
-  <link rel="stylesheet" href="../../apps/web/styles.css" />
+  <title>Hammer The Nails (Đóng Đinh Gỗ Chuẩn Xác) — NextAI Standalone Game #41</title>
+  <link rel="stylesheet" href="/web-games/styles.css" />
   <style>
     body {
       margin: 0;
@@ -15,14 +15,14 @@
       display: flex;
       flex-direction: column;
       align-items: center;
-      justify-content: center;
+      justify-content: flex-start;
       padding: 12px;
     }
     .standalone-shell {
       width: 100%;
-      max-width: 520px;
+      max-width: 540px;
       background: #171a2b;
-      border-radius: 26px;
+      border-radius: 24px;
       box-shadow: 0 24px 64px rgba(0,0,0,0.65), 0 0 0 2px rgba(255,255,255,0.08);
       overflow: hidden;
       display: flex;
@@ -35,7 +35,7 @@
       padding: 12px 16px;
       background: rgba(255,255,255,0.05);
       border-bottom: 1px solid rgba(255,255,255,0.08);
-      gap: 8px;
+      gap: 10px;
     }
     .hub-link {
       text-decoration: none;
@@ -70,24 +70,28 @@
 <body>
   <div class="standalone-shell">
     <div class="standalone-header">
-      <a class="hub-link" href="../../apps/web/index.html">⬅ 48-Game Hub</a>
-      <div style="text-align:center;flex:1;">
-        <div style="font-weight:900;font-size:15px;">🔨 Hammer The Nails</div>
-        <div style="font-size:11px;color:#cbd5e1;">Đóng Đinh Gỗ Chuẩn Xác • 钉钉子</div>
+      <a class="hub-link" href="/web-games/">⬅ 48-Game Hub</a>
+      <div style="display:flex;align-items:center;gap:10px;flex:1;justify-content:center;">
+        <img src="/assets/assets/UI_2/native/ae/ae86eb4a-a766-4146-90ff-0a338d7ebdfa.3e57e.webp" alt="Hammer The Nails" style="width:38px;height:38px;border-radius:10px;object-fit:cover;border:2px solid #38bdf8;" />
+        <div>
+          <div style="font-weight:900;font-size:15px;">#41 Hammer The Nails</div>
+          <div style="font-size:11px;color:#cbd5e1;">Đóng Đinh Gỗ Chuẩn Xác • 钉钉子</div>
+        </div>
       </div>
       <a class="hub-link" style="background:linear-gradient(135deg,#3A86FF,#8338EC);" href="./manifest.json" target="_blank">Manifest</a>
     </div>
     <div class="meta-bar">
-      <span>ID: <b>#41 (hammerTheNails)</b></span>
+      <span>Code: <b>hammerTheNails</b></span>
       <span>Bundle: <b>hammerTheNails</b></span>
-      <span>Max Lv: <b>1</b></span>
-      <span>Namespace: <b>com.nextai.technology.antistress.games.hammerTheNails</b></span>
+      <span>Sprites: <b>12</b></span>
+      <span>Textures: <b>13</b></span>
+      <span>Audio: <b>6</b></span>
     </div>
     <div id="standaloneStage" class="stage-mount"></div>
   </div>
 
-  <script src="../../apps/web/catalog48.js"></script>
-  <script src="../../apps/web/engine48.js"></script>
+  <script src="/web-games/catalog48.js"></script>
+  <script src="/web-games/engine48.js"></script>
   <script>
     window.addEventListener('DOMContentLoaded', function () {
       const mountNode = document.getElementById('standaloneStage');

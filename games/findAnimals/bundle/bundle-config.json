@@ -1,13 +1,13 @@
 {
-  "gameCode": "findAnimals",
   "playId": 44,
-  "namespace": "com.nextai.technology.antistress.games.findAnimals",
-  "sourceBundle": "findAnimals",
-  "totalFiles": 194,
-  "textureCount": 64,
+  "code": "findAnimals",
+  "bundle": "findAnimals",
+  "iconUrl": "/assets/assets/UI_2/native/fd/fdc0a037-2afe-44a6-bd4d-f6501c2a5785.d9a44.webp",
+  "textureCount": 65,
   "audioCount": 9,
-  "jsonCount": 110,
-  "textures": [
+  "spriteFrameCount": 64,
+  "textureAssets": [
+    "/assets/assets/UI_2/native/fd/fdc0a037-2afe-44a6-bd4d-f6501c2a5785.d9a44.webp",
     "/assets/assets/findAnimals/native/02/026d5b2a-d8c0-42b9-8de8-aef3ef7c3bb1.32aae.webp",
     "/assets/assets/findAnimals/native/03/039216f2-33c7-4294-882b-02c995cec95d.295ba.webp",
     "/assets/assets/findAnimals/native/07/07e67536-3a27-4012-ad50-45d2d90b3359.4b8ea.webp",
@@ -22,9 +22,58 @@
     "/assets/assets/findAnimals/native/2f/2fa99ebe-00a8-4ffc-aed5-6da0cbbd13e1.89552.webp",
     "/assets/assets/findAnimals/native/30/30835d7c-3586-4d18-8d75-bd29d337be1d.6e8af.webp",
     "/assets/assets/findAnimals/native/31/31fbd29a-525a-44ad-a5b4-f6f0e6eacdf3.5eead.webp",
-    "/assets/assets/findAnimals/native/3b/3bd191fc-a1ae-4ed5-bc11-5f233bf6823f.037f1.webp"
+    "/assets/assets/findAnimals/native/3b/3bd191fc-a1ae-4ed5-bc11-5f233bf6823f.037f1.webp",
+    "/assets/assets/findAnimals/native/3d/3d8bb411-90a7-42f5-a230-c9094a1d6778.cd310.webp",
+    "/assets/assets/findAnimals/native/3e/3ec88d90-8700-4306-a329-13e81dd107bb.cec6d.webp",
+    "/assets/assets/findAnimals/native/40/4069e01b-47cd-4157-b2f6-0af0827a75e1.4c151.webp",
+    "/assets/assets/findAnimals/native/42/42a55278-e75d-4059-ab81-74cfb5923601.953e0.webp",
+    "/assets/assets/findAnimals/native/42/42abad70-9355-4ac6-b37a-9340cd308829.67a25.webp",
+    "/assets/assets/findAnimals/native/4b/4b12323b-dcec-4720-ab1a-1d0b1a6290f6.7a385.webp",
+    "/assets/assets/findAnimals/native/52/529c3de7-a5a1-4af9-a0b4-1ce52122bc69.1fc2c.webp",
+    "/assets/assets/findAnimals/native/54/54cdb2c2-8390-41cc-84ae-df265d8217ff.a0596.webp",
+    "/assets/assets/findAnimals/native/56/568699ad-b206-47cc-bfaa-21d68d972762.c077c.webp",
+    "/assets/assets/findAnimals/native/56/569b5ce0-e807-4b06-8d82-5fa917ca2529.7e356.webp",
+    "/assets/assets/findAnimals/native/64/6427157d-f5d5-4a42-b64e-6383f327634c.69dc9.webp",
+    "/assets/assets/findAnimals/native/6e/6e2b33d9-d665-45f5-a74f-2c93579fd1e3.4b275.webp",
+    "/assets/assets/findAnimals/native/70/70ba6868-1f64-4811-af42-4e0214c7fe00.81e08.webp",
+    "/assets/assets/findAnimals/native/75/75792077-df80-478b-a38b-5fdb268f7c19.b17e6.webp",
+    "/assets/assets/findAnimals/native/78/7804cbdb-99ad-4e91-94bf-fe799f98cafd.0dcd5.webp",
+    "/assets/assets/findAnimals/native/78/782ca10f-0262-47cb-bab6-5a285c21c630.07022.webp",
+    "/assets/assets/findAnimals/native/7a/7ab89061-3270-4552-920f-7a4794f1b3f1.1fba9.webp",
+    "/assets/assets/findAnimals/native/7b/7b99d183-6b9a-4af8-8f1c-fa1af7e74aa8.96df5.webp",
+    "/assets/assets/findAnimals/native/88/88506468-fe27-4f45-b765-3c39e49d65ff.a9853.webp",
+    "/assets/assets/findAnimals/native/8a/8a840c51-7584-44a2-a1b0-3d59d7b691be.31ea3.webp",
+    "/assets/assets/findAnimals/native/8b/8bae20b0-0360-46b1-a099-778e33e8b6dc.c2f89.webp",
+    "/assets/assets/findAnimals/native/8e/8e795d1b-612e-4d84-b411-38ca5fd2e319.4d220.webp",
+    "/assets/assets/findAnimals/native/8f/8fb8be74-dafc-458c-ac4a-0a93b5b5c393.3cc2e.webp",
+    "/assets/assets/findAnimals/native/96/96db26e6-9db0-4c71-93d4-5d42759ed32a.d0ead.webp",
+    "/assets/assets/findAnimals/native/97/97c25ba5-3507-4b9e-ab46-329d39b92da0.ea771.webp",
+    "/assets/assets/findAnimals/native/9b/9b8013be-119e-43f9-bb58-1fa411a97c83.36629.webp",
+    "/assets/assets/findAnimals/native/9b/9be24fb0-638f-4863-8bbd-2b38b68171dc.7d1ef.webp",
+    "/assets/assets/findAnimals/native/a1/a165c35d-655d-4c88-9ed6-de842d8cc6ff.17232.webp",
+    "/assets/assets/findAnimals/native/ac/acdf5b86-0e42-4875-b2b4-b498a32eedf4.426d7.webp",
+    "/assets/assets/findAnimals/native/b3/b325b7f9-63ae-40cd-86c1-c6f9b4d701b3.e6e92.webp",
+    "/assets/assets/findAnimals/native/b3/b3bbf16c-380c-4747-bc1b-86a742bc9ae9.528cb.webp",
+    "/assets/assets/findAnimals/native/b6/b6c174e2-4358-435a-8d2f-0269e9324d02.f5328.webp",
+    "/assets/assets/findAnimals/native/bc/bcd7dbfb-b50b-4df1-9401-914fc9fb5d4b.9b4e3.webp",
+    "/assets/assets/findAnimals/native/bc/bcdf0fb4-c3f4-45ef-bf9c-067be882be20.92263.webp",
+    "/assets/assets/findAnimals/native/bf/bf46e68d-ba53-4134-a7fd-0f33e3cd65e8.4b5ef.webp",
+    "/assets/assets/findAnimals/native/c0/c0a13114-8e22-4bd4-b5e8-33329ad0304f.705ac.webp",
+    "/assets/assets/findAnimals/native/c0/c0b09b44-e8a4-4a6e-b461-9837527901df.b6cb9.webp",
+    "/assets/assets/findAnimals/native/c7/c7403c55-e6df-4270-b976-113d6b0d8f3f.8f200.webp",
+    "/assets/assets/findAnimals/native/cb/cbad27d4-c53b-49e6-acfb-e98f64a7c9bb.b0a09.webp",
+    "/assets/assets/findAnimals/native/cd/cdd91732-f9dd-44ed-b53a-7b8308db596b.9e74f.webp",
+    "/assets/assets/findAnimals/native/d0/d0643c8f-d52b-46dd-9595-dc9c121f72ea.f2d48.webp",
+    "/assets/assets/findAnimals/native/de/de858671-a0d2-4488-901b-82ec4f4a3e71.b97bb.webp",
+    "/assets/assets/findAnimals/native/e0/e0333941-916b-4cc7-9b09-4babb773e19a.b4416.webp",
+    "/assets/assets/findAnimals/native/e4/e4d6f5a8-344c-4b47-a879-09426b97d3a4.d2919.webp",
+    "/assets/assets/findAnimals/native/e8/e8165f49-428a-4fe1-97fe-52c6a7251c29.fb627.webp",
+    "/assets/assets/findAnimals/native/ea/eaa2587c-c890-4fd5-a684-1f042939ae95.57531.webp",
+    "/assets/assets/findAnimals/native/ef/ef08711d-c44f-4c3c-887e-07b1ed9d2418.63c84.webp",
+    "/assets/assets/findAnimals/native/ef/ef315192-06d9-4669-8137-9882f3cc9aa6.62655.webp",
+    "/assets/assets/findAnimals/native/fb/fbf95a39-f577-46ee-8056-5e10d6bebd58.ba977.webp"
   ],
-  "audios": [
+  "audioAssets": [
     "/assets/assets/findAnimals/native/29/29373c32-943e-450d-91c1-8e53f2328c6c.1fba3.mp3",
     "/assets/assets/findAnimals/native/35/354f4b94-2775-46b1-acfc-eafb33e97905.3498d.mp3",
     "/assets/assets/findAnimals/native/89/89b319b8-66c3-41af-899a-86e529c21452.ab86e.mp3",
@@ -35,5 +84,966 @@
     "/assets/assets/findAnimals/native/bc/bc3edc15-d1cd-4a66-9f30-e0040b37fe34.88d4c.mp3",
     "/assets/assets/findAnimals/native/fb/fbdcecfc-7ffa-4170-b42d-de64d3aa5238.ec596.mp3"
   ],
-  "relativeDecompiledBase": "../../../../SOURCE/Decompiled/resources/assets/assets/findAnimals"
+  "spriteFrames": [
+    {
+      "name": "20",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 288,
+        "height": 278
+      },
+      "originalSize": {
+        "width": 288,
+        "height": 278
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/findAnimals/native/02/026d5b2a-d8c0-42b9-8de8-aef3ef7c3bb1.32aae.webp"
+    },
+    {
+      "name": "fail_emoji",
+      "rect": {
+        "x": 3,
+        "y": 306,
+        "width": 344,
+        "height": 319
+      },
+      "originalSize": {
+        "width": 344,
+        "height": 319
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/findAnimals/native/13/135a9ad6c.30b48.webp"
+    },
+    {
+      "name": "pens",
+      "rect": {
+        "x": 208,
+        "y": 631,
+        "width": 129,
+        "height": 184
+      },
+      "originalSize": {
+        "width": 129,
+        "height": 184
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/findAnimals/native/13/135a9ad6c.30b48.webp"
+    },
+    {
+      "name": "replay",
+      "rect": {
+        "x": 401,
+        "y": 3,
+        "width": 228,
+        "height": 184
+      },
+      "originalSize": {
+        "width": 228,
+        "height": 184
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/findAnimals/native/13/135a9ad6c.30b48.webp"
+    },
+    {
+      "name": "next",
+      "rect": {
+        "x": 401,
+        "y": 193,
+        "width": 226,
+        "height": 182
+      },
+      "originalSize": {
+        "width": 226,
+        "height": 182
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/findAnimals/native/13/135a9ad6c.30b48.webp"
+    },
+    {
+      "name": "pin",
+      "rect": {
+        "x": 105,
+        "y": 830,
+        "width": 96,
+        "height": 148
+      },
+      "originalSize": {
+        "width": 96,
+        "height": 148
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/findAnimals/native/13/135a9ad6c.30b48.webp"
+    },
+    {
+      "name": "hints",
+      "rect": {
+        "x": 353,
+        "y": 381,
+        "width": 226,
+        "height": 182
+      },
+      "originalSize": {
+        "width": 226,
+        "height": 182
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/findAnimals/native/13/135a9ad6c.30b48.webp"
+    },
+    {
+      "name": "new",
+      "rect": {
+        "x": 3,
+        "y": 3,
+        "width": 392,
+        "height": 297
+      },
+      "originalSize": {
+        "width": 392,
+        "height": 297
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/findAnimals/native/13/135a9ad6c.30b48.webp"
+    },
+    {
+      "name": "game_bg_tree",
+      "rect": {
+        "x": 3,
+        "y": 631,
+        "width": 199,
+        "height": 193
+      },
+      "originalSize": {
+        "width": 199,
+        "height": 193
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/findAnimals/native/13/135a9ad6c.30b48.webp"
+    },
+    {
+      "name": "img_dialogbox",
+      "rect": {
+        "x": 310,
+        "y": 903,
+        "width": 107,
+        "height": 98
+      },
+      "originalSize": {
+        "width": 107,
+        "height": 98
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/findAnimals/native/13/135a9ad6c.30b48.webp"
+    },
+    {
+      "name": "next pass",
+      "rect": {
+        "x": 353,
+        "y": 569,
+        "width": 226,
+        "height": 182
+      },
+      "originalSize": {
+        "width": 226,
+        "height": 182
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/findAnimals/native/13/135a9ad6c.30b48.webp"
+    },
+    {
+      "name": "game_optional_surface",
+      "rect": {
+        "x": 208,
+        "y": 821,
+        "width": 170,
+        "height": 96
+      },
+      "originalSize": {
+        "width": 170,
+        "height": 96
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/findAnimals/native/13/135a9ad6c.30b48.webp"
+    },
+    {
+      "name": "game_icon_alarm",
+      "rect": {
+        "x": 481,
+        "y": 757,
+        "width": 94,
+        "height": 98
+      },
+      "originalSize": {
+        "width": 94,
+        "height": 98
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/findAnimals/native/13/135a9ad6c.30b48.webp"
+    },
+    {
+      "name": "white",
+      "rect": {
+        "x": 414,
+        "y": 903,
+        "width": 100,
+        "height": 100
+      },
+      "originalSize": {
+        "width": 100,
+        "height": 100
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/findAnimals/native/13/135a9ad6c.30b48.webp"
+    },
+    {
+      "name": "game_icon_lbum",
+      "rect": {
+        "x": 343,
+        "y": 757,
+        "width": 140,
+        "height": 132
+      },
+      "originalSize": {
+        "width": 140,
+        "height": 132
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/findAnimals/native/13/135a9ad6c.30b48.webp"
+    },
+    {
+      "name": "79",
+      "rect": {
+        "x": 3,
+        "y": 830,
+        "width": 96,
+        "height": 151
+      },
+      "originalSize": {
+        "width": 96,
+        "height": 151
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/findAnimals/native/13/135a9ad6c.30b48.webp"
+    },
+    {
+      "name": "8",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 288,
+        "height": 278
+      },
+      "originalSize": {
+        "width": 288,
+        "height": 278
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/findAnimals/native/03/039216f2-33c7-4294-882b-02c995cec95d.295ba.webp"
+    },
+    {
+      "name": "fail_bg",
+      "rect": {
+        "x": 3,
+        "y": 3,
+        "width": 543,
+        "height": 446
+      },
+      "originalSize": {
+        "width": 543,
+        "height": 446
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/findAnimals/native/14/1473ac758.fc225.webp"
+    },
+    {
+      "name": "gamepage_btn_item_bg01",
+      "rect": {
+        "x": 454,
+        "y": 455,
+        "width": 110,
+        "height": 91
+      },
+      "originalSize": {
+        "width": 110,
+        "height": 91
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/findAnimals/native/14/1473ac758.fc225.webp"
+    },
+    {
+      "name": "game_route_oval",
+      "rect": {
+        "x": 882,
+        "y": 634,
+        "width": 208,
+        "height": 131
+      },
+      "originalSize": {
+        "width": 208,
+        "height": 131
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/findAnimals/native/14/1473ac758.fc225.webp"
+    },
+    {
+      "name": "game_optional_interior",
+      "rect": {
+        "x": 454,
+        "y": 571,
+        "width": 81,
+        "height": 50
+      },
+      "originalSize": {
+        "width": 81,
+        "height": 50
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/findAnimals/native/14/1473ac758.fc225.webp"
+    },
+    {
+      "name": "game_bg_grass2",
+      "rect": {
+        "x": 557,
+        "y": 941,
+        "width": 93,
+        "height": 71
+      },
+      "originalSize": {
+        "width": 93,
+        "height": 71
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/findAnimals/native/14/1473ac758.fc225.webp"
+    },
+    {
+      "name": "game_route_bar",
+      "rect": {
+        "x": 552,
+        "y": 3,
+        "width": 627,
+        "height": 86
+      },
+      "originalSize": {
+        "width": 627,
+        "height": 86
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/findAnimals/native/14/1473ac758.fc225.webp"
+    },
+    {
+      "name": "victory_collect",
+      "rect": {
+        "x": 644,
+        "y": 414,
+        "width": 330,
+        "height": 214
+      },
+      "originalSize": {
+        "width": 330,
+        "height": 214
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/findAnimals/native/14/1473ac758.fc225.webp"
+    },
+    {
+      "name": "victory_bg",
+      "rect": {
+        "x": 3,
+        "y": 455,
+        "width": 543,
+        "height": 445
+      },
+      "originalSize": {
+        "width": 543,
+        "height": 445
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/findAnimals/native/14/1473ac758.fc225.webp"
+    },
+    {
+      "name": "gamepage_btn_item_video02",
+      "rect": {
+        "x": 980,
+        "y": 414,
+        "width": 47,
+        "height": 35
+      },
+      "originalSize": {
+        "width": 47,
+        "height": 35
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/findAnimals/native/14/1473ac758.fc225.webp"
+    },
+    {
+      "name": "game_route_oval_lead",
+      "rect": {
+        "x": 882,
+        "y": 848,
+        "width": 153,
+        "height": 118
+      },
+      "originalSize": {
+        "width": 153,
+        "height": 118
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/findAnimals/native/14/1473ac758.fc225.webp"
+    },
+    {
+      "name": "victory_icon_hedgehog",
+      "rect": {
+        "x": 644,
+        "y": 3,
+        "width": 405,
+        "height": 344
+      },
+      "originalSize": {
+        "width": 405,
+        "height": 344
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/findAnimals/native/14/1473ac758.fc225.webp"
+    },
+    {
+      "name": "game_bg_grass",
+      "rect": {
+        "x": 454,
+        "y": 941,
+        "width": 74,
+        "height": 97
+      },
+      "originalSize": {
+        "width": 74,
+        "height": 97
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/findAnimals/native/14/1473ac758.fc225.webp"
+    },
+    {
+      "name": "Fail",
+      "rect": {
+        "x": 454,
+        "y": 636,
+        "width": 422,
+        "height": 299
+      },
+      "originalSize": {
+        "width": 422,
+        "height": 299
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/findAnimals/native/14/1473ac758.fc225.webp"
+    },
+    {
+      "name": "18",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 288,
+        "height": 278
+      },
+      "originalSize": {
+        "width": 288,
+        "height": 278
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/findAnimals/native/07/07e67536-3a27-4012-ad50-45d2d90b3359.4b8ea.webp"
+    },
+    {
+      "name": "lbum_flip_left_default",
+      "rect": {
+        "x": 3,
+        "y": 877,
+        "width": 223,
+        "height": 129
+      },
+      "originalSize": {
+        "width": 223,
+        "height": 129
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/findAnimals/native/1a/1af586109.98a8a.webp"
+    },
+    {
+      "name": "lbum_remind_bg",
+      "rect": {
+        "x": 765,
+        "y": 111,
+        "width": 109,
+        "height": 36
+      },
+      "originalSize": {
+        "width": 109,
+        "height": 36
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/findAnimals/native/1a/1af586109.98a8a.webp"
+    },
+    {
+      "name": "lbum_flip_right_disabled",
+      "rect": {
+        "x": 232,
+        "y": 877,
+        "width": 223,
+        "height": 129
+      },
+      "originalSize": {
+        "width": 223,
+        "height": 129
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/findAnimals/native/1a/1af586109.98a8a.webp"
+    },
+    {
+      "name": "lbum_close",
+      "rect": {
+        "x": 690,
+        "y": 606,
+        "width": 151,
+        "height": 155
+      },
+      "originalSize": {
+        "width": 151,
+        "height": 155
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/findAnimals/native/1a/1af586109.98a8a.webp"
+    },
+    {
+      "name": "lbum_bg",
+      "rect": {
+        "x": 3,
+        "y": 3,
+        "width": 597,
+        "height": 756
+      },
+      "originalSize": {
+        "width": 597,
+        "height": 756
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/findAnimals/native/1a/1af586109.98a8a.webp"
+    },
+    {
+      "name": "lbum_tab_orange",
+      "rect": {
+        "x": 571,
+        "y": 767,
+        "width": 88,
+        "height": 123
+      },
+      "originalSize": {
+        "width": 88,
+        "height": 123
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/findAnimals/native/1a/1af586109.98a8a.webp"
+    },
+    {
+      "name": "lbum_Icon_empty",
+      "rect": {
+        "x": 241,
+        "y": 606,
+        "width": 265,
+        "height": 227
+      },
+      "originalSize": {
+        "width": 265,
+        "height": 227
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/findAnimals/native/1a/1af586109.98a8a.webp"
+    },
+    {
+      "name": "lbum_icon_lock",
+      "rect": {
+        "x": 765,
+        "y": 61,
+        "width": 44,
+        "height": 48
+      },
+      "originalSize": {
+        "width": 44,
+        "height": 48
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/findAnimals/native/1a/1af586109.98a8a.webp"
+    },
+    {
+      "name": "lbum_tab_green",
+      "rect": {
+        "x": 474,
+        "y": 606,
+        "width": 88,
+        "height": 123
+      },
+      "originalSize": {
+        "width": 88,
+        "height": 123
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/findAnimals/native/1a/1af586109.98a8a.webp"
+    },
+    {
+      "name": "lbum_icon_hedgehog",
+      "rect": {
+        "x": 3,
+        "y": 606,
+        "width": 265,
+        "height": 232
+      },
+      "originalSize": {
+        "width": 265,
+        "height": 232
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/findAnimals/native/1a/1af586109.98a8a.webp"
+    },
+    {
+      "name": "lbum_tab_pink",
+      "rect": {
+        "x": 568,
+        "y": 606,
+        "width": 88,
+        "height": 123
+      },
+      "originalSize": {
+        "width": 88,
+        "height": 123
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/findAnimals/native/1a/1af586109.98a8a.webp"
+    },
+    {
+      "name": "lbum_icon_panda_few",
+      "rect": {
+        "x": 765,
+        "y": 3,
+        "width": 57,
+        "height": 52
+      },
+      "originalSize": {
+        "width": 57,
+        "height": 52
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/findAnimals/native/1a/1af586109.98a8a.webp"
+    },
+    {
+      "name": "lbum_flip_left_disabled",
+      "rect": {
+        "x": 461,
+        "y": 877,
+        "width": 223,
+        "height": 129
+      },
+      "originalSize": {
+        "width": 223,
+        "height": 129
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/findAnimals/native/1a/1af586109.98a8a.webp"
+    },
+    {
+      "name": "lbum_icon_panda",
+      "rect": {
+        "x": 474,
+        "y": 767,
+        "width": 101,
+        "height": 91
+      },
+      "originalSize": {
+        "width": 101,
+        "height": 91
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/findAnimals/native/1a/1af586109.98a8a.webp"
+    },
+    {
+      "name": "lbum_flip_right_default",
+      "rect": {
+        "x": 700,
+        "y": 767,
+        "width": 223,
+        "height": 129
+      },
+      "originalSize": {
+        "width": 223,
+        "height": 129
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/findAnimals/native/1a/1af586109.98a8a.webp"
+    },
+    {
+      "name": "10",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 173,
+        "height": 178
+      },
+      "originalSize": {
+        "width": 173,
+        "height": 178
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/findAnimals/native/10/10720273-c79e-4edc-8e33-fbbfd1d3f420.4119f.webp"
+    },
+    {
+      "name": "7",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 167,
+        "height": 215
+      },
+      "originalSize": {
+        "width": 167,
+        "height": 215
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/findAnimals/native/17/176fcfc7-a230-465a-98bc-f7fbca34b642.77beb.webp"
+    },
+    {
+      "name": "4",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 215,
+        "height": 199
+      },
+      "originalSize": {
+        "width": 215,
+        "height": 199
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/findAnimals/native/22/2260a38c-efab-4b26-99f9-71727adb1939.2eeba.webp"
+    },
+    {
+      "name": "2",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 288,
+        "height": 278
+      },
+      "originalSize": {
+        "width": 288,
+        "height": 278
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/findAnimals/native/26/26f489df-c720-4f67-9eed-4bd467ead63c.6dbe5.webp"
+    },
+    {
+      "name": "9",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 236,
+        "height": 207
+      },
+      "originalSize": {
+        "width": 236,
+        "height": 207
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/findAnimals/native/27/27f15f6a-9383-4fad-be90-6d0e58be6d32.7796f.webp"
+    },
+    {
+      "name": "16",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 288,
+        "height": 278
+      },
+      "originalSize": {
+        "width": 288,
+        "height": 278
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/findAnimals/native/30/30835d7c-3586-4d18-8d75-bd29d337be1d.6e8af.webp"
+    },
+    {
+      "name": "19",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 288,
+        "height": 278
+      },
+      "originalSize": {
+        "width": 288,
+        "height": 278
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/findAnimals/native/3d/3d8bb411-90a7-42f5-a230-c9094a1d6778.cd310.webp"
+    },
+    {
+      "name": "3",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 156,
+        "height": 193
+      },
+      "originalSize": {
+        "width": 156,
+        "height": 193
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/findAnimals/native/3e/3ec88d90-8700-4306-a329-13e81dd107bb.cec6d.webp"
+    },
+    {
+      "name": "14",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 288,
+        "height": 278
+      },
+      "originalSize": {
+        "width": 288,
+        "height": 278
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/findAnimals/native/40/4069e01b-47cd-4157-b2f6-0af0827a75e1.4c151.webp"
+    },
+    {
+      "name": "15",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 288,
+        "height": 278
+      },
+      "originalSize": {
+        "width": 288,
+        "height": 278
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/findAnimals/native/42/42abad70-9355-4ac6-b37a-9340cd308829.67a25.webp"
+    },
+    {
+      "name": "6",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 288,
+        "height": 278
+      },
+      "originalSize": {
+        "width": 288,
+        "height": 278
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/findAnimals/native/56/569b5ce0-e807-4b06-8d82-5fa917ca2529.7e356.webp"
+    },
+    {
+      "name": "17",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 288,
+        "height": 278
+      },
+      "originalSize": {
+        "width": 288,
+        "height": 278
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/findAnimals/native/64/6427157d-f5d5-4a42-b64e-6383f327634c.69dc9.webp"
+    },
+    {
+      "name": "11",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 288,
+        "height": 278
+      },
+      "originalSize": {
+        "width": 288,
+        "height": 278
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/findAnimals/native/6e/6e2b33d9-d665-45f5-a74f-2c93579fd1e3.4b275.webp"
+    },
+    {
+      "name": "12",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 288,
+        "height": 278
+      },
+      "originalSize": {
+        "width": 288,
+        "height": 278
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/findAnimals/native/78/782ca10f-0262-47cb-bab6-5a285c21c630.07022.webp"
+    },
+    {
+      "name": "1",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 288,
+        "height": 278
+      },
+      "originalSize": {
+        "width": 288,
+        "height": 278
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/findAnimals/native/7b/7b99d183-6b9a-4af8-8f1c-fa1af7e74aa8.96df5.webp"
+    },
+    {
+      "name": "5",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 288,
+        "height": 278
+      },
+      "originalSize": {
+        "width": 288,
+        "height": 278
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/findAnimals/native/8e/8e795d1b-612e-4d84-b411-38ca5fd2e319.4d220.webp"
+    },
+    {
+      "name": "13",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 288,
+        "height": 278
+      },
+      "originalSize": {
+        "width": 288,
+        "height": 278
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/findAnimals/native/96/96db26e6-9db0-4c71-93d4-5d42759ed32a.d0ead.webp"
+    },
+    {
+      "name": "Characters",
+      "rect": {
+        "x": 2,
+        "y": 2,
+        "width": 932,
+        "height": 265
+      },
+      "originalSize": {
+        "width": 936,
+        "height": 269
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/findAnimals/native/a1/a165c35d-655d-4c88-9ed6-de842d8cc6ff.17232.webp"
+    }
+  ]
 }

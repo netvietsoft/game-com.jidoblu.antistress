@@ -1,16 +1,16 @@
 {
-  "gameCode": "crushBall",
   "playId": 38,
-  "namespace": "com.nextai.technology.antistress.games.crushBall",
-  "sourceBundle": "crushBall",
-  "totalFiles": 46,
-  "textureCount": 1,
+  "code": "crushBall",
+  "bundle": "crushBall",
+  "iconUrl": "/assets/assets/UI_2/native/70/7023d788-6a74-43d4-8a50-3be8db8c633b.a4bab.webp",
+  "textureCount": 2,
   "audioCount": 8,
-  "jsonCount": 34,
-  "textures": [
+  "spriteFrameCount": 18,
+  "textureAssets": [
+    "/assets/assets/UI_2/native/70/7023d788-6a74-43d4-8a50-3be8db8c633b.a4bab.webp",
     "/assets/assets/crushBall/native/13/133b2cf05.afc24.webp"
   ],
-  "audios": [
+  "audioAssets": [
     "/assets/assets/crushBall/native/0d/0d0d2522-4dff-4abf-9b4a-30009965df09.766ca.wav",
     "/assets/assets/crushBall/native/27/274f3c90-3c6f-4929-9139-557edd4dba5a.3d0f3.wav",
     "/assets/assets/crushBall/native/35/35f0f8b9-4012-417b-94a4-808dcd885063.6fc8e.mp3",
@@ -20,5 +20,276 @@
     "/assets/assets/crushBall/native/cd/cd1e9f83-3d62-4027-ba2a-21631b0298c2.f0037.wav",
     "/assets/assets/crushBall/native/e3/e3d84d6c-6235-407f-807a-74cfafaba495.66daa.wav"
   ],
-  "relativeDecompiledBase": "../../../../SOURCE/Decompiled/resources/assets/assets/crushBall"
+  "spriteFrames": [
+    {
+      "name": "0",
+      "rect": {
+        "x": 3,
+        "y": 3,
+        "width": 736,
+        "height": 728
+      },
+      "originalSize": {
+        "width": 736,
+        "height": 728
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/crushBall/native/13/133b2cf05.afc24.webp"
+    },
+    {
+      "name": "Ball_7",
+      "rect": {
+        "x": 851,
+        "y": 359,
+        "width": 95,
+        "height": 99
+      },
+      "originalSize": {
+        "width": 95,
+        "height": 99
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/crushBall/native/13/133b2cf05.afc24.webp"
+    },
+    {
+      "name": "图层 1",
+      "rect": {
+        "x": 745,
+        "y": 239,
+        "width": 114,
+        "height": 117
+      },
+      "originalSize": {
+        "width": 114,
+        "height": 117
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/crushBall/native/13/133b2cf05.afc24.webp"
+    },
+    {
+      "name": "Ball_0",
+      "rect": {
+        "x": 851,
+        "y": 460,
+        "width": 95,
+        "height": 99
+      },
+      "originalSize": {
+        "width": 95,
+        "height": 99
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/crushBall/native/13/133b2cf05.afc24.webp"
+    },
+    {
+      "name": "图层 2",
+      "rect": {
+        "x": 850,
+        "y": 763,
+        "width": 78,
+        "height": 76
+      },
+      "originalSize": {
+        "width": 78,
+        "height": 76
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/crushBall/native/13/133b2cf05.afc24.webp"
+    },
+    {
+      "name": "固定点",
+      "rect": {
+        "x": 956,
+        "y": 359,
+        "width": 55,
+        "height": 56
+      },
+      "originalSize": {
+        "width": 55,
+        "height": 56
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/crushBall/native/13/133b2cf05.afc24.webp"
+    },
+    {
+      "name": "gamepage_direction_bg",
+      "rect": {
+        "x": 3,
+        "y": 737,
+        "width": 361,
+        "height": 361
+      },
+      "originalSize": {
+        "width": 361,
+        "height": 361
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/crushBall/native/13/133b2cf05.afc24.webp"
+    },
+    {
+      "name": "刺球",
+      "rect": {
+        "x": 868,
+        "y": 239,
+        "width": 114,
+        "height": 117
+      },
+      "originalSize": {
+        "width": 116,
+        "height": 117
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/crushBall/native/13/133b2cf05.afc24.webp"
+    },
+    {
+      "name": "效果-球破碎",
+      "rect": {
+        "x": 745,
+        "y": 3,
+        "width": 230,
+        "height": 235
+      },
+      "originalSize": {
+        "width": 230,
+        "height": 235
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/crushBall/native/13/133b2cf05.afc24.webp"
+    },
+    {
+      "name": "Ball_1",
+      "rect": {
+        "x": 745,
+        "y": 461,
+        "width": 95,
+        "height": 99
+      },
+      "originalSize": {
+        "width": 95,
+        "height": 99
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/crushBall/native/13/133b2cf05.afc24.webp"
+    },
+    {
+      "name": "Ball_2",
+      "rect": {
+        "x": 850,
+        "y": 561,
+        "width": 95,
+        "height": 99
+      },
+      "originalSize": {
+        "width": 95,
+        "height": 99
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/crushBall/native/13/133b2cf05.afc24.webp"
+    },
+    {
+      "name": "抛物线",
+      "rect": {
+        "x": 986,
+        "y": 3,
+        "width": 127,
+        "height": 11
+      },
+      "originalSize": {
+        "width": 136,
+        "height": 11
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/crushBall/native/13/133b2cf05.afc24.webp"
+    },
+    {
+      "name": "Ball_5",
+      "rect": {
+        "x": 745,
+        "y": 562,
+        "width": 95,
+        "height": 99
+      },
+      "originalSize": {
+        "width": 95,
+        "height": 99
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/crushBall/native/13/133b2cf05.afc24.webp"
+    },
+    {
+      "name": "Ball_4",
+      "rect": {
+        "x": 745,
+        "y": 359,
+        "width": 96,
+        "height": 100
+      },
+      "originalSize": {
+        "width": 96,
+        "height": 100
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/crushBall/native/13/133b2cf05.afc24.webp"
+    },
+    {
+      "name": "Ball_6",
+      "rect": {
+        "x": 850,
+        "y": 662,
+        "width": 95,
+        "height": 99
+      },
+      "originalSize": {
+        "width": 95,
+        "height": 99
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/crushBall/native/13/133b2cf05.afc24.webp"
+    },
+    {
+      "name": "Ball_3",
+      "rect": {
+        "x": 745,
+        "y": 663,
+        "width": 95,
+        "height": 99
+      },
+      "originalSize": {
+        "width": 95,
+        "height": 99
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/crushBall/native/13/133b2cf05.afc24.webp"
+    },
+    {
+      "name": "延伸线",
+      "rect": {
+        "x": 1003,
+        "y": 3,
+        "width": 5,
+        "height": 5
+      },
+      "originalSize": {
+        "width": 5,
+        "height": 5
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/crushBall/native/13/133b2cf05.afc24.webp"
+    },
+    {
+      "name": "hand",
+      "rect": {
+        "x": 697,
+        "y": 881,
+        "width": 88,
+        "height": 95
+      },
+      "originalSize": {
+        "width": 88,
+        "height": 95
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/resources/native/16/164db102b.460f7.webp"
+    }
+  ]
 }

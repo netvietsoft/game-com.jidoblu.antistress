@@ -1,17 +1,128 @@
 {
-  "gameCode": "pickPetals",
   "playId": 25,
-  "namespace": "com.nextai.technology.antistress.games.pickPetals",
-  "sourceBundle": "pickPetals",
-  "totalFiles": 7,
-  "textureCount": 1,
-  "audioCount": 1,
-  "jsonCount": 3,
-  "textures": [
+  "code": "pickPetals",
+  "bundle": "pickPetals",
+  "iconUrl": "/assets/assets/UI_2/native/75/75e54861-9310-4acb-9e8a-454d8bb9dbdc.d6d10.webp",
+  "textureCount": 2,
+  "audioCount": 6,
+  "spriteFrameCount": 7,
+  "textureAssets": [
+    "/assets/assets/UI_2/native/75/75e54861-9310-4acb-9e8a-454d8bb9dbdc.d6d10.webp",
     "/assets/assets/pickPetals/native/1e/1ea018af0.2582b.webp"
   ],
-  "audios": [
-    "/assets/assets/pickPetals/native/39/399b31ec-65df-47e0-94db-0cf38fe91f4f.d2a58.mp3"
+  "audioAssets": [
+    "/assets/assets/pickPetals/native/39/399b31ec-65df-47e0-94db-0cf38fe91f4f.d2a58.mp3",
+    "/assets/assets/audio/native/06/060b50f3-a24e-46f0-944f-5e9ec8d70475.93b45.wav",
+    "/assets/assets/audio/native/09/0907ccca-363f-4959-8ceb-b7c6a39f70e8.ada42.wav",
+    "/assets/assets/audio/native/2e/2ea443d5-ad23-43e6-aa80-9dd9f2b30b55.ab05b.mp3",
+    "/assets/assets/audio/native/33/33ac4150-8345-461e-b811-f0df056ef2db.5afeb.wav",
+    "/assets/assets/audio/native/46/468d1e58-8c84-42c5-b338-3f59af5b3493.a6d09.mp3"
   ],
-  "relativeDecompiledBase": "../../../../SOURCE/Decompiled/resources/assets/assets/pickPetals"
+  "spriteFrames": [
+    {
+      "name": "beijing",
+      "rect": {
+        "x": 3,
+        "y": 3,
+        "width": 540,
+        "height": 851
+      },
+      "originalSize": {
+        "width": 540,
+        "height": 851
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/pickPetals/native/1e/1ea018af0.2582b.webp"
+    },
+    {
+      "name": "hua",
+      "rect": {
+        "x": 3,
+        "y": 58,
+        "width": 77,
+        "height": 76
+      },
+      "originalSize": {
+        "width": 77,
+        "height": 76
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/pickPetals/native/1e/1ea018af0.2582b.webp"
+    },
+    {
+      "name": "zhi",
+      "rect": {
+        "x": 339,
+        "y": 3,
+        "width": 346,
+        "height": 528
+      },
+      "originalSize": {
+        "width": 346,
+        "height": 528
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/pickPetals/native/1e/1ea018af0.2582b.webp"
+    },
+    {
+      "name": "huaban",
+      "rect": {
+        "x": 30,
+        "y": 3,
+        "width": 49,
+        "height": 26
+      },
+      "originalSize": {
+        "width": 51,
+        "height": 26
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/pickPetals/native/1e/1ea018af0.2582b.webp"
+    },
+    {
+      "name": "xiaohuaban",
+      "rect": {
+        "x": 3,
+        "y": 3,
+        "width": 21,
+        "height": 31
+      },
+      "originalSize": {
+        "width": 21,
+        "height": 31
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/pickPetals/native/1e/1ea018af0.2582b.webp"
+    },
+    {
+      "name": "huapen",
+      "rect": {
+        "x": 3,
+        "y": 303,
+        "width": 320,
+        "height": 330
+      },
+      "originalSize": {
+        "width": 320,
+        "height": 330
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/pickPetals/native/1e/1ea018af0.2582b.webp"
+    },
+    {
+      "name": "huaping",
+      "rect": {
+        "x": 86,
+        "y": 3,
+        "width": 225,
+        "height": 294
+      },
+      "originalSize": {
+        "width": 226,
+        "height": 294
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/pickPetals/native/1e/1ea018af0.2582b.webp"
+    }
+  ]
 }

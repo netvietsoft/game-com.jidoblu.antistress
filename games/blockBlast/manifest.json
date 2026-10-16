@@ -13,29 +13,20 @@
   ],
   "recordType": "high_score",
   "defaultSort": 17,
-  "defaultUnlocked": false,
+  "defaultUnlocked": true,
   "unlockKeyCost": 3,
   "emoji": "🧱",
+  "paletteIndex": 7,
   "archetype": "8x8 Grid Polyomino Block Placement & Row/Col Clear",
   "controls": "Select a polyomino block piece at the bottom and tap a valid 8x8 grid cell to place it",
   "descriptionEn": "Endless 8x8 block puzzle with full row and column blast combos, streak multipliers, and high-score tracking.",
   "descriptionVi": "Xếp các khối gạch đa sắc vào bàn 8x8 để phá hủy hàng ngang và cột dọc ghi điểm kỷ lục.",
   "descriptionCn": "经典8x8方块消除挑战，填满整行或整列触发连击爆炸刷新最高分。",
-  "audioAssets": [
-    "/assets/assets/blockBlast/native/0e/0e60fe57-b61c-44de-8fb3-ff6cf04203d2.35b0e.mp3",
-    "/assets/assets/blockBlast/native/20/202da058-0b14-4792-b740-54052a466d59.d8506.mp3",
-    "/assets/assets/blockBlast/native/22/228e95eb-d45a-42ba-b682-e27bd17e2b58.adf36.mp3",
-    "/assets/assets/blockBlast/native/2e/2e8fbbb5-1f20-4953-8523-ee7d720ea5f5.1d209.mp3",
-    "/assets/assets/blockBlast/native/34/34069288-e237-42f0-a6d5-5752286daca0.1198c.mp3",
-    "/assets/assets/blockBlast/native/39/39e02ca6-9e7a-4be6-8a60-f9ebddfb92d0.113c0.mp3",
-    "/assets/assets/blockBlast/native/43/431d89a1-d14f-421d-91ee-3fbc7f7161ec.6fa1f.mp3",
-    "/assets/assets/blockBlast/native/48/484b435f-89f3-4027-8006-6d8e39aca8da.60bf8.mp3",
-    "/assets/assets/blockBlast/native/5a/5acfb62f-2ee5-463a-9c2f-24390439d12d.20ffa.mp3",
-    "/assets/assets/blockBlast/native/61/61c4c9a2-db05-44c0-ab7c-742404a58bcb.6fc18.mp3",
-    "/assets/assets/blockBlast/native/68/68a18662-6fdc-4164-b6f8-af551a40902a.56dab.mp3",
-    "/assets/assets/blockBlast/native/71/71fe5864-3b2c-4fbf-a8ee-a83f9dced007.f695b.mp3"
-  ],
+  "namespace": "com.nextai.technology.antistress.games.blockBlast",
+  "standaloneUrl": "/games/blockBlast/index.html",
+  "portalHashUrl": "#game=blockBlast",
   "textureAssets": [
+    "/assets/assets/UI_2/native/8d/8d7f6327-8ecb-42ad-ba1d-88a474655509.c7bb1.webp",
     "/assets/assets/blockBlast/native/04/04b5ec9f-ae79-4d0c-aec3-dc1b4faad6cf.23898.png",
     "/assets/assets/blockBlast/native/16/164b89190.30070.webp",
     "/assets/assets/blockBlast/native/1f/1f808eef-ba73-438b-9c1c-b259750c819e.2c641.png",
@@ -50,16 +41,1033 @@
     "/assets/assets/blockBlast/native/3c/3c4e2b03-6477-4733-9556-9b5cf8c9e899.65a32.png",
     "/assets/assets/blockBlast/native/41/4193b1d6-cb87-41a6-91ac-ad8bef95a497.26eaa.webp",
     "/assets/assets/blockBlast/native/44/44738924-24dc-4bc6-82aa-1261e30389b0.6517b.png",
-    "/assets/assets/blockBlast/native/48/485fe6c5-68e1-4b5c-9950-1140241cfe50.0102c.webp"
+    "/assets/assets/blockBlast/native/48/485fe6c5-68e1-4b5c-9950-1140241cfe50.0102c.webp",
+    "/assets/assets/blockBlast/native/4a/4a4c1161-4f76-433c-8eff-8152aa5b01eb.ed707.png",
+    "/assets/assets/blockBlast/native/4a/4a5da08f-3bc1-495c-af9c-4edb77900984.be740.webp",
+    "/assets/assets/blockBlast/native/4b/4bace7ab-f032-4e21-970a-463adfc6ab7b.c3593.webp",
+    "/assets/assets/blockBlast/native/54/547be659-de92-4286-a7a9-97ff7b661889.e6b7b.png",
+    "/assets/assets/blockBlast/native/56/566acf61-3f36-46ea-8bdd-2f7a7c5b1468.7c784.webp",
+    "/assets/assets/blockBlast/native/59/59f4c6cc-7a15-4c1e-bef9-7fc029a5b122.05ebe.png",
+    "/assets/assets/blockBlast/native/5b/5b130735-a6d3-41ea-af64-bbf1726065c7.4a54e.png",
+    "/assets/assets/blockBlast/native/5b/5b91f404-3209-48c1-9750-326273ec3fcd.bf875.webp",
+    "/assets/assets/blockBlast/native/60/608ae969-ca22-4236-92a2-0f6b9952c4b6.06e48.webp",
+    "/assets/assets/blockBlast/native/64/64304fc0-f8ea-444d-98b3-754933f5397d.b53d7.png",
+    "/assets/assets/blockBlast/native/65/652793fb-5566-462c-9a92-054789a49935.f4d96.webp",
+    "/assets/assets/blockBlast/native/67/677a62b9-b8ff-4434-8018-e91f6bb947d1.ccb67.webp",
+    "/assets/assets/blockBlast/native/70/70a72b1e-931e-4e57-bf2a-2851580f17f2.b6949.webp",
+    "/assets/assets/blockBlast/native/71/715b3d0c-ce01-4796-8bfe-0c15c9440d8a.06f3b.webp",
+    "/assets/assets/blockBlast/native/76/76d5e2b0-f79d-49e3-8996-1b38122e0b25.6dba5.webp",
+    "/assets/assets/blockBlast/native/77/7736bf2d-3b13-43a7-a14b-e827cb8f7714.831f2.png",
+    "/assets/assets/blockBlast/native/7a/7ad7665a-ed4f-44a7-afd0-73d9263040e0.a8eb5.png",
+    "/assets/assets/blockBlast/native/7d/7d8f9b89-4fd1-4c9f-a3ab-38ec7cded7ca.cea68.png",
+    "/assets/assets/blockBlast/native/82/8293f850-4e99-40c2-b75c-b71d9594c516.8a044.webp",
+    "/assets/assets/blockBlast/native/8c/8ce2842f-cdc2-44df-9909-d9693982edf4.b5d6d.webp",
+    "/assets/assets/blockBlast/native/99/99273656-b121-42c6-8156-20426a18a7f0.3ce41.webp",
+    "/assets/assets/blockBlast/native/9c/9c11a9c5-4ddd-4738-9221-be392d8974db.5d07f.webp",
+    "/assets/assets/blockBlast/native/9d/9d849c35-2b78-4116-9129-e5da6bf271af.d9047.png",
+    "/assets/assets/blockBlast/native/a0/a0f8e19c-7748-4a62-8408-fd2a5ea9ade0.e4366.webp",
+    "/assets/assets/blockBlast/native/a3/a301755b-0898-43bf-b023-53372de2a36d.d539b.webp",
+    "/assets/assets/blockBlast/native/aa/aa99fcbd-c906-4f0d-a04d-007ce40ce068.170b5.png",
+    "/assets/assets/blockBlast/native/af/af5f939a-5564-4332-b38f-932f1cc80e88.d0bbc.png",
+    "/assets/assets/blockBlast/native/b4/b476367e-5025-4c1f-b658-cbea3b9f2460.9d141.webp",
+    "/assets/assets/blockBlast/native/bb/bb82b20d-b78b-402f-9ce9-563108cb2842.a8d02.png",
+    "/assets/assets/blockBlast/native/bb/bbb6b02f-b465-4bf5-86ca-740aba12746a.47072.webp",
+    "/assets/assets/blockBlast/native/bc/bc098c29-ef9a-4bf2-a2f5-bca9dc7e6737.a4b60.png",
+    "/assets/assets/blockBlast/native/c0/c08ee913-e43a-48bc-8fcc-6299d62d702d.e1a01.webp",
+    "/assets/assets/blockBlast/native/c1/c1559a8d-af47-43b5-87e4-2ffae8bcd391.31d01.webp",
+    "/assets/assets/blockBlast/native/c4/c49eb137-1f14-43ac-b125-74179ee40481.4851d.webp",
+    "/assets/assets/blockBlast/native/c8/c864f5a2-d2fd-42b2-9eaa-bf92b22eaa11.9a3b4.png",
+    "/assets/assets/blockBlast/native/c9/c9f9afd1-ffa2-44ee-8238-e86a46968076.f21e0.png",
+    "/assets/assets/blockBlast/native/cf/cf5d47f5-c2f8-4b42-a752-663e232104ed.cc659.webp",
+    "/assets/assets/blockBlast/native/d4/d433e928-8504-406f-b278-010caef670be.a3853.png",
+    "/assets/assets/blockBlast/native/df/dfb0c59f-cbad-4410-a0c1-d06abab5435e.4c075.webp",
+    "/assets/assets/blockBlast/native/e3/e380d38f-98e5-4990-ba77-deff6ef602da.a999d.png",
+    "/assets/assets/blockBlast/native/e3/e3f7fe10-a8c1-414d-b0f7-ed5eae78f08b.29963.png",
+    "/assets/assets/blockBlast/native/e4/e4e94ed9-265b-4517-a791-edc4a45df558.3907a.png",
+    "/assets/assets/blockBlast/native/e6/e6548a34-6e90-4338-8e6b-aaa605f04ed5.0a6a8.webp",
+    "/assets/assets/blockBlast/native/e8/e8b96974-6c62-44fc-b3ad-9dac9d7352be.d67cd.png",
+    "/assets/assets/blockBlast/native/eb/ebcd8bf3-9a62-43ca-9408-9a1d0c387731.996bf.png",
+    "/assets/assets/blockBlast/native/ee/ee692da1-72c3-4336-bd65-325356fbc5f4.ac44e.png",
+    "/assets/assets/blockBlast/native/ee/ee9faadf-7f6c-48e4-801e-39f5c0a3b6b8.5fa23.png",
+    "/assets/assets/blockBlast/native/f2/f248ead6-a597-4dd8-9bb5-2f81b607145e.f0145.webp",
+    "/assets/assets/blockBlast/native/f4/f451d210-761c-46a9-8b99-4f3338b5dea7.d80bc.png",
+    "/assets/assets/blockBlast/native/f4/f46ba9ac-1d98-48b5-ab37-159f1e96942f.31b04.webp",
+    "/assets/assets/blockBlast/native/fe/fe48a069-adc9-4912-b4ca-03d6ecbeaea8.a8c49.webp",
+    "/assets/assets/blockBlast/native/fe/fe934f73-513e-447a-8c0f-4ebccc8d93bc.8a53f.webp"
   ],
-  "namespace": "com.nextai.technology.antistress.games.blockBlast",
-  "adTestConfig": {
-    "provider": "Google AdMob Official Test Suite (NextAI Sanitized)",
-    "appId": "ca-app-pub-3940256099942544~3347511713",
-    "bannerUnitId": "ca-app-pub-3940256099942544/6300978111",
-    "interstitialUnitId": "ca-app-pub-3940256099942544/1033173712",
-    "rewardedUnitId": "ca-app-pub-3940256099942544/5224354917",
-    "nativeAdvancedUnitId": "ca-app-pub-3940256099942544/2247696110",
-    "appOpenUnitId": "ca-app-pub-3940256099942544/9257395921"
-  }
+  "audioAssets": [
+    "/assets/assets/blockBlast/native/0e/0e60fe57-b61c-44de-8fb3-ff6cf04203d2.35b0e.mp3",
+    "/assets/assets/blockBlast/native/20/202da058-0b14-4792-b740-54052a466d59.d8506.mp3",
+    "/assets/assets/blockBlast/native/22/228e95eb-d45a-42ba-b682-e27bd17e2b58.adf36.mp3",
+    "/assets/assets/blockBlast/native/2e/2e8fbbb5-1f20-4953-8523-ee7d720ea5f5.1d209.mp3",
+    "/assets/assets/blockBlast/native/34/34069288-e237-42f0-a6d5-5752286daca0.1198c.mp3",
+    "/assets/assets/blockBlast/native/39/39e02ca6-9e7a-4be6-8a60-f9ebddfb92d0.113c0.mp3",
+    "/assets/assets/blockBlast/native/43/431d89a1-d14f-421d-91ee-3fbc7f7161ec.6fa1f.mp3",
+    "/assets/assets/blockBlast/native/48/484b435f-89f3-4027-8006-6d8e39aca8da.60bf8.mp3",
+    "/assets/assets/blockBlast/native/5a/5acfb62f-2ee5-463a-9c2f-24390439d12d.20ffa.mp3",
+    "/assets/assets/blockBlast/native/61/61c4c9a2-db05-44c0-ab7c-742404a58bcb.6fc18.mp3",
+    "/assets/assets/blockBlast/native/68/68a18662-6fdc-4164-b6f8-af551a40902a.56dab.mp3",
+    "/assets/assets/blockBlast/native/71/71fe5864-3b2c-4fbf-a8ee-a83f9dced007.f695b.mp3",
+    "/assets/assets/blockBlast/native/84/84b4adff-18ac-414f-9e64-2a6c81042108.179ae.mp3",
+    "/assets/assets/blockBlast/native/89/89ed68f8-546a-416e-8e8e-4fe4646c5666.d74ac.mp3",
+    "/assets/assets/blockBlast/native/98/98fc02bb-7b25-483c-bfc0-aad382800ca9.9db07.mp3",
+    "/assets/assets/blockBlast/native/a0/a0f4c259-95a8-4706-aa45-a05efde7b46d.8a222.mp3",
+    "/assets/assets/blockBlast/native/ae/aeabe3e9-92de-4723-8c48-63a8098abbb6.f2625.mp3",
+    "/assets/assets/blockBlast/native/b4/b46d4791-a5d9-4988-ac77-7ffaff7651ab.3b680.mp3",
+    "/assets/assets/blockBlast/native/b8/b83e5f08-df30-4e6e-b37f-3ce040b8aac0.967ac.mp3",
+    "/assets/assets/blockBlast/native/c3/c30186d9-3c66-4f7d-81f3-693899091d4d.d70e6.mp3",
+    "/assets/assets/blockBlast/native/c7/c7cb5174-d7b2-463a-8143-5e4daf7c3c48.ce5f1.mp3",
+    "/assets/assets/blockBlast/native/ea/eacc9e44-25e0-458f-9492-fa574ccd0c50.021d4.mp3",
+    "/assets/assets/blockBlast/native/ec/ecfd8989-aad3-4bb4-aef5-800320139207.44f3d.mp3",
+    "/assets/assets/blockBlast/native/f0/f00d7e47-c8b3-48ef-8048-15c252eb42c9.296b1.mp3"
+  ],
+  "bundleTotalFiles": 210,
+  "iconUrl": "/assets/assets/UI_2/native/8d/8d7f6327-8ecb-42ad-ba1d-88a474655509.c7bb1.webp",
+  "spriteFrames": [
+    {
+      "name": "number01",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 57,
+        "height": 222
+      },
+      "originalSize": {
+        "width": 64,
+        "height": 256
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/blockBlast/native/41/4193b1d6-cb87-41a6-91ac-ad8bef95a497.26eaa.webp"
+    },
+    {
+      "name": "white",
+      "rect": {
+        "x": 1,
+        "y": 1,
+        "width": 369,
+        "height": 189
+      },
+      "originalSize": {
+        "width": 371,
+        "height": 191
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/blockBlast/native/41/4193b1d6-cb87-41a6-91ac-ad8bef95a497.26eaa.webp"
+    },
+    {
+      "name": "light",
+      "rect": {
+        "x": 1,
+        "y": 1,
+        "width": 195,
+        "height": 1
+      },
+      "originalSize": {
+        "width": 197,
+        "height": 3
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/blockBlast/native/41/4193b1d6-cb87-41a6-91ac-ad8bef95a497.26eaa.webp"
+    },
+    {
+      "name": "xingxing_blue",
+      "rect": {
+        "x": 1,
+        "y": 1,
+        "width": 61,
+        "height": 60
+      },
+      "originalSize": {
+        "width": 63,
+        "height": 62
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/blockBlast/native/41/4193b1d6-cb87-41a6-91ac-ad8bef95a497.26eaa.webp"
+    },
+    {
+      "name": "duan3",
+      "rect": {
+        "x": 1,
+        "y": 1,
+        "width": 81,
+        "height": 40
+      },
+      "originalSize": {
+        "width": 83,
+        "height": 42
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/blockBlast/native/41/4193b1d6-cb87-41a6-91ac-ad8bef95a497.26eaa.webp"
+    },
+    {
+      "name": "kuai",
+      "rect": {
+        "x": 1,
+        "y": 1,
+        "width": 20,
+        "height": 20
+      },
+      "originalSize": {
+        "width": 22,
+        "height": 22
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/blockBlast/native/41/4193b1d6-cb87-41a6-91ac-ad8bef95a497.26eaa.webp"
+    },
+    {
+      "name": "bg03",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 20,
+        "height": 1280
+      },
+      "originalSize": {
+        "width": 20,
+        "height": 1280
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/blockBlast/native/41/4193b1d6-cb87-41a6-91ac-ad8bef95a497.26eaa.webp"
+    },
+    {
+      "name": "red",
+      "rect": {
+        "x": 1,
+        "y": 1,
+        "width": 351,
+        "height": 171
+      },
+      "originalSize": {
+        "width": 353,
+        "height": 173
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/blockBlast/native/41/4193b1d6-cb87-41a6-91ac-ad8bef95a497.26eaa.webp"
+    },
+    {
+      "name": "light02",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 44,
+        "height": 44
+      },
+      "originalSize": {
+        "width": 44,
+        "height": 44
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/blockBlast/native/41/4193b1d6-cb87-41a6-91ac-ad8bef95a497.26eaa.webp"
+    },
+    {
+      "name": "duan1",
+      "rect": {
+        "x": 1,
+        "y": 1,
+        "width": 182,
+        "height": 4
+      },
+      "originalSize": {
+        "width": 184,
+        "height": 6
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/blockBlast/native/41/4193b1d6-cb87-41a6-91ac-ad8bef95a497.26eaa.webp"
+    },
+    {
+      "name": "number02",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 118,
+        "height": 233
+      },
+      "originalSize": {
+        "width": 128,
+        "height": 256
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/blockBlast/native/41/4193b1d6-cb87-41a6-91ac-ad8bef95a497.26eaa.webp"
+    },
+    {
+      "name": "light03",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 44,
+        "height": 44
+      },
+      "originalSize": {
+        "width": 44,
+        "height": 44
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/blockBlast/native/41/4193b1d6-cb87-41a6-91ac-ad8bef95a497.26eaa.webp"
+    },
+    {
+      "name": "number04",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 201,
+        "height": 246
+      },
+      "originalSize": {
+        "width": 256,
+        "height": 256
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/blockBlast/native/41/4193b1d6-cb87-41a6-91ac-ad8bef95a497.26eaa.webp"
+    },
+    {
+      "name": "guang",
+      "rect": {
+        "x": 1,
+        "y": 1,
+        "width": 770,
+        "height": 232
+      },
+      "originalSize": {
+        "width": 772,
+        "height": 234
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/blockBlast/native/41/4193b1d6-cb87-41a6-91ac-ad8bef95a497.26eaa.webp"
+    },
+    {
+      "name": "bg04",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 20,
+        "height": 1280
+      },
+      "originalSize": {
+        "width": 20,
+        "height": 1280
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/blockBlast/native/41/4193b1d6-cb87-41a6-91ac-ad8bef95a497.26eaa.webp"
+    },
+    {
+      "name": "03",
+      "rect": {
+        "x": 1,
+        "y": 1,
+        "width": 56,
+        "height": 56
+      },
+      "originalSize": {
+        "width": 58,
+        "height": 58
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/blockBlast/native/41/4193b1d6-cb87-41a6-91ac-ad8bef95a497.26eaa.webp"
+    },
+    {
+      "name": "duan2",
+      "rect": {
+        "x": 1,
+        "y": 1,
+        "width": 220,
+        "height": 4
+      },
+      "originalSize": {
+        "width": 222,
+        "height": 6
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/blockBlast/native/41/4193b1d6-cb87-41a6-91ac-ad8bef95a497.26eaa.webp"
+    },
+    {
+      "name": "number05",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 455,
+        "height": 428
+      },
+      "originalSize": {
+        "width": 512,
+        "height": 512
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/blockBlast/native/41/4193b1d6-cb87-41a6-91ac-ad8bef95a497.26eaa.webp"
+    },
+    {
+      "name": "Excellect",
+      "rect": {
+        "x": 1,
+        "y": 1,
+        "width": 338,
+        "height": 58
+      },
+      "originalSize": {
+        "width": 340,
+        "height": 60
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/blockBlast/native/41/4193b1d6-cb87-41a6-91ac-ad8bef95a497.26eaa.webp"
+    },
+    {
+      "name": "light01",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 36,
+        "height": 36
+      },
+      "originalSize": {
+        "width": 36,
+        "height": 36
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/blockBlast/native/41/4193b1d6-cb87-41a6-91ac-ad8bef95a497.26eaa.webp"
+    },
+    {
+      "name": "Amazing",
+      "rect": {
+        "x": 1,
+        "y": 1,
+        "width": 260,
+        "height": 60
+      },
+      "originalSize": {
+        "width": 262,
+        "height": 62
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/blockBlast/native/41/4193b1d6-cb87-41a6-91ac-ad8bef95a497.26eaa.webp"
+    },
+    {
+      "name": "hert01",
+      "rect": {
+        "x": 1,
+        "y": 1,
+        "width": 144,
+        "height": 125
+      },
+      "originalSize": {
+        "width": 146,
+        "height": 127
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/blockBlast/native/41/4193b1d6-cb87-41a6-91ac-ad8bef95a497.26eaa.webp"
+    },
+    {
+      "name": "Great_red",
+      "rect": {
+        "x": 1,
+        "y": 1,
+        "width": 218,
+        "height": 55
+      },
+      "originalSize": {
+        "width": 220,
+        "height": 57
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/blockBlast/native/41/4193b1d6-cb87-41a6-91ac-ad8bef95a497.26eaa.webp"
+    },
+    {
+      "name": "01",
+      "rect": {
+        "x": 1,
+        "y": 1,
+        "width": 245,
+        "height": 250
+      },
+      "originalSize": {
+        "width": 247,
+        "height": 252
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/blockBlast/native/41/4193b1d6-cb87-41a6-91ac-ad8bef95a497.26eaa.webp"
+    },
+    {
+      "name": "Good_blue",
+      "rect": {
+        "x": 1,
+        "y": 1,
+        "width": 205,
+        "height": 58
+      },
+      "originalSize": {
+        "width": 207,
+        "height": 60
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/blockBlast/native/41/4193b1d6-cb87-41a6-91ac-ad8bef95a497.26eaa.webp"
+    },
+    {
+      "name": "kaung",
+      "rect": {
+        "x": 1,
+        "y": 1,
+        "width": 678,
+        "height": 118
+      },
+      "originalSize": {
+        "width": 680,
+        "height": 120
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/blockBlast/native/41/4193b1d6-cb87-41a6-91ac-ad8bef95a497.26eaa.webp"
+    },
+    {
+      "name": "Combo",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 312,
+        "height": 99
+      },
+      "originalSize": {
+        "width": 312,
+        "height": 99
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/blockBlast/native/41/4193b1d6-cb87-41a6-91ac-ad8bef95a497.26eaa.webp"
+    },
+    {
+      "name": "Unbelievable_blue",
+      "rect": {
+        "x": 1,
+        "y": 1,
+        "width": 492,
+        "height": 60
+      },
+      "originalSize": {
+        "width": 494,
+        "height": 62
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/blockBlast/native/41/4193b1d6-cb87-41a6-91ac-ad8bef95a497.26eaa.webp"
+    },
+    {
+      "name": "duan5",
+      "rect": {
+        "x": 1,
+        "y": 1,
+        "width": 81,
+        "height": 40
+      },
+      "originalSize": {
+        "width": 83,
+        "height": 42
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/blockBlast/native/41/4193b1d6-cb87-41a6-91ac-ad8bef95a497.26eaa.webp"
+    },
+    {
+      "name": "02",
+      "rect": {
+        "x": 1,
+        "y": 1,
+        "width": 184,
+        "height": 184
+      },
+      "originalSize": {
+        "width": 186,
+        "height": 186
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/blockBlast/native/41/4193b1d6-cb87-41a6-91ac-ad8bef95a497.26eaa.webp"
+    },
+    {
+      "name": "duan4",
+      "rect": {
+        "x": 1,
+        "y": 1,
+        "width": 267,
+        "height": 4
+      },
+      "originalSize": {
+        "width": 269,
+        "height": 6
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/blockBlast/native/41/4193b1d6-cb87-41a6-91ac-ad8bef95a497.26eaa.webp"
+    },
+    {
+      "name": "bg02",
+      "rect": {
+        "x": 125,
+        "y": 319,
+        "width": 100,
+        "height": 100
+      },
+      "originalSize": {
+        "width": 100,
+        "height": 100
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/blockBlast/native/16/164b89190.30070.webp"
+    },
+    {
+      "name": "GameOver",
+      "rect": {
+        "x": 425,
+        "y": 3,
+        "width": 442,
+        "height": 69
+      },
+      "originalSize": {
+        "width": 442,
+        "height": 69
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/blockBlast/native/16/164b89190.30070.webp"
+    },
+    {
+      "name": "adIcon",
+      "rect": {
+        "x": 195,
+        "y": 975,
+        "width": 55,
+        "height": 43
+      },
+      "originalSize": {
+        "width": 55,
+        "height": 43
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/blockBlast/native/16/164b89190.30070.webp"
+    },
+    {
+      "name": "6",
+      "rect": {
+        "x": 231,
+        "y": 319,
+        "width": 80,
+        "height": 80
+      },
+      "originalSize": {
+        "width": 80,
+        "height": 80
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/blockBlast/native/16/164b89190.30070.webp"
+    },
+    {
+      "name": "1",
+      "rect": {
+        "x": 231,
+        "y": 405,
+        "width": 80,
+        "height": 80
+      },
+      "originalSize": {
+        "width": 80,
+        "height": 80
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/blockBlast/native/16/164b89190.30070.webp"
+    },
+    {
+      "name": "3",
+      "rect": {
+        "x": 125,
+        "y": 425,
+        "width": 80,
+        "height": 80
+      },
+      "originalSize": {
+        "width": 80,
+        "height": 80
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/blockBlast/native/16/164b89190.30070.webp"
+    },
+    {
+      "name": "bg01",
+      "rect": {
+        "x": 123,
+        "y": 975,
+        "width": 10,
+        "height": 10
+      },
+      "originalSize": {
+        "width": 10,
+        "height": 10
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/blockBlast/native/16/164b89190.30070.webp"
+    },
+    {
+      "name": "ring_score_01",
+      "rect": {
+        "x": 137,
+        "y": 991,
+        "width": 52,
+        "height": 30
+      },
+      "originalSize": {
+        "width": 52,
+        "height": 30
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/blockBlast/native/16/164b89190.30070.webp"
+    },
+    {
+      "name": "next",
+      "rect": {
+        "x": 175,
+        "y": 577,
+        "width": 54,
+        "height": 63
+      },
+      "originalSize": {
+        "width": 54,
+        "height": 63
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/blockBlast/native/16/164b89190.30070.webp"
+    },
+    {
+      "name": "Best_Score",
+      "rect": {
+        "x": 500,
+        "y": 3,
+        "width": 412,
+        "height": 69
+      },
+      "originalSize": {
+        "width": 412,
+        "height": 69
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/blockBlast/native/16/164b89190.30070.webp"
+    },
+    {
+      "name": "REVIVE",
+      "rect": {
+        "x": 490,
+        "y": 657,
+        "width": 215,
+        "height": 50
+      },
+      "originalSize": {
+        "width": 215,
+        "height": 50
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/blockBlast/native/16/164b89190.30070.webp"
+    },
+    {
+      "name": "ring_02",
+      "rect": {
+        "x": 3,
+        "y": 3,
+        "width": 310,
+        "height": 310
+      },
+      "originalSize": {
+        "width": 310,
+        "height": 310
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/blockBlast/native/16/164b89190.30070.webp"
+    },
+    {
+      "name": "tipBg",
+      "rect": {
+        "x": 425,
+        "y": 560,
+        "width": 110,
+        "height": 91
+      },
+      "originalSize": {
+        "width": 110,
+        "height": 91
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/blockBlast/native/16/164b89190.30070.webp"
+    },
+    {
+      "name": "Refresh",
+      "rect": {
+        "x": 3,
+        "y": 319,
+        "width": 116,
+        "height": 116
+      },
+      "originalSize": {
+        "width": 116,
+        "height": 116
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/blockBlast/native/16/164b89190.30070.webp"
+    },
+    {
+      "name": "ring_01",
+      "rect": {
+        "x": 3,
+        "y": 669,
+        "width": 300,
+        "height": 300
+      },
+      "originalSize": {
+        "width": 300,
+        "height": 300
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/blockBlast/native/16/164b89190.30070.webp"
+    },
+    {
+      "name": "bg_score",
+      "rect": {
+        "x": 256,
+        "y": 975,
+        "width": 52,
+        "height": 32
+      },
+      "originalSize": {
+        "width": 52,
+        "height": 32
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/blockBlast/native/16/164b89190.30070.webp"
+    },
+    {
+      "name": "icon_energy",
+      "rect": {
+        "x": 541,
+        "y": 560,
+        "width": 32,
+        "height": 32
+      },
+      "originalSize": {
+        "width": 32,
+        "height": 32
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/blockBlast/native/16/164b89190.30070.webp"
+    },
+    {
+      "name": "2",
+      "rect": {
+        "x": 211,
+        "y": 491,
+        "width": 80,
+        "height": 80
+      },
+      "originalSize": {
+        "width": 80,
+        "height": 80
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/blockBlast/native/16/164b89190.30070.webp"
+    },
+    {
+      "name": "4",
+      "rect": {
+        "x": 3,
+        "y": 441,
+        "width": 80,
+        "height": 80
+      },
+      "originalSize": {
+        "width": 80,
+        "height": 80
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/blockBlast/native/16/164b89190.30070.webp"
+    },
+    {
+      "name": "Score",
+      "rect": {
+        "x": 3,
+        "y": 1000,
+        "width": 61,
+        "height": 19
+      },
+      "originalSize": {
+        "width": 61,
+        "height": 19
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/blockBlast/native/16/164b89190.30070.webp"
+    },
+    {
+      "name": "btn",
+      "rect": {
+        "x": 314,
+        "y": 669,
+        "width": 318,
+        "height": 108
+      },
+      "originalSize": {
+        "width": 318,
+        "height": 108
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/blockBlast/native/16/164b89190.30070.webp"
+    },
+    {
+      "name": "hand",
+      "rect": {
+        "x": 490,
+        "y": 878,
+        "width": 88,
+        "height": 95
+      },
+      "originalSize": {
+        "width": 88,
+        "height": 95
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/blockBlast/native/16/164b89190.30070.webp"
+    },
+    {
+      "name": "BestScore",
+      "rect": {
+        "x": 3,
+        "y": 975,
+        "width": 114,
+        "height": 19
+      },
+      "originalSize": {
+        "width": 114,
+        "height": 19
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/blockBlast/native/16/164b89190.30070.webp"
+    },
+    {
+      "name": "Score02",
+      "rect": {
+        "x": 70,
+        "y": 1000,
+        "width": 61,
+        "height": 19
+      },
+      "originalSize": {
+        "width": 61,
+        "height": 19
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/blockBlast/native/16/164b89190.30070.webp"
+    },
+    {
+      "name": "crown",
+      "rect": {
+        "x": 425,
+        "y": 451,
+        "width": 142,
+        "height": 103
+      },
+      "originalSize": {
+        "width": 142,
+        "height": 103
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/blockBlast/native/16/164b89190.30070.webp"
+    },
+    {
+      "name": "NoSpaceLeft",
+      "rect": {
+        "x": 428,
+        "y": 657,
+        "width": 317,
+        "height": 56
+      },
+      "originalSize": {
+        "width": 317,
+        "height": 56
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/blockBlast/native/16/164b89190.30070.webp"
+    },
+    {
+      "name": "3",
+      "rect": {
+        "x": 89,
+        "y": 511,
+        "width": 80,
+        "height": 80
+      },
+      "originalSize": {
+        "width": 80,
+        "height": 80
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/blockBlast/native/16/164b89190.30070.webp"
+    },
+    {
+      "name": "5",
+      "rect": {
+        "x": 3,
+        "y": 527,
+        "width": 80,
+        "height": 80
+      },
+      "originalSize": {
+        "width": 80,
+        "height": 80
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/blockBlast/native/16/164b89190.30070.webp"
+    },
+    {
+      "name": "1",
+      "rect": {
+        "x": 319,
+        "y": 3,
+        "width": 100,
+        "height": 660
+      },
+      "originalSize": {
+        "width": 100,
+        "height": 660
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/blockBlast/native/16/164b89190.30070.webp"
+    },
+    {
+      "name": "hert03",
+      "rect": {
+        "x": 1,
+        "y": 1,
+        "width": 308,
+        "height": 254
+      },
+      "originalSize": {
+        "width": 310,
+        "height": 256
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/blockBlast/native/70/70a72b1e-931e-4e57-bf2a-2851580f17f2.b6949.webp"
+    },
+    {
+      "name": "hert02",
+      "rect": {
+        "x": 1,
+        "y": 1,
+        "width": 240,
+        "height": 204
+      },
+      "originalSize": {
+        "width": 242,
+        "height": 206
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/blockBlast/native/70/70a72b1e-931e-4e57-bf2a-2851580f17f2.b6949.webp"
+    },
+    {
+      "name": "number03",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 96,
+        "height": 238
+      },
+      "originalSize": {
+        "width": 128,
+        "height": 256
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/blockBlast/native/1f/1fba04c0-3ceb-4f69-9a3a-d87a76b2fa27.b8388.webp"
+    }
+  ]
 }

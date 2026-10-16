@@ -1,18 +1,84 @@
 {
-  "gameCode": "bubbleGun",
   "playId": 24,
-  "namespace": "com.nextai.technology.antistress.games.bubbleGun",
-  "sourceBundle": "bubbleGun",
-  "totalFiles": 7,
-  "textureCount": 2,
-  "audioCount": 1,
-  "jsonCount": 2,
-  "textures": [
+  "code": "bubbleGun",
+  "bundle": "bubbleGun",
+  "iconUrl": "/assets/assets/UI_2/native/38/38c4dbb3-42ce-4566-84e9-c56b5cd81cae.90914.webp",
+  "textureCount": 3,
+  "audioCount": 6,
+  "spriteFrameCount": 4,
+  "textureAssets": [
+    "/assets/assets/UI_2/native/38/38c4dbb3-42ce-4566-84e9-c56b5cd81cae.90914.webp",
     "/assets/assets/bubbleGun/native/17/17e7ea11d.d57d6.webp",
     "/assets/assets/bubbleGun/native/24/24c419ea-63a8-4ea1-a9d0-7fc469489bbc.841f5.png"
   ],
-  "audios": [
-    "/assets/assets/bubbleGun/native/f9/f97c42c0-822b-43ba-96ba-7c2666284d6e.69c80.mp3"
+  "audioAssets": [
+    "/assets/assets/bubbleGun/native/f9/f97c42c0-822b-43ba-96ba-7c2666284d6e.69c80.mp3",
+    "/assets/assets/audio/native/06/060b50f3-a24e-46f0-944f-5e9ec8d70475.93b45.wav",
+    "/assets/assets/audio/native/09/0907ccca-363f-4959-8ceb-b7c6a39f70e8.ada42.wav",
+    "/assets/assets/audio/native/2e/2ea443d5-ad23-43e6-aa80-9dd9f2b30b55.ab05b.mp3",
+    "/assets/assets/audio/native/33/33ac4150-8345-461e-b811-f0df056ef2db.5afeb.wav",
+    "/assets/assets/audio/native/46/468d1e58-8c84-42c5-b338-3f59af5b3493.a6d09.mp3"
   ],
-  "relativeDecompiledBase": "../../../../SOURCE/Decompiled/resources/assets/assets/bubbleGun"
+  "spriteFrames": [
+    {
+      "name": "paopao",
+      "rect": {
+        "x": 3,
+        "y": 403,
+        "width": 100,
+        "height": 100
+      },
+      "originalSize": {
+        "width": 100,
+        "height": 100
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/bubbleGun/native/17/17e7ea11d.d57d6.webp"
+    },
+    {
+      "name": "beijing",
+      "rect": {
+        "x": 3,
+        "y": 3,
+        "width": 540,
+        "height": 851
+      },
+      "originalSize": {
+        "width": 540,
+        "height": 851
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/bubbleGun/native/17/17e7ea11d.d57d6.webp"
+    },
+    {
+      "name": "atom",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 31,
+        "height": 31
+      },
+      "originalSize": {
+        "width": 31,
+        "height": 31
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/bubbleGun/native/17/17e7ea11d.d57d6.webp"
+    },
+    {
+      "name": "paopaogun",
+      "rect": {
+        "x": 3,
+        "y": 3,
+        "width": 437,
+        "height": 394
+      },
+      "originalSize": {
+        "width": 438,
+        "height": 396
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/bubbleGun/native/17/17e7ea11d.d57d6.webp"
+    }
+  ]
 }

@@ -5,6 +5,6 @@
   "healthUrl": "http://localhost:3188/api/v1/health",
   "webGamesUrl": "http://localhost:3188/web-games",
   "standaloneGamesUrl": "http://localhost:3188/games",
-  "updatedAt": "2026-10-16T11:04:38.180Z",
+  "updatedAt": "2026-10-16T12:44:42.060Z",
   "vendor": "NextAI Global Technology Solution"
 }

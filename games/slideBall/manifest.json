@@ -16,18 +16,17 @@
   "defaultUnlocked": true,
   "unlockKeyCost": 0,
   "emoji": "🎱",
+  "paletteIndex": 1,
   "archetype": "Sliding Tile Channel Path Puzzle",
   "controls": "Tap or drag wooden track tiles into the empty space to connect Start to Goal",
   "descriptionEn": "100 sliding tile puzzles where you align straight and curved pipe channels to roll the steel ball home.",
   "descriptionVi": "100 cấp độ trượt các ô đường ống gỗ để dẫn bóng thép lăn vào lỗ đích.",
   "descriptionCn": "100关滑动拼图解谜，移动轨道方块连通起点与终点让钢球顺利滚入。",
-  "audioAssets": [
-    "/assets/assets/slideBall/native/24/241d45ea-82e2-4daa-8bd8-88f7a013f512.81f1d.mp3",
-    "/assets/assets/slideBall/native/88/88964e64-5a83-4a59-a471-49d92b4a0984.fb529.mp3",
-    "/assets/assets/slideBall/native/92/9219604a-9a52-4a78-8565-6d69abba0846.b46f9.mp3",
-    "/assets/assets/slideBall/native/9f/9f4a23c5-91ed-467b-a113-7c48cae1917e.cb671.mp3"
-  ],
+  "namespace": "com.nextai.technology.antistress.games.slideBall",
+  "standaloneUrl": "/games/slideBall/index.html",
+  "portalHashUrl": "#game=slideBall",
   "textureAssets": [
+    "/assets/assets/UI_2/native/fc/fc447112-58ad-4691-81ac-20dd08b87019.56da3.webp",
     "/assets/assets/slideBall/native/11/11bdc4b0-64a8-4eb7-a2a7-9fb9e233e977.65417.png",
     "/assets/assets/slideBall/native/15/158e7e52-3220-4cd7-9694-713e0e6e8278.7661e.png",
     "/assets/assets/slideBall/native/17/17c90a5e5.f6d5a.webp",
@@ -37,14 +36,556 @@
     "/assets/assets/slideBall/native/af/af380fd1-7b5e-426b-a203-63e2683bd230.2190f.webp",
     "/assets/assets/slideBall/native/bd/bd1bcaba-bd7d-4a71-b143-997c882383e4.17df6.png"
   ],
-  "namespace": "com.nextai.technology.antistress.games.slideBall",
-  "adTestConfig": {
-    "provider": "Google AdMob Official Test Suite (NextAI Sanitized)",
-    "appId": "ca-app-pub-3940256099942544~3347511713",
-    "bannerUnitId": "ca-app-pub-3940256099942544/6300978111",
-    "interstitialUnitId": "ca-app-pub-3940256099942544/1033173712",
-    "rewardedUnitId": "ca-app-pub-3940256099942544/5224354917",
-    "nativeAdvancedUnitId": "ca-app-pub-3940256099942544/2247696110",
-    "appOpenUnitId": "ca-app-pub-3940256099942544/9257395921"
-  }
+  "audioAssets": [
+    "/assets/assets/slideBall/native/24/241d45ea-82e2-4daa-8bd8-88f7a013f512.81f1d.mp3",
+    "/assets/assets/slideBall/native/88/88964e64-5a83-4a59-a471-49d92b4a0984.fb529.mp3",
+    "/assets/assets/slideBall/native/92/9219604a-9a52-4a78-8565-6d69abba0846.b46f9.mp3",
+    "/assets/assets/slideBall/native/9f/9f4a23c5-91ed-467b-a113-7c48cae1917e.cb671.mp3",
+    "/assets/assets/audio/native/06/060b50f3-a24e-46f0-944f-5e9ec8d70475.93b45.wav",
+    "/assets/assets/audio/native/09/0907ccca-363f-4959-8ceb-b7c6a39f70e8.ada42.wav"
+  ],
+  "bundleTotalFiles": 54,
+  "iconUrl": "/assets/assets/UI_2/native/fc/fc447112-58ad-4691-81ac-20dd08b87019.56da3.webp",
+  "spriteFrames": [
+    {
+      "name": "3",
+      "rect": {
+        "x": 106,
+        "y": 553,
+        "width": 113,
+        "height": 115
+      },
+      "originalSize": {
+        "width": 113,
+        "height": 115
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/slideBall/native/17/17c90a5e5.f6d5a.webp"
+    },
+    {
+      "name": "7",
+      "rect": {
+        "x": 122,
+        "y": 3,
+        "width": 116,
+        "height": 97
+      },
+      "originalSize": {
+        "width": 116,
+        "height": 97
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/slideBall/native/17/17c90a5e5.f6d5a.webp"
+    },
+    {
+      "name": "8",
+      "rect": {
+        "x": 3,
+        "y": 553,
+        "width": 116,
+        "height": 97
+      },
+      "originalSize": {
+        "width": 116,
+        "height": 97
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/slideBall/native/17/17c90a5e5.f6d5a.webp"
+    },
+    {
+      "name": "13",
+      "rect": {
+        "x": 3,
+        "y": 3,
+        "width": 133,
+        "height": 113
+      },
+      "originalSize": {
+        "width": 133,
+        "height": 113
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/slideBall/native/17/17c90a5e5.f6d5a.webp"
+    },
+    {
+      "name": "11",
+      "rect": {
+        "x": 121,
+        "y": 403,
+        "width": 97,
+        "height": 115
+      },
+      "originalSize": {
+        "width": 97,
+        "height": 115
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/slideBall/native/17/17c90a5e5.f6d5a.webp"
+    },
+    {
+      "name": "14",
+      "rect": {
+        "x": 3,
+        "y": 142,
+        "width": 133,
+        "height": 97
+      },
+      "originalSize": {
+        "width": 133,
+        "height": 97
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/slideBall/native/17/17c90a5e5.f6d5a.webp"
+    },
+    {
+      "name": "10",
+      "rect": {
+        "x": 106,
+        "y": 142,
+        "width": 114,
+        "height": 115
+      },
+      "originalSize": {
+        "width": 114,
+        "height": 115
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/slideBall/native/17/17c90a5e5.f6d5a.webp"
+    },
+    {
+      "name": "9",
+      "rect": {
+        "x": 105,
+        "y": 281,
+        "width": 116,
+        "height": 115
+      },
+      "originalSize": {
+        "width": 116,
+        "height": 115
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/slideBall/native/17/17c90a5e5.f6d5a.webp"
+    },
+    {
+      "name": "4",
+      "rect": {
+        "x": 123,
+        "y": 672,
+        "width": 97,
+        "height": 97
+      },
+      "originalSize": {
+        "width": 97,
+        "height": 97
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/slideBall/native/17/17c90a5e5.f6d5a.webp"
+    },
+    {
+      "name": "6",
+      "rect": {
+        "x": 3,
+        "y": 796,
+        "width": 97,
+        "height": 115
+      },
+      "originalSize": {
+        "width": 97,
+        "height": 115
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/slideBall/native/17/17c90a5e5.f6d5a.webp"
+    },
+    {
+      "name": "0",
+      "rect": {
+        "x": 3,
+        "y": 420,
+        "width": 127,
+        "height": 112
+      },
+      "originalSize": {
+        "width": 127,
+        "height": 112
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/slideBall/native/17/17c90a5e5.f6d5a.webp"
+    },
+    {
+      "name": "1",
+      "rect": {
+        "x": 3,
+        "y": 917,
+        "width": 113,
+        "height": 97
+      },
+      "originalSize": {
+        "width": 113,
+        "height": 97
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/slideBall/native/17/17c90a5e5.f6d5a.webp"
+    },
+    {
+      "name": "12",
+      "rect": {
+        "x": 3,
+        "y": 675,
+        "width": 114,
+        "height": 115
+      },
+      "originalSize": {
+        "width": 114,
+        "height": 115
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/slideBall/native/17/17c90a5e5.f6d5a.webp"
+    },
+    {
+      "name": "15",
+      "rect": {
+        "x": 3,
+        "y": 281,
+        "width": 133,
+        "height": 96
+      },
+      "originalSize": {
+        "width": 133,
+        "height": 96
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/slideBall/native/17/17c90a5e5.f6d5a.webp"
+    },
+    {
+      "name": "2",
+      "rect": {
+        "x": 106,
+        "y": 796,
+        "width": 113,
+        "height": 97
+      },
+      "originalSize": {
+        "width": 113,
+        "height": 97
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/slideBall/native/17/17c90a5e5.f6d5a.webp"
+    },
+    {
+      "name": "5",
+      "rect": {
+        "x": 122,
+        "y": 899,
+        "width": 97,
+        "height": 97
+      },
+      "originalSize": {
+        "width": 97,
+        "height": 97
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/slideBall/native/17/17c90a5e5.f6d5a.webp"
+    },
+    {
+      "name": "橙-凸起",
+      "rect": {
+        "x": 3,
+        "y": 211,
+        "width": 97,
+        "height": 98
+      },
+      "originalSize": {
+        "width": 97,
+        "height": 98
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/slideBall/native/1c/1cd1e6be2.c2512.webp"
+    },
+    {
+      "name": "SP_Ball",
+      "rect": {
+        "x": 3,
+        "y": 623,
+        "width": 95,
+        "height": 95
+      },
+      "originalSize": {
+        "width": 95,
+        "height": 95
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/slideBall/native/1c/1cd1e6be2.c2512.webp"
+    },
+    {
+      "name": "红-圆球",
+      "rect": {
+        "x": 104,
+        "y": 623,
+        "width": 84,
+        "height": 84
+      },
+      "originalSize": {
+        "width": 84,
+        "height": 84
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/slideBall/native/1c/1cd1e6be2.c2512.webp"
+    },
+    {
+      "name": "红-凹陷",
+      "rect": {
+        "x": 3,
+        "y": 3,
+        "width": 98,
+        "height": 98
+      },
+      "originalSize": {
+        "width": 98,
+        "height": 98
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/slideBall/native/1c/1cd1e6be2.c2512.webp"
+    },
+    {
+      "name": "绿-圆球",
+      "rect": {
+        "x": 104,
+        "y": 713,
+        "width": 84,
+        "height": 84
+      },
+      "originalSize": {
+        "width": 84,
+        "height": 84
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/slideBall/native/1c/1cd1e6be2.c2512.webp"
+    },
+    {
+      "name": "粉-凹陷",
+      "rect": {
+        "x": 107,
+        "y": 3,
+        "width": 98,
+        "height": 98
+      },
+      "originalSize": {
+        "width": 98,
+        "height": 98
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/slideBall/native/1c/1cd1e6be2.c2512.webp"
+    },
+    {
+      "name": "SP_Normal",
+      "rect": {
+        "x": 3,
+        "y": 520,
+        "width": 97,
+        "height": 97
+      },
+      "originalSize": {
+        "width": 97,
+        "height": 97
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/slideBall/native/1c/1cd1e6be2.c2512.webp"
+    },
+    {
+      "name": "绿-凸起",
+      "rect": {
+        "x": 107,
+        "y": 211,
+        "width": 97,
+        "height": 98
+      },
+      "originalSize": {
+        "width": 97,
+        "height": 98
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/slideBall/native/1c/1cd1e6be2.c2512.webp"
+    },
+    {
+      "name": "蓝-圆球",
+      "rect": {
+        "x": 3,
+        "y": 724,
+        "width": 84,
+        "height": 84
+      },
+      "originalSize": {
+        "width": 84,
+        "height": 84
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/slideBall/native/1c/1cd1e6be2.c2512.webp"
+    },
+    {
+      "name": "SP_Silde",
+      "rect": {
+        "x": 3,
+        "y": 314,
+        "width": 98,
+        "height": 97
+      },
+      "originalSize": {
+        "width": 98,
+        "height": 97
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/slideBall/native/1c/1cd1e6be2.c2512.webp"
+    },
+    {
+      "name": "蓝-凹陷",
+      "rect": {
+        "x": 3,
+        "y": 107,
+        "width": 98,
+        "height": 98
+      },
+      "originalSize": {
+        "width": 98,
+        "height": 98
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/slideBall/native/1c/1cd1e6be2.c2512.webp"
+    },
+    {
+      "name": "橙-凹陷",
+      "rect": {
+        "x": 106,
+        "y": 520,
+        "width": 97,
+        "height": 97
+      },
+      "originalSize": {
+        "width": 97,
+        "height": 97
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/slideBall/native/1c/1cd1e6be2.c2512.webp"
+    },
+    {
+      "name": "蓝-凸起",
+      "rect": {
+        "x": 107,
+        "y": 314,
+        "width": 97,
+        "height": 98
+      },
+      "originalSize": {
+        "width": 97,
+        "height": 98
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/slideBall/native/1c/1cd1e6be2.c2512.webp"
+    },
+    {
+      "name": "粉-凸起",
+      "rect": {
+        "x": 107,
+        "y": 107,
+        "width": 98,
+        "height": 98
+      },
+      "originalSize": {
+        "width": 98,
+        "height": 98
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/slideBall/native/1c/1cd1e6be2.c2512.webp"
+    },
+    {
+      "name": "橙-圆球",
+      "rect": {
+        "x": 93,
+        "y": 803,
+        "width": 84,
+        "height": 84
+      },
+      "originalSize": {
+        "width": 84,
+        "height": 84
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/slideBall/native/1c/1cd1e6be2.c2512.webp"
+    },
+    {
+      "name": "粉-圆球",
+      "rect": {
+        "x": 3,
+        "y": 814,
+        "width": 84,
+        "height": 84
+      },
+      "originalSize": {
+        "width": 84,
+        "height": 84
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/slideBall/native/1c/1cd1e6be2.c2512.webp"
+    },
+    {
+      "name": "紫-凸起",
+      "rect": {
+        "x": 3,
+        "y": 417,
+        "width": 98,
+        "height": 97
+      },
+      "originalSize": {
+        "width": 98,
+        "height": 97
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/slideBall/native/1c/1cd1e6be2.c2512.webp"
+    },
+    {
+      "name": "绿-凹陷",
+      "rect": {
+        "x": 107,
+        "y": 417,
+        "width": 97,
+        "height": 98
+      },
+      "originalSize": {
+        "width": 97,
+        "height": 98
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/slideBall/native/1c/1cd1e6be2.c2512.webp"
+    },
+    {
+      "name": "hand",
+      "rect": {
+        "x": 697,
+        "y": 881,
+        "width": 88,
+        "height": 95
+      },
+      "originalSize": {
+        "width": 88,
+        "height": 95
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/resources/native/16/164db102b.460f7.webp"
+    },
+    {
+      "name": "dottedLine2",
+      "rect": {
+        "x": 591,
+        "y": 985,
+        "width": 300,
+        "height": 16
+      },
+      "originalSize": {
+        "width": 300,
+        "height": 16
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/resources/native/16/164db102b.460f7.webp"
+    }
+  ]
 }

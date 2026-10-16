@@ -1,17 +1,53 @@
 {
-  "gameCode": "razor",
   "playId": 21,
-  "namespace": "com.nextai.technology.antistress.games.razor",
-  "sourceBundle": "razor",
-  "totalFiles": 7,
-  "textureCount": 1,
-  "audioCount": 1,
-  "jsonCount": 3,
-  "textures": [
+  "code": "razor",
+  "bundle": "razor",
+  "iconUrl": "/assets/assets/UI_2/native/b3/b3d37461-5b84-4539-ac8f-e0ddbfe6d7f4.2ffe4.webp",
+  "textureCount": 2,
+  "audioCount": 6,
+  "spriteFrameCount": 2,
+  "textureAssets": [
+    "/assets/assets/UI_2/native/b3/b3d37461-5b84-4539-ac8f-e0ddbfe6d7f4.2ffe4.webp",
     "/assets/assets/razor/native/4e/4e71fccb-5dbb-49fe-a0aa-beebaafe3383.b91bd.webp"
   ],
-  "audios": [
-    "/assets/assets/razor/native/fb/fb346c2b-4445-438b-87e5-319b092c31d0.278c5.mp3"
+  "audioAssets": [
+    "/assets/assets/razor/native/fb/fb346c2b-4445-438b-87e5-319b092c31d0.278c5.mp3",
+    "/assets/assets/audio/native/06/060b50f3-a24e-46f0-944f-5e9ec8d70475.93b45.wav",
+    "/assets/assets/audio/native/09/0907ccca-363f-4959-8ceb-b7c6a39f70e8.ada42.wav",
+    "/assets/assets/audio/native/2e/2ea443d5-ad23-43e6-aa80-9dd9f2b30b55.ab05b.mp3",
+    "/assets/assets/audio/native/33/33ac4150-8345-461e-b811-f0df056ef2db.5afeb.wav",
+    "/assets/assets/audio/native/46/468d1e58-8c84-42c5-b338-3f59af5b3493.a6d09.mp3"
   ],
-  "relativeDecompiledBase": "../../../../SOURCE/Decompiled/resources/assets/assets/razor"
+  "spriteFrames": [
+    {
+      "name": "beijing",
+      "rect": {
+        "x": 3,
+        "y": 3,
+        "width": 540,
+        "height": 851
+      },
+      "originalSize": {
+        "width": 540,
+        "height": 851
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/resources/native/16/164db102b.460f7.webp"
+    },
+    {
+      "name": "tuizi",
+      "rect": {
+        "x": 1,
+        "y": 1,
+        "width": 213,
+        "height": 662
+      },
+      "originalSize": {
+        "width": 215,
+        "height": 663
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/resources/native/16/164db102b.460f7.webp"
+    }
+  ]
 }

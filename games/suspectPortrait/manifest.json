@@ -12,20 +12,20 @@
   ],
   "recordType": "catch_count",
   "defaultSort": 12,
-  "defaultUnlocked": false,
+  "defaultUnlocked": true,
   "unlockKeyCost": 3,
   "emoji": "🕵️",
+  "paletteIndex": 5,
   "archetype": "Police Witness Sketch & Suspect Lineup Identification",
   "controls": "Memorize the witness portrait traits (hair, glasses, expression, hat) and tap the matching suspect",
   "descriptionEn": "Compare the police witness composite sketch against the suspect lineup to arrest the right culprit!",
   "descriptionVi": "Quan sát bức phác họa của nhân chứng và指认 đúng nghi phạm trong hàng đối질.",
   "descriptionCn": "根据目击者提供的特征画像，在嫌疑人队列中找出真正的罪犯！",
-  "audioAssets": [
-    "/assets/assets/suspect/native/37/37e132e5-d3a3-4b58-ad09-ba8080b5df69.818cb.mp3",
-    "/assets/assets/suspect/native/6a/6ac15267-ab75-46ef-97d8-4f37ab688fef.1bb28.mp3",
-    "/assets/assets/suspect/native/9b/9b61f53b-8bce-4360-a8b0-0e2a59a986e3.8f892.mp3"
-  ],
+  "namespace": "com.nextai.technology.antistress.games.suspectPortrait",
+  "standaloneUrl": "/games/suspectPortrait/index.html",
+  "portalHashUrl": "#game=suspectPortrait",
   "textureAssets": [
+    "/assets/assets/UI_2/native/87/874abea6-a496-49b8-9a6a-e5f67ca0fd82.766de.webp",
     "/assets/assets/suspect/native/11/114cb7d82.3369e.webp",
     "/assets/assets/suspect/native/14/14b3ae9ed.17dbf.webp",
     "/assets/assets/suspect/native/14/14b4899d9.ac815.webp",
@@ -33,14 +33,496 @@
     "/assets/assets/suspect/native/1f/1f9cb3fcb.dddce.webp",
     "/assets/assets/suspect/native/7d/7d8f9b89-4fd1-4c9f-a3ab-38ec7cded7ca.cea68.png"
   ],
-  "namespace": "com.nextai.technology.antistress.games.suspectPortrait",
-  "adTestConfig": {
-    "provider": "Google AdMob Official Test Suite (NextAI Sanitized)",
-    "appId": "ca-app-pub-3940256099942544~3347511713",
-    "bannerUnitId": "ca-app-pub-3940256099942544/6300978111",
-    "interstitialUnitId": "ca-app-pub-3940256099942544/1033173712",
-    "rewardedUnitId": "ca-app-pub-3940256099942544/5224354917",
-    "nativeAdvancedUnitId": "ca-app-pub-3940256099942544/2247696110",
-    "appOpenUnitId": "ca-app-pub-3940256099942544/9257395921"
-  }
+  "audioAssets": [
+    "/assets/assets/suspect/native/37/37e132e5-d3a3-4b58-ad09-ba8080b5df69.818cb.mp3",
+    "/assets/assets/suspect/native/6a/6ac15267-ab75-46ef-97d8-4f37ab688fef.1bb28.mp3",
+    "/assets/assets/suspect/native/9b/9b61f53b-8bce-4360-a8b0-0e2a59a986e3.8f892.mp3",
+    "/assets/assets/audio/native/06/060b50f3-a24e-46f0-944f-5e9ec8d70475.93b45.wav",
+    "/assets/assets/audio/native/09/0907ccca-363f-4959-8ceb-b7c6a39f70e8.ada42.wav",
+    "/assets/assets/audio/native/2e/2ea443d5-ad23-43e6-aa80-9dd9f2b30b55.ab05b.mp3"
+  ],
+  "bundleTotalFiles": 21,
+  "iconUrl": "/assets/assets/UI_2/native/87/874abea6-a496-49b8-9a6a-e5f67ca0fd82.766de.webp",
+  "spriteFrames": [
+    {
+      "name": "d4",
+      "rect": {
+        "x": 3,
+        "y": 553,
+        "width": 269,
+        "height": 94
+      },
+      "originalSize": {
+        "width": 271,
+        "height": 96
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/suspect/native/11/114cb7d82.3369e.webp"
+    },
+    {
+      "name": "d3",
+      "rect": {
+        "x": 235,
+        "y": 709,
+        "width": 237,
+        "height": 125
+      },
+      "originalSize": {
+        "width": 239,
+        "height": 127
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/suspect/native/11/114cb7d82.3369e.webp"
+    },
+    {
+      "name": "dh",
+      "rect": {
+        "x": 3,
+        "y": 3,
+        "width": 269,
+        "height": 492
+      },
+      "originalSize": {
+        "width": 269,
+        "height": 493
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/suspect/native/11/114cb7d82.3369e.webp"
+    },
+    {
+      "name": "d",
+      "rect": {
+        "x": 3,
+        "y": 278,
+        "width": 269,
+        "height": 492
+      },
+      "originalSize": {
+        "width": 269,
+        "height": 493
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/suspect/native/11/114cb7d82.3369e.webp"
+    },
+    {
+      "name": "d2",
+      "rect": {
+        "x": 103,
+        "y": 553,
+        "width": 265,
+        "height": 126
+      },
+      "originalSize": {
+        "width": 267,
+        "height": 128
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/suspect/native/11/114cb7d82.3369e.webp"
+    },
+    {
+      "name": "d1",
+      "rect": {
+        "x": 235,
+        "y": 553,
+        "width": 257,
+        "height": 150
+      },
+      "originalSize": {
+        "width": 259,
+        "height": 153
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/suspect/native/11/114cb7d82.3369e.webp"
+    },
+    {
+      "name": "bg2",
+      "rect": {
+        "x": 3,
+        "y": 3,
+        "width": 920,
+        "height": 514
+      },
+      "originalSize": {
+        "width": 920,
+        "height": 514
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/suspect/native/14/14b3ae9ed.17dbf.webp"
+    },
+    {
+      "name": "img_IronFence",
+      "rect": {
+        "x": 716,
+        "y": 192,
+        "width": 50,
+        "height": 100
+      },
+      "originalSize": {
+        "width": 50,
+        "height": 100
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/suspect/native/14/14b3ae9ed.17dbf.webp"
+    },
+    {
+      "name": "×",
+      "rect": {
+        "x": 760,
+        "y": 768,
+        "width": 101,
+        "height": 101
+      },
+      "originalSize": {
+        "width": 101,
+        "height": 101
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/suspect/native/14/14b3ae9ed.17dbf.webp"
+    },
+    {
+      "name": "底部的大圆",
+      "rect": {
+        "x": 523,
+        "y": 523,
+        "width": 239,
+        "height": 239
+      },
+      "originalSize": {
+        "width": 239,
+        "height": 239
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/suspect/native/14/14b3ae9ed.17dbf.webp"
+    },
+    {
+      "name": "正确",
+      "rect": {
+        "x": 523,
+        "y": 3,
+        "width": 514,
+        "height": 187
+      },
+      "originalSize": {
+        "width": 514,
+        "height": 187
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/suspect/native/14/14b3ae9ed.17dbf.webp"
+    },
+    {
+      "name": "hand",
+      "rect": {
+        "x": 760,
+        "y": 875,
+        "width": 88,
+        "height": 95
+      },
+      "originalSize": {
+        "width": 88,
+        "height": 95
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/suspect/native/14/14b3ae9ed.17dbf.webp"
+    },
+    {
+      "name": "yes",
+      "rect": {
+        "x": 716,
+        "y": 3,
+        "width": 183,
+        "height": 138
+      },
+      "originalSize": {
+        "width": 183,
+        "height": 138
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/suspect/native/14/14b3ae9ed.17dbf.webp"
+    },
+    {
+      "name": "选择正确",
+      "rect": {
+        "x": 523,
+        "y": 768,
+        "width": 231,
+        "height": 231
+      },
+      "originalSize": {
+        "width": 231,
+        "height": 231
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/suspect/native/14/14b3ae9ed.17dbf.webp"
+    },
+    {
+      "name": "c4",
+      "rect": {
+        "x": 3,
+        "y": 3,
+        "width": 259,
+        "height": 94
+      },
+      "originalSize": {
+        "width": 263,
+        "height": 96
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/suspect/native/14/14b4899d9.ac815.webp"
+    },
+    {
+      "name": "c",
+      "rect": {
+        "x": 3,
+        "y": 386,
+        "width": 275,
+        "height": 463
+      },
+      "originalSize": {
+        "width": 275,
+        "height": 464
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/suspect/native/14/14b4899d9.ac815.webp"
+    },
+    {
+      "name": "ch",
+      "rect": {
+        "x": 3,
+        "y": 667,
+        "width": 275,
+        "height": 463
+      },
+      "originalSize": {
+        "width": 275,
+        "height": 464
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/suspect/native/14/14b4899d9.ac815.webp"
+    },
+    {
+      "name": "c2",
+      "rect": {
+        "x": 3,
+        "y": 254,
+        "width": 275,
+        "height": 126
+      },
+      "originalSize": {
+        "width": 277,
+        "height": 128
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/suspect/native/14/14b4899d9.ac815.webp"
+    },
+    {
+      "name": "c1",
+      "rect": {
+        "x": 3,
+        "y": 103,
+        "width": 271,
+        "height": 121
+      },
+      "originalSize": {
+        "width": 273,
+        "height": 124
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/suspect/native/14/14b4899d9.ac815.webp"
+    },
+    {
+      "name": "c3",
+      "rect": {
+        "x": 280,
+        "y": 3,
+        "width": 245,
+        "height": 125
+      },
+      "originalSize": {
+        "width": 248,
+        "height": 127
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/suspect/native/14/14b4899d9.ac815.webp"
+    },
+    {
+      "name": "b",
+      "rect": {
+        "x": 361,
+        "y": 3,
+        "width": 350,
+        "height": 460
+      },
+      "originalSize": {
+        "width": 352,
+        "height": 460
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/suspect/native/1e/1e6dafb68.7737e.webp"
+    },
+    {
+      "name": "b4",
+      "rect": {
+        "x": 3,
+        "y": 469,
+        "width": 351,
+        "height": 94
+      },
+      "originalSize": {
+        "width": 354,
+        "height": 96
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/suspect/native/1e/1e6dafb68.7737e.webp"
+    },
+    {
+      "name": "b1",
+      "rect": {
+        "x": 338,
+        "y": 601,
+        "width": 253,
+        "height": 118
+      },
+      "originalSize": {
+        "width": 255,
+        "height": 120
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/suspect/native/1e/1e6dafb68.7737e.webp"
+    },
+    {
+      "name": "b3",
+      "rect": {
+        "x": 3,
+        "y": 569,
+        "width": 329,
+        "height": 125
+      },
+      "originalSize": {
+        "width": 332,
+        "height": 127
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/suspect/native/1e/1e6dafb68.7737e.webp"
+    },
+    {
+      "name": "bh",
+      "rect": {
+        "x": 3,
+        "y": 3,
+        "width": 352,
+        "height": 460
+      },
+      "originalSize": {
+        "width": 352,
+        "height": 460
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/suspect/native/1e/1e6dafb68.7737e.webp"
+    },
+    {
+      "name": "b2",
+      "rect": {
+        "x": 360,
+        "y": 469,
+        "width": 263,
+        "height": 126
+      },
+      "originalSize": {
+        "width": 265,
+        "height": 128
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/suspect/native/1e/1e6dafb68.7737e.webp"
+    },
+    {
+      "name": "a",
+      "rect": {
+        "x": 3,
+        "y": 415,
+        "width": 288,
+        "height": 485
+      },
+      "originalSize": {
+        "width": 289,
+        "height": 485
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/suspect/native/1f/1f9cb3fcb.dddce.webp"
+    },
+    {
+      "name": "a3",
+      "rect": {
+        "x": 250,
+        "y": 3,
+        "width": 224,
+        "height": 125
+      },
+      "originalSize": {
+        "width": 226,
+        "height": 127
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/suspect/native/1f/1f9cb3fcb.dddce.webp"
+    },
+    {
+      "name": "a1",
+      "rect": {
+        "x": 3,
+        "y": 266,
+        "width": 288,
+        "height": 143
+      },
+      "originalSize": {
+        "width": 291,
+        "height": 145
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/suspect/native/1f/1f9cb3fcb.dddce.webp"
+    },
+    {
+      "name": "a2",
+      "rect": {
+        "x": 3,
+        "y": 134,
+        "width": 278,
+        "height": 126
+      },
+      "originalSize": {
+        "width": 281,
+        "height": 128
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/suspect/native/1f/1f9cb3fcb.dddce.webp"
+    },
+    {
+      "name": "ah",
+      "rect": {
+        "x": 3,
+        "y": 709,
+        "width": 288,
+        "height": 485
+      },
+      "originalSize": {
+        "width": 289,
+        "height": 485
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/suspect/native/1f/1f9cb3fcb.dddce.webp"
+    },
+    {
+      "name": "a4",
+      "rect": {
+        "x": 3,
+        "y": 3,
+        "width": 241,
+        "height": 94
+      },
+      "originalSize": {
+        "width": 243,
+        "height": 96
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/suspect/native/1f/1f9cb3fcb.dddce.webp"
+    }
+  ]
 }

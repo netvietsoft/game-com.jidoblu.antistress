@@ -1,17 +1,83 @@
 {
-  "gameCode": "ironBlock",
   "playId": 20,
-  "namespace": "com.nextai.technology.antistress.games.ironBlock",
-  "sourceBundle": "feCube",
-  "totalFiles": 10,
-  "textureCount": 1,
-  "audioCount": 1,
-  "jsonCount": 7,
-  "textures": [
+  "code": "ironBlock",
+  "bundle": "feCube",
+  "iconUrl": "/assets/assets/UI_2/native/9a/9a49320c-cde1-41f4-bfee-538615c9eb41.97411.webp",
+  "textureCount": 2,
+  "audioCount": 6,
+  "spriteFrameCount": 4,
+  "textureAssets": [
+    "/assets/assets/UI_2/native/9a/9a49320c-cde1-41f4-bfee-538615c9eb41.97411.webp",
     "/assets/assets/feCube/native/18/18b9cc430.dc549.webp"
   ],
-  "audios": [
-    "/assets/assets/feCube/native/93/93144415-134a-4c9d-8c36-9541c98f67f4.53bf3.mp3"
+  "audioAssets": [
+    "/assets/assets/feCube/native/93/93144415-134a-4c9d-8c36-9541c98f67f4.53bf3.mp3",
+    "/assets/assets/audio/native/06/060b50f3-a24e-46f0-944f-5e9ec8d70475.93b45.wav",
+    "/assets/assets/audio/native/09/0907ccca-363f-4959-8ceb-b7c6a39f70e8.ada42.wav",
+    "/assets/assets/audio/native/2e/2ea443d5-ad23-43e6-aa80-9dd9f2b30b55.ab05b.mp3",
+    "/assets/assets/audio/native/33/33ac4150-8345-461e-b811-f0df056ef2db.5afeb.wav",
+    "/assets/assets/audio/native/46/468d1e58-8c84-42c5-b338-3f59af5b3493.a6d09.mp3"
   ],
-  "relativeDecompiledBase": "../../../../SOURCE/Decompiled/resources/assets/assets/feCube"
+  "spriteFrames": [
+    {
+      "name": "beijing3",
+      "rect": {
+        "x": 3,
+        "y": 289,
+        "width": 540,
+        "height": 185
+      },
+      "originalSize": {
+        "width": 540,
+        "height": 185
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/feCube/native/18/18b9cc430.dc549.webp"
+    },
+    {
+      "name": "FeCube",
+      "rect": {
+        "x": 3,
+        "y": 3,
+        "width": 280,
+        "height": 280
+      },
+      "originalSize": {
+        "width": 280,
+        "height": 280
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/feCube/native/18/18b9cc430.dc549.webp"
+    },
+    {
+      "name": "beijing",
+      "rect": {
+        "x": 3,
+        "y": 3,
+        "width": 540,
+        "height": 851
+      },
+      "originalSize": {
+        "width": 540,
+        "height": 851
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/resources/native/16/164db102b.460f7.webp"
+    },
+    {
+      "name": "beijing3",
+      "rect": {
+        "x": 3,
+        "y": 3,
+        "width": 540,
+        "height": 185
+      },
+      "originalSize": {
+        "width": 540,
+        "height": 185
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/resources/native/12/1214195b8.094c9.webp"
+    }
+  ]
 }

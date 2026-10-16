@@ -13,29 +13,93 @@
   ],
   "recordType": "time_seconds",
   "defaultSort": 40,
-  "defaultUnlocked": false,
+  "defaultUnlocked": true,
   "unlockKeyCost": 110,
   "emoji": "🫧",
+  "paletteIndex": 5,
   "archetype": "Continuous Iridescent Soap Bubble Blower & Popper",
   "controls": "Hold the trigger or drag across the screen to blow streams of rainbow bubbles; tap bubbles to pop",
   "descriptionEn": "Pull the trigger on the electric bubble blaster to fill the sky with shimmering rainbow soap bubbles.",
   "descriptionVi": "Nhấn giữ cò súng để thổi hàng trăm bong bóng xà phòng bảy sắc cầu vồng bay lơ lửng.",
   "descriptionCn": "七彩电动泡泡枪，按住扳机喷射漫天彩虹肥皂泡并点击戳破。",
-  "audioAssets": [
-    "/assets/assets/bubbleGun/native/f9/f97c42c0-822b-43ba-96ba-7c2666284d6e.69c80.mp3"
-  ],
+  "namespace": "com.nextai.technology.antistress.games.bubbleGun",
+  "standaloneUrl": "/games/bubbleGun/index.html",
+  "portalHashUrl": "#game=bubbleGun",
   "textureAssets": [
+    "/assets/assets/UI_2/native/38/38c4dbb3-42ce-4566-84e9-c56b5cd81cae.90914.webp",
     "/assets/assets/bubbleGun/native/17/17e7ea11d.d57d6.webp",
     "/assets/assets/bubbleGun/native/24/24c419ea-63a8-4ea1-a9d0-7fc469489bbc.841f5.png"
   ],
-  "namespace": "com.nextai.technology.antistress.games.bubbleGun",
-  "adTestConfig": {
-    "provider": "Google AdMob Official Test Suite (NextAI Sanitized)",
-    "appId": "ca-app-pub-3940256099942544~3347511713",
-    "bannerUnitId": "ca-app-pub-3940256099942544/6300978111",
-    "interstitialUnitId": "ca-app-pub-3940256099942544/1033173712",
-    "rewardedUnitId": "ca-app-pub-3940256099942544/5224354917",
-    "nativeAdvancedUnitId": "ca-app-pub-3940256099942544/2247696110",
-    "appOpenUnitId": "ca-app-pub-3940256099942544/9257395921"
-  }
+  "audioAssets": [
+    "/assets/assets/bubbleGun/native/f9/f97c42c0-822b-43ba-96ba-7c2666284d6e.69c80.mp3",
+    "/assets/assets/audio/native/06/060b50f3-a24e-46f0-944f-5e9ec8d70475.93b45.wav",
+    "/assets/assets/audio/native/09/0907ccca-363f-4959-8ceb-b7c6a39f70e8.ada42.wav",
+    "/assets/assets/audio/native/2e/2ea443d5-ad23-43e6-aa80-9dd9f2b30b55.ab05b.mp3",
+    "/assets/assets/audio/native/33/33ac4150-8345-461e-b811-f0df056ef2db.5afeb.wav",
+    "/assets/assets/audio/native/46/468d1e58-8c84-42c5-b338-3f59af5b3493.a6d09.mp3"
+  ],
+  "bundleTotalFiles": 7,
+  "iconUrl": "/assets/assets/UI_2/native/38/38c4dbb3-42ce-4566-84e9-c56b5cd81cae.90914.webp",
+  "spriteFrames": [
+    {
+      "name": "paopao",
+      "rect": {
+        "x": 3,
+        "y": 403,
+        "width": 100,
+        "height": 100
+      },
+      "originalSize": {
+        "width": 100,
+        "height": 100
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/bubbleGun/native/17/17e7ea11d.d57d6.webp"
+    },
+    {
+      "name": "beijing",
+      "rect": {
+        "x": 3,
+        "y": 3,
+        "width": 540,
+        "height": 851
+      },
+      "originalSize": {
+        "width": 540,
+        "height": 851
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/bubbleGun/native/17/17e7ea11d.d57d6.webp"
+    },
+    {
+      "name": "atom",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 31,
+        "height": 31
+      },
+      "originalSize": {
+        "width": 31,
+        "height": 31
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/bubbleGun/native/17/17e7ea11d.d57d6.webp"
+    },
+    {
+      "name": "paopaogun",
+      "rect": {
+        "x": 3,
+        "y": 3,
+        "width": 437,
+        "height": 394
+      },
+      "originalSize": {
+        "width": 438,
+        "height": 396
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/bubbleGun/native/17/17e7ea11d.d57d6.webp"
+    }
+  ]
 }

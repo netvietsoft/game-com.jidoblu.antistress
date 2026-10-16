@@ -1,13 +1,13 @@
 {
-  "gameCode": "dart",
   "playId": 43,
-  "namespace": "com.nextai.technology.antistress.games.dart",
-  "sourceBundle": "dart",
-  "totalFiles": 48,
-  "textureCount": 12,
-  "audioCount": 5,
-  "jsonCount": 25,
-  "textures": [
+  "code": "dart",
+  "bundle": "dart",
+  "iconUrl": "/assets/assets/UI_2/native/03/03b33d70-4f55-41f3-858e-a55006e5b286.6983c.webp",
+  "textureCount": 13,
+  "audioCount": 6,
+  "spriteFrameCount": 59,
+  "textureAssets": [
+    "/assets/assets/UI_2/native/03/03b33d70-4f55-41f3-858e-a55006e5b286.6983c.webp",
     "/assets/assets/dart/native/11/11235a5f7.0d8ce.webp",
     "/assets/assets/dart/native/13/13105d004.ffc21.webp",
     "/assets/assets/dart/native/13/135db7928.261c6.webp",
@@ -21,12 +21,899 @@
     "/assets/assets/dart/native/1e/1e801c3c6.ab92f.webp",
     "/assets/assets/dart/native/39/399fabb5-3aef-4f05-bf93-bec604f20081.facbd.webp"
   ],
-  "audios": [
+  "audioAssets": [
     "/assets/assets/dart/native/45/45a311bb-f779-4346-a058-784d397ab3cf.3b670.mp3",
     "/assets/assets/dart/native/4c/4cf03b34-1ac6-4ade-bf53-839457eb086f.b03b5.mp3",
     "/assets/assets/dart/native/dd/dd8d9c99-9cb9-4b10-b101-ca8dc3bc38bd.2fcf9.mp3",
     "/assets/assets/dart/native/e5/e5e70c54-c9ee-431a-9d1d-e4daf17c744f.99898.mp3",
-    "/assets/assets/dart/native/ea/eaab3e5c-3ef7-41ad-9f0c-eae90739e34b.892f7.mp3"
+    "/assets/assets/dart/native/ea/eaab3e5c-3ef7-41ad-9f0c-eae90739e34b.892f7.mp3",
+    "/assets/assets/audio/native/06/060b50f3-a24e-46f0-944f-5e9ec8d70475.93b45.wav"
   ],
-  "relativeDecompiledBase": "../../../../SOURCE/Decompiled/resources/assets/assets/dart"
+  "spriteFrames": [
+    {
+      "name": "3",
+      "rect": {
+        "x": 3,
+        "y": 3,
+        "width": 112,
+        "height": 216
+      },
+      "originalSize": {
+        "width": 112,
+        "height": 216
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/dart/native/11/11235a5f7.0d8ce.webp"
+    },
+    {
+      "name": "4",
+      "rect": {
+        "x": 3,
+        "y": 121,
+        "width": 112,
+        "height": 216
+      },
+      "originalSize": {
+        "width": 112,
+        "height": 216
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/dart/native/11/11235a5f7.0d8ce.webp"
+    },
+    {
+      "name": "1",
+      "rect": {
+        "x": 3,
+        "y": 239,
+        "width": 112,
+        "height": 216
+      },
+      "originalSize": {
+        "width": 112,
+        "height": 216
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/dart/native/11/11235a5f7.0d8ce.webp"
+    },
+    {
+      "name": "0",
+      "rect": {
+        "x": 121,
+        "y": 357,
+        "width": 99,
+        "height": 234
+      },
+      "originalSize": {
+        "width": 99,
+        "height": 234
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/dart/native/11/11235a5f7.0d8ce.webp"
+    },
+    {
+      "name": "2",
+      "rect": {
+        "x": 3,
+        "y": 357,
+        "width": 112,
+        "height": 216
+      },
+      "originalSize": {
+        "width": 112,
+        "height": 216
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/dart/native/11/11235a5f7.0d8ce.webp"
+    },
+    {
+      "name": "2",
+      "rect": {
+        "x": 3,
+        "y": 3,
+        "width": 46,
+        "height": 252
+      },
+      "originalSize": {
+        "width": 46,
+        "height": 252
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/dart/native/13/13105d004.ffc21.webp"
+    },
+    {
+      "name": "3",
+      "rect": {
+        "x": 55,
+        "y": 3,
+        "width": 46,
+        "height": 252
+      },
+      "originalSize": {
+        "width": 46,
+        "height": 252
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/dart/native/13/13105d004.ffc21.webp"
+    },
+    {
+      "name": "0",
+      "rect": {
+        "x": 3,
+        "y": 519,
+        "width": 37,
+        "height": 201
+      },
+      "originalSize": {
+        "width": 46,
+        "height": 252
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/dart/native/13/13105d004.ffc21.webp"
+    },
+    {
+      "name": "4",
+      "rect": {
+        "x": 3,
+        "y": 261,
+        "width": 46,
+        "height": 252
+      },
+      "originalSize": {
+        "width": 46,
+        "height": 252
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/dart/native/13/13105d004.ffc21.webp"
+    },
+    {
+      "name": "1",
+      "rect": {
+        "x": 55,
+        "y": 261,
+        "width": 46,
+        "height": 252
+      },
+      "originalSize": {
+        "width": 46,
+        "height": 252
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/dart/native/13/13105d004.ffc21.webp"
+    },
+    {
+      "name": "icon_6",
+      "rect": {
+        "x": 3,
+        "y": 817,
+        "width": 136,
+        "height": 136
+      },
+      "originalSize": {
+        "width": 160,
+        "height": 160
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/dart/native/13/135db7928.261c6.webp"
+    },
+    {
+      "name": "icon_2",
+      "rect": {
+        "x": 3,
+        "y": 3,
+        "width": 119,
+        "height": 126
+      },
+      "originalSize": {
+        "width": 160,
+        "height": 160
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/dart/native/13/135db7928.261c6.webp"
+    },
+    {
+      "name": "icon_3",
+      "rect": {
+        "x": 3,
+        "y": 135,
+        "width": 119,
+        "height": 126
+      },
+      "originalSize": {
+        "width": 160,
+        "height": 160
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/dart/native/13/135db7928.261c6.webp"
+    },
+    {
+      "name": "icon_7",
+      "rect": {
+        "x": 3,
+        "y": 676,
+        "width": 135,
+        "height": 135
+      },
+      "originalSize": {
+        "width": 160,
+        "height": 160
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/dart/native/13/135db7928.261c6.webp"
+    },
+    {
+      "name": "icon_4",
+      "rect": {
+        "x": 128,
+        "y": 169,
+        "width": 160,
+        "height": 123
+      },
+      "originalSize": {
+        "width": 160,
+        "height": 160
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/dart/native/13/135db7928.261c6.webp"
+    },
+    {
+      "name": "icon_1",
+      "rect": {
+        "x": 3,
+        "y": 267,
+        "width": 119,
+        "height": 127
+      },
+      "originalSize": {
+        "width": 160,
+        "height": 160
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/dart/native/13/135db7928.261c6.webp"
+    },
+    {
+      "name": "icon_8",
+      "rect": {
+        "x": 3,
+        "y": 537,
+        "width": 131,
+        "height": 133
+      },
+      "originalSize": {
+        "width": 160,
+        "height": 160
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/dart/native/13/135db7928.261c6.webp"
+    },
+    {
+      "name": "icon_5",
+      "rect": {
+        "x": 128,
+        "y": 3,
+        "width": 160,
+        "height": 122
+      },
+      "originalSize": {
+        "width": 160,
+        "height": 160
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/dart/native/13/135db7928.261c6.webp"
+    },
+    {
+      "name": "icon_9",
+      "rect": {
+        "x": 3,
+        "y": 400,
+        "width": 131,
+        "height": 129
+      },
+      "originalSize": {
+        "width": 160,
+        "height": 160
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/dart/native/13/135db7928.261c6.webp"
+    },
+    {
+      "name": "0",
+      "rect": {
+        "x": 105,
+        "y": 265,
+        "width": 81,
+        "height": 260
+      },
+      "originalSize": {
+        "width": 86,
+        "height": 260
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/dart/native/14/143d85de1.c3707.webp"
+    },
+    {
+      "name": "4",
+      "rect": {
+        "x": 3,
+        "y": 3,
+        "width": 96,
+        "height": 256
+      },
+      "originalSize": {
+        "width": 96,
+        "height": 256
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/dart/native/14/143d85de1.c3707.webp"
+    },
+    {
+      "name": "2",
+      "rect": {
+        "x": 105,
+        "y": 3,
+        "width": 96,
+        "height": 256
+      },
+      "originalSize": {
+        "width": 96,
+        "height": 256
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/dart/native/14/143d85de1.c3707.webp"
+    },
+    {
+      "name": "1",
+      "rect": {
+        "x": 3,
+        "y": 265,
+        "width": 96,
+        "height": 256
+      },
+      "originalSize": {
+        "width": 96,
+        "height": 256
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/dart/native/14/143d85de1.c3707.webp"
+    },
+    {
+      "name": "3",
+      "rect": {
+        "x": 3,
+        "y": 527,
+        "width": 96,
+        "height": 256
+      },
+      "originalSize": {
+        "width": 96,
+        "height": 256
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/dart/native/14/143d85de1.c3707.webp"
+    },
+    {
+      "name": "0",
+      "rect": {
+        "x": 3,
+        "y": 3,
+        "width": 52,
+        "height": 289
+      },
+      "originalSize": {
+        "width": 52,
+        "height": 289
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/dart/native/15/15c5fd595.42ed8.webp"
+    },
+    {
+      "name": "1",
+      "rect": {
+        "x": 3,
+        "y": 61,
+        "width": 244,
+        "height": 244
+      },
+      "originalSize": {
+        "width": 244,
+        "height": 244
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/dart/native/15/15c5fd595.42ed8.webp"
+    },
+    {
+      "name": "2",
+      "rect": {
+        "x": 253,
+        "y": 61,
+        "width": 244,
+        "height": 244
+      },
+      "originalSize": {
+        "width": 244,
+        "height": 244
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/dart/native/15/15c5fd595.42ed8.webp"
+    },
+    {
+      "name": "4",
+      "rect": {
+        "x": 3,
+        "y": 311,
+        "width": 244,
+        "height": 244
+      },
+      "originalSize": {
+        "width": 244,
+        "height": 244
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/dart/native/15/15c5fd595.42ed8.webp"
+    },
+    {
+      "name": "3",
+      "rect": {
+        "x": 253,
+        "y": 311,
+        "width": 244,
+        "height": 244
+      },
+      "originalSize": {
+        "width": 244,
+        "height": 244
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/dart/native/15/15c5fd595.42ed8.webp"
+    },
+    {
+      "name": "menu_arrow",
+      "rect": {
+        "x": 919,
+        "y": 388,
+        "width": 30,
+        "height": 51
+      },
+      "originalSize": {
+        "width": 30,
+        "height": 51
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/dart/native/17/178b37175.3d17d.webp"
+    },
+    {
+      "name": "bg_score",
+      "rect": {
+        "x": 510,
+        "y": 760,
+        "width": 119,
+        "height": 277
+      },
+      "originalSize": {
+        "width": 120,
+        "height": 278
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/dart/native/17/178b37175.3d17d.webp"
+    },
+    {
+      "name": "icon_bg_2",
+      "rect": {
+        "x": 919,
+        "y": 424,
+        "width": 32,
+        "height": 41
+      },
+      "originalSize": {
+        "width": 32,
+        "height": 41
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/dart/native/17/178b37175.3d17d.webp"
+    },
+    {
+      "name": "dartboard",
+      "rect": {
+        "x": 3,
+        "y": 481,
+        "width": 501,
+        "height": 507
+      },
+      "originalSize": {
+        "width": 507,
+        "height": 507
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/dart/native/17/178b37175.3d17d.webp"
+    },
+    {
+      "name": "icon_bg_default",
+      "rect": {
+        "x": 919,
+        "y": 500,
+        "width": 31,
+        "height": 31
+      },
+      "originalSize": {
+        "width": 53,
+        "height": 53
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/dart/native/17/178b37175.3d17d.webp"
+    },
+    {
+      "name": "gat",
+      "rect": {
+        "x": 919,
+        "y": 75,
+        "width": 63,
+        "height": 49
+      },
+      "originalSize": {
+        "width": 63,
+        "height": 49
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/dart/native/17/178b37175.3d17d.webp"
+    },
+    {
+      "name": "menu_bg",
+      "rect": {
+        "x": 919,
+        "y": 319,
+        "width": 33,
+        "height": 63
+      },
+      "originalSize": {
+        "width": 33,
+        "height": 63
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/dart/native/17/178b37175.3d17d.webp"
+    },
+    {
+      "name": "icon_explain",
+      "rect": {
+        "x": 919,
+        "y": 265,
+        "width": 48,
+        "height": 48
+      },
+      "originalSize": {
+        "width": 48,
+        "height": 48
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/dart/native/17/178b37175.3d17d.webp"
+    },
+    {
+      "name": "bg",
+      "rect": {
+        "x": 589,
+        "y": 3,
+        "width": 324,
+        "height": 648
+      },
+      "originalSize": {
+        "width": 324,
+        "height": 648
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/dart/native/17/178b37175.3d17d.webp"
+    },
+    {
+      "name": "explain",
+      "rect": {
+        "x": 3,
+        "y": 3,
+        "width": 472,
+        "height": 580
+      },
+      "originalSize": {
+        "width": 472,
+        "height": 580
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/dart/native/17/178b37175.3d17d.webp"
+    },
+    {
+      "name": "icon_crown",
+      "rect": {
+        "x": 919,
+        "y": 203,
+        "width": 56,
+        "height": 43
+      },
+      "originalSize": {
+        "width": 56,
+        "height": 43
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/dart/native/17/178b37175.3d17d.webp"
+    },
+    {
+      "name": "icon_bg_1",
+      "rect": {
+        "x": 919,
+        "y": 462,
+        "width": 32,
+        "height": 41
+      },
+      "originalSize": {
+        "width": 32,
+        "height": 41
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/dart/native/17/178b37175.3d17d.webp"
+    },
+    {
+      "name": "slogan_Making History",
+      "rect": {
+        "x": 510,
+        "y": 657,
+        "width": 413,
+        "height": 97
+      },
+      "originalSize": {
+        "width": 413,
+        "height": 97
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/dart/native/17/178b37175.3d17d.webp"
+    },
+    {
+      "name": "star",
+      "rect": {
+        "x": 793,
+        "y": 760,
+        "width": 81,
+        "height": 81
+      },
+      "originalSize": {
+        "width": 81,
+        "height": 81
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/dart/native/17/178b37175.3d17d.webp"
+    },
+    {
+      "name": "video",
+      "rect": {
+        "x": 919,
+        "y": 3,
+        "width": 66,
+        "height": 50
+      },
+      "originalSize": {
+        "width": 66,
+        "height": 50
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/dart/native/17/178b37175.3d17d.webp"
+    },
+    {
+      "name": "slogan_WellDone",
+      "rect": {
+        "x": 510,
+        "y": 885,
+        "width": 279,
+        "height": 76
+      },
+      "originalSize": {
+        "width": 279,
+        "height": 76
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/dart/native/17/178b37175.3d17d.webp"
+    },
+    {
+      "name": "icon_bg_selected",
+      "rect": {
+        "x": 919,
+        "y": 144,
+        "width": 53,
+        "height": 53
+      },
+      "originalSize": {
+        "width": 53,
+        "height": 53
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/dart/native/17/178b37175.3d17d.webp"
+    },
+    {
+      "name": "4",
+      "rect": {
+        "x": 253,
+        "y": 61,
+        "width": 244,
+        "height": 244
+      },
+      "originalSize": {
+        "width": 244,
+        "height": 244
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/dart/native/17/17c26c898.b528b.webp"
+    },
+    {
+      "name": "3",
+      "rect": {
+        "x": 3,
+        "y": 311,
+        "width": 244,
+        "height": 244
+      },
+      "originalSize": {
+        "width": 244,
+        "height": 244
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/dart/native/17/17c26c898.b528b.webp"
+    },
+    {
+      "name": "2",
+      "rect": {
+        "x": 253,
+        "y": 311,
+        "width": 244,
+        "height": 244
+      },
+      "originalSize": {
+        "width": 244,
+        "height": 244
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/dart/native/17/17c26c898.b528b.webp"
+    },
+    {
+      "name": "3",
+      "rect": {
+        "x": 3,
+        "y": 265,
+        "width": 96,
+        "height": 256
+      },
+      "originalSize": {
+        "width": 96,
+        "height": 256
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/dart/native/18/180159617.0b466.webp"
+    },
+    {
+      "name": "1",
+      "rect": {
+        "x": 3,
+        "y": 527,
+        "width": 96,
+        "height": 256
+      },
+      "originalSize": {
+        "width": 96,
+        "height": 256
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/dart/native/18/180159617.0b466.webp"
+    },
+    {
+      "name": "1",
+      "rect": {
+        "x": 429,
+        "y": 3,
+        "width": 420,
+        "height": 258
+      },
+      "originalSize": {
+        "width": 420,
+        "height": 258
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/dart/native/19/197427dd4.74ede.webp"
+    },
+    {
+      "name": "0",
+      "rect": {
+        "x": 429,
+        "y": 429,
+        "width": 246,
+        "height": 188
+      },
+      "originalSize": {
+        "width": 420,
+        "height": 258
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/dart/native/19/197427dd4.74ede.webp"
+    },
+    {
+      "name": "3",
+      "rect": {
+        "x": 3,
+        "y": 267,
+        "width": 420,
+        "height": 258
+      },
+      "originalSize": {
+        "width": 420,
+        "height": 258
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/dart/native/19/197427dd4.74ede.webp"
+    },
+    {
+      "name": "4",
+      "rect": {
+        "x": 3,
+        "y": 531,
+        "width": 420,
+        "height": 258
+      },
+      "originalSize": {
+        "width": 420,
+        "height": 258
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/dart/native/19/197427dd4.74ede.webp"
+    },
+    {
+      "name": "3",
+      "rect": {
+        "x": 253,
+        "y": 61,
+        "width": 244,
+        "height": 244
+      },
+      "originalSize": {
+        "width": 244,
+        "height": 244
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/dart/native/1c/1c17d163b.bd5f7.webp"
+    },
+    {
+      "name": "LightEffect",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 491,
+        "height": 490
+      },
+      "originalSize": {
+        "width": 491,
+        "height": 490
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/dart/native/39/399fabb5-3aef-4f05-bf93-bec604f20081.facbd.webp"
+    },
+    {
+      "name": "2",
+      "rect": {
+        "x": 3,
+        "y": 531,
+        "width": 420,
+        "height": 258
+      },
+      "originalSize": {
+        "width": 420,
+        "height": 258
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/dart/native/1e/1e801c3c6.ab92f.webp"
+    },
+    {
+      "name": "bg-001",
+      "rect": {
+        "x": 3,
+        "y": 194,
+        "width": 324,
+        "height": 648
+      },
+      "originalSize": {
+        "width": 324,
+        "height": 648
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/resources/native/12/1214195b8.094c9.webp"
+    }
+  ]
 }

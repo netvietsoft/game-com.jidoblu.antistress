@@ -13,28 +13,92 @@
   ],
   "recordType": "time_seconds",
   "defaultSort": 41,
-  "defaultUnlocked": false,
+  "defaultUnlocked": true,
   "unlockKeyCost": 120,
   "emoji": "🐟",
+  "paletteIndex": 5,
   "archetype": "Reversible Sequin / Iridescent Fish Scale Brushing Canvas",
   "controls": "Swipe your finger in any direction to flip the two-tone shimmering scales and draw patterns",
   "descriptionEn": "Brush your hand across hundreds of reversible iridescent fish scales and metallic sequins.",
   "descriptionVi": "Vuốt tay qua lớp vảy cá/kim sa đổi màu lấp lánh để tạo hình nghệ thuật và nghe tiếng sột soạt.",
   "descriptionCn": "双色亮片与逆鳞抚摸模拟，手指划过即可翻转鳞片绘制图案。",
-  "audioAssets": [
-    "/assets/assets/reverse/native/a7/a793f19f-6ddb-4538-af90-f1dc0e25c812.08a9a.mp3"
-  ],
+  "namespace": "com.nextai.technology.antistress.games.reverse",
+  "standaloneUrl": "/games/reverse/index.html",
+  "portalHashUrl": "#game=reverse",
   "textureAssets": [
+    "/assets/assets/UI_2/native/d1/d1f54f83-a3b2-4b86-a67c-792ed18e9d8a.84c0c.webp",
     "/assets/assets/reverse/native/11/11a47afe2.be495.webp"
   ],
-  "namespace": "com.nextai.technology.antistress.games.reverse",
-  "adTestConfig": {
-    "provider": "Google AdMob Official Test Suite (NextAI Sanitized)",
-    "appId": "ca-app-pub-3940256099942544~3347511713",
-    "bannerUnitId": "ca-app-pub-3940256099942544/6300978111",
-    "interstitialUnitId": "ca-app-pub-3940256099942544/1033173712",
-    "rewardedUnitId": "ca-app-pub-3940256099942544/5224354917",
-    "nativeAdvancedUnitId": "ca-app-pub-3940256099942544/2247696110",
-    "appOpenUnitId": "ca-app-pub-3940256099942544/9257395921"
-  }
+  "audioAssets": [
+    "/assets/assets/reverse/native/a7/a793f19f-6ddb-4538-af90-f1dc0e25c812.08a9a.mp3",
+    "/assets/assets/audio/native/06/060b50f3-a24e-46f0-944f-5e9ec8d70475.93b45.wav",
+    "/assets/assets/audio/native/09/0907ccca-363f-4959-8ceb-b7c6a39f70e8.ada42.wav",
+    "/assets/assets/audio/native/2e/2ea443d5-ad23-43e6-aa80-9dd9f2b30b55.ab05b.mp3",
+    "/assets/assets/audio/native/33/33ac4150-8345-461e-b811-f0df056ef2db.5afeb.wav",
+    "/assets/assets/audio/native/46/468d1e58-8c84-42c5-b338-3f59af5b3493.a6d09.mp3"
+  ],
+  "bundleTotalFiles": 9,
+  "iconUrl": "/assets/assets/UI_2/native/d1/d1f54f83-a3b2-4b86-a67c-792ed18e9d8a.84c0c.webp",
+  "spriteFrames": [
+    {
+      "name": "SP_Light",
+      "rect": {
+        "x": 99,
+        "y": 201,
+        "width": 86,
+        "height": 86
+      },
+      "originalSize": {
+        "width": 86,
+        "height": 86
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/reverse/native/11/11a47afe2.be495.webp"
+    },
+    {
+      "name": "icon",
+      "rect": {
+        "x": 3,
+        "y": 3,
+        "width": 183,
+        "height": 192
+      },
+      "originalSize": {
+        "width": 191,
+        "height": 200
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/reverse/native/11/11a47afe2.be495.webp"
+    },
+    {
+      "name": "SP_Gray",
+      "rect": {
+        "x": 3,
+        "y": 201,
+        "width": 90,
+        "height": 90
+      },
+      "originalSize": {
+        "width": 90,
+        "height": 90
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/reverse/native/11/11a47afe2.be495.webp"
+    },
+    {
+      "name": "beijing",
+      "rect": {
+        "x": 3,
+        "y": 3,
+        "width": 540,
+        "height": 851
+      },
+      "originalSize": {
+        "width": 540,
+        "height": 851
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/resources/native/16/164db102b.460f7.webp"
+    }
+  ]
 }

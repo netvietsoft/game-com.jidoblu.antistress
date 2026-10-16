@@ -16,11 +16,420 @@
   "defaultUnlocked": true,
   "unlockKeyCost": 0,
   "emoji": "🫧",
+  "paletteIndex": 6,
   "archetype": "Silicone Fidget Pop Board & Nim AI Strategy",
   "controls": "Tap single bubbles in Relax mode, or drag across a row in VS AI Turn Mode",
   "descriptionEn": "100 silicone Push Pop boards (Heart, Octagon, Astronaut, Flower, Dinosaur, Star) with pitch-shifted ASMR pop audio and AI turn battle.",
   "descriptionVi": "100 bảng Pop It silicon nhiều hình dạng với âm thanh ASMR sống động và chế độ đấu trí cùng AI.",
   "descriptionCn": "100款硅胶指压泡泡板（爱心、八边形、宇航员、花朵、恐龙），支持自由解压与AI回合对战。",
+  "namespace": "com.nextai.technology.antistress.games.thinkingChess",
+  "standaloneUrl": "/games/thinkingChess/index.html",
+  "portalHashUrl": "#game=thinkingChess",
+  "textureAssets": [
+    "/assets/assets/UI_2/native/f6/f68bbe15-5335-4998-a5bc-fc1ed97791da.25959.webp",
+    "/assets/assets/thinkingChess_0/native/00/00a32a9d-2e54-44ba-8fd5-c9898deb0da0.a04cd.webp",
+    "/assets/assets/thinkingChess_0/native/05/055a2b99-b862-4083-abcf-bd2005e38a40.c9044.webp",
+    "/assets/assets/thinkingChess_0/native/11/1137eba34.73022.webp",
+    "/assets/assets/thinkingChess_0/native/13/133c1382f.4bcf5.webp",
+    "/assets/assets/thinkingChess_0/native/18/182b915af.a926b.webp",
+    "/assets/assets/thinkingChess_0/native/18/18bf47294.e7eec.webp",
+    "/assets/assets/thinkingChess_0/native/1a/1a184c0fe.c91fd.webp",
+    "/assets/assets/thinkingChess_0/native/1b/1b312f6e6.7d479.webp",
+    "/assets/assets/thinkingChess_0/native/2a/2afb33f0-fe13-4edb-8cfb-9a8e32ec1832.72d0b.webp",
+    "/assets/assets/thinkingChess_0/native/2c/2c4da2ef-76b4-43e6-9467-48287c790daf.5142d.webp",
+    "/assets/assets/thinkingChess_0/native/37/37053bb5-847f-4968-8648-6fb0dd58c4ad.e9904.webp",
+    "/assets/assets/thinkingChess_0/native/3d/3d49ca40-55b8-4149-9073-28611acba943.2efad.webp",
+    "/assets/assets/thinkingChess_0/native/4a/4a47114d-462e-46a0-b3c1-1f40dd44f07e.86a55.webp",
+    "/assets/assets/thinkingChess_0/native/4e/4e50487e-b0b4-4919-8589-3b191733cd65.d45fd.webp",
+    "/assets/assets/thinkingChess_0/native/50/509f5816-dff6-4a69-ae24-b16c65f5b26e.0bed8.webp",
+    "/assets/assets/thinkingChess_0/native/50/50ffb714-e96a-41ff-abb1-857b7d363357.3a418.webp",
+    "/assets/assets/thinkingChess_0/native/51/51471599-bc80-41e6-a073-1d567ebe711f.6578f.webp",
+    "/assets/assets/thinkingChess_0/native/59/59137aaa-f5f8-44cb-87cc-276722eccdab.d6dbe.webp",
+    "/assets/assets/thinkingChess_0/native/5d/5d589f38-faaa-41ae-b1dc-47e388b8c2c7.644c9.webp",
+    "/assets/assets/thinkingChess_0/native/6b/6b4debd9-f7d9-425c-aa7d-1e398c6cc339.5460e.webp",
+    "/assets/assets/thinkingChess_0/native/77/773ccafb-890c-445c-b8af-5051010258bd.4c4ac.webp",
+    "/assets/assets/thinkingChess_0/native/79/799da281-1186-42f3-af99-22e247c99f15.39791.webp",
+    "/assets/assets/thinkingChess_0/native/8d/8d2e4b2e-7376-429a-9676-ebb8d06a75c3.c7686.webp",
+    "/assets/assets/thinkingChess_0/native/8f/8fc5632c-9d43-44ad-9f4d-cc77d9e63094.a4049.webp",
+    "/assets/assets/thinkingChess_0/native/94/94597c05-7818-4842-a52e-d1bbe664d857.37763.webp",
+    "/assets/assets/thinkingChess_0/native/a1/a1ef0aae-0e55-47f7-9751-f9d6aab5d52f.47bca.webp",
+    "/assets/assets/thinkingChess_0/native/a5/a54d9d52-bb2f-48ff-b4c1-94bb1e7fa7cd.f70f7.webp",
+    "/assets/assets/thinkingChess_0/native/b4/b4536520-1b7e-4395-9d22-718e7fec563d.9eb9a.webp",
+    "/assets/assets/thinkingChess_0/native/da/da6d3d70-8c1f-48e3-a898-decc5a61f1ab.40b73.webp",
+    "/assets/assets/thinkingChess_0/native/db/dbac88c1-3a89-4f38-b8a9-326372a4c6b9.3434e.webp",
+    "/assets/assets/thinkingChess_0/native/dc/dc512486-a1b3-4292-aa9c-2881e65e408b.302cd.webp",
+    "/assets/assets/thinkingChess_0/native/dc/dccab424-0e9e-4aeb-b58a-7517089b57e0.f62c9.webp",
+    "/assets/assets/thinkingChess_0/native/dd/dda98244-59f5-4049-a3b2-b5b914fbadb4.ccd86.webp",
+    "/assets/assets/thinkingChess_0/native/f6/f6b0cf17-4d40-450f-9a08-7f1502ff6edb.9e61f.webp",
+    "/assets/assets/thinkingChess_0/native/fd/fd459468-959f-42f4-b464-1319ffb0e827.2ec2b.webp",
+    "/assets/assets/thinkingChess_1/native/00/00a6a824-92c4-44b9-bc65-1a1a60a83af7.67f47.webp",
+    "/assets/assets/thinkingChess_1/native/01/01b2a9bd-ab1b-4c15-9e05-df3b7021d681.28b41.webp",
+    "/assets/assets/thinkingChess_1/native/08/0875e6e5-724e-4d9f-8d02-217f1adfc725.aff64.webp",
+    "/assets/assets/thinkingChess_1/native/0b/0bbf1cfe-c5d2-4389-bc82-1ffa2e654ffe.27ab0.webp",
+    "/assets/assets/thinkingChess_1/native/0d/0d6f40ea-12da-4337-acb2-33f20a034de2.1ef4d.webp",
+    "/assets/assets/thinkingChess_1/native/14/14ed3f408.86a49.webp",
+    "/assets/assets/thinkingChess_1/native/15/15e86228-bc34-4225-bf64-4b8dd82d0535.4967b.webp",
+    "/assets/assets/thinkingChess_1/native/1a/1a7ec5b7-2f18-4734-b628-36a2c039a4a8.ee86c.webp",
+    "/assets/assets/thinkingChess_1/native/23/23a3a27e-9f86-49d3-80a1-f651fbad866c.67694.webp",
+    "/assets/assets/thinkingChess_1/native/26/26728b8d-ee4c-47b4-abfd-d8e94ebea084.1727a.webp",
+    "/assets/assets/thinkingChess_1/native/35/35d54648-ccdd-4da1-8208-0e9619462493.cc5d0.webp",
+    "/assets/assets/thinkingChess_1/native/47/473c4552-a4bb-43b1-bc11-57f0e720a5e6.94dd4.webp",
+    "/assets/assets/thinkingChess_1/native/4e/4e94237b-be6c-4bc4-a950-96f50b7c5232.9562f.webp",
+    "/assets/assets/thinkingChess_1/native/58/5837e58a-59cd-463c-8a14-3eb14c281ed7.8c031.webp",
+    "/assets/assets/thinkingChess_1/native/75/75d99029-70d3-4a9b-94d0-c1f226ec1c9c.34878.webp",
+    "/assets/assets/thinkingChess_1/native/81/811190da-cd70-4394-916a-10e833ea0ce0.69fb4.webp",
+    "/assets/assets/thinkingChess_1/native/9e/9e4cc763-6d17-4d2f-805b-536eb6fc4352.80382.webp",
+    "/assets/assets/thinkingChess_1/native/a9/a902489e-a465-4dbc-a462-9ad21212052f.87e81.webp",
+    "/assets/assets/thinkingChess_1/native/ab/abafc49a-d109-4fea-aada-107ba3c86995.0cf20.webp",
+    "/assets/assets/thinkingChess_1/native/ac/ac6ff0ab-ac40-4ac1-84d7-e44ce796b1dc.dcbfc.webp",
+    "/assets/assets/thinkingChess_1/native/ad/addea87e-340a-40b9-8791-dc395827620c.30ca9.webp",
+    "/assets/assets/thinkingChess_1/native/b1/b117ed2a-c7a0-4955-b73f-9b22b00b9f08.1851d.webp",
+    "/assets/assets/thinkingChess_1/native/b4/b4704b4f-8666-4cb2-b35d-1f0a05c1b4ac.6ffe1.webp",
+    "/assets/assets/thinkingChess_1/native/d5/d5c36df2-f1ad-4d1c-b06b-6ae6af044535.66f0e.webp",
+    "/assets/assets/thinkingChess_1/native/ec/eca4540d-60fb-4c5d-b519-106a7ae99431.686b9.webp",
+    "/assets/assets/thinkingChess_1/native/ee/eec855cc-058a-4e92-b3c3-f695b37481b8.68a3a.webp",
+    "/assets/assets/thinkingChess_1/native/f3/f37f9c7c-9f8e-4e74-8ff6-ee8591b24d3d.38153.webp",
+    "/assets/assets/thinkingChess_1/native/fc/fc11b2b3-10b3-43a3-8687-2ad416379fed.bb34b.webp",
+    "/assets/assets/thinkingChess_1/native/fc/fc7d098e-569d-4ca8-8506-2d9ce1e34555.e5231.webp",
+    "/assets/assets/thinkingChess_2/native/12/125d121d6.33da9.webp",
+    "/assets/assets/thinkingChess_2/native/18/1804b6cc0.2109c.webp",
+    "/assets/assets/thinkingChess_2/native/18/188e4189a.34f62.webp",
+    "/assets/assets/thinkingChess_2/native/18/18c8ecfac.1e4ae.webp",
+    "/assets/assets/thinkingChess_2/native/88/883022f9-a588-41f7-a9e0-a557dacb0560.0ab4a.webp",
+    "/assets/assets/thinkingChess_2/native/9a/9ae19d1f-f5c2-4d95-8e4b-8e5a28a42113.f7c1d.webp",
+    "/assets/assets/thinkingChess_2/native/a8/a8daed24-2023-47fb-ac80-2cc67a0a1341.fbd85.webp",
+    "/assets/assets/thinkingChess_2/native/b9/b9b1b919-1a3d-4883-8c90-85c3f01d080a.6e062.webp",
+    "/assets/assets/thinkingChess_2/native/dd/dd28a32b-0dd4-476b-bc95-bd7347292779.8aced.webp",
+    "/assets/assets/thinkingChess_2/native/f2/f2c6616b-f107-4292-bc9f-9a9e85056f7a.41abd.webp",
+    "/assets/assets/thinkingChess_3/native/14/140d02821.2d9fe.webp",
+    "/assets/assets/thinkingChess_3/native/15/158779468.f15e7.webp",
+    "/assets/assets/thinkingChess_3/native/17/172293c6c.01ece.webp",
+    "/assets/assets/thinkingChess_3/native/1a/1a89056de.a2034.webp",
+    "/assets/assets/thinkingChess_3/native/1d/1dc7f2676.1364d.webp",
+    "/assets/assets/thinkingChess_3/native/1f/1fba3bec8.80ab7.webp",
+    "/assets/assets/thinkingChess_3/native/24/2482cb56-6458-437e-8181-29ebe7ac10cb.81cd4.webp",
+    "/assets/assets/thinkingChess_3/native/27/27eb619c-516a-415f-82c2-c6c4c35d3c92.ad366.webp",
+    "/assets/assets/thinkingChess_3/native/33/3375b09b-711f-45bf-a74f-56b339b3e075.208e5.webp",
+    "/assets/assets/thinkingChess_3/native/5b/5ba76d58-6ac5-4a45-b29a-479d4d298f7f.b8945.webp",
+    "/assets/assets/thinkingChess_4/native/04/0423a2d0-1b18-48ae-867b-974de0ed4f2a.8d74c.webp",
+    "/assets/assets/thinkingChess_4/native/11/11623a538.4a636.webp",
+    "/assets/assets/thinkingChess_4/native/14/14728ad9a.1fba9.webp",
+    "/assets/assets/thinkingChess_4/native/14/14b3f8fca.c9241.webp",
+    "/assets/assets/thinkingChess_4/native/14/14cf34ca5.9015f.webp",
+    "/assets/assets/thinkingChess_4/native/19/197f67995.abfb4.webp",
+    "/assets/assets/thinkingChess_4/native/4d/4d6d1935-6eba-432b-a86d-712b3e28f1d9.0a170.webp",
+    "/assets/assets/thinkingChess_4/native/74/749abb63-f958-459f-9332-23d3a0a5b2ad.eca05.webp",
+    "/assets/assets/thinkingChess_4/native/97/973137b0-2b8a-42a6-a63a-500b667fd7b1.bcd69.webp",
+    "/assets/assets/thinkingChess_4/native/db/dbe033a6-4664-4402-afe0-d5d5d4c94594.df698.webp",
+    "/assets/assets/thinkingChess_5/native/10/10147b38-b388-4c30-8008-ea85d586c1ba.5db68.webp",
+    "/assets/assets/thinkingChess_5/native/12/125d7f4ba.5b958.webp",
+    "/assets/assets/thinkingChess_5/native/13/13be34c69.f193b.webp",
+    "/assets/assets/thinkingChess_5/native/15/15d3e5bb6.588e1.webp",
+    "/assets/assets/thinkingChess_5/native/18/184e53e54.616a9.webp",
+    "/assets/assets/thinkingChess_5/native/19/196385fc0.33076.webp",
+    "/assets/assets/thinkingChess_5/native/1f/1ff1bd75a.076c6.webp",
+    "/assets/assets/thinkingChess_5/native/a8/a8de6618-55f5-45b2-a6b4-211bf9a32a94.c1ddf.webp",
+    "/assets/assets/thinkingChess_5/native/b2/b238df83-6276-403f-929b-121508bee043.d3941.webp",
+    "/assets/assets/thinkingChess_5/native/c0/c0b5543a-5bc7-40b3-a477-1ce611c0b4e7.180bf.webp",
+    "/assets/assets/thinkingChess_6/native/06/066a3eba-3814-40c7-91f3-1fa2c1e6a514.bec47.webp",
+    "/assets/assets/thinkingChess_6/native/13/134eebc7e.24ae0.webp",
+    "/assets/assets/thinkingChess_6/native/15/152d16a55.56f41.webp",
+    "/assets/assets/thinkingChess_6/native/17/17bcfd7e6.9dd30.webp",
+    "/assets/assets/thinkingChess_6/native/19/1928f4115.2a7af.webp",
+    "/assets/assets/thinkingChess_6/native/1b/1bd4a82e0.bf8cf.webp",
+    "/assets/assets/thinkingChess_6/native/1c/1cb4108e7.9ca68.webp",
+    "/assets/assets/thinkingChess_6/native/9a/9ab362df-1701-4694-95b5-b64bf19116ec.6a8e6.webp",
+    "/assets/assets/thinkingChess_6/native/b6/b6873200-7172-4162-9394-cbd2479af00c.679bd.webp",
+    "/assets/assets/thinkingChess_6/native/f0/f048c729-97b4-4799-9657-89515289d491.7f297.webp",
+    "/assets/assets/thinkingChess_7/native/13/13b9b47ac.39c77.webp",
+    "/assets/assets/thinkingChess_7/native/19/19c4930fe.aee5b.webp",
+    "/assets/assets/thinkingChess_7/native/1b/1b89061ee.8ff1f.webp",
+    "/assets/assets/thinkingChess_7/native/1e/1eeea93f6.18b1c.webp",
+    "/assets/assets/thinkingChess_7/native/1f/1f09355fc.625d7.webp",
+    "/assets/assets/thinkingChess_7/native/20/208c27fb-56ed-463c-9dfd-26a99c9bcc4d.64ca6.webp",
+    "/assets/assets/thinkingChess_7/native/42/42b9568e-8c04-4b04-aac4-ead4f0f7dc8a.a32a8.webp",
+    "/assets/assets/thinkingChess_7/native/81/8144a755-f324-4bf0-b065-6334c1b27f90.cea6e.webp",
+    "/assets/assets/thinkingChess_7/native/92/927296ef-cac6-4f14-b513-33274f93c106.20f93.webp",
+    "/assets/assets/thinkingChess_7/native/e2/e26684f2-9dc5-43c7-9c43-4cea5c47455e.b2973.webp",
+    "/assets/assets/thinkingChess_8/native/17/17f1996c8.a9a6e.webp",
+    "/assets/assets/thinkingChess_8/native/1a/1a5b4288d.71c5b.webp",
+    "/assets/assets/thinkingChess_8/native/1e/1ea743a49.62c04.webp",
+    "/assets/assets/thinkingChess_8/native/1f/1fb29c2e7.89c90.webp",
+    "/assets/assets/thinkingChess_8/native/41/41f28574-cab8-49a4-8b8e-ef5ee42caef0.a6140.webp",
+    "/assets/assets/thinkingChess_8/native/64/64113da5-254b-4e9e-8c6d-b41dab783d1e.9b53d.webp",
+    "/assets/assets/thinkingChess_8/native/74/7445ef4a-9dc3-4ec6-bdac-66790ccde62f.5d3fa.webp",
+    "/assets/assets/thinkingChess_8/native/8b/8b20e32f-448f-4266-8f94-2c630708dca7.313e5.webp",
+    "/assets/assets/thinkingChess_8/native/b1/b1373803-65e9-4948-80e5-8a144d968280.7a4a4.webp",
+    "/assets/assets/thinkingChess_8/native/b5/b51d808f-a011-4c48-8c82-f2e636e14201.84d8d.webp",
+    "/assets/assets/thinkingChess_8/native/da/daa8bbaa-9054-4ac2-8f00-40fbcb1a7c19.ea54e.webp",
+    "/assets/assets/thinkingChess_8/native/de/de929aaa-1292-43c4-8c3d-1335d4201d1f.7296d.webp",
+    "/assets/assets/thinkingChess_8/native/f8/f8a5cfe6-329e-4d25-a189-041440d5af8a.d4b26.webp",
+    "/assets/assets/thinkingChess_9/native/04/04c79852-44fd-404e-a241-740b59fdaae1.e14d3.webp",
+    "/assets/assets/thinkingChess_9/native/06/06222e81-ec1e-44a2-93a7-f141119baee8.b9c33.webp",
+    "/assets/assets/thinkingChess_9/native/17/17af31f1-aa5f-45b4-bc9b-a8ea6db89af1.7761c.webp",
+    "/assets/assets/thinkingChess_9/native/2c/2c503c5e-4996-4c69-86b4-79d4f8127f6d.2fafd.webp",
+    "/assets/assets/thinkingChess_9/native/33/33778217-d007-44e9-a83e-a581ecd4d174.7c605.webp",
+    "/assets/assets/thinkingChess_9/native/40/40f57abc-60ea-4794-b22e-f6f042ac7669.49e47.webp",
+    "/assets/assets/thinkingChess_9/native/4f/4f80e2a8-e166-4389-b3d5-caa6179ebd2e.d0226.webp",
+    "/assets/assets/thinkingChess_9/native/5e/5e8faad9-d92c-4338-ae12-ef2ac6ab59b1.f6a32.webp",
+    "/assets/assets/thinkingChess_9/native/5e/5eb1d356-99f4-449b-b4bc-6d98b8048655.7c164.webp",
+    "/assets/assets/thinkingChess_9/native/6a/6a8c3007-60d9-45fc-b2d5-faf25c98a81c.42c2b.webp",
+    "/assets/assets/thinkingChess_9/native/6c/6ccbdf8a-60d8-47d7-a462-1afef2e5747b.6431d.webp",
+    "/assets/assets/thinkingChess_9/native/75/75d8262c-42e4-4942-ad62-9c02776ef28c.89544.webp",
+    "/assets/assets/thinkingChess_9/native/77/774191b0-7fd2-459e-b78d-f4e789c80a93.419c7.webp",
+    "/assets/assets/thinkingChess_9/native/81/810f634c-2d15-405b-919d-0f94b3d68d48.cd618.webp",
+    "/assets/assets/thinkingChess_9/native/83/83950975-5f98-4e19-8e5b-5d99fa787083.9dc35.webp",
+    "/assets/assets/thinkingChess_9/native/83/83b770a4-6260-4cad-81e9-da0774025c2a.4b2f1.webp",
+    "/assets/assets/thinkingChess_9/native/88/88bf78cc-461a-4689-a773-bfab71de335f.a79a4.webp",
+    "/assets/assets/thinkingChess_9/native/8a/8ac6c541-2534-43fe-9622-8a2371dbb2a1.b2add.webp",
+    "/assets/assets/thinkingChess_9/native/91/917ad740-48a3-446d-a45a-b1bf6858fba3.72c93.webp",
+    "/assets/assets/thinkingChess_9/native/92/92e62530-83e8-4199-ade3-855300897087.be97b.webp",
+    "/assets/assets/thinkingChess_9/native/97/978e4547-1d05-4111-9b8e-1ca2ad61046b.db7b2.webp",
+    "/assets/assets/thinkingChess_9/native/99/99f77130-457e-495e-b94f-97410be79283.c0cb9.webp",
+    "/assets/assets/thinkingChess_9/native/9d/9ddb048e-a97f-4fdb-8247-ec72de8efca1.68fec.webp",
+    "/assets/assets/thinkingChess_9/native/a0/a0a7344e-ad1d-464a-868d-97bd74ebb863.05c9b.webp",
+    "/assets/assets/thinkingChess_9/native/a7/a708d8a8-f30b-4d33-8f0b-9671b3f86fd2.f3632.webp",
+    "/assets/assets/thinkingChess_9/native/ab/ab6470da-39b3-4870-8eb0-06a95dfc604a.d264e.webp",
+    "/assets/assets/thinkingChess_9/native/ae/aee0d8c7-0b24-448d-bada-9a8fc091f17e.96289.webp",
+    "/assets/assets/thinkingChess_9/native/af/af8b6045-f387-4e99-b78a-05d2ae15dcfb.5dc28.webp",
+    "/assets/assets/thinkingChess_9/native/b9/b91aa5d2-9ec8-4100-b3e4-cbdfa9f56916.daf28.webp",
+    "/assets/assets/thinkingChess_9/native/bc/bc11c739-9790-48fc-a2d3-b9b7676408e2.69a0f.webp",
+    "/assets/assets/thinkingChess_9/native/bf/bff8f3bb-c09f-493d-8842-b6f4b622fdf3.841a0.webp",
+    "/assets/assets/thinkingChess_9/native/c7/c7df6ca9-87dc-4b01-9af8-d15934123f4e.36b44.webp",
+    "/assets/assets/thinkingChess_9/native/c8/c821d018-d6b3-42fe-aa94-dce91e967e48.bd5ab.webp",
+    "/assets/assets/thinkingChess_9/native/cb/cbfc14f4-bea6-4053-ad3c-70818b81987d.9b518.webp",
+    "/assets/assets/thinkingChess_9/native/cc/cc6e64b1-a96e-4e8e-92fc-e4177e91961b.176ba.webp",
+    "/assets/assets/thinkingChess_9/native/cd/cd912b2c-08b3-490d-94e5-3c2c68c6f1be.ed95a.webp",
+    "/assets/assets/thinkingChess_9/native/cf/cfd07e26-d57e-4923-8a15-6ef8d8fab370.02189.webp",
+    "/assets/assets/thinkingChess_9/native/d0/d034adc6-d3ec-43ba-978e-1b07ba95307b.1a18a.webp",
+    "/assets/assets/thinkingChess_9/native/d8/d8e5860f-16cc-4337-85ff-9bb36c22f8ab.dde02.webp",
+    "/assets/assets/thinkingChess_9/native/e0/e02319bd-da3a-4e7e-952d-b521064eaeac.2424b.webp",
+    "/assets/assets/thinkingChess_9/native/e1/e1cbec32-d7f6-4c4a-b3a1-ff2174500685.b53bc.webp",
+    "/assets/assets/thinkingChess_9/native/e2/e2950189-aff9-4e07-9739-855509688d64.3ee14.webp",
+    "/assets/assets/thinkingChess_9/native/eb/eb65e63a-f9f9-49e1-8692-316155d435d7.e5cc2.webp",
+    "/assets/assets/thinkingChess_9/native/ec/ec4dfb53-3f26-489a-8a11-4a620ab9d734.66154.webp",
+    "/assets/assets/thinkingChess_9/native/f6/f6f9352c-f8da-4c27-bf24-e989ff289510.a4940.webp",
+    "/assets/assets/thinkingChess_9/native/f7/f78ab846-18ea-4cf2-a3b6-7ba3800001f6.26716.webp",
+    "/assets/assets/thinkingChess_9/native/f8/f86ada24-2278-4c17-9e1e-41900868c4fc.92086.webp",
+    "/assets/assets/thinkingChess_9/native/f9/f95a0c9f-3601-4613-8119-1a11615ef42b.ae1de.webp",
+    "/assets/assets/thinkingChess_9/native/fe/fe257e29-78a3-4f68-ada7-5f942967ae7e.62b0d.webp",
+    "/assets/assets/thinkingChess_10/native/01/0146170c-d7d6-40ac-871f-2d39171f54f6.cfe1c.webp",
+    "/assets/assets/thinkingChess_10/native/17/172b9224-78e5-4f42-880b-80f224d863e7.728c9.webp",
+    "/assets/assets/thinkingChess_10/native/1e/1ed2725d-5619-4ec7-a460-83e676a9003d.2e7ed.webp",
+    "/assets/assets/thinkingChess_10/native/26/263e1aa2-26be-4dfe-8363-fa8d052789cb.6d652.webp",
+    "/assets/assets/thinkingChess_10/native/2e/2e9780cd-2d4f-459e-bfa7-77e86557bf9c.c44ce.webp",
+    "/assets/assets/thinkingChess_10/native/34/341cb969-9cfa-425e-ae9d-8959d0e9f338.df69d.webp",
+    "/assets/assets/thinkingChess_10/native/35/358e1976-1745-4938-b013-3ff24e40cbd3.e7226.webp",
+    "/assets/assets/thinkingChess_10/native/37/37e081bf-b1c2-4b89-8cea-91ed772bdbe7.6b267.webp",
+    "/assets/assets/thinkingChess_10/native/3a/3aa45888-24f9-4d51-aa8b-d8e53f90d93b.e9467.webp",
+    "/assets/assets/thinkingChess_10/native/40/409410b7-a014-4579-8f1e-d21306d22a38.9ac00.webp",
+    "/assets/assets/thinkingChess_10/native/43/43e9a19f-2e1f-43c1-8bf6-ded0628ee5ad.0f3b6.webp",
+    "/assets/assets/thinkingChess_10/native/4b/4bfd39eb-0019-4d1b-9478-f3c047a927dd.5ad27.webp",
+    "/assets/assets/thinkingChess_10/native/4c/4c33d4cf-b2a5-45a1-8f49-6e327396edee.809ba.webp",
+    "/assets/assets/thinkingChess_10/native/55/555d9189-2a18-4cdb-8da6-a94f777ddde3.2d191.webp",
+    "/assets/assets/thinkingChess_10/native/5b/5bb0a58d-2879-42bd-972e-181b62ade3a8.e0cb5.webp",
+    "/assets/assets/thinkingChess_10/native/5f/5f9c1630-b63d-404d-815f-9d3af3403105.fb9d9.webp",
+    "/assets/assets/thinkingChess_10/native/69/691a844e-4576-4a16-806a-6bc57f8faed5.45ab8.webp",
+    "/assets/assets/thinkingChess_10/native/6a/6a80a2d8-8f40-485f-ab57-e8563461b4a2.c27bb.webp",
+    "/assets/assets/thinkingChess_10/native/6a/6aa11c38-f727-4b3e-a84f-bac7a37b063f.ef1d2.webp",
+    "/assets/assets/thinkingChess_10/native/6b/6b9fd22e-2264-469a-adaf-11b055401dd8.fc0ab.webp",
+    "/assets/assets/thinkingChess_10/native/6b/6bc31268-ff4f-4513-b49e-95d59bf4affd.5b1cc.webp",
+    "/assets/assets/thinkingChess_10/native/6e/6ef6b350-d55c-4fe0-98d4-3a9e7c247cbb.f10ac.webp",
+    "/assets/assets/thinkingChess_10/native/71/71ed2d46-32ad-4646-a259-dc25642f98a5.a4c08.webp",
+    "/assets/assets/thinkingChess_10/native/85/85330609-8a54-4df4-ae52-060190d19941.91b6b.webp",
+    "/assets/assets/thinkingChess_10/native/88/880e6909-fdbb-4e32-b869-1383d235a4ce.8313a.webp",
+    "/assets/assets/thinkingChess_10/native/89/89a5984c-d2e9-4312-b3f7-0211301edf6f.68cf1.webp",
+    "/assets/assets/thinkingChess_10/native/98/98068096-94b7-40c4-a7f6-99456161ab09.d1090.webp",
+    "/assets/assets/thinkingChess_10/native/98/98c2d60c-e337-409c-a044-3f608f458f2a.9402d.webp",
+    "/assets/assets/thinkingChess_10/native/9c/9cf999ba-9348-4055-b876-a661b084ded2.55c3c.webp",
+    "/assets/assets/thinkingChess_10/native/9f/9f82dba2-7a67-42e1-8797-dfba62b8578c.16a0e.webp",
+    "/assets/assets/thinkingChess_10/native/ad/adb9ff9a-1ed0-4084-8a36-a1dfe14d8372.6fd08.webp",
+    "/assets/assets/thinkingChess_10/native/ae/ae12c4cb-4240-4c96-9079-bfab9b431af5.9ec6c.webp",
+    "/assets/assets/thinkingChess_10/native/b2/b2471e34-6452-48b7-b2c3-4d483c8b7eba.ffeee.webp",
+    "/assets/assets/thinkingChess_10/native/b5/b5db2fa7-15a5-4ce0-b844-1edc94256d91.54929.webp",
+    "/assets/assets/thinkingChess_10/native/b5/b5f1b237-4622-4eed-bcc5-6fac93c09d4d.26f41.webp",
+    "/assets/assets/thinkingChess_10/native/b6/b63fe7d0-c061-4fc4-b8bb-77f5d520fc4b.4f4ee.webp",
+    "/assets/assets/thinkingChess_10/native/b6/b6b7c03e-ab35-4ac6-b61b-64851207f196.83c70.webp",
+    "/assets/assets/thinkingChess_10/native/bb/bb3bea59-0744-4158-9768-0c0cfe2cb541.e8cd2.webp",
+    "/assets/assets/thinkingChess_10/native/bb/bbea2055-c99a-485a-984b-6c55722e8aea.678b9.webp",
+    "/assets/assets/thinkingChess_10/native/cc/cc443b67-91da-492d-ae67-55c99db42a07.fa35f.webp",
+    "/assets/assets/thinkingChess_10/native/d0/d0d9a63c-ba9d-4055-99c6-b3940ad12144.c71a3.webp",
+    "/assets/assets/thinkingChess_10/native/d3/d3937bdd-62aa-40c7-bf69-2d904c566826.fc829.webp",
+    "/assets/assets/thinkingChess_10/native/d5/d52f857d-7df8-4be9-80e1-87f68be20786.9d29b.webp",
+    "/assets/assets/thinkingChess_10/native/d5/d5345c62-3593-4b22-8e26-4f5ec609ab6b.d8c4f.webp",
+    "/assets/assets/thinkingChess_10/native/d6/d6a5afcd-190e-4995-bd5e-634df684ae87.e3dee.webp",
+    "/assets/assets/thinkingChess_10/native/d9/d9ee6fbe-cd26-4f8f-85b3-e5bc4858a119.855c5.webp",
+    "/assets/assets/thinkingChess_10/native/db/db6e720e-ff8a-47bd-a88a-d38a92aee163.f4969.webp",
+    "/assets/assets/thinkingChess_10/native/de/de9e82ac-e2f1-4a0d-ba40-42add76841cb.3a0d1.webp",
+    "/assets/assets/thinkingChess_10/native/e0/e098e5c1-1b10-4eea-b6fe-d1d4d9d61fe2.48850.webp",
+    "/assets/assets/thinkingChess_10/native/f1/f194436c-7cc4-4f94-838f-c2c78da559f1.6e3e3.webp",
+    "/assets/assets/thinkingChess_10/native/f6/f61a2588-90e4-49b7-ac13-0307d2533216.49e5b.webp",
+    "/assets/assets/thinkingChess_10/native/fc/fc06f063-b023-4d24-89c8-c3b0e9a3c5a4.8151c.webp",
+    "/assets/assets/thinkingChess_11/native/04/045605f7-3b99-4b8c-9c73-36865be687b9.5a670.webp",
+    "/assets/assets/thinkingChess_11/native/05/05f43139-74ba-43f1-915f-ec23aea87e41.6da82.webp",
+    "/assets/assets/thinkingChess_11/native/1f/1feb5d99-2d33-489a-882c-b923ba135921.bb20c.webp",
+    "/assets/assets/thinkingChess_11/native/20/2050270c-7e9c-44a0-8833-dc4262959a8d.30dd9.webp",
+    "/assets/assets/thinkingChess_11/native/2f/2f4e3b82-281e-467e-9f4e-c31cd0cfc0b5.87459.webp",
+    "/assets/assets/thinkingChess_11/native/38/38e75588-5996-46c2-a49b-5c3879eab437.667e6.webp",
+    "/assets/assets/thinkingChess_11/native/3d/3d7c3a6a-8a2b-4cb5-af32-66e651ae6e4c.42919.webp",
+    "/assets/assets/thinkingChess_11/native/4a/4af6fe3a-ab5d-4791-975e-3d011e02f3c1.76ad1.webp",
+    "/assets/assets/thinkingChess_11/native/4f/4fab0ea5-42c9-4e50-9016-8712abf06264.4c371.webp",
+    "/assets/assets/thinkingChess_11/native/50/5010590d-7af7-44dd-9884-2c72a5d3591d.9078c.webp",
+    "/assets/assets/thinkingChess_11/native/50/50179405-c842-4b96-aa4f-699011130e1f.184be.webp",
+    "/assets/assets/thinkingChess_11/native/53/530550a3-cb4a-4b6b-8fa8-7f83087d4cb1.55ac9.webp",
+    "/assets/assets/thinkingChess_11/native/5e/5e82d6d4-1a97-4929-956c-5dbcd5d95fc2.0fe56.webp",
+    "/assets/assets/thinkingChess_11/native/6a/6a3c9f5e-864b-4937-965c-5538d2c1e187.c66fb.webp",
+    "/assets/assets/thinkingChess_11/native/72/7298e645-8235-4b8d-8bea-bb16994fbcbc.a3586.webp",
+    "/assets/assets/thinkingChess_11/native/76/763add87-c64b-4be5-97f1-9f0cc08309ea.31166.webp",
+    "/assets/assets/thinkingChess_11/native/79/793d5345-30bf-486c-b3e1-4b569b0642ad.4c1e0.webp",
+    "/assets/assets/thinkingChess_11/native/7a/7a61e6fc-00d6-4d19-addf-df145968c9d0.d147c.webp",
+    "/assets/assets/thinkingChess_11/native/7d/7d8a5c40-63d7-40e3-8cee-52edfbbdb31c.0e4b6.webp",
+    "/assets/assets/thinkingChess_11/native/7f/7fa5162a-a902-40ac-b74c-f705c4bde565.80a3e.webp",
+    "/assets/assets/thinkingChess_11/native/8b/8b49362a-3af0-47bd-b595-68b4f7102694.984ec.webp",
+    "/assets/assets/thinkingChess_11/native/8d/8dc5cc7f-5a56-4aba-b46c-1133a7a7a30b.46531.webp",
+    "/assets/assets/thinkingChess_11/native/9a/9a2bce99-3ceb-41be-bd31-896e6c072e97.2a9b1.webp",
+    "/assets/assets/thinkingChess_11/native/9e/9e00af62-8cf0-4aa2-b1c6-e16e058db5b6.a7f28.webp",
+    "/assets/assets/thinkingChess_11/native/a2/a2a73670-56fb-4ea8-b515-d18357abde72.d5135.webp",
+    "/assets/assets/thinkingChess_11/native/a5/a5c79696-1fc4-443d-8c6e-c5c635be7e7b.cd64a.webp",
+    "/assets/assets/thinkingChess_11/native/aa/aa50bc3e-c296-4612-ac2c-38367aa19409.403b3.webp",
+    "/assets/assets/thinkingChess_11/native/ae/aee2b747-13cb-473a-839d-f35d2d2c3470.28ab7.webp",
+    "/assets/assets/thinkingChess_11/native/b1/b10fa315-4301-45c8-90d2-3f80f166a6a9.f12b0.webp",
+    "/assets/assets/thinkingChess_11/native/b8/b8ed2601-b027-4230-9547-31d02bcaa34c.eba11.webp",
+    "/assets/assets/thinkingChess_11/native/bc/bcb4a4f7-db22-4629-bb84-05c320279a86.01814.webp",
+    "/assets/assets/thinkingChess_11/native/c1/c178c2e9-2c35-40f4-b04d-d4c2598dcede.6a7a6.webp",
+    "/assets/assets/thinkingChess_11/native/c6/c697020c-4074-489f-b01b-5031fbbb44c5.019bc.webp",
+    "/assets/assets/thinkingChess_11/native/c9/c9b755dd-09cb-4028-a34d-006aeca1b6da.191fb.webp",
+    "/assets/assets/thinkingChess_11/native/d0/d0809e76-b570-4cef-806e-1156d14ab7ce.64242.webp",
+    "/assets/assets/thinkingChess_11/native/d0/d0ed409a-1b14-4b73-a295-e21a2b085104.e10a8.webp",
+    "/assets/assets/thinkingChess_11/native/d6/d6be40b3-9931-46b3-85c1-8073e3ff2758.e4b5a.webp",
+    "/assets/assets/thinkingChess_11/native/d6/d6cbcde1-a3d8-4688-95c9-d6a14543ff48.3b69a.webp",
+    "/assets/assets/thinkingChess_11/native/e6/e6b53bbb-3299-4a5b-a01f-ba0596a16b37.f78d2.webp",
+    "/assets/assets/thinkingChess_11/native/e7/e732b5ee-283e-4404-af88-1a887f8d0cfe.f14a5.webp",
+    "/assets/assets/thinkingChess_11/native/e8/e89c3249-ec8f-43d2-b93b-48a87245180b.98250.webp",
+    "/assets/assets/thinkingChess_11/native/ed/ed851181-4d00-4cfe-99c7-878a2214d744.6ad1b.webp",
+    "/assets/assets/thinkingChess_11/native/f6/f6b0b741-667e-455b-9261-0c3bb6442d10.89a71.webp",
+    "/assets/assets/thinkingChess_11/native/f9/f9108158-9092-4c1a-ab7a-8940082b3f56.1621d.webp",
+    "/assets/assets/thinkingChess_11/native/fa/fa56c739-7044-4ed0-b2e0-cffb678b4a93.60963.webp",
+    "/assets/assets/thinkingChess_12/native/08/0887a69b-53c9-47d1-82a7-975b461cf299.36776.webp",
+    "/assets/assets/thinkingChess_12/native/0d/0d588224-412c-4c8e-876d-7b7a68dd4158.1f9e7.webp",
+    "/assets/assets/thinkingChess_12/native/0f/0f7b43f9-43e7-4531-b1d2-2e220944cc0f.f7e98.webp",
+    "/assets/assets/thinkingChess_12/native/11/11ae8e5b-f7d5-4341-bd1f-648ba33dccd4.2793d.webp",
+    "/assets/assets/thinkingChess_12/native/17/1711d378-af8f-4a6d-a49c-dfbc65b7cc17.87ee4.webp",
+    "/assets/assets/thinkingChess_12/native/1a/1a70c33a-41ad-4de1-a472-180018f8ff2a.7c9ad.webp",
+    "/assets/assets/thinkingChess_12/native/1a/1a812a46-79dc-4978-9a73-b59c9861110b.8ea6f.webp",
+    "/assets/assets/thinkingChess_12/native/1d/1da1bc5d-9343-42f4-8875-5fa943ac88c9.e826d.webp",
+    "/assets/assets/thinkingChess_12/native/20/203595c9-bcc6-4a20-82ba-5db812156209.d42f3.webp",
+    "/assets/assets/thinkingChess_12/native/2a/2ad18a2f-3fda-4b76-a7a9-955bb9437c3d.7ff27.webp",
+    "/assets/assets/thinkingChess_12/native/30/303d8240-5bd4-4081-89af-087718114a16.8c6b6.webp",
+    "/assets/assets/thinkingChess_12/native/38/3802e54c-8738-4b0c-8ee7-7c518ac4b88a.954dd.webp",
+    "/assets/assets/thinkingChess_12/native/38/38881c9e-a0ec-41bf-b784-2207896d9a57.50ff5.webp",
+    "/assets/assets/thinkingChess_12/native/39/3903003a-38d8-4fcf-81d2-238f5cabd40f.8ae50.webp",
+    "/assets/assets/thinkingChess_12/native/39/39717553-81cd-42aa-a171-42d3c23a6551.de9a6.webp",
+    "/assets/assets/thinkingChess_12/native/3b/3b5f205f-31b3-4181-b039-538a6c65de86.fc67d.webp",
+    "/assets/assets/thinkingChess_12/native/3b/3bd8b8da-7fd3-43b2-ba2b-12f652abb357.0a16a.webp",
+    "/assets/assets/thinkingChess_12/native/46/4600833c-b9f5-47b1-8cd7-c4934d66d255.59737.webp",
+    "/assets/assets/thinkingChess_12/native/46/46d4b402-a092-43b3-bc12-0300534bd465.9341d.webp",
+    "/assets/assets/thinkingChess_12/native/4a/4a8c04b9-cea2-4edc-8d94-18c149660cc4.31b76.webp",
+    "/assets/assets/thinkingChess_12/native/50/50a296ee-4edc-4c7b-99d8-6ee04480295d.b9a3c.webp",
+    "/assets/assets/thinkingChess_12/native/61/61ddc9bf-eed6-4227-ae0c-9590c673cd77.9a547.webp",
+    "/assets/assets/thinkingChess_12/native/62/62709006-dac2-450b-a29c-f302dfc9e7af.1b198.webp",
+    "/assets/assets/thinkingChess_12/native/64/6433432d-5d6f-4bb6-89b7-b144039833ed.34f3f.webp",
+    "/assets/assets/thinkingChess_12/native/66/660f8ebc-859a-48b2-92f7-13fc7c4075d4.2b940.webp",
+    "/assets/assets/thinkingChess_12/native/71/71036ef0-a219-4ac5-a2e3-3ed9576ffedf.09c5f.webp",
+    "/assets/assets/thinkingChess_12/native/75/75bff90a-6ba3-40f2-bb58-1ebe1f62ff70.17bb1.webp",
+    "/assets/assets/thinkingChess_12/native/76/76184a33-58b1-4f8c-9b95-8e0211ff9655.846ba.webp",
+    "/assets/assets/thinkingChess_12/native/76/76827de6-5cb7-44a8-aa71-c64f08f58fc6.82282.webp",
+    "/assets/assets/thinkingChess_12/native/7c/7c9c3e50-a603-4060-8dec-a2625aa94858.22c24.webp",
+    "/assets/assets/thinkingChess_12/native/7d/7d95fc4b-28a1-4803-9f6a-b1ee04699f2f.07fe3.webp",
+    "/assets/assets/thinkingChess_12/native/8c/8cf9762f-ddb6-47b0-b94c-311a7a0a651b.84cdf.webp",
+    "/assets/assets/thinkingChess_12/native/8d/8dd58f40-f602-40ac-94c2-42dfab1aa946.d9514.webp",
+    "/assets/assets/thinkingChess_12/native/92/92db6f02-d427-44ee-b3ba-d8ea06e3ad27.d442a.webp",
+    "/assets/assets/thinkingChess_12/native/95/95d92be9-e6a5-4a35-a4d9-430d0dc78932.10cf2.webp",
+    "/assets/assets/thinkingChess_12/native/99/99110dbf-b2c8-4f1d-9189-c2b9c17242e6.ece4a.webp",
+    "/assets/assets/thinkingChess_12/native/99/99537139-5888-410d-b27d-ae7ae83f62b2.1c075.webp",
+    "/assets/assets/thinkingChess_12/native/a5/a510c8ec-058d-4afb-a00b-f63968144100.6c09f.webp",
+    "/assets/assets/thinkingChess_12/native/ad/ad883481-ad0b-4edf-ac62-edd1514e544d.453ad.webp",
+    "/assets/assets/thinkingChess_12/native/af/af4cdea2-b58a-4bf2-8fff-2f5e9fc8b3eb.c1c02.webp",
+    "/assets/assets/thinkingChess_12/native/af/aff0310f-bc0a-4b84-b47a-d0cfe30dd94f.7588c.webp",
+    "/assets/assets/thinkingChess_12/native/b0/b019352b-f2ca-4a8e-ad92-00b93c001b9b.b65b8.webp",
+    "/assets/assets/thinkingChess_12/native/b2/b2af5bc3-5f2c-4844-979d-6f9668d490a4.1f4f2.webp",
+    "/assets/assets/thinkingChess_12/native/b5/b53c72e0-adc9-458b-8bfa-22c5197a59e2.93bc1.webp",
+    "/assets/assets/thinkingChess_12/native/c0/c05c8fe2-0020-4c99-8b36-c4bdd6912ff8.dfead.webp",
+    "/assets/assets/thinkingChess_12/native/c1/c15a7c04-82ac-4fc0-bc10-ce0daeef1847.bc78e.webp",
+    "/assets/assets/thinkingChess_12/native/c2/c20a4e59-8752-4674-9823-d75c5decd40f.77b49.webp",
+    "/assets/assets/thinkingChess_12/native/c5/c53925bb-2264-4453-9cf4-d4a5fb46f4dd.b106a.webp",
+    "/assets/assets/thinkingChess_12/native/c5/c57ee8aa-ac9c-4139-8557-2ae0d87f1103.7539c.webp",
+    "/assets/assets/thinkingChess_12/native/c6/c621c936-a1ee-4f8f-9d89-7ad88d06a9bf.df743.webp",
+    "/assets/assets/thinkingChess_12/native/c7/c7a8c116-2fc9-49c8-8382-61bbcdcc39c2.ccb74.webp",
+    "/assets/assets/thinkingChess_12/native/c8/c83abe98-73e6-43ae-8e6a-40d45cf3618a.efd20.webp",
+    "/assets/assets/thinkingChess_12/native/d1/d1663616-1bfd-4815-a9b6-9aef2979f4c1.596a5.webp",
+    "/assets/assets/thinkingChess_12/native/d6/d6b7588b-a917-4db5-aee3-5a7fc208ce27.13e7f.webp",
+    "/assets/assets/thinkingChess_12/native/df/df23da47-d5c5-443a-a215-8899c9ea4d01.c96fd.webp",
+    "/assets/assets/thinkingChess_12/native/e4/e4f3bf81-e54e-48b6-acc5-5513a3a0919d.732b1.webp",
+    "/assets/assets/thinkingChess_12/native/e7/e7576643-12ee-4a6a-8deb-1d44ad18a064.bd5ba.webp",
+    "/assets/assets/thinkingChess_12/native/ea/ead4768d-f8c8-4b89-bddd-c8712fc54313.1bc1a.webp",
+    "/assets/assets/thinkingChess_12/native/ec/ec5bc156-7b62-454a-aef5-4e5c383ae6b5.02235.webp",
+    "/assets/assets/thinkingChess_12/native/ed/ed5dd3b5-be10-48ab-b03f-767a41f02292.382e9.webp",
+    "/assets/assets/thinkingChess_12/native/f1/f15687d7-3ed1-4250-812f-e9fb4c82ad6e.66827.webp",
+    "/assets/assets/thinkingChess_12/native/f7/f7dd7f3f-35e5-4530-9ebe-dd369be1a4d4.67729.webp",
+    "/assets/assets/thinkingChess_12/native/f9/f90abbe5-83f6-454e-afe5-52e238abb2c9.d0705.webp",
+    "/assets/assets/thinkingChess_12/native/fc/fc29b31c-bce2-4581-88d5-a359dd34ad49.b5ea6.webp",
+    "/assets/assets/thinkingChess_12/native/fe/fe24abdb-003c-4e40-ac1d-63ca3c39aa04.bb163.webp",
+    "/assets/assets/thinkingChess_13/native/00/0060e080-380d-4f8b-ac40-36cc30293fbd.c9903.webp",
+    "/assets/assets/thinkingChess_13/native/02/02da63a4-f1db-4d48-a869-290b97b0c6a9.3ab74.webp",
+    "/assets/assets/thinkingChess_13/native/06/06570ff2-fbf1-4b91-b267-d17505f22b44.d24c1.webp",
+    "/assets/assets/thinkingChess_13/native/07/07dcc606-8cdc-4159-919f-fca5a1db0510.c3f73.webp",
+    "/assets/assets/thinkingChess_13/native/0b/0bb80cd2-077c-46ce-8691-8d68c7c4cf0f.00c22.webp",
+    "/assets/assets/thinkingChess_13/native/1a/1a45cbe2-313e-41db-9754-2fc223de9acd.bd32a.webp",
+    "/assets/assets/thinkingChess_13/native/21/219859bb-1b87-45d8-9fd2-b955823732ac.710ed.webp",
+    "/assets/assets/thinkingChess_13/native/31/31647824-adbe-4e86-9843-a6fee6583b6b.485d4.webp",
+    "/assets/assets/thinkingChess_13/native/36/36910ae6-7991-4f29-adbd-8b761d7e075c.d79ef.webp",
+    "/assets/assets/thinkingChess_13/native/3b/3b3bf092-4aa0-4df5-aa4f-5adf781ab174.da27f.webp",
+    "/assets/assets/thinkingChess_13/native/43/434040af-0158-4302-b1a6-236c585f4027.980fb.webp",
+    "/assets/assets/thinkingChess_13/native/45/4546c7c7-9859-43d6-906b-0cf386dd5dd4.e0b37.webp",
+    "/assets/assets/thinkingChess_13/native/46/46b54225-6b50-4e29-a40c-d291bdf3731a.fddad.webp",
+    "/assets/assets/thinkingChess_13/native/4f/4f5e89f7-1b24-48e7-a208-8c72fedb5912.1b004.webp",
+    "/assets/assets/thinkingChess_13/native/55/554a5262-6f65-45d8-95de-af1bb29a4586.5322f.webp",
+    "/assets/assets/thinkingChess_13/native/5c/5ce9fa04-3355-4e56-af55-3d480c35bc17.23ab4.webp",
+    "/assets/assets/thinkingChess_13/native/5d/5dd7e2c4-f070-4e1e-89e0-7b8394642863.52cb0.webp",
+    "/assets/assets/thinkingChess_13/native/60/605b526a-48a6-47e9-9033-8fcbf33be084.6aac5.webp",
+    "/assets/assets/thinkingChess_13/native/61/616fb6c4-0146-49cb-adce-f14c94345c81.32ef7.webp",
+    "/assets/assets/thinkingChess_13/native/6d/6d4a9134-1063-4157-8a24-037108f5dbd6.bd7aa.webp",
+    "/assets/assets/thinkingChess_13/native/6f/6f3703c1-f536-46ee-934c-524a6c52342c.a121e.webp",
+    "/assets/assets/thinkingChess_13/native/8b/8b18d36f-0ce3-4a6b-ab21-27fb8b4c50d7.6dce5.webp",
+    "/assets/assets/thinkingChess_13/native/8b/8bbd9870-ab34-4650-a62a-8725b9610508.b47bf.webp",
+    "/assets/assets/thinkingChess_13/native/90/90b6b347-f115-4a17-9d2d-75132a66aefa.af659.webp",
+    "/assets/assets/thinkingChess_13/native/96/962f3202-3019-48c1-b697-a156a5d94af6.cc00a.webp",
+    "/assets/assets/thinkingChess_13/native/96/96723c24-f6d9-41e2-aa75-346bedb25dca.26fb3.webp",
+    "/assets/assets/thinkingChess_13/native/97/976383aa-d9e6-4ff6-b6b3-9f0d56c6ed03.6dfa3.webp",
+    "/assets/assets/thinkingChess_13/native/9b/9bbe9dbc-5e67-4939-bf04-3e366debcc78.9e533.webp",
+    "/assets/assets/thinkingChess_13/native/9d/9daa9615-4573-47d6-9ea5-4defe67bfdac.f14f0.webp",
+    "/assets/assets/thinkingChess_13/native/a3/a38677bd-4fea-402c-8f5c-3108051f1e4e.20801.webp",
+    "/assets/assets/thinkingChess_13/native/a4/a4cec9cc-73ef-43d8-9041-60321b6843a5.d4170.webp",
+    "/assets/assets/thinkingChess_13/native/a5/a545819d-5c6d-410b-a425-c95fe50b0337.d3484.webp",
+    "/assets/assets/thinkingChess_13/native/a6/a68a8c5f-1385-4ac8-9add-45488d44ca37.655ce.webp",
+    "/assets/assets/thinkingChess_13/native/a8/a873e6c1-a368-40fa-8734-d3e7f779e29b.33bb4.webp",
+    "/assets/assets/thinkingChess_13/native/b4/b4599cc6-4361-4c7c-b0f5-1372d67be600.a8563.webp",
+    "/assets/assets/thinkingChess_13/native/b6/b6fda3c2-a418-4f45-90dc-3a40971dd15b.27169.webp",
+    "/assets/assets/thinkingChess_13/native/bf/bfff15e9-1dfd-429e-ab65-4b2331392513.f7729.webp",
+    "/assets/assets/thinkingChess_13/native/c2/c2369263-85ad-4df9-acb2-0ded103294db.c3774.webp",
+    "/assets/assets/thinkingChess_13/native/c2/c2af50f2-2761-4466-ac06-baf2af6c54bf.1fb4d.webp",
+    "/assets/assets/thinkingChess_13/native/c3/c3084251-0394-4ad6-b22f-1b1d5ff8d80a.28d53.webp",
+    "/assets/assets/thinkingChess_13/native/c3/c3a512b4-a74f-4ee9-b272-4908cf3b82d8.40c6d.webp",
+    "/assets/assets/thinkingChess_13/native/c4/c4a68819-979e-45a3-9b26-296e6d36c054.29903.webp",
+    "/assets/assets/thinkingChess_13/native/cd/cdebca6c-a863-4542-b86d-b8dbfb75c5c7.450d6.webp",
+    "/assets/assets/thinkingChess_13/native/d2/d211d5e0-7c20-419b-971b-281fc452b2eb.adba0.webp",
+    "/assets/assets/thinkingChess_13/native/db/dbbce628-a692-40ee-bb46-1ad8968bff28.5f22e.webp",
+    "/assets/assets/thinkingChess_13/native/dc/dc9f7ffb-12c6-41ca-afe5-601f6673df3d.be098.webp",
+    "/assets/assets/thinkingChess_13/native/df/df638da4-2216-4f4d-a317-0ac45aa34a28.fc5dd.webp",
+    "/assets/assets/thinkingChess_13/native/e3/e394e0af-418d-49d0-b390-366ad0b355d9.cd22b.webp",
+    "/assets/assets/thinkingChess_13/native/e4/e47bacc2-2e18-4add-be38-f93b777cc699.21b22.webp",
+    "/assets/assets/thinkingChess_13/native/e5/e59ff348-d647-4fe2-bdc0-de04b19c0a15.75e94.webp",
+    "/assets/assets/thinkingChess_13/native/f1/f14f470a-78f6-4f7d-86b0-fd98307b9518.a4e3e.webp",
+    "/assets/assets/thinkingChess_13/native/f3/f3ee9623-d30a-4e4a-884f-dbc4ee682bb7.33095.webp",
+    "/assets/assets/thinkingChess_13/native/f5/f552743f-b9c8-44f2-b4c4-f0af563cf4c9.9ee2d.webp",
+    "/assets/assets/thinkingChess_13/native/fa/fa9b422a-d2af-4ff5-972b-c26c7da55048.a955d.webp"
+  ],
   "audioAssets": [
     "/assets/assets/thinkingChess_0/native/07/07460412-d653-42ec-98aa-17ba327bf02a.35e81.wav",
     "/assets/assets/thinkingChess_0/native/1b/1bc8c363-67e7-4df6-8b11-d53193ac408e.12662.wav",
@@ -32,31 +441,2108 @@
     "/assets/assets/thinkingChess_0/native/c6/c664f25d-ce1f-4592-be92-9406bc027343.d2a58.mp3",
     "/assets/assets/thinkingChess_0/native/c6/c682583b-5512-42ae-bc17-b85a766b1cc8.e5ecf.wav"
   ],
-  "textureAssets": [
-    "/assets/assets/thinkingChess_0/native/00/00a32a9d-2e54-44ba-8fd5-c9898deb0da0.a04cd.webp",
-    "/assets/assets/thinkingChess_0/native/05/055a2b99-b862-4083-abcf-bd2005e38a40.c9044.webp",
-    "/assets/assets/thinkingChess_0/native/11/1137eba34.73022.webp",
-    "/assets/assets/thinkingChess_0/native/13/133c1382f.4bcf5.webp",
-    "/assets/assets/thinkingChess_0/native/18/182b915af.a926b.webp",
-    "/assets/assets/thinkingChess_0/native/18/18bf47294.e7eec.webp",
-    "/assets/assets/thinkingChess_0/native/1a/1a184c0fe.c91fd.webp",
-    "/assets/assets/thinkingChess_0/native/1b/1b312f6e6.7d479.webp",
-    "/assets/assets/thinkingChess_0/native/2a/2afb33f0-fe13-4edb-8cfb-9a8e32ec1832.72d0b.webp",
-    "/assets/assets/thinkingChess_0/native/2c/2c4da2ef-76b4-43e6-9467-48287c790daf.5142d.webp",
-    "/assets/assets/thinkingChess_1/native/00/00a6a824-92c4-44b9-bc65-1a1a60a83af7.67f47.webp",
-    "/assets/assets/thinkingChess_1/native/01/01b2a9bd-ab1b-4c15-9e05-df3b7021d681.28b41.webp",
-    "/assets/assets/thinkingChess_1/native/08/0875e6e5-724e-4d9f-8d02-217f1adfc725.aff64.webp",
-    "/assets/assets/thinkingChess_1/native/0b/0bbf1cfe-c5d2-4389-bc82-1ffa2e654ffe.27ab0.webp",
-    "/assets/assets/thinkingChess_1/native/0d/0d6f40ea-12da-4337-acb2-33f20a034de2.1ef4d.webp"
-  ],
-  "namespace": "com.nextai.technology.antistress.games.thinkingChess",
-  "adTestConfig": {
-    "provider": "Google AdMob Official Test Suite (NextAI Sanitized)",
-    "appId": "ca-app-pub-3940256099942544~3347511713",
-    "bannerUnitId": "ca-app-pub-3940256099942544/6300978111",
-    "interstitialUnitId": "ca-app-pub-3940256099942544/1033173712",
-    "rewardedUnitId": "ca-app-pub-3940256099942544/5224354917",
-    "nativeAdvancedUnitId": "ca-app-pub-3940256099942544/2247696110",
-    "appOpenUnitId": "ca-app-pub-3940256099942544/9257395921"
-  }
+  "bundleTotalFiles": 594,
+  "iconUrl": "/assets/assets/UI_2/native/f6/f68bbe15-5335-4998-a5bc-fc1ed97791da.25959.webp",
+  "spriteFrames": [
+    {
+      "name": "pop_28_g",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 85,
+        "height": 85
+      },
+      "originalSize": {
+        "width": 85,
+        "height": 85
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/thinkingChess_0/native/51/51471599-bc80-41e6-a073-1d567ebe711f.6578f.webp"
+    },
+    {
+      "name": "pop_28_f",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 85,
+        "height": 85
+      },
+      "originalSize": {
+        "width": 85,
+        "height": 85
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/thinkingChess_0/native/51/51471599-bc80-41e6-a073-1d567ebe711f.6578f.webp"
+    },
+    {
+      "name": "pop_83_b",
+      "rect": {
+        "x": 3,
+        "y": 3,
+        "width": 332,
+        "height": 332
+      },
+      "originalSize": {
+        "width": 332,
+        "height": 332
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/thinkingChess_0/native/51/51471599-bc80-41e6-a073-1d567ebe711f.6578f.webp"
+    },
+    {
+      "name": "pop_63_b",
+      "rect": {
+        "x": 3,
+        "y": 3,
+        "width": 285,
+        "height": 285
+      },
+      "originalSize": {
+        "width": 285,
+        "height": 285
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/thinkingChess_0/native/51/51471599-bc80-41e6-a073-1d567ebe711f.6578f.webp"
+    },
+    {
+      "name": "pop_63_a",
+      "rect": {
+        "x": 3,
+        "y": 3,
+        "width": 1010,
+        "height": 928
+      },
+      "originalSize": {
+        "width": 1010,
+        "height": 928
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/thinkingChess_0/native/51/51471599-bc80-41e6-a073-1d567ebe711f.6578f.webp"
+    },
+    {
+      "name": "beijing",
+      "rect": {
+        "x": 3,
+        "y": 3,
+        "width": 540,
+        "height": 851
+      },
+      "originalSize": {
+        "width": 540,
+        "height": 851
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/thinkingChess_0/native/51/51471599-bc80-41e6-a073-1d567ebe711f.6578f.webp"
+    },
+    {
+      "name": "di_06_01",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 161,
+        "height": 158
+      },
+      "originalSize": {
+        "width": 161,
+        "height": 158
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/thinkingChess_0/native/51/51471599-bc80-41e6-a073-1d567ebe711f.6578f.webp"
+    },
+    {
+      "name": "pop_36_a",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 648,
+        "height": 854
+      },
+      "originalSize": {
+        "width": 648,
+        "height": 854
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/thinkingChess_0/native/51/51471599-bc80-41e6-a073-1d567ebe711f.6578f.webp"
+    },
+    {
+      "name": "pop_79_a",
+      "rect": {
+        "x": 0,
+        "y": 1,
+        "width": 1044,
+        "height": 1040
+      },
+      "originalSize": {
+        "width": 1044,
+        "height": 1042
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/thinkingChess_0/native/51/51471599-bc80-41e6-a073-1d567ebe711f.6578f.webp"
+    },
+    {
+      "name": "pop_83_a",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 1054,
+        "height": 1023
+      },
+      "originalSize": {
+        "width": 1054,
+        "height": 1023
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/thinkingChess_0/native/51/51471599-bc80-41e6-a073-1d567ebe711f.6578f.webp"
+    },
+    {
+      "name": "pop_28_a",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 602,
+        "height": 755
+      },
+      "originalSize": {
+        "width": 602,
+        "height": 755
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/thinkingChess_0/native/51/51471599-bc80-41e6-a073-1d567ebe711f.6578f.webp"
+    },
+    {
+      "name": "pop_31_f",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 79,
+        "height": 79
+      },
+      "originalSize": {
+        "width": 79,
+        "height": 79
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/thinkingChess_0/native/51/51471599-bc80-41e6-a073-1d567ebe711f.6578f.webp"
+    },
+    {
+      "name": "pop_91_a",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 1036,
+        "height": 1035
+      },
+      "originalSize": {
+        "width": 1036,
+        "height": 1036
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/thinkingChess_0/native/51/51471599-bc80-41e6-a073-1d567ebe711f.6578f.webp"
+    },
+    {
+      "name": "pop_31_a",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 529,
+        "height": 851
+      },
+      "originalSize": {
+        "width": 529,
+        "height": 851
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/thinkingChess_0/native/51/51471599-bc80-41e6-a073-1d567ebe711f.6578f.webp"
+    },
+    {
+      "name": "pop_36_b",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 58,
+        "height": 58
+      },
+      "originalSize": {
+        "width": 58,
+        "height": 58
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/thinkingChess_0/native/51/51471599-bc80-41e6-a073-1d567ebe711f.6578f.webp"
+    },
+    {
+      "name": "pop_91_h",
+      "rect": {
+        "x": 3,
+        "y": 3,
+        "width": 300,
+        "height": 300
+      },
+      "originalSize": {
+        "width": 300,
+        "height": 300
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/thinkingChess_0/native/51/51471599-bc80-41e6-a073-1d567ebe711f.6578f.webp"
+    },
+    {
+      "name": "di_06_02",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 161,
+        "height": 160
+      },
+      "originalSize": {
+        "width": 161,
+        "height": 160
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/thinkingChess_0/native/51/51471599-bc80-41e6-a073-1d567ebe711f.6578f.webp"
+    },
+    {
+      "name": "di_06",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 618,
+        "height": 623
+      },
+      "originalSize": {
+        "width": 618,
+        "height": 623
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/thinkingChess_0/native/51/51471599-bc80-41e6-a073-1d567ebe711f.6578f.webp"
+    },
+    {
+      "name": "pop_23_b",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 78,
+        "height": 78
+      },
+      "originalSize": {
+        "width": 78,
+        "height": 78
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/thinkingChess_0/native/51/51471599-bc80-41e6-a073-1d567ebe711f.6578f.webp"
+    },
+    {
+      "name": "pop_63_c",
+      "rect": {
+        "x": 294,
+        "y": 3,
+        "width": 285,
+        "height": 285
+      },
+      "originalSize": {
+        "width": 285,
+        "height": 285
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/thinkingChess_0/native/51/51471599-bc80-41e6-a073-1d567ebe711f.6578f.webp"
+    },
+    {
+      "name": "pop_91_c",
+      "rect": {
+        "x": 3,
+        "y": 309,
+        "width": 300,
+        "height": 300
+      },
+      "originalSize": {
+        "width": 300,
+        "height": 300
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/thinkingChess_0/native/51/51471599-bc80-41e6-a073-1d567ebe711f.6578f.webp"
+    },
+    {
+      "name": "pop_63_d",
+      "rect": {
+        "x": 3,
+        "y": 294,
+        "width": 285,
+        "height": 285
+      },
+      "originalSize": {
+        "width": 285,
+        "height": 285
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/thinkingChess_0/native/51/51471599-bc80-41e6-a073-1d567ebe711f.6578f.webp"
+    },
+    {
+      "name": "pop_79_c",
+      "rect": {
+        "x": 3,
+        "y": 3,
+        "width": 302,
+        "height": 302
+      },
+      "originalSize": {
+        "width": 302,
+        "height": 302
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/thinkingChess_0/native/51/51471599-bc80-41e6-a073-1d567ebe711f.6578f.webp"
+    },
+    {
+      "name": "pop_28_b",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 88,
+        "height": 88
+      },
+      "originalSize": {
+        "width": 88,
+        "height": 88
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/thinkingChess_0/native/51/51471599-bc80-41e6-a073-1d567ebe711f.6578f.webp"
+    },
+    {
+      "name": "pop_31_c",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 80,
+        "height": 81
+      },
+      "originalSize": {
+        "width": 80,
+        "height": 81
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/thinkingChess_0/native/51/51471599-bc80-41e6-a073-1d567ebe711f.6578f.webp"
+    },
+    {
+      "name": "pop_63_e",
+      "rect": {
+        "x": 294,
+        "y": 294,
+        "width": 285,
+        "height": 285
+      },
+      "originalSize": {
+        "width": 285,
+        "height": 285
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/thinkingChess_0/native/51/51471599-bc80-41e6-a073-1d567ebe711f.6578f.webp"
+    },
+    {
+      "name": "pop_91_g",
+      "rect": {
+        "x": 3,
+        "y": 615,
+        "width": 300,
+        "height": 300
+      },
+      "originalSize": {
+        "width": 300,
+        "height": 300
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/thinkingChess_0/native/51/51471599-bc80-41e6-a073-1d567ebe711f.6578f.webp"
+    },
+    {
+      "name": "pop_91_b",
+      "rect": {
+        "x": 309,
+        "y": 3,
+        "width": 300,
+        "height": 300
+      },
+      "originalSize": {
+        "width": 300,
+        "height": 300
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/thinkingChess_0/native/51/51471599-bc80-41e6-a073-1d567ebe711f.6578f.webp"
+    },
+    {
+      "name": "pop_31_b",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 82,
+        "height": 82
+      },
+      "originalSize": {
+        "width": 82,
+        "height": 82
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/thinkingChess_0/native/51/51471599-bc80-41e6-a073-1d567ebe711f.6578f.webp"
+    },
+    {
+      "name": "pop_91_f",
+      "rect": {
+        "x": 615,
+        "y": 3,
+        "width": 300,
+        "height": 300
+      },
+      "originalSize": {
+        "width": 300,
+        "height": 300
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/thinkingChess_0/native/51/51471599-bc80-41e6-a073-1d567ebe711f.6578f.webp"
+    },
+    {
+      "name": "pop_23_c",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 78,
+        "height": 78
+      },
+      "originalSize": {
+        "width": 78,
+        "height": 78
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/thinkingChess_0/native/51/51471599-bc80-41e6-a073-1d567ebe711f.6578f.webp"
+    },
+    {
+      "name": "pop_73_b",
+      "rect": {
+        "x": 3,
+        "y": 3,
+        "width": 302,
+        "height": 302
+      },
+      "originalSize": {
+        "width": 302,
+        "height": 302
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/thinkingChess_0/native/51/51471599-bc80-41e6-a073-1d567ebe711f.6578f.webp"
+    },
+    {
+      "name": "pop_23_e",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 78,
+        "height": 78
+      },
+      "originalSize": {
+        "width": 78,
+        "height": 78
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/thinkingChess_0/native/51/51471599-bc80-41e6-a073-1d567ebe711f.6578f.webp"
+    },
+    {
+      "name": "pop_79_d",
+      "rect": {
+        "x": 3,
+        "y": 311,
+        "width": 302,
+        "height": 302
+      },
+      "originalSize": {
+        "width": 302,
+        "height": 302
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/thinkingChess_0/native/51/51471599-bc80-41e6-a073-1d567ebe711f.6578f.webp"
+    },
+    {
+      "name": "pop_83_c",
+      "rect": {
+        "x": 3,
+        "y": 341,
+        "width": 330,
+        "height": 330
+      },
+      "originalSize": {
+        "width": 330,
+        "height": 330
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/thinkingChess_0/native/51/51471599-bc80-41e6-a073-1d567ebe711f.6578f.webp"
+    },
+    {
+      "name": "pop_23_a",
+      "rect": {
+        "x": 2,
+        "y": 0,
+        "width": 483,
+        "height": 679
+      },
+      "originalSize": {
+        "width": 485,
+        "height": 679
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/thinkingChess_0/native/51/51471599-bc80-41e6-a073-1d567ebe711f.6578f.webp"
+    },
+    {
+      "name": "pop_28_d",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 88,
+        "height": 88
+      },
+      "originalSize": {
+        "width": 88,
+        "height": 88
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/thinkingChess_0/native/51/51471599-bc80-41e6-a073-1d567ebe711f.6578f.webp"
+    },
+    {
+      "name": "pop_83_d",
+      "rect": {
+        "x": 3,
+        "y": 677,
+        "width": 326,
+        "height": 326
+      },
+      "originalSize": {
+        "width": 326,
+        "height": 326
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/thinkingChess_0/native/51/51471599-bc80-41e6-a073-1d567ebe711f.6578f.webp"
+    },
+    {
+      "name": "pop_31_e",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 80,
+        "height": 81
+      },
+      "originalSize": {
+        "width": 80,
+        "height": 81
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/thinkingChess_0/native/51/51471599-bc80-41e6-a073-1d567ebe711f.6578f.webp"
+    },
+    {
+      "name": "pop_63_g",
+      "rect": {
+        "x": 3,
+        "y": 585,
+        "width": 285,
+        "height": 285
+      },
+      "originalSize": {
+        "width": 285,
+        "height": 285
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/thinkingChess_0/native/51/51471599-bc80-41e6-a073-1d567ebe711f.6578f.webp"
+    },
+    {
+      "name": "pop_79_b",
+      "rect": {
+        "x": 3,
+        "y": 619,
+        "width": 302,
+        "height": 302
+      },
+      "originalSize": {
+        "width": 302,
+        "height": 302
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/thinkingChess_0/native/51/51471599-bc80-41e6-a073-1d567ebe711f.6578f.webp"
+    },
+    {
+      "name": "pop_63_f",
+      "rect": {
+        "x": 294,
+        "y": 585,
+        "width": 285,
+        "height": 285
+      },
+      "originalSize": {
+        "width": 285,
+        "height": 285
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/thinkingChess_0/native/51/51471599-bc80-41e6-a073-1d567ebe711f.6578f.webp"
+    },
+    {
+      "name": "pop_91_e",
+      "rect": {
+        "x": 309,
+        "y": 309,
+        "width": 300,
+        "height": 300
+      },
+      "originalSize": {
+        "width": 300,
+        "height": 300
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/thinkingChess_0/native/51/51471599-bc80-41e6-a073-1d567ebe711f.6578f.webp"
+    },
+    {
+      "name": "pop_23_f",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 76,
+        "height": 71
+      },
+      "originalSize": {
+        "width": 76,
+        "height": 71
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/thinkingChess_0/native/51/51471599-bc80-41e6-a073-1d567ebe711f.6578f.webp"
+    },
+    {
+      "name": "pop_91_j",
+      "rect": {
+        "x": 309,
+        "y": 615,
+        "width": 300,
+        "height": 300
+      },
+      "originalSize": {
+        "width": 300,
+        "height": 300
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/thinkingChess_0/native/51/51471599-bc80-41e6-a073-1d567ebe711f.6578f.webp"
+    },
+    {
+      "name": "pop_23_d",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 78,
+        "height": 78
+      },
+      "originalSize": {
+        "width": 78,
+        "height": 78
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/thinkingChess_0/native/51/51471599-bc80-41e6-a073-1d567ebe711f.6578f.webp"
+    },
+    {
+      "name": "pop_28_c",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 88,
+        "height": 88
+      },
+      "originalSize": {
+        "width": 88,
+        "height": 88
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/thinkingChess_0/native/51/51471599-bc80-41e6-a073-1d567ebe711f.6578f.webp"
+    },
+    {
+      "name": "pop_28_e",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 85,
+        "height": 85
+      },
+      "originalSize": {
+        "width": 85,
+        "height": 85
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/thinkingChess_0/native/51/51471599-bc80-41e6-a073-1d567ebe711f.6578f.webp"
+    },
+    {
+      "name": "pop_91_i",
+      "rect": {
+        "x": 615,
+        "y": 309,
+        "width": 300,
+        "height": 300
+      },
+      "originalSize": {
+        "width": 300,
+        "height": 300
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/thinkingChess_0/native/51/51471599-bc80-41e6-a073-1d567ebe711f.6578f.webp"
+    },
+    {
+      "name": "pop_31_d",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 80,
+        "height": 81
+      },
+      "originalSize": {
+        "width": 80,
+        "height": 81
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/thinkingChess_0/native/51/51471599-bc80-41e6-a073-1d567ebe711f.6578f.webp"
+    },
+    {
+      "name": "pop_73_c",
+      "rect": {
+        "x": 3,
+        "y": 311,
+        "width": 302,
+        "height": 302
+      },
+      "originalSize": {
+        "width": 302,
+        "height": 302
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/thinkingChess_0/native/51/51471599-bc80-41e6-a073-1d567ebe711f.6578f.webp"
+    },
+    {
+      "name": "pop_91_d",
+      "rect": {
+        "x": 615,
+        "y": 615,
+        "width": 300,
+        "height": 300
+      },
+      "originalSize": {
+        "width": 300,
+        "height": 300
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/thinkingChess_0/native/51/51471599-bc80-41e6-a073-1d567ebe711f.6578f.webp"
+    },
+    {
+      "name": "pop_73_a",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 1026,
+        "height": 1025
+      },
+      "originalSize": {
+        "width": 1027,
+        "height": 1026
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/thinkingChess_0/native/51/51471599-bc80-41e6-a073-1d567ebe711f.6578f.webp"
+    },
+    {
+      "name": "di_06_06",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 162,
+        "height": 161
+      },
+      "originalSize": {
+        "width": 162,
+        "height": 161
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/thinkingChess_0/native/51/51471599-bc80-41e6-a073-1d567ebe711f.6578f.webp"
+    },
+    {
+      "name": "pop_97_a",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 1072,
+        "height": 1016
+      },
+      "originalSize": {
+        "width": 1073,
+        "height": 1017
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/thinkingChess_1/native/a9/a902489e-a465-4dbc-a462-9ad21212052f.87e81.webp"
+    },
+    {
+      "name": "pop_38_d",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 107,
+        "height": 107
+      },
+      "originalSize": {
+        "width": 107,
+        "height": 107
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/thinkingChess_1/native/b4/b4704b4f-8666-4cb2-b35d-1f0a05c1b4ac.6ffe1.webp"
+    },
+    {
+      "name": "pop_38_b",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 110,
+        "height": 110
+      },
+      "originalSize": {
+        "width": 110,
+        "height": 110
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/thinkingChess_1/native/b4/b4704b4f-8666-4cb2-b35d-1f0a05c1b4ac.6ffe1.webp"
+    },
+    {
+      "name": "pop_38_a",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 625,
+        "height": 797
+      },
+      "originalSize": {
+        "width": 625,
+        "height": 797
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/thinkingChess_1/native/b4/b4704b4f-8666-4cb2-b35d-1f0a05c1b4ac.6ffe1.webp"
+    },
+    {
+      "name": "pop_38_e",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 107,
+        "height": 106
+      },
+      "originalSize": {
+        "width": 107,
+        "height": 106
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/thinkingChess_1/native/b4/b4704b4f-8666-4cb2-b35d-1f0a05c1b4ac.6ffe1.webp"
+    },
+    {
+      "name": "pop_38_f",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 106,
+        "height": 103
+      },
+      "originalSize": {
+        "width": 106,
+        "height": 103
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/thinkingChess_1/native/b4/b4704b4f-8666-4cb2-b35d-1f0a05c1b4ac.6ffe1.webp"
+    },
+    {
+      "name": "pop_38_c",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 107,
+        "height": 109
+      },
+      "originalSize": {
+        "width": 107,
+        "height": 109
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/thinkingChess_1/native/b4/b4704b4f-8666-4cb2-b35d-1f0a05c1b4ac.6ffe1.webp"
+    },
+    {
+      "name": "pop_97_e",
+      "rect": {
+        "x": 3,
+        "y": 249,
+        "width": 233,
+        "height": 223
+      },
+      "originalSize": {
+        "width": 233,
+        "height": 223
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/thinkingChess_1/native/14/14ed3f408.86a49.webp"
+    },
+    {
+      "name": "pop_97_f",
+      "rect": {
+        "x": 462,
+        "y": 3,
+        "width": 504,
+        "height": 397
+      },
+      "originalSize": {
+        "width": 504,
+        "height": 397
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/thinkingChess_1/native/14/14ed3f408.86a49.webp"
+    },
+    {
+      "name": "pop_97_b",
+      "rect": {
+        "x": 242,
+        "y": 240,
+        "width": 214,
+        "height": 246
+      },
+      "originalSize": {
+        "width": 214,
+        "height": 246
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/thinkingChess_1/native/14/14ed3f408.86a49.webp"
+    },
+    {
+      "name": "pop_97_c",
+      "rect": {
+        "x": 3,
+        "y": 3,
+        "width": 211,
+        "height": 240
+      },
+      "originalSize": {
+        "width": 211,
+        "height": 240
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/thinkingChess_1/native/14/14ed3f408.86a49.webp"
+    },
+    {
+      "name": "pop_97_d",
+      "rect": {
+        "x": 220,
+        "y": 3,
+        "width": 231,
+        "height": 224
+      },
+      "originalSize": {
+        "width": 231,
+        "height": 224
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/thinkingChess_1/native/14/14ed3f408.86a49.webp"
+    },
+    {
+      "name": "pop_37_b",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 78,
+        "height": 78
+      },
+      "originalSize": {
+        "width": 78,
+        "height": 78
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/thinkingChess_1/native/1a/1a7ec5b7-2f18-4734-b628-36a2c039a4a8.ee86c.webp"
+    },
+    {
+      "name": "pop_37_a",
+      "rect": {
+        "x": 0,
+        "y": 1,
+        "width": 648,
+        "height": 906
+      },
+      "originalSize": {
+        "width": 648,
+        "height": 907
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/thinkingChess_1/native/1a/1a7ec5b7-2f18-4734-b628-36a2c039a4a8.ee86c.webp"
+    },
+    {
+      "name": "pop_41_g",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 88,
+        "height": 88
+      },
+      "originalSize": {
+        "width": 88,
+        "height": 88
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/thinkingChess_1/native/ec/eca4540d-60fb-4c5d-b519-106a7ae99431.686b9.webp"
+    },
+    {
+      "name": "pop_41_b",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 88,
+        "height": 88
+      },
+      "originalSize": {
+        "width": 88,
+        "height": 88
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/thinkingChess_1/native/ec/eca4540d-60fb-4c5d-b519-106a7ae99431.686b9.webp"
+    },
+    {
+      "name": "pop_41_a",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 648,
+        "height": 650
+      },
+      "originalSize": {
+        "width": 648,
+        "height": 650
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/thinkingChess_1/native/ec/eca4540d-60fb-4c5d-b519-106a7ae99431.686b9.webp"
+    },
+    {
+      "name": "pop_41_c",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 88,
+        "height": 88
+      },
+      "originalSize": {
+        "width": 88,
+        "height": 88
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/thinkingChess_1/native/ec/eca4540d-60fb-4c5d-b519-106a7ae99431.686b9.webp"
+    },
+    {
+      "name": "pop_41_e",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 88,
+        "height": 88
+      },
+      "originalSize": {
+        "width": 88,
+        "height": 88
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/thinkingChess_1/native/ec/eca4540d-60fb-4c5d-b519-106a7ae99431.686b9.webp"
+    },
+    {
+      "name": "pop_41_d",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 88,
+        "height": 88
+      },
+      "originalSize": {
+        "width": 88,
+        "height": 88
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/thinkingChess_1/native/ec/eca4540d-60fb-4c5d-b519-106a7ae99431.686b9.webp"
+    },
+    {
+      "name": "pop_41_f",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 88,
+        "height": 88
+      },
+      "originalSize": {
+        "width": 88,
+        "height": 88
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/thinkingChess_1/native/ec/eca4540d-60fb-4c5d-b519-106a7ae99431.686b9.webp"
+    },
+    {
+      "name": "pop_32_g",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 76,
+        "height": 76
+      },
+      "originalSize": {
+        "width": 76,
+        "height": 76
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/thinkingChess_1/native/4e/4e94237b-be6c-4bc4-a950-96f50b7c5232.9562f.webp"
+    },
+    {
+      "name": "pop_32_c",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 80,
+        "height": 80
+      },
+      "originalSize": {
+        "width": 80,
+        "height": 80
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/thinkingChess_1/native/4e/4e94237b-be6c-4bc4-a950-96f50b7c5232.9562f.webp"
+    },
+    {
+      "name": "pop_32_k",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 75,
+        "height": 75
+      },
+      "originalSize": {
+        "width": 75,
+        "height": 75
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/thinkingChess_1/native/4e/4e94237b-be6c-4bc4-a950-96f50b7c5232.9562f.webp"
+    },
+    {
+      "name": "pop_32_d",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 80,
+        "height": 80
+      },
+      "originalSize": {
+        "width": 80,
+        "height": 80
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/thinkingChess_1/native/4e/4e94237b-be6c-4bc4-a950-96f50b7c5232.9562f.webp"
+    },
+    {
+      "name": "pop_32_a",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 719,
+        "height": 844
+      },
+      "originalSize": {
+        "width": 719,
+        "height": 844
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/thinkingChess_1/native/4e/4e94237b-be6c-4bc4-a950-96f50b7c5232.9562f.webp"
+    },
+    {
+      "name": "pop_32_e",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 80,
+        "height": 80
+      },
+      "originalSize": {
+        "width": 80,
+        "height": 80
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/thinkingChess_1/native/4e/4e94237b-be6c-4bc4-a950-96f50b7c5232.9562f.webp"
+    },
+    {
+      "name": "pop_32_f",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 80,
+        "height": 80
+      },
+      "originalSize": {
+        "width": 80,
+        "height": 80
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/thinkingChess_1/native/4e/4e94237b-be6c-4bc4-a950-96f50b7c5232.9562f.webp"
+    },
+    {
+      "name": "pop_32_b",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 80,
+        "height": 80
+      },
+      "originalSize": {
+        "width": 80,
+        "height": 80
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/thinkingChess_1/native/4e/4e94237b-be6c-4bc4-a950-96f50b7c5232.9562f.webp"
+    },
+    {
+      "name": "pop_32_i",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 76,
+        "height": 76
+      },
+      "originalSize": {
+        "width": 76,
+        "height": 76
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/thinkingChess_1/native/4e/4e94237b-be6c-4bc4-a950-96f50b7c5232.9562f.webp"
+    },
+    {
+      "name": "pop_32_l",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 75,
+        "height": 75
+      },
+      "originalSize": {
+        "width": 75,
+        "height": 75
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/thinkingChess_1/native/4e/4e94237b-be6c-4bc4-a950-96f50b7c5232.9562f.webp"
+    },
+    {
+      "name": "pop_32_h",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 75,
+        "height": 75
+      },
+      "originalSize": {
+        "width": 75,
+        "height": 75
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/thinkingChess_1/native/4e/4e94237b-be6c-4bc4-a950-96f50b7c5232.9562f.webp"
+    },
+    {
+      "name": "pop_32_j",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 75,
+        "height": 75
+      },
+      "originalSize": {
+        "width": 75,
+        "height": 75
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/thinkingChess_1/native/4e/4e94237b-be6c-4bc4-a950-96f50b7c5232.9562f.webp"
+    },
+    {
+      "name": "pop_62_a",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 1064,
+        "height": 1016
+      },
+      "originalSize": {
+        "width": 1064,
+        "height": 1016
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/thinkingChess_2/native/b9/b9b1b919-1a3d-4883-8c90-85c3f01d080a.6e062.webp"
+    },
+    {
+      "name": "pop_66_a",
+      "rect": {
+        "x": 1,
+        "y": 0,
+        "width": 1056,
+        "height": 1122
+      },
+      "originalSize": {
+        "width": 1058,
+        "height": 1122
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/thinkingChess_2/native/88/883022f9-a588-41f7-a9e0-a557dacb0560.0ab4a.webp"
+    },
+    {
+      "name": "pop_64_d",
+      "rect": {
+        "x": 3,
+        "y": 148,
+        "width": 140,
+        "height": 140
+      },
+      "originalSize": {
+        "width": 140,
+        "height": 140
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/thinkingChess_2/native/12/125d121d6.33da9.webp"
+    },
+    {
+      "name": "pop_64_c",
+      "rect": {
+        "x": 3,
+        "y": 3,
+        "width": 139,
+        "height": 139
+      },
+      "originalSize": {
+        "width": 139,
+        "height": 139
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/thinkingChess_2/native/12/125d121d6.33da9.webp"
+    },
+    {
+      "name": "pop_64_f",
+      "rect": {
+        "x": 295,
+        "y": 3,
+        "width": 200,
+        "height": 200
+      },
+      "originalSize": {
+        "width": 200,
+        "height": 200
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/thinkingChess_2/native/12/125d121d6.33da9.webp"
+    },
+    {
+      "name": "pop_64_e",
+      "rect": {
+        "x": 149,
+        "y": 3,
+        "width": 140,
+        "height": 140
+      },
+      "originalSize": {
+        "width": 140,
+        "height": 140
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/thinkingChess_2/native/12/125d121d6.33da9.webp"
+    },
+    {
+      "name": "pop_64_b",
+      "rect": {
+        "x": 149,
+        "y": 149,
+        "width": 140,
+        "height": 140
+      },
+      "originalSize": {
+        "width": 140,
+        "height": 140
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/thinkingChess_2/native/12/125d121d6.33da9.webp"
+    },
+    {
+      "name": "pop_65_a",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 1102,
+        "height": 1356
+      },
+      "originalSize": {
+        "width": 1102,
+        "height": 1356
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/thinkingChess_2/native/f2/f2c6616b-f107-4292-bc9f-9a9e85056f7a.41abd.webp"
+    },
+    {
+      "name": "pop_64_a",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 1131,
+        "height": 746
+      },
+      "originalSize": {
+        "width": 1131,
+        "height": 746
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/thinkingChess_2/native/a8/a8daed24-2023-47fb-ac80-2cc67a0a1341.fbd85.webp"
+    },
+    {
+      "name": "pop_65_l",
+      "rect": {
+        "x": 162,
+        "y": 589,
+        "width": 152,
+        "height": 152
+      },
+      "originalSize": {
+        "width": 152,
+        "height": 152
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/thinkingChess_2/native/18/1804b6cc0.2109c.webp"
+    },
+    {
+      "name": "pop_65_b",
+      "rect": {
+        "x": 3,
+        "y": 269,
+        "width": 154,
+        "height": 154
+      },
+      "originalSize": {
+        "width": 154,
+        "height": 154
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/thinkingChess_2/native/18/1804b6cc0.2109c.webp"
+    },
+    {
+      "name": "pop_65_d",
+      "rect": {
+        "x": 3,
+        "y": 589,
+        "width": 153,
+        "height": 153
+      },
+      "originalSize": {
+        "width": 153,
+        "height": 153
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/thinkingChess_2/native/18/1804b6cc0.2109c.webp"
+    },
+    {
+      "name": "pop_65_m",
+      "rect": {
+        "x": 162,
+        "y": 747,
+        "width": 152,
+        "height": 152
+      },
+      "originalSize": {
+        "width": 152,
+        "height": 152
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/thinkingChess_2/native/18/1804b6cc0.2109c.webp"
+    },
+    {
+      "name": "pop_65_e",
+      "rect": {
+        "x": 3,
+        "y": 748,
+        "width": 153,
+        "height": 153
+      },
+      "originalSize": {
+        "width": 153,
+        "height": 153
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/thinkingChess_2/native/18/1804b6cc0.2109c.webp"
+    },
+    {
+      "name": "pop_65_k",
+      "rect": {
+        "x": 163,
+        "y": 269,
+        "width": 152,
+        "height": 152
+      },
+      "originalSize": {
+        "width": 152,
+        "height": 152
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/thinkingChess_2/native/18/1804b6cc0.2109c.webp"
+    },
+    {
+      "name": "pop_65_h",
+      "rect": {
+        "x": 320,
+        "y": 743,
+        "width": 150,
+        "height": 150
+      },
+      "originalSize": {
+        "width": 150,
+        "height": 150
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/thinkingChess_2/native/18/1804b6cc0.2109c.webp"
+    },
+    {
+      "name": "pop_65_c",
+      "rect": {
+        "x": 3,
+        "y": 429,
+        "width": 154,
+        "height": 154
+      },
+      "originalSize": {
+        "width": 154,
+        "height": 154
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/thinkingChess_2/native/18/1804b6cc0.2109c.webp"
+    },
+    {
+      "name": "pop_65_i",
+      "rect": {
+        "x": 163,
+        "y": 427,
+        "width": 152,
+        "height": 152
+      },
+      "originalSize": {
+        "width": 152,
+        "height": 152
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/thinkingChess_2/native/18/1804b6cc0.2109c.webp"
+    },
+    {
+      "name": "pop_65_f",
+      "rect": {
+        "x": 3,
+        "y": 3,
+        "width": 260,
+        "height": 260
+      },
+      "originalSize": {
+        "width": 260,
+        "height": 260
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/thinkingChess_2/native/18/1804b6cc0.2109c.webp"
+    },
+    {
+      "name": "pop_65_j",
+      "rect": {
+        "x": 269,
+        "y": 3,
+        "width": 152,
+        "height": 152
+      },
+      "originalSize": {
+        "width": 152,
+        "height": 152
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/thinkingChess_2/native/18/1804b6cc0.2109c.webp"
+    },
+    {
+      "name": "pop_65_g",
+      "rect": {
+        "x": 320,
+        "y": 585,
+        "width": 152,
+        "height": 152
+      },
+      "originalSize": {
+        "width": 152,
+        "height": 152
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/thinkingChess_2/native/18/1804b6cc0.2109c.webp"
+    },
+    {
+      "name": "pop_66_i",
+      "rect": {
+        "x": 3,
+        "y": 3,
+        "width": 118,
+        "height": 118
+      },
+      "originalSize": {
+        "width": 118,
+        "height": 118
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/thinkingChess_2/native/18/18c8ecfac.1e4ae.webp"
+    },
+    {
+      "name": "pop_66_j",
+      "rect": {
+        "x": 3,
+        "y": 127,
+        "width": 118,
+        "height": 118
+      },
+      "originalSize": {
+        "width": 118,
+        "height": 118
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/thinkingChess_2/native/18/18c8ecfac.1e4ae.webp"
+    },
+    {
+      "name": "pop_66_d",
+      "rect": {
+        "x": 3,
+        "y": 251,
+        "width": 118,
+        "height": 118
+      },
+      "originalSize": {
+        "width": 118,
+        "height": 118
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/thinkingChess_2/native/18/18c8ecfac.1e4ae.webp"
+    },
+    {
+      "name": "pop_66_f",
+      "rect": {
+        "x": 3,
+        "y": 375,
+        "width": 118,
+        "height": 118
+      },
+      "originalSize": {
+        "width": 118,
+        "height": 118
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/thinkingChess_2/native/18/18c8ecfac.1e4ae.webp"
+    },
+    {
+      "name": "pop_66_c",
+      "rect": {
+        "x": 3,
+        "y": 499,
+        "width": 118,
+        "height": 118
+      },
+      "originalSize": {
+        "width": 118,
+        "height": 118
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/thinkingChess_2/native/18/18c8ecfac.1e4ae.webp"
+    },
+    {
+      "name": "pop_66_h",
+      "rect": {
+        "x": 3,
+        "y": 623,
+        "width": 118,
+        "height": 118
+      },
+      "originalSize": {
+        "width": 118,
+        "height": 118
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/thinkingChess_2/native/18/18c8ecfac.1e4ae.webp"
+    },
+    {
+      "name": "pop_66_g",
+      "rect": {
+        "x": 3,
+        "y": 747,
+        "width": 118,
+        "height": 118
+      },
+      "originalSize": {
+        "width": 118,
+        "height": 118
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/thinkingChess_2/native/18/18c8ecfac.1e4ae.webp"
+    },
+    {
+      "name": "pop_66_e",
+      "rect": {
+        "x": 3,
+        "y": 871,
+        "width": 118,
+        "height": 118
+      },
+      "originalSize": {
+        "width": 118,
+        "height": 118
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/thinkingChess_2/native/18/18c8ecfac.1e4ae.webp"
+    },
+    {
+      "name": "pop_66_k",
+      "rect": {
+        "x": 127,
+        "y": 3,
+        "width": 118,
+        "height": 118
+      },
+      "originalSize": {
+        "width": 118,
+        "height": 118
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/thinkingChess_2/native/18/18c8ecfac.1e4ae.webp"
+    },
+    {
+      "name": "pop_66_b",
+      "rect": {
+        "x": 127,
+        "y": 127,
+        "width": 118,
+        "height": 118
+      },
+      "originalSize": {
+        "width": 118,
+        "height": 118
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/thinkingChess_2/native/18/18c8ecfac.1e4ae.webp"
+    },
+    {
+      "name": "pop_26_b",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 76,
+        "height": 71
+      },
+      "originalSize": {
+        "width": 76,
+        "height": 71
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/thinkingChess_2/native/9a/9ae19d1f-f5c2-4d95-8e4b-8e5a28a42113.f7c1d.webp"
+    },
+    {
+      "name": "pop_26_a",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 644,
+        "height": 727
+      },
+      "originalSize": {
+        "width": 644,
+        "height": 730
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/thinkingChess_2/native/9a/9ae19d1f-f5c2-4d95-8e4b-8e5a28a42113.f7c1d.webp"
+    },
+    {
+      "name": "pop_62_b",
+      "rect": {
+        "x": 3,
+        "y": 3,
+        "width": 117,
+        "height": 117
+      },
+      "originalSize": {
+        "width": 117,
+        "height": 117
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/thinkingChess_2/native/18/188e4189a.34f62.webp"
+    },
+    {
+      "name": "pop_67_b",
+      "rect": {
+        "x": 3,
+        "y": 3,
+        "width": 141,
+        "height": 141
+      },
+      "originalSize": {
+        "width": 141,
+        "height": 141
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/thinkingChess_3/native/14/140d02821.2d9fe.webp"
+    },
+    {
+      "name": "pop_67_f",
+      "rect": {
+        "x": 150,
+        "y": 3,
+        "width": 141,
+        "height": 141
+      },
+      "originalSize": {
+        "width": 141,
+        "height": 141
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/thinkingChess_3/native/14/140d02821.2d9fe.webp"
+    },
+    {
+      "name": "pop_67_l",
+      "rect": {
+        "x": 3,
+        "y": 150,
+        "width": 141,
+        "height": 141
+      },
+      "originalSize": {
+        "width": 141,
+        "height": 141
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/thinkingChess_3/native/14/140d02821.2d9fe.webp"
+    },
+    {
+      "name": "pop_67_i",
+      "rect": {
+        "x": 150,
+        "y": 150,
+        "width": 141,
+        "height": 141
+      },
+      "originalSize": {
+        "width": 141,
+        "height": 141
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/thinkingChess_3/native/14/140d02821.2d9fe.webp"
+    },
+    {
+      "name": "pop_67_h",
+      "rect": {
+        "x": 3,
+        "y": 297,
+        "width": 141,
+        "height": 141
+      },
+      "originalSize": {
+        "width": 141,
+        "height": 141
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/thinkingChess_3/native/14/140d02821.2d9fe.webp"
+    },
+    {
+      "name": "pop_67_g",
+      "rect": {
+        "x": 150,
+        "y": 297,
+        "width": 141,
+        "height": 141
+      },
+      "originalSize": {
+        "width": 141,
+        "height": 141
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/thinkingChess_3/native/14/140d02821.2d9fe.webp"
+    },
+    {
+      "name": "pop_67_m",
+      "rect": {
+        "x": 3,
+        "y": 444,
+        "width": 141,
+        "height": 141
+      },
+      "originalSize": {
+        "width": 141,
+        "height": 141
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/thinkingChess_3/native/14/140d02821.2d9fe.webp"
+    },
+    {
+      "name": "pop_67_j",
+      "rect": {
+        "x": 150,
+        "y": 444,
+        "width": 141,
+        "height": 141
+      },
+      "originalSize": {
+        "width": 141,
+        "height": 141
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/thinkingChess_3/native/14/140d02821.2d9fe.webp"
+    },
+    {
+      "name": "pop_67_e",
+      "rect": {
+        "x": 3,
+        "y": 591,
+        "width": 141,
+        "height": 141
+      },
+      "originalSize": {
+        "width": 141,
+        "height": 141
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/thinkingChess_3/native/14/140d02821.2d9fe.webp"
+    },
+    {
+      "name": "pop_67_c",
+      "rect": {
+        "x": 150,
+        "y": 591,
+        "width": 141,
+        "height": 141
+      },
+      "originalSize": {
+        "width": 141,
+        "height": 141
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/thinkingChess_3/native/14/140d02821.2d9fe.webp"
+    },
+    {
+      "name": "pop_67_k",
+      "rect": {
+        "x": 3,
+        "y": 738,
+        "width": 141,
+        "height": 141
+      },
+      "originalSize": {
+        "width": 141,
+        "height": 141
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/thinkingChess_3/native/14/140d02821.2d9fe.webp"
+    },
+    {
+      "name": "pop_67_d",
+      "rect": {
+        "x": 150,
+        "y": 738,
+        "width": 141,
+        "height": 141
+      },
+      "originalSize": {
+        "width": 141,
+        "height": 141
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/thinkingChess_3/native/14/140d02821.2d9fe.webp"
+    },
+    {
+      "name": "pop_71_a",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 1095,
+        "height": 1322
+      },
+      "originalSize": {
+        "width": 1095,
+        "height": 1322
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/thinkingChess_3/native/33/3375b09b-711f-45bf-a74f-56b339b3e075.208e5.webp"
+    },
+    {
+      "name": "pop_69_b",
+      "rect": {
+        "x": 3,
+        "y": 879,
+        "width": 139,
+        "height": 139
+      },
+      "originalSize": {
+        "width": 139,
+        "height": 139
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/thinkingChess_3/native/15/158779468.f15e7.webp"
+    },
+    {
+      "name": "pop_69_d",
+      "rect": {
+        "x": 3,
+        "y": 3,
+        "width": 140,
+        "height": 140
+      },
+      "originalSize": {
+        "width": 140,
+        "height": 140
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/thinkingChess_3/native/15/158779468.f15e7.webp"
+    },
+    {
+      "name": "pop_69_c",
+      "rect": {
+        "x": 3,
+        "y": 149,
+        "width": 140,
+        "height": 140
+      },
+      "originalSize": {
+        "width": 140,
+        "height": 140
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/thinkingChess_3/native/15/158779468.f15e7.webp"
+    },
+    {
+      "name": "pop_69_e",
+      "rect": {
+        "x": 3,
+        "y": 295,
+        "width": 140,
+        "height": 140
+      },
+      "originalSize": {
+        "width": 140,
+        "height": 140
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/thinkingChess_3/native/15/158779468.f15e7.webp"
+    },
+    {
+      "name": "pop_69_h",
+      "rect": {
+        "x": 3,
+        "y": 441,
+        "width": 140,
+        "height": 140
+      },
+      "originalSize": {
+        "width": 140,
+        "height": 140
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/thinkingChess_3/native/15/158779468.f15e7.webp"
+    },
+    {
+      "name": "pop_69_g",
+      "rect": {
+        "x": 3,
+        "y": 587,
+        "width": 140,
+        "height": 140
+      },
+      "originalSize": {
+        "width": 140,
+        "height": 140
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/thinkingChess_3/native/15/158779468.f15e7.webp"
+    }
+  ]
 }

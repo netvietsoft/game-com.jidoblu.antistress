@@ -1,21 +1,204 @@
 {
-  "gameCode": "friedEggs",
   "playId": 11,
-  "namespace": "com.nextai.technology.antistress.games.friedEggs",
-  "sourceBundle": "friedEggs",
-  "totalFiles": 11,
-  "textureCount": 2,
-  "audioCount": 4,
-  "jsonCount": 3,
-  "textures": [
+  "code": "friedEggs",
+  "bundle": "friedEggs",
+  "iconUrl": "/assets/assets/UI_2/native/9a/9a118de1-cb97-4197-b717-22cea2772b63.860d4.webp",
+  "textureCount": 3,
+  "audioCount": 6,
+  "spriteFrameCount": 12,
+  "textureAssets": [
+    "/assets/assets/UI_2/native/9a/9a118de1-cb97-4197-b717-22cea2772b63.860d4.webp",
     "/assets/assets/friedEggs/native/1d/1d075901d.e1d19.webp",
     "/assets/assets/friedEggs/native/db/dbe1c188-4c96-4b93-bd98-ea6528360b74.9f61c.webp"
   ],
-  "audios": [
+  "audioAssets": [
     "/assets/assets/friedEggs/native/01/013b6e71-c373-4359-b76b-75b408769760.d78c0.mp3",
     "/assets/assets/friedEggs/native/0a/0a3f7aba-332b-4817-8ac9-b0b56d5bba8d.8f870.mp3",
     "/assets/assets/friedEggs/native/64/64a98e8e-3632-4b37-8e7e-ce4dca259224.27ae4.mp3",
-    "/assets/assets/friedEggs/native/71/716a97d5-ce88-43d2-8b78-8ce511c950c0.9eb61.mp3"
+    "/assets/assets/friedEggs/native/71/716a97d5-ce88-43d2-8b78-8ce511c950c0.9eb61.mp3",
+    "/assets/assets/audio/native/06/060b50f3-a24e-46f0-944f-5e9ec8d70475.93b45.wav",
+    "/assets/assets/audio/native/09/0907ccca-363f-4959-8ceb-b7c6a39f70e8.ada42.wav"
   ],
-  "relativeDecompiledBase": "../../../../SOURCE/Decompiled/resources/assets/assets/friedEggs"
+  "spriteFrames": [
+    {
+      "name": "danke1",
+      "rect": {
+        "x": 458,
+        "y": 746,
+        "width": 139,
+        "height": 177
+      },
+      "originalSize": {
+        "width": 139,
+        "height": 177
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/friedEggs/native/1d/1d075901d.e1d19.webp"
+    },
+    {
+      "name": "beijing",
+      "rect": {
+        "x": 3,
+        "y": 3,
+        "width": 540,
+        "height": 851
+      },
+      "originalSize": {
+        "width": 540,
+        "height": 851
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/friedEggs/native/1d/1d075901d.e1d19.webp"
+    },
+    {
+      "name": "xiaopaopao",
+      "rect": {
+        "x": 186,
+        "y": 863,
+        "width": 15,
+        "height": 15
+      },
+      "originalSize": {
+        "width": 15,
+        "height": 16
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/friedEggs/native/1d/1d075901d.e1d19.webp"
+    },
+    {
+      "name": "jiaodan",
+      "rect": {
+        "x": 3,
+        "y": 3,
+        "width": 399,
+        "height": 449
+      },
+      "originalSize": {
+        "width": 399,
+        "height": 449
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/friedEggs/native/1d/1d075901d.e1d19.webp"
+    },
+    {
+      "name": "danbai",
+      "rect": {
+        "x": 3,
+        "y": 458,
+        "width": 399,
+        "height": 449
+      },
+      "originalSize": {
+        "width": 399,
+        "height": 449
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/friedEggs/native/1d/1d075901d.e1d19.webp"
+    },
+    {
+      "name": "danhuang",
+      "rect": {
+        "x": 458,
+        "y": 408,
+        "width": 177,
+        "height": 180
+      },
+      "originalSize": {
+        "width": 180,
+        "height": 182
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/friedEggs/native/1d/1d075901d.e1d19.webp"
+    },
+    {
+      "name": "danke2",
+      "rect": {
+        "x": 458,
+        "y": 594,
+        "width": 146,
+        "height": 177
+      },
+      "originalSize": {
+        "width": 146,
+        "height": 177
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/friedEggs/native/1d/1d075901d.e1d19.webp"
+    },
+    {
+      "name": "heidan",
+      "rect": {
+        "x": 408,
+        "y": 3,
+        "width": 399,
+        "height": 449
+      },
+      "originalSize": {
+        "width": 399,
+        "height": 449
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/friedEggs/native/1d/1d075901d.e1d19.webp"
+    },
+    {
+      "name": "liewen",
+      "rect": {
+        "x": 3,
+        "y": 863,
+        "width": 30,
+        "height": 177
+      },
+      "originalSize": {
+        "width": 30,
+        "height": 177
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/friedEggs/native/1d/1d075901d.e1d19.webp"
+    },
+    {
+      "name": "dapaopao",
+      "rect": {
+        "x": 408,
+        "y": 408,
+        "width": 31,
+        "height": 31
+      },
+      "originalSize": {
+        "width": 31,
+        "height": 32
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/friedEggs/native/1d/1d075901d.e1d19.webp"
+    },
+    {
+      "name": "guo",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 737,
+        "height": 1342
+      },
+      "originalSize": {
+        "width": 737,
+        "height": 1342
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/friedEggs/native/1d/1d075901d.e1d19.webp"
+    },
+    {
+      "name": "zhongpaopao",
+      "rect": {
+        "x": 207,
+        "y": 863,
+        "width": 15,
+        "height": 15
+      },
+      "originalSize": {
+        "width": 15,
+        "height": 17
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/friedEggs/native/1d/1d075901d.e1d19.webp"
+    }
+  ]
 }

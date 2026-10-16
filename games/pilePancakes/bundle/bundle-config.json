@@ -1,18 +1,218 @@
 {
-  "gameCode": "pilePancakes",
   "playId": 9,
-  "namespace": "com.nextai.technology.antistress.games.pilePancakes",
-  "sourceBundle": "flodCake",
-  "totalFiles": 11,
-  "textureCount": 1,
-  "audioCount": 2,
-  "jsonCount": 7,
-  "textures": [
+  "code": "pilePancakes",
+  "bundle": "flodCake",
+  "iconUrl": "/assets/assets/UI_2/native/48/48d75c65-1f97-4383-ad1a-091b8d611b88.26b07.webp",
+  "textureCount": 2,
+  "audioCount": 6,
+  "spriteFrameCount": 13,
+  "textureAssets": [
+    "/assets/assets/UI_2/native/48/48d75c65-1f97-4383-ad1a-091b8d611b88.26b07.webp",
     "/assets/assets/flodCake/native/15/15f886e06.22a5f.webp"
   ],
-  "audios": [
+  "audioAssets": [
     "/assets/assets/flodCake/native/12/124a55cd-e994-440c-a985-a22478d7a41d.eb14b.mp3",
-    "/assets/assets/flodCake/native/51/51036570-89cf-47f8-bb1f-9068993857eb.b10e5.mp3"
+    "/assets/assets/flodCake/native/51/51036570-89cf-47f8-bb1f-9068993857eb.b10e5.mp3",
+    "/assets/assets/audio/native/06/060b50f3-a24e-46f0-944f-5e9ec8d70475.93b45.wav",
+    "/assets/assets/audio/native/09/0907ccca-363f-4959-8ceb-b7c6a39f70e8.ada42.wav",
+    "/assets/assets/audio/native/2e/2ea443d5-ad23-43e6-aa80-9dd9f2b30b55.ab05b.mp3",
+    "/assets/assets/audio/native/33/33ac4150-8345-461e-b811-f0df056ef2db.5afeb.wav"
   ],
-  "relativeDecompiledBase": "../../../../SOURCE/Decompiled/resources/assets/assets/flodCake"
+  "spriteFrames": [
+    {
+      "name": "panzi",
+      "rect": {
+        "x": 60,
+        "y": 3,
+        "width": 522,
+        "height": 258
+      },
+      "originalSize": {
+        "width": 523,
+        "height": 258
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/flodCake/native/15/15f886e06.22a5f.webp"
+    },
+    {
+      "name": "biaoqing4",
+      "rect": {
+        "x": 199,
+        "y": 838,
+        "width": 159,
+        "height": 76
+      },
+      "originalSize": {
+        "width": 159,
+        "height": 76
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/flodCake/native/15/15f886e06.22a5f.webp"
+    },
+    {
+      "name": "icon_crown",
+      "rect": {
+        "x": 3,
+        "y": 949,
+        "width": 71,
+        "height": 51
+      },
+      "originalSize": {
+        "width": 71,
+        "height": 51
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/flodCake/native/15/15f886e06.22a5f.webp"
+    },
+    {
+      "name": "dotted_line",
+      "rect": {
+        "x": 3,
+        "y": 3,
+        "width": 940,
+        "height": 6
+      },
+      "originalSize": {
+        "width": 940,
+        "height": 6
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/flodCake/native/15/15f886e06.22a5f.webp"
+    },
+    {
+      "name": "biaoqing2",
+      "rect": {
+        "x": 60,
+        "y": 905,
+        "width": 124,
+        "height": 73
+      },
+      "originalSize": {
+        "width": 125,
+        "height": 73
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/flodCake/native/15/15f886e06.22a5f.webp"
+    },
+    {
+      "name": "biaoqing1",
+      "rect": {
+        "x": 199,
+        "y": 685,
+        "width": 130,
+        "height": 76
+      },
+      "originalSize": {
+        "width": 130,
+        "height": 76
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/flodCake/native/15/15f886e06.22a5f.webp"
+    },
+    {
+      "name": "icon_energy",
+      "rect": {
+        "x": 281,
+        "y": 936,
+        "width": 45,
+        "height": 44
+      },
+      "originalSize": {
+        "width": 45,
+        "height": 44
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/flodCake/native/15/15f886e06.22a5f.webp"
+    },
+    {
+      "name": "biaoqing3",
+      "rect": {
+        "x": 199,
+        "y": 767,
+        "width": 127,
+        "height": 65
+      },
+      "originalSize": {
+        "width": 127,
+        "height": 65
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/flodCake/native/15/15f886e06.22a5f.webp"
+    },
+    {
+      "name": "ring_score_01",
+      "rect": {
+        "x": 281,
+        "y": 888,
+        "width": 53,
+        "height": 42
+      },
+      "originalSize": {
+        "width": 53,
+        "height": 42
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/flodCake/native/15/15f886e06.22a5f.webp"
+    },
+    {
+      "name": "jianbing",
+      "rect": {
+        "x": 15,
+        "y": 531,
+        "width": 368,
+        "height": 178
+      },
+      "originalSize": {
+        "width": 372,
+        "height": 179
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/flodCake/native/15/15f886e06.22a5f.webp"
+    },
+    {
+      "name": "finger",
+      "rect": {
+        "x": 199,
+        "y": 531,
+        "width": 148,
+        "height": 150
+      },
+      "originalSize": {
+        "width": 148,
+        "height": 150
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/flodCake/native/15/15f886e06.22a5f.webp"
+    },
+    {
+      "name": "ring_score_02",
+      "rect": {
+        "x": 281,
+        "y": 838,
+        "width": 53,
+        "height": 44
+      },
+      "originalSize": {
+        "width": 53,
+        "height": 44
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/flodCake/native/15/15f886e06.22a5f.webp"
+    },
+    {
+      "name": "beijing",
+      "rect": {
+        "x": 3,
+        "y": 3,
+        "width": 540,
+        "height": 851
+      },
+      "originalSize": {
+        "width": 540,
+        "height": 851
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/resources/native/16/164db102b.460f7.webp"
+    }
+  ]
 }

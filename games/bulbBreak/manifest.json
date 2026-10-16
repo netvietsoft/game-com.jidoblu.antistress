@@ -13,30 +13,767 @@
   ],
   "recordType": "break_count",
   "defaultSort": 20,
-  "defaultUnlocked": false,
+  "defaultUnlocked": true,
   "unlockKeyCost": 3,
   "emoji": "💡",
+  "paletteIndex": 0,
   "archetype": "Glass Filament Bulb Shattering & Slingshot Physics",
   "controls": "Tap or swipe across glowing glass bulbs to shatter them into sparkling glass shards",
   "descriptionEn": "200 formations of glowing incandescent and neon bulbs ready to shatter with crisp glass-break acoustics.",
   "descriptionVi": "200 màn chơi đập vỡ hàng loạt bóng đèn thủy tinh phát sáng với âm thanh vỡ giòn tan.",
   "descriptionCn": "200关灯泡爆破解压，点击或弹射击碎各式发光玻璃灯泡。",
+  "namespace": "com.nextai.technology.antistress.games.bulbBreak",
+  "standaloneUrl": "/games/bulbBreak/index.html",
+  "portalHashUrl": "#game=bulbBreak",
+  "textureAssets": [
+    "/assets/assets/UI_2/native/5f/5f3cd37b-7363-42ac-a2ed-2f036c0a26d9.b97e4.webp",
+    "/assets/assets/bulbBreak/native/15/1563bec15.d7008.webp"
+  ],
   "audioAssets": [
     "/assets/assets/bulbBreak/native/0c/0c8e7912-bcd4-4c9d-a1a9-25c04fa0daa3.16db9.mp3",
     "/assets/assets/bulbBreak/native/9b/9b25fa0f-b730-40de-bde4-d2effeec5a9e.68236.mp3",
-    "/assets/assets/bulbBreak/native/c1/c1921a95-9857-4f71-a624-c74407b60e4c.f7ebc.mp3"
+    "/assets/assets/bulbBreak/native/c1/c1921a95-9857-4f71-a624-c74407b60e4c.f7ebc.mp3",
+    "/assets/assets/audio/native/06/060b50f3-a24e-46f0-944f-5e9ec8d70475.93b45.wav",
+    "/assets/assets/audio/native/09/0907ccca-363f-4959-8ceb-b7c6a39f70e8.ada42.wav",
+    "/assets/assets/audio/native/2e/2ea443d5-ad23-43e6-aa80-9dd9f2b30b55.ab05b.mp3"
   ],
-  "textureAssets": [
-    "/assets/assets/bulbBreak/native/15/1563bec15.d7008.webp"
-  ],
-  "namespace": "com.nextai.technology.antistress.games.bulbBreak",
-  "adTestConfig": {
-    "provider": "Google AdMob Official Test Suite (NextAI Sanitized)",
-    "appId": "ca-app-pub-3940256099942544~3347511713",
-    "bannerUnitId": "ca-app-pub-3940256099942544/6300978111",
-    "interstitialUnitId": "ca-app-pub-3940256099942544/1033173712",
-    "rewardedUnitId": "ca-app-pub-3940256099942544/5224354917",
-    "nativeAdvancedUnitId": "ca-app-pub-3940256099942544/2247696110",
-    "appOpenUnitId": "ca-app-pub-3940256099942544/9257395921"
-  }
+  "bundleTotalFiles": 211,
+  "iconUrl": "/assets/assets/UI_2/native/5f/5f3cd37b-7363-42ac-a2ed-2f036c0a26d9.b97e4.webp",
+  "spriteFrames": [
+    {
+      "name": "light_05_blue",
+      "rect": {
+        "x": 609,
+        "y": 345,
+        "width": 76,
+        "height": 180
+      },
+      "originalSize": {
+        "width": 76,
+        "height": 180
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/bulbBreak/native/15/1563bec15.d7008.webp"
+    },
+    {
+      "name": "light_04_purple_b",
+      "rect": {
+        "x": 3,
+        "y": 3,
+        "width": 644,
+        "height": 108
+      },
+      "originalSize": {
+        "width": 644,
+        "height": 108
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/bulbBreak/native/15/1563bec15.d7008.webp"
+    },
+    {
+      "name": "light_06_blue",
+      "rect": {
+        "x": 1693,
+        "y": 3,
+        "width": 196,
+        "height": 336
+      },
+      "originalSize": {
+        "width": 196,
+        "height": 336
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/bulbBreak/native/15/1563bec15.d7008.webp"
+    },
+    {
+      "name": "light_03_yellow_b",
+      "rect": {
+        "x": 1293,
+        "y": 957,
+        "width": 312,
+        "height": 324
+      },
+      "originalSize": {
+        "width": 312,
+        "height": 324
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/bulbBreak/native/15/1563bec15.d7008.webp"
+    },
+    {
+      "name": "light_04_yellow_b",
+      "rect": {
+        "x": 653,
+        "y": 3,
+        "width": 644,
+        "height": 108
+      },
+      "originalSize": {
+        "width": 644,
+        "height": 108
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/bulbBreak/native/15/1563bec15.d7008.webp"
+    },
+    {
+      "name": "light_06_blue_b",
+      "rect": {
+        "x": 1693,
+        "y": 345,
+        "width": 196,
+        "height": 336
+      },
+      "originalSize": {
+        "width": 196,
+        "height": 336
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/bulbBreak/native/15/1563bec15.d7008.webp"
+    },
+    {
+      "name": "light_05_red",
+      "rect": {
+        "x": 609,
+        "y": 531,
+        "width": 76,
+        "height": 180
+      },
+      "originalSize": {
+        "width": 76,
+        "height": 180
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/bulbBreak/native/15/1563bec15.d7008.webp"
+    },
+    {
+      "name": "light_02_b",
+      "rect": {
+        "x": 1255,
+        "y": 1275,
+        "width": 300,
+        "height": 320
+      },
+      "originalSize": {
+        "width": 300,
+        "height": 320
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/bulbBreak/native/15/1563bec15.d7008.webp"
+    },
+    {
+      "name": "light_06_yellow",
+      "rect": {
+        "x": 3,
+        "y": 345,
+        "width": 196,
+        "height": 336
+      },
+      "originalSize": {
+        "width": 196,
+        "height": 336
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/bulbBreak/native/15/1563bec15.d7008.webp"
+    },
+    {
+      "name": "light_07_yellow_b",
+      "rect": {
+        "x": 1303,
+        "y": 3,
+        "width": 296,
+        "height": 384
+      },
+      "originalSize": {
+        "width": 296,
+        "height": 384
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/bulbBreak/native/15/1563bec15.d7008.webp"
+    },
+    {
+      "name": "light_07_red",
+      "rect": {
+        "x": 1303,
+        "y": 305,
+        "width": 296,
+        "height": 384
+      },
+      "originalSize": {
+        "width": 296,
+        "height": 384
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/bulbBreak/native/15/1563bec15.d7008.webp"
+    },
+    {
+      "name": "light_05_green_b",
+      "rect": {
+        "x": 1107,
+        "y": 939,
+        "width": 76,
+        "height": 180
+      },
+      "originalSize": {
+        "width": 76,
+        "height": 180
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/bulbBreak/native/15/1563bec15.d7008.webp"
+    },
+    {
+      "name": "light_05_red_b",
+      "rect": {
+        "x": 1087,
+        "y": 1021,
+        "width": 76,
+        "height": 180
+      },
+      "originalSize": {
+        "width": 76,
+        "height": 180
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/bulbBreak/native/15/1563bec15.d7008.webp"
+    },
+    {
+      "name": "light_05_blue_b",
+      "rect": {
+        "x": 1087,
+        "y": 1103,
+        "width": 76,
+        "height": 180
+      },
+      "originalSize": {
+        "width": 76,
+        "height": 180
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/bulbBreak/native/15/1563bec15.d7008.webp"
+    },
+    {
+      "name": "light_08_yellow",
+      "rect": {
+        "x": 345,
+        "y": 1727,
+        "width": 180,
+        "height": 192
+      },
+      "originalSize": {
+        "width": 180,
+        "height": 192
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/bulbBreak/native/15/1563bec15.d7008.webp"
+    },
+    {
+      "name": "light_03_blue",
+      "rect": {
+        "x": 1623,
+        "y": 1000,
+        "width": 312,
+        "height": 324
+      },
+      "originalSize": {
+        "width": 312,
+        "height": 324
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/bulbBreak/native/15/1563bec15.d7008.webp"
+    },
+    {
+      "name": "light_05_yellow_b",
+      "rect": {
+        "x": 1087,
+        "y": 1185,
+        "width": 76,
+        "height": 180
+      },
+      "originalSize": {
+        "width": 76,
+        "height": 180
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/bulbBreak/native/15/1563bec15.d7008.webp"
+    },
+    {
+      "name": "light_04_yellow",
+      "rect": {
+        "x": 3,
+        "y": 117,
+        "width": 644,
+        "height": 108
+      },
+      "originalSize": {
+        "width": 644,
+        "height": 108
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/bulbBreak/native/15/1563bec15.d7008.webp"
+    },
+    {
+      "name": "light_04_green_b",
+      "rect": {
+        "x": 653,
+        "y": 117,
+        "width": 644,
+        "height": 108
+      },
+      "originalSize": {
+        "width": 644,
+        "height": 108
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/bulbBreak/native/15/1563bec15.d7008.webp"
+    },
+    {
+      "name": "light_05_green",
+      "rect": {
+        "x": 717,
+        "y": 1660,
+        "width": 76,
+        "height": 180
+      },
+      "originalSize": {
+        "width": 76,
+        "height": 180
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/bulbBreak/native/15/1563bec15.d7008.webp"
+    },
+    {
+      "name": "light_08_blue_b",
+      "rect": {
+        "x": 531,
+        "y": 1727,
+        "width": 180,
+        "height": 192
+      },
+      "originalSize": {
+        "width": 180,
+        "height": 192
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/bulbBreak/native/15/1563bec15.d7008.webp"
+    },
+    {
+      "name": "light_08_red_b",
+      "rect": {
+        "x": 1107,
+        "y": 345,
+        "width": 180,
+        "height": 192
+      },
+      "originalSize": {
+        "width": 180,
+        "height": 192
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/bulbBreak/native/15/1563bec15.d7008.webp"
+    },
+    {
+      "name": "light_03_yellow",
+      "rect": {
+        "x": 607,
+        "y": 1330,
+        "width": 312,
+        "height": 324
+      },
+      "originalSize": {
+        "width": 312,
+        "height": 324
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/bulbBreak/native/15/1563bec15.d7008.webp"
+    },
+    {
+      "name": "light_01_b",
+      "rect": {
+        "x": 459,
+        "y": 949,
+        "width": 360,
+        "height": 344
+      },
+      "originalSize": {
+        "width": 360,
+        "height": 344
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/bulbBreak/native/15/1563bec15.d7008.webp"
+    },
+    {
+      "name": "bulb1_b",
+      "rect": {
+        "x": 1659,
+        "y": 687,
+        "width": 272,
+        "height": 307
+      },
+      "originalSize": {
+        "width": 272,
+        "height": 307
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/bulbBreak/native/15/1563bec15.d7008.webp"
+    },
+    {
+      "name": "light_06_red_b",
+      "rect": {
+        "x": 205,
+        "y": 345,
+        "width": 196,
+        "height": 336
+      },
+      "originalSize": {
+        "width": 196,
+        "height": 336
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/bulbBreak/native/15/1563bec15.d7008.webp"
+    },
+    {
+      "name": "light_06_yellow_b",
+      "rect": {
+        "x": 3,
+        "y": 1727,
+        "width": 196,
+        "height": 336
+      },
+      "originalSize": {
+        "width": 196,
+        "height": 336
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/bulbBreak/native/15/1563bec15.d7008.webp"
+    },
+    {
+      "name": "bulb1",
+      "rect": {
+        "x": 809,
+        "y": 949,
+        "width": 272,
+        "height": 307
+      },
+      "originalSize": {
+        "width": 272,
+        "height": 307
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/bulbBreak/native/15/1563bec15.d7008.webp"
+    },
+    {
+      "name": "light_03_blue_b",
+      "rect": {
+        "x": 925,
+        "y": 1267,
+        "width": 312,
+        "height": 324
+      },
+      "originalSize": {
+        "width": 312,
+        "height": 324
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/bulbBreak/native/15/1563bec15.d7008.webp"
+    },
+    {
+      "name": "light_04_purple",
+      "rect": {
+        "x": 3,
+        "y": 231,
+        "width": 644,
+        "height": 108
+      },
+      "originalSize": {
+        "width": 644,
+        "height": 108
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/bulbBreak/native/15/1563bec15.d7008.webp"
+    },
+    {
+      "name": "light_02",
+      "rect": {
+        "x": 1561,
+        "y": 1581,
+        "width": 300,
+        "height": 320
+      },
+      "originalSize": {
+        "width": 300,
+        "height": 320
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/bulbBreak/native/15/1563bec15.d7008.webp"
+    },
+    {
+      "name": "light_04_red",
+      "rect": {
+        "x": 653,
+        "y": 231,
+        "width": 644,
+        "height": 108
+      },
+      "originalSize": {
+        "width": 644,
+        "height": 108
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/bulbBreak/native/15/1563bec15.d7008.webp"
+    },
+    {
+      "name": "light_04_red_b",
+      "rect": {
+        "x": 3,
+        "y": 687,
+        "width": 644,
+        "height": 108
+      },
+      "originalSize": {
+        "width": 644,
+        "height": 108
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/bulbBreak/native/15/1563bec15.d7008.webp"
+    },
+    {
+      "name": "light_07_yellow",
+      "rect": {
+        "x": 3,
+        "y": 1337,
+        "width": 296,
+        "height": 384
+      },
+      "originalSize": {
+        "width": 296,
+        "height": 384
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/bulbBreak/native/15/1563bec15.d7008.webp"
+    },
+    {
+      "name": "light_01",
+      "rect": {
+        "x": 1293,
+        "y": 607,
+        "width": 360,
+        "height": 344
+      },
+      "originalSize": {
+        "width": 360,
+        "height": 344
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/bulbBreak/native/15/1563bec15.d7008.webp"
+    },
+    {
+      "name": "light_04_blue_b",
+      "rect": {
+        "x": 117,
+        "y": 687,
+        "width": 644,
+        "height": 108
+      },
+      "originalSize": {
+        "width": 644,
+        "height": 108
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/bulbBreak/native/15/1563bec15.d7008.webp"
+    },
+    {
+      "name": "light_04_blue",
+      "rect": {
+        "x": 231,
+        "y": 687,
+        "width": 644,
+        "height": 108
+      },
+      "originalSize": {
+        "width": 644,
+        "height": 108
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/bulbBreak/native/15/1563bec15.d7008.webp"
+    },
+    {
+      "name": "light_07_red_b",
+      "rect": {
+        "x": 305,
+        "y": 1337,
+        "width": 296,
+        "height": 384
+      },
+      "originalSize": {
+        "width": 296,
+        "height": 384
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/bulbBreak/native/15/1563bec15.d7008.webp"
+    },
+    {
+      "name": "light_08_blue",
+      "rect": {
+        "x": 1107,
+        "y": 543,
+        "width": 180,
+        "height": 192
+      },
+      "originalSize": {
+        "width": 180,
+        "height": 192
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/bulbBreak/native/15/1563bec15.d7008.webp"
+    },
+    {
+      "name": "light_08_yellow_b",
+      "rect": {
+        "x": 459,
+        "y": 717,
+        "width": 180,
+        "height": 192
+      },
+      "originalSize": {
+        "width": 180,
+        "height": 192
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/bulbBreak/native/15/1563bec15.d7008.webp"
+    },
+    {
+      "name": "light_07_blue_b",
+      "rect": {
+        "x": 717,
+        "y": 345,
+        "width": 296,
+        "height": 384
+      },
+      "originalSize": {
+        "width": 296,
+        "height": 384
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/bulbBreak/native/15/1563bec15.d7008.webp"
+    },
+    {
+      "name": "light_03_red",
+      "rect": {
+        "x": 925,
+        "y": 1585,
+        "width": 312,
+        "height": 324
+      },
+      "originalSize": {
+        "width": 312,
+        "height": 324
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/bulbBreak/native/15/1563bec15.d7008.webp"
+    },
+    {
+      "name": "light_05_yellow",
+      "rect": {
+        "x": 717,
+        "y": 1742,
+        "width": 76,
+        "height": 180
+      },
+      "originalSize": {
+        "width": 76,
+        "height": 180
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/bulbBreak/native/15/1563bec15.d7008.webp"
+    },
+    {
+      "name": "light_04_green",
+      "rect": {
+        "x": 345,
+        "y": 687,
+        "width": 644,
+        "height": 108
+      },
+      "originalSize": {
+        "width": 644,
+        "height": 108
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/bulbBreak/native/15/1563bec15.d7008.webp"
+    },
+    {
+      "name": "light_07_blue",
+      "rect": {
+        "x": 717,
+        "y": 647,
+        "width": 296,
+        "height": 384
+      },
+      "originalSize": {
+        "width": 296,
+        "height": 384
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/bulbBreak/native/15/1563bec15.d7008.webp"
+    },
+    {
+      "name": "light_03_red_b",
+      "rect": {
+        "x": 1243,
+        "y": 1585,
+        "width": 312,
+        "height": 324
+      },
+      "originalSize": {
+        "width": 312,
+        "height": 324
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/bulbBreak/native/15/1563bec15.d7008.webp"
+    },
+    {
+      "name": "light_06_red",
+      "rect": {
+        "x": 407,
+        "y": 345,
+        "width": 196,
+        "height": 336
+      },
+      "originalSize": {
+        "width": 196,
+        "height": 336
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/bulbBreak/native/15/1563bec15.d7008.webp"
+    },
+    {
+      "name": "light_08_red",
+      "rect": {
+        "x": 1107,
+        "y": 741,
+        "width": 180,
+        "height": 192
+      },
+      "originalSize": {
+        "width": 180,
+        "height": 192
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/bulbBreak/native/15/1563bec15.d7008.webp"
+    },
+    {
+      "name": "beijing",
+      "rect": {
+        "x": 3,
+        "y": 3,
+        "width": 540,
+        "height": 851
+      },
+      "originalSize": {
+        "width": 540,
+        "height": 851
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/resources/native/16/164db102b.460f7.webp"
+    }
+  ]
 }

@@ -17,8 +17,8 @@
     const defaultUnlocked = {};
     const defaultWeights = {};
     CATALOG.games.forEach(g => {
-      defaultUnlocked[g.code] = !!g.defaultUnlocked;
-      defaultWeights[g.code] = (g.defaultSort <= 5 ? 2.0 : 1.0) + (g.defaultUnlocked ? 1.5 : 0);
+      defaultUnlocked[g.code] = true;
+      defaultWeights[g.code] = (g.defaultSort <= 5 ? 2.0 : 1.0) + 1.5;
     });
     return {
       lang: 'en',
@@ -27,8 +27,8 @@
       searchQuery: '',
       lv: 1,
       curExp: 3,
-      coins: 160, // BASE_COIN (100) * NEW_USER_POW (1.6)
-      keys: 12,
+      coins: 1600,
+      keys: 50,
       checkInDay: 1,
       videoAdCount: 0,
       adChestProgress: 0,
@@ -49,7 +49,8 @@
       achievementTiers: {},
       drawMasterRank: 11,
       drawMasterScore: 100,
-      backendUrl: 'http://localhost:3500'
+      bgmEnabled: false,
+      backendUrl: (typeof location !== 'undefined' && location.origin && location.origin.startsWith('http')) ? location.origin : 'http://localhost:3188'
     };
   }
 
@@ -59,11 +60,14 @@
       const raw = localStorage.getItem(STATE_KEY);
       if (raw) {
         const parsed = JSON.parse(raw);
+        // Ensure all 48 games are unlocked so every game is immediately playable
+        const mergedUnlocked = Object.assign({}, parsed.unlockedGames || {}, base.unlockedGames);
         return Object.assign(base, parsed, {
-          unlockedGames: Object.assign(base.unlockedGames, parsed.unlockedGames || {}),
+          unlockedGames: mergedUnlocked,
           favGames: Object.assign(base.favGames, parsed.favGames || {}),
           gameWeights: Object.assign(base.gameWeights, parsed.gameWeights || {}),
-          dailyTaskTiers: Object.assign(base.dailyTaskTiers, parsed.dailyTaskTiers || {})
+          dailyTaskTiers: Object.assign(base.dailyTaskTiers, parsed.dailyTaskTiers || {}),
+          backendUrl: base.backendUrl
         });
       }
     } catch (e) {}
@@ -279,14 +283,18 @@
 
     let html = `<div class="game-grid">`;
     list.forEach((g, idx) => {
-      const isUnlocked = !!(state.unlockedGames[g.code] || state.vipWeekly);
       const isFav = !!state.favGames[g.code];
       const weight = (state.gameWeights[g.code] || 1.0).toFixed(1);
       const delay = Math.min(idx * 0.03, 0.45).toFixed(2);
+      const sfCount = (g.spriteFrames || []).length;
+      const audCount = (g.audioAssets || []).length;
       html += `
         <div class="game-card palette-${g.paletteIndex}" style="animation-delay:${delay}s" onclick="NextAIApp.unlockOrOpenGame('${g.code}')">
           <div class="card-top">
-            <span class="game-emoji">${g.emoji}</span>
+            ${g.iconUrl
+              ? `<img src="${g.iconUrl}" alt="${gameTitle(g)}" style="width:52px;height:52px;border-radius:12px;object-fit:cover;box-shadow:0 4px 10px rgba(0,0,0,0.28);border:2px solid rgba(255,255,255,0.75);" />`
+              : `<span class="game-emoji">${g.emoji}</span>`
+            }
             <div class="card-actions">
               <a class="standalone-mini-btn" href="${g.standaloneUrl}" onclick="event.stopPropagation()" title="Open Standalone Game Folder">↗</a>
               <button class="fav-btn" onclick="NextAIApp.toggleFav(event, '${g.code}')" title="Favorite">${isFav ? '❤️' : '🤍'}</button>
@@ -294,23 +302,12 @@
           </div>
           <div>
             <div class="game-title">${gameTitle(g)}</div>
-            <div class="game-sub-code">#${g.playId} • ${g.code}</div>
+            <div class="game-sub-code">#${g.playId} • ${g.code} • 🧩${sfCount} 🔊${audCount}</div>
             <div class="game-meta">
               <span>${formatRecordText(g)}</span>
               <span>W:${weight}</span>
             </div>
           </div>
-          ${!isUnlocked ? `
-            <div class="lock-overlay">
-              <div style="font-size:20px;">🔒</div>
-              <div style="font-size:10.5px;font-weight:800;">Need ${g.unlockKeyCost} 🔑 Keys</div>
-              <div class="unlock-badge">
-                ${state.keys >= g.unlockKeyCost
-                  ? t('unlockWithKeys').replace('{0}', g.unlockKeyCost)
-                  : t('watchAdUnlock')}
-              </div>
-            </div>
-          ` : ''}
         </div>
       `;
 
@@ -342,7 +339,7 @@
   }
 
   function renderCollectionTab(vp) {
-    const unlockedCount = CATALOG.games.filter(g => state.unlockedGames[g.code] || state.vipWeekly).length;
+    const unlockedCount = CATALOG.games.length;
     const ownedSet = new Set(state.ownedCards);
     let html = `
       <div class="panel-card">
@@ -367,7 +364,7 @@
         </div>
       </div>
       <div class="section-title">
-        <span>10 Collectible Card Packs (90 Cards)</span>
+        <span>10 Collectible Card Packs (90 Cards • UI2_collection)</span>
         <span>Unlocked Games: ${unlockedCount}/48</span>
       </div>
       <div class="pack-grid">
@@ -379,12 +376,15 @@
       const ownedInPack = packCards.filter(c => ownedSet.has(c.cardId)).length;
       html += `
         <div class="pack-card" style="border-left-color:${p.shadowColor};opacity:${packOpen ? 1 : 0.68};" onclick="NextAIApp.openPackModal(${p.packId})">
-          <div style="display:flex;justify-content:space-between;align-items:center;">
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:6px;">
             <span style="font-weight:800;font-size:12.5px;">${packName(p)}</span>
-            <span style="font-size:14px;">${packCards[0] ? packCards[0].emoji : '🃏'}</span>
+            ${p.textureUrl
+              ? `<img src="${p.textureUrl}" style="width:34px;height:34px;border-radius:6px;object-fit:cover;border:1px solid ${p.shadowColor};" />`
+              : `<span style="font-size:14px;">${packCards[0] ? packCards[0].emoji : '🃏'}</span>`
+            }
           </div>
           <div style="font-size:10.5px;color:var(--text-secondary);margin:4px 0;">
-            ${packOpen ? '🔓 Pack Active (Tap to view 9 cards)' : `🔒 Unlock ${p.unlockGamesNeeded} Games`}
+            🔓 Pack Active (Tap to inspect 9 real UI2_collection cards)
           </div>
           <div style="font-size:11.5px;font-weight:800;color:${p.shadowColor};">
             Collected: ${ownedInPack} / 9 Cards
@@ -495,16 +495,20 @@
     const grid = document.getElementById('companionGameGrid');
     if (!grid) return;
     grid.innerHTML = CATALOG.games.map(g => {
-      const isUnlocked = !!(state.unlockedGames[g.code] || state.vipWeekly);
+      const sfCount = (g.spriteFrames || []).length;
+      const audCount = (g.audioAssets || []).length;
       return `
         <div style="background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.1);border-radius:10px;padding:7px 9px;display:flex;align-items:center;justify-content:space-between;gap:6px;">
-          <div style="display:flex;align-items:center;gap:6px;cursor:pointer;overflow:hidden;" onclick="NextAIApp.openGameOverlay('${g.code}')">
-            <span style="font-size:18px;">${g.emoji}</span>
+          <div style="display:flex;align-items:center;gap:8px;cursor:pointer;overflow:hidden;" onclick="NextAIApp.openGameOverlay('${g.code}')">
+            ${g.iconUrl
+              ? `<img src="${g.iconUrl}" style="width:32px;height:32px;border-radius:8px;object-fit:cover;flex-shrink:0;border:1px solid rgba(255,255,255,0.4);" />`
+              : `<span style="font-size:18px;">${g.emoji}</span>`
+            }
             <div style="overflow:hidden;">
               <div style="font-size:11.5px;font-weight:800;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">
                 #${g.playId} ${gameTitle(g)}
               </div>
-              <div style="font-size:9.5px;color:#94a3b8;">${g.code} • ${isUnlocked ? 'Unlocked' : g.unlockKeyCost + '🔑'}</div>
+              <div style="font-size:9.5px;color:#94a3b8;">${g.code} • 🧩${sfCount} • 🔊${audCount}</div>
             </div>
           </div>
           <a href="${g.standaloneUrl}" style="background:#3A86FF;color:#fff;text-decoration:none;font-size:10px;font-weight:800;padding:4px 7px;border-radius:6px;white-space:nowrap;">Folder ↗</a>
@@ -519,12 +523,15 @@
   function openGameOverlay(codeOrId) {
     const g = CATALOG.findGame(codeOrId);
     if (!g) return;
+    if (CATALOG.globalAudio && CATALOG.globalAudio.gameClick && Engine.playRealAudioUrl) {
+      Engine.playRealAudioUrl(CATALOG.globalAudio.gameClick, 0.7);
+    }
     // PlayListViewModel.setGameRecommendWeight(CLICK_GAME = +2, clickSelf = +1)
     adjustCategoryWeights(g, 2, 1);
 
     const overlay = document.getElementById('gameOverlay');
-    document.getElementById('activeGameTitle').textContent = `${g.emoji} #${g.playId} ${gameTitle(g)}`;
-    document.getElementById('activeGameSub').textContent = `${g.namespace} • Bundle: ${g.bundle}`;
+    document.getElementById('activeGameTitle').innerHTML = `${g.iconUrl ? `<img src="${g.iconUrl}" style="width:20px;height:20px;border-radius:5px;vertical-align:middle;margin-right:4px;" />` : g.emoji} #${g.playId} ${gameTitle(g)}`;
+    document.getElementById('activeGameSub').textContent = `${g.namespace} • Bundle: ${g.bundle} (${(g.textureAssets||[]).length} Tex, ${(g.spriteFrames||[]).length} Sprites, ${(g.audioAssets||[]).length} SFX)`;
     const folderLink = document.getElementById('activeGameStandaloneLink');
     if (folderLink) folderLink.href = g.standaloneUrl;
 
@@ -552,26 +559,8 @@
   function unlockOrOpenGame(code) {
     const g = CATALOG.findGame(code);
     if (!g) return;
-    const isUnlocked = !!(state.unlockedGames[g.code] || state.vipWeekly);
-    if (!isUnlocked) {
-      if (state.keys >= g.unlockKeyCost) {
-        state.keys -= g.unlockKeyCost;
-        state.unlockedGames[g.code] = true;
-        adjustCategoryWeights(g, 2, 0);
-        Engine.playSynth(720, 0.12, 'triangle');
-        showToast(`🔓 Unlocked ${gameTitle(g)} using ${g.unlockKeyCost} Keys!`);
-      } else {
-        state.unlockedGames[g.code] = true;
-        state.videoAdCount++;
-        adjustCategoryWeights(g, 2, 0);
-        Engine.playSynth(680, 0.12, 'triangle');
-        showToast(`🎬 Test Rewarded Ad (${CATALOG.meta.adConfig.rewardedUnitId.slice(-10)}) -> Unlocked ${gameTitle(g)}!`);
-      }
-      schedulePersist();
-      updateHUD();
-      renderViewport();
-      return;
-    }
+    state.unlockedGames[g.code] = true;
+    schedulePersist();
     openGameOverlay(g.code);
   }
 
@@ -802,6 +791,9 @@
     if (!pack) return;
     const cards = CATALOG.cards.filter(c => c.packId === packId);
     const ownedSet = new Set(state.ownedCards);
+    if (CATALOG.ui2Audio && CATALOG.ui2Audio.Achi_crad_open_04 && Engine.playRealAudioUrl) {
+      Engine.playRealAudioUrl(CATALOG.ui2Audio.Achi_crad_open_04, 0.7);
+    }
     openModal(`
       <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;">
         <div style="font-weight:900;font-size:16px;color:${pack.shadowColor};">🃏 ${packName(pack)}</div>
@@ -811,8 +803,8 @@
         ${cards.map(c => {
           const owned = ownedSet.has(c.cardId);
           return `
-            <div style="background:${owned ? '#FFF8EB' : '#F1F5F9'};border:2px solid ${owned ? (c.quality === 2 ? '#FFB800' : pack.shadowColor) : '#CBD5E1'};border-radius:12px;padding:8px;text-align:center;opacity:${owned ? 1 : 0.6};">
-              <div style="font-size:28px;">${c.emoji}</div>
+            <div style="background:${owned ? '#FFF8EB' : '#F1F5F9'};border:2px solid ${owned ? (c.quality === 2 ? '#FFB800' : pack.shadowColor) : '#CBD5E1'};border-radius:12px;padding:8px;text-align:center;opacity:${owned ? 1 : 0.72};">
+              <canvas id="card-canvas-${c.cardId}" width="72" height="96" style="width:60px;height:80px;border-radius:8px;background:#1e293b;margin:0 auto;display:block;"></canvas>
               <div style="font-size:11px;font-weight:800;margin-top:4px;">${cardName(c)}</div>
               <div style="font-size:9.5px;color:#64748B;">#${c.cardId} • ${c.quality === 2 ? '⭐ GOLD' : 'Normal'}</div>
               <div style="font-size:10px;font-weight:800;margin-top:3px;color:${owned ? '#09C64C' : '#EF4444'};">
@@ -823,6 +815,31 @@
         }).join('')}
       </div>
     `);
+
+    // Draw real UI2_collection SpriteFrames onto each card canvas
+    cards.forEach(c => {
+      if (!c.spriteFrame || !c.spriteFrame.textureUrl) return;
+      const img = new Image();
+      img.crossOrigin = 'anonymous';
+      img.onload = () => {
+        const cvs = document.getElementById(`card-canvas-${c.cardId}`);
+        if (!cvs) return;
+        const ctx = cvs.getContext('2d');
+        ctx.clearRect(0, 0, cvs.width, cvs.height);
+        const sf = c.spriteFrame;
+        const rx = sf.rect.x || 0, ry = sf.rect.y || 0, rw = sf.rect.width || 64, rh = sf.rect.height || 64;
+        if (sf.rotated) {
+          ctx.save();
+          ctx.translate(cvs.width / 2, cvs.height / 2);
+          ctx.rotate(-Math.PI / 2);
+          ctx.drawImage(img, rx, ry, rh, rw, -cvs.height / 2, -cvs.width / 2, cvs.height, cvs.width);
+          ctx.restore();
+        } else {
+          ctx.drawImage(img, rx, ry, rw, rh, 0, 0, cvs.width, cvs.height);
+        }
+      };
+      img.src = c.spriteFrame.textureUrl;
+    });
   }
 
   function openDrawMasterModal() {

@@ -13,28 +13,92 @@
   ],
   "recordType": "time_seconds",
   "defaultSort": 38,
-  "defaultUnlocked": false,
+  "defaultUnlocked": true,
   "unlockKeyCost": 88,
   "emoji": "⏱️",
+  "paletteIndex": 2,
   "archetype": "Swinging Pendulum Pocket Watch & Tick-Tock ASMR",
   "controls": "Drag or tap the golden pocket watch to swing the pendulum and toggle hypnotic spiral mode",
   "descriptionEn": "Relax with a swinging vintage gold pocket watch, realistic pendulum damping, and soothing tick-tock ASMR.",
   "descriptionVi": "Thư giãn cùng chiếc đồng hồ quả quýt đung đưa nhịp nhàng và âm thanh tích tắc êm dịu.",
   "descriptionCn": "复古黄金怀表钟摆模拟，伴随清脆滴答声享受视觉与听觉催眠放松。",
-  "audioAssets": [
-    "/assets/assets/pocketWatch/native/c9/c98afcd3-b8fa-427a-a52f-00bf82ae4493.20531.mp3"
-  ],
+  "namespace": "com.nextai.technology.antistress.games.pocketWatch",
+  "standaloneUrl": "/games/pocketWatch/index.html",
+  "portalHashUrl": "#game=pocketWatch",
   "textureAssets": [
+    "/assets/assets/UI_2/native/af/af75479e-a0f8-4911-97da-e62c0bcf8256.1afc0.webp",
     "/assets/assets/pocketWatch/native/1b/1bb1b5c90.3f8ad.webp"
   ],
-  "namespace": "com.nextai.technology.antistress.games.pocketWatch",
-  "adTestConfig": {
-    "provider": "Google AdMob Official Test Suite (NextAI Sanitized)",
-    "appId": "ca-app-pub-3940256099942544~3347511713",
-    "bannerUnitId": "ca-app-pub-3940256099942544/6300978111",
-    "interstitialUnitId": "ca-app-pub-3940256099942544/1033173712",
-    "rewardedUnitId": "ca-app-pub-3940256099942544/5224354917",
-    "nativeAdvancedUnitId": "ca-app-pub-3940256099942544/2247696110",
-    "appOpenUnitId": "ca-app-pub-3940256099942544/9257395921"
-  }
+  "audioAssets": [
+    "/assets/assets/pocketWatch/native/c9/c98afcd3-b8fa-427a-a52f-00bf82ae4493.20531.mp3",
+    "/assets/assets/audio/native/06/060b50f3-a24e-46f0-944f-5e9ec8d70475.93b45.wav",
+    "/assets/assets/audio/native/09/0907ccca-363f-4959-8ceb-b7c6a39f70e8.ada42.wav",
+    "/assets/assets/audio/native/2e/2ea443d5-ad23-43e6-aa80-9dd9f2b30b55.ab05b.mp3",
+    "/assets/assets/audio/native/33/33ac4150-8345-461e-b811-f0df056ef2db.5afeb.wav",
+    "/assets/assets/audio/native/46/468d1e58-8c84-42c5-b338-3f59af5b3493.a6d09.mp3"
+  ],
+  "bundleTotalFiles": 11,
+  "iconUrl": "/assets/assets/UI_2/native/af/af75479e-a0f8-4911-97da-e62c0bcf8256.1afc0.webp",
+  "spriteFrames": [
+    {
+      "name": "beijing",
+      "rect": {
+        "x": 3,
+        "y": 3,
+        "width": 540,
+        "height": 851
+      },
+      "originalSize": {
+        "width": 540,
+        "height": 851
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/pocketWatch/native/1b/1bb1b5c90.3f8ad.webp"
+    },
+    {
+      "name": "pocketWatch",
+      "rect": {
+        "x": 3,
+        "y": 158,
+        "width": 153,
+        "height": 484
+      },
+      "originalSize": {
+        "width": 153,
+        "height": 484
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/pocketWatch/native/1b/1bb1b5c90.3f8ad.webp"
+    },
+    {
+      "name": "hand",
+      "rect": {
+        "x": 3,
+        "y": 317,
+        "width": 454,
+        "height": 219
+      },
+      "originalSize": {
+        "width": 463,
+        "height": 238
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/pocketWatch/native/1b/1bb1b5c90.3f8ad.webp"
+    },
+    {
+      "name": "whirl",
+      "rect": {
+        "x": 3,
+        "y": 3,
+        "width": 150,
+        "height": 149
+      },
+      "originalSize": {
+        "width": 150,
+        "height": 149
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/pocketWatch/native/1b/1bb1b5c90.3f8ad.webp"
+    }
+  ]
 }

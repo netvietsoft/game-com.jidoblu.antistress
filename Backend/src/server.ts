@@ -135,6 +135,7 @@ export async function createServerApp(): Promise<{ app: express.Express; activeP
   }
   if (fs.existsSync(PATHS.webGamesDir)) {
     app.use('/web-games', express.static(PATHS.webGamesDir));
+    app.use('/apps/web', express.static(PATHS.webGamesDir));
   }
   if (fs.existsSync(PATHS.standaloneGamesDir)) {
     app.use('/games', express.static(PATHS.standaloneGamesDir));

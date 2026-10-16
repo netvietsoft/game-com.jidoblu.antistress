@@ -14,21 +14,20 @@
   ],
   "recordType": "level",
   "defaultSort": 14,
-  "defaultUnlocked": false,
+  "defaultUnlocked": true,
   "unlockKeyCost": 3,
   "emoji": "🎱",
+  "paletteIndex": 7,
   "archetype": "2D Pool Table Cue Physics & Trick-Shot Levels",
   "controls": "Drag back from the white cue ball to aim and set shot power, then release to strike",
   "descriptionEn": "68 billiards puzzle levels with realistic cushion restitution, aim reflection guides, and 6 pockets.",
   "descriptionVi": "68 cấp độ Bi-a giải đố với đường ngắm phản xạ chuẩn xác và vật lý va chạm chân thực.",
   "descriptionCn": "68关花式台球解谜，拖拽球杆瞄准反弹路线将目标球全部击入袋中。",
-  "audioAssets": [
-    "/assets/assets/billiards/native/31/31385f09-1d2c-4d14-8a24-fccdb00645b1.e9192.mp3",
-    "/assets/assets/billiards/native/b2/b29ba676-eeeb-4bf4-b704-b01eafe5b0ed.b1616.mp3",
-    "/assets/assets/billiards/native/b8/b87966eb-2610-49f8-a852-fd9cd6993ebd.3aade.mp3",
-    "/assets/assets/billiards/native/db/db8b8478-1501-4f27-955d-bbf2f0f5d706.787b8.mp3"
-  ],
+  "namespace": "com.nextai.technology.antistress.games.billiards",
+  "standaloneUrl": "/games/billiards/index.html",
+  "portalHashUrl": "#game=billiards",
   "textureAssets": [
+    "/assets/assets/UI_2/native/37/37c97041-822c-4d38-ba37-0d2f50ecefed.2e500.webp",
     "/assets/assets/billiards/native/19/1930e8820.2b548.webp",
     "/assets/assets/billiards/native/49/4905ff96-7e07-4ed6-8d79-533da500c771.5bceb.webp",
     "/assets/assets/billiards/native/6f/6f284ddb-0ae9-4975-9760-0ede8c850bce.0cd18.webp",
@@ -37,14 +36,271 @@
     "/assets/assets/billiards/native/a4/a46905fb-3f18-47ea-aaa9-c1afe57b058f.4b867.webp",
     "/assets/assets/billiards/native/f6/f6015728-5d1b-4637-9c98-b8055c9447fa.7fd58.webp"
   ],
-  "namespace": "com.nextai.technology.antistress.games.billiards",
-  "adTestConfig": {
-    "provider": "Google AdMob Official Test Suite (NextAI Sanitized)",
-    "appId": "ca-app-pub-3940256099942544~3347511713",
-    "bannerUnitId": "ca-app-pub-3940256099942544/6300978111",
-    "interstitialUnitId": "ca-app-pub-3940256099942544/1033173712",
-    "rewardedUnitId": "ca-app-pub-3940256099942544/5224354917",
-    "nativeAdvancedUnitId": "ca-app-pub-3940256099942544/2247696110",
-    "appOpenUnitId": "ca-app-pub-3940256099942544/9257395921"
-  }
+  "audioAssets": [
+    "/assets/assets/billiards/native/31/31385f09-1d2c-4d14-8a24-fccdb00645b1.e9192.mp3",
+    "/assets/assets/billiards/native/b2/b29ba676-eeeb-4bf4-b704-b01eafe5b0ed.b1616.mp3",
+    "/assets/assets/billiards/native/b8/b87966eb-2610-49f8-a852-fd9cd6993ebd.3aade.mp3",
+    "/assets/assets/billiards/native/db/db8b8478-1501-4f27-955d-bbf2f0f5d706.787b8.mp3",
+    "/assets/assets/audio/native/06/060b50f3-a24e-46f0-944f-5e9ec8d70475.93b45.wav",
+    "/assets/assets/audio/native/09/0907ccca-363f-4959-8ceb-b7c6a39f70e8.ada42.wav"
+  ],
+  "bundleTotalFiles": 25,
+  "iconUrl": "/assets/assets/UI_2/native/37/37c97041-822c-4d38-ba37-0d2f50ecefed.2e500.webp",
+  "spriteFrames": [
+    {
+      "name": "长方形",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 268,
+        "height": 357
+      },
+      "originalSize": {
+        "width": 268,
+        "height": 357
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/billiards/native/6f/6f284ddb-0ae9-4975-9760-0ede8c850bce.0cd18.webp"
+    },
+    {
+      "name": "六边形",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 122,
+        "height": 140
+      },
+      "originalSize": {
+        "width": 122,
+        "height": 140
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/billiards/native/96/9652e374-1e29-41a6-955b-dc3757538e2c.03ddb.webp"
+    },
+    {
+      "name": "三角形",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 138,
+        "height": 121
+      },
+      "originalSize": {
+        "width": 138,
+        "height": 121
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/billiards/native/f6/f6015728-5d1b-4637-9c98-b8055c9447fa.7fd58.webp"
+    },
+    {
+      "name": "拖拽",
+      "rect": {
+        "x": 3,
+        "y": 1027,
+        "width": 92,
+        "height": 994
+      },
+      "originalSize": {
+        "width": 92,
+        "height": 994
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/billiards/native/19/1930e8820.2b548.webp"
+    },
+    {
+      "name": "洞",
+      "rect": {
+        "x": 3,
+        "y": 719,
+        "width": 302,
+        "height": 302
+      },
+      "originalSize": {
+        "width": 302,
+        "height": 302
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/billiards/native/19/1930e8820.2b548.webp"
+    },
+    {
+      "name": "台球杆",
+      "rect": {
+        "x": 370,
+        "y": 3,
+        "width": 52,
+        "height": 1075
+      },
+      "originalSize": {
+        "width": 52,
+        "height": 1075
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/billiards/native/19/1930e8820.2b548.webp"
+    },
+    {
+      "name": "抛物线",
+      "rect": {
+        "x": 354,
+        "y": 370,
+        "width": 181,
+        "height": 8
+      },
+      "originalSize": {
+        "width": 181,
+        "height": 8
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/billiards/native/19/1930e8820.2b548.webp"
+    },
+    {
+      "name": "桌D",
+      "rect": {
+        "x": 3,
+        "y": 370,
+        "width": 343,
+        "height": 345
+      },
+      "originalSize": {
+        "width": 343,
+        "height": 345
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/billiards/native/19/1930e8820.2b548.webp"
+    },
+    {
+      "name": "YY",
+      "rect": {
+        "x": 101,
+        "y": 1027,
+        "width": 262,
+        "height": 164
+      },
+      "originalSize": {
+        "width": 282,
+        "height": 176
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/billiards/native/19/1930e8820.2b548.webp"
+    },
+    {
+      "name": "椭圆1",
+      "rect": {
+        "x": 101,
+        "y": 1197,
+        "width": 268,
+        "height": 268
+      },
+      "originalSize": {
+        "width": 268,
+        "height": 268
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/billiards/native/19/1930e8820.2b548.webp"
+    },
+    {
+      "name": "白1",
+      "rect": {
+        "x": 101,
+        "y": 1673,
+        "width": 170,
+        "height": 171
+      },
+      "originalSize": {
+        "width": 170,
+        "height": 171
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/billiards/native/19/1930e8820.2b548.webp"
+    },
+    {
+      "name": "台球icon",
+      "rect": {
+        "x": 101,
+        "y": 1471,
+        "width": 196,
+        "height": 197
+      },
+      "originalSize": {
+        "width": 196,
+        "height": 197
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/billiards/native/19/1930e8820.2b548.webp"
+    },
+    {
+      "name": "gamepage_direction_bg",
+      "rect": {
+        "x": 3,
+        "y": 3,
+        "width": 361,
+        "height": 361
+      },
+      "originalSize": {
+        "width": 361,
+        "height": 361
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/billiards/native/19/1930e8820.2b548.webp"
+    },
+    {
+      "name": "红1",
+      "rect": {
+        "x": 101,
+        "y": 1849,
+        "width": 169,
+        "height": 170
+      },
+      "originalSize": {
+        "width": 170,
+        "height": 171
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/billiards/native/19/1930e8820.2b548.webp"
+    },
+    {
+      "name": "正方形",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 268,
+        "height": 268
+      },
+      "originalSize": {
+        "width": 268,
+        "height": 268
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/billiards/native/a4/a46905fb-3f18-47ea-aaa9-c1afe57b058f.4b867.webp"
+    },
+    {
+      "name": "beijing",
+      "rect": {
+        "x": 3,
+        "y": 3,
+        "width": 540,
+        "height": 851
+      },
+      "originalSize": {
+        "width": 540,
+        "height": 851
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/resources/native/16/164db102b.460f7.webp"
+    },
+    {
+      "name": "长长形",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 176,
+        "height": 357
+      },
+      "originalSize": {
+        "width": 176,
+        "height": 357
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/billiards/native/9c/9cf6697d-4581-4dc5-a475-aafb652a8945.112ff.webp"
+    }
+  ]
 }

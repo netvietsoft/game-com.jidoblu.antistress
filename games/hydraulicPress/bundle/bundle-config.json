@@ -1,13 +1,13 @@
 {
-  "gameCode": "hydraulicPress",
   "playId": 29,
-  "namespace": "com.nextai.technology.antistress.games.hydraulicPress",
-  "sourceBundle": "hydraulicPress",
-  "totalFiles": 55,
-  "textureCount": 8,
+  "code": "hydraulicPress",
+  "bundle": "hydraulicPress",
+  "iconUrl": "/assets/assets/UI_2/native/29/296d9528-eab7-412e-bd8b-8696f708b7d6.5a8f4.webp",
+  "textureCount": 9,
   "audioCount": 12,
-  "jsonCount": 27,
-  "textures": [
+  "spriteFrameCount": 70,
+  "textureAssets": [
+    "/assets/assets/UI_2/native/29/296d9528-eab7-412e-bd8b-8696f708b7d6.5a8f4.webp",
     "/assets/assets/hydraulicPress/native/03/03fd01bc-11d4-46ca-a3f9-9f14ebf2a72c.9eeef.webp",
     "/assets/assets/hydraulicPress/native/11/1160d82e8.9aad0.webp",
     "/assets/assets/hydraulicPress/native/11/118bece67.235b9.webp",
@@ -17,7 +17,7 @@
     "/assets/assets/hydraulicPress/native/7b/7b97fc4f-d3ef-449e-b4bd-5f061255bbaa.8e161.webp",
     "/assets/assets/hydraulicPress/native/d7/d7e8f2f8-2040-47b8-a6e6-857d852364c4.4655b.webp"
   ],
-  "audios": [
+  "audioAssets": [
     "/assets/assets/hydraulicPress/native/00/002213d4-f2ea-4871-87aa-eb4bc5e71fd7.09379.mp3",
     "/assets/assets/hydraulicPress/native/11/11f7667b-79d9-43a8-a8a9-4c3a6580da8d.7da8b.mp3",
     "/assets/assets/hydraulicPress/native/12/122c0898-51d9-4cb0-b15b-926a0d3975c3.aefd9.mp3",
@@ -31,5 +31,1056 @@
     "/assets/assets/hydraulicPress/native/bd/bd3c080a-bfa4-413f-a829-70faeee6d066.ad667.mp3",
     "/assets/assets/hydraulicPress/native/c8/c8c448b0-4204-4588-8908-2b06feecef2f.cc1e1.mp3"
   ],
-  "relativeDecompiledBase": "../../../../SOURCE/Decompiled/resources/assets/assets/hydraulicPress"
+  "spriteFrames": [
+    {
+      "name": "6",
+      "rect": {
+        "x": 255,
+        "y": 382,
+        "width": 225,
+        "height": 177
+      },
+      "originalSize": {
+        "width": 292,
+        "height": 353
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/hydraulicPress/native/11/1160d82e8.9aad0.webp"
+    },
+    {
+      "name": "7",
+      "rect": {
+        "x": 301,
+        "y": 3,
+        "width": 277,
+        "height": 186
+      },
+      "originalSize": {
+        "width": 292,
+        "height": 353
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/hydraulicPress/native/11/1160d82e8.9aad0.webp"
+    },
+    {
+      "name": "4",
+      "rect": {
+        "x": 3,
+        "y": 189,
+        "width": 278,
+        "height": 174
+      },
+      "originalSize": {
+        "width": 292,
+        "height": 353
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/hydraulicPress/native/11/1160d82e8.9aad0.webp"
+    },
+    {
+      "name": "8",
+      "rect": {
+        "x": 3,
+        "y": 3,
+        "width": 292,
+        "height": 180
+      },
+      "originalSize": {
+        "width": 292,
+        "height": 353
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/hydraulicPress/native/11/1160d82e8.9aad0.webp"
+    },
+    {
+      "name": "5",
+      "rect": {
+        "x": 240,
+        "y": 565,
+        "width": 184,
+        "height": 175
+      },
+      "originalSize": {
+        "width": 292,
+        "height": 353
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/hydraulicPress/native/11/1160d82e8.9aad0.webp"
+    },
+    {
+      "name": "9",
+      "rect": {
+        "x": 287,
+        "y": 195,
+        "width": 245,
+        "height": 181
+      },
+      "originalSize": {
+        "width": 292,
+        "height": 353
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/hydraulicPress/native/11/1160d82e8.9aad0.webp"
+    },
+    {
+      "name": "10",
+      "rect": {
+        "x": 584,
+        "y": 3,
+        "width": 280,
+        "height": 163
+      },
+      "originalSize": {
+        "width": 292,
+        "height": 353
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/hydraulicPress/native/11/1160d82e8.9aad0.webp"
+    },
+    {
+      "name": "2",
+      "rect": {
+        "x": 538,
+        "y": 289,
+        "width": 239,
+        "height": 177
+      },
+      "originalSize": {
+        "width": 292,
+        "height": 353
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/hydraulicPress/native/11/1160d82e8.9aad0.webp"
+    },
+    {
+      "name": "3",
+      "rect": {
+        "x": 486,
+        "y": 534,
+        "width": 228,
+        "height": 171
+      },
+      "originalSize": {
+        "width": 292,
+        "height": 353
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/hydraulicPress/native/11/1160d82e8.9aad0.webp"
+    },
+    {
+      "name": "1",
+      "rect": {
+        "x": 3,
+        "y": 369,
+        "width": 246,
+        "height": 169
+      },
+      "originalSize": {
+        "width": 292,
+        "height": 353
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/hydraulicPress/native/11/1160d82e8.9aad0.webp"
+    },
+    {
+      "name": "11",
+      "rect": {
+        "x": 3,
+        "y": 544,
+        "width": 231,
+        "height": 170
+      },
+      "originalSize": {
+        "width": 292,
+        "height": 353
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/hydraulicPress/native/11/1160d82e8.9aad0.webp"
+    },
+    {
+      "name": "2",
+      "rect": {
+        "x": 3,
+        "y": 689,
+        "width": 202,
+        "height": 168
+      },
+      "originalSize": {
+        "width": 292,
+        "height": 353
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/hydraulicPress/native/11/118bece67.235b9.webp"
+    },
+    {
+      "name": "7",
+      "rect": {
+        "x": 3,
+        "y": 195,
+        "width": 270,
+        "height": 185
+      },
+      "originalSize": {
+        "width": 292,
+        "height": 353
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/hydraulicPress/native/11/118bece67.235b9.webp"
+    },
+    {
+      "name": "4",
+      "rect": {
+        "x": 322,
+        "y": 735,
+        "width": 150,
+        "height": 159
+      },
+      "originalSize": {
+        "width": 292,
+        "height": 353
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/hydraulicPress/native/11/118bece67.235b9.webp"
+    },
+    {
+      "name": "10",
+      "rect": {
+        "x": 3,
+        "y": 3,
+        "width": 270,
+        "height": 186
+      },
+      "originalSize": {
+        "width": 292,
+        "height": 353
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/hydraulicPress/native/11/118bece67.235b9.webp"
+    },
+    {
+      "name": "8",
+      "rect": {
+        "x": 279,
+        "y": 195,
+        "width": 222,
+        "height": 164
+      },
+      "originalSize": {
+        "width": 292,
+        "height": 353
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/hydraulicPress/native/11/118bece67.235b9.webp"
+    },
+    {
+      "name": "5",
+      "rect": {
+        "x": 279,
+        "y": 365,
+        "width": 214,
+        "height": 181
+      },
+      "originalSize": {
+        "width": 292,
+        "height": 353
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/hydraulicPress/native/11/118bece67.235b9.webp"
+    },
+    {
+      "name": "1",
+      "rect": {
+        "x": 177,
+        "y": 689,
+        "width": 197,
+        "height": 139
+      },
+      "originalSize": {
+        "width": 292,
+        "height": 353
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/hydraulicPress/native/11/118bece67.235b9.webp"
+    },
+    {
+      "name": "9",
+      "rect": {
+        "x": 3,
+        "y": 492,
+        "width": 241,
+        "height": 191
+      },
+      "originalSize": {
+        "width": 292,
+        "height": 353
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/hydraulicPress/native/11/118bece67.235b9.webp"
+    },
+    {
+      "name": "6",
+      "rect": {
+        "x": 279,
+        "y": 3,
+        "width": 186,
+        "height": 222
+      },
+      "originalSize": {
+        "width": 292,
+        "height": 353
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/hydraulicPress/native/11/118bece67.235b9.webp"
+    },
+    {
+      "name": "11",
+      "rect": {
+        "x": 3,
+        "y": 386,
+        "width": 100,
+        "height": 251
+      },
+      "originalSize": {
+        "width": 292,
+        "height": 353
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/hydraulicPress/native/11/118bece67.235b9.webp"
+    },
+    {
+      "name": "3",
+      "rect": {
+        "x": 322,
+        "y": 552,
+        "width": 177,
+        "height": 185
+      },
+      "originalSize": {
+        "width": 292,
+        "height": 353
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/hydraulicPress/native/11/118bece67.235b9.webp"
+    },
+    {
+      "name": "1",
+      "rect": {
+        "x": 3,
+        "y": 505,
+        "width": 43,
+        "height": 61
+      },
+      "originalSize": {
+        "width": 43,
+        "height": 61
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/hydraulicPress/native/16/1685e6af0.184a2.webp"
+    },
+    {
+      "name": "2",
+      "rect": {
+        "x": 3,
+        "y": 683,
+        "width": 42,
+        "height": 28
+      },
+      "originalSize": {
+        "width": 42,
+        "height": 28
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/hydraulicPress/native/16/1685e6af0.184a2.webp"
+    },
+    {
+      "name": "3",
+      "rect": {
+        "x": 3,
+        "y": 603,
+        "width": 54,
+        "height": 38
+      },
+      "originalSize": {
+        "width": 54,
+        "height": 38
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/hydraulicPress/native/16/1685e6af0.184a2.webp"
+    },
+    {
+      "name": "2",
+      "rect": {
+        "x": 3,
+        "y": 126,
+        "width": 77,
+        "height": 82
+      },
+      "originalSize": {
+        "width": 77,
+        "height": 82
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/hydraulicPress/native/16/1685e6af0.184a2.webp"
+    },
+    {
+      "name": "2",
+      "rect": {
+        "x": 82,
+        "y": 360,
+        "width": 67,
+        "height": 43
+      },
+      "originalSize": {
+        "width": 67,
+        "height": 43
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/hydraulicPress/native/16/1685e6af0.184a2.webp"
+    },
+    {
+      "name": "3",
+      "rect": {
+        "x": 76,
+        "y": 433,
+        "width": 49,
+        "height": 44
+      },
+      "originalSize": {
+        "width": 49,
+        "height": 44
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/hydraulicPress/native/16/1685e6af0.184a2.webp"
+    },
+    {
+      "name": "1",
+      "rect": {
+        "x": 83,
+        "y": 288,
+        "width": 66,
+        "height": 42
+      },
+      "originalSize": {
+        "width": 66,
+        "height": 42
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/hydraulicPress/native/16/1685e6af0.184a2.webp"
+    },
+    {
+      "name": "1",
+      "rect": {
+        "x": 55,
+        "y": 663,
+        "width": 43,
+        "height": 45
+      },
+      "originalSize": {
+        "width": 43,
+        "height": 45
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/hydraulicPress/native/16/1685e6af0.184a2.webp"
+    },
+    {
+      "name": "1",
+      "rect": {
+        "x": 92,
+        "y": 90,
+        "width": 33,
+        "height": 16
+      },
+      "originalSize": {
+        "width": 33,
+        "height": 16
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/hydraulicPress/native/16/1685e6af0.184a2.webp"
+    },
+    {
+      "name": "2",
+      "rect": {
+        "x": 90,
+        "y": 757,
+        "width": 30,
+        "height": 28
+      },
+      "originalSize": {
+        "width": 30,
+        "height": 28
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/hydraulicPress/native/16/1685e6af0.184a2.webp"
+    },
+    {
+      "name": "1",
+      "rect": {
+        "x": 44,
+        "y": 757,
+        "width": 40,
+        "height": 35
+      },
+      "originalSize": {
+        "width": 40,
+        "height": 35
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/hydraulicPress/native/16/1685e6af0.184a2.webp"
+    },
+    {
+      "name": "3",
+      "rect": {
+        "x": 69,
+        "y": 570,
+        "width": 44,
+        "height": 56
+      },
+      "originalSize": {
+        "width": 44,
+        "height": 56
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/hydraulicPress/native/16/1685e6af0.184a2.webp"
+    },
+    {
+      "name": "3",
+      "rect": {
+        "x": 51,
+        "y": 712,
+        "width": 41,
+        "height": 27
+      },
+      "originalSize": {
+        "width": 41,
+        "height": 27
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/hydraulicPress/native/16/1685e6af0.184a2.webp"
+    },
+    {
+      "name": "2",
+      "rect": {
+        "x": 93,
+        "y": 3,
+        "width": 32,
+        "height": 52
+      },
+      "originalSize": {
+        "width": 32,
+        "height": 52
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/hydraulicPress/native/16/1685e6af0.184a2.webp"
+    },
+    {
+      "name": "1",
+      "rect": {
+        "x": 3,
+        "y": 53,
+        "width": 67,
+        "height": 83
+      },
+      "originalSize": {
+        "width": 67,
+        "height": 83
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/hydraulicPress/native/16/1685e6af0.184a2.webp"
+    },
+    {
+      "name": "3",
+      "rect": {
+        "x": 3,
+        "y": 717,
+        "width": 34,
+        "height": 29
+      },
+      "originalSize": {
+        "width": 34,
+        "height": 29
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/hydraulicPress/native/16/1685e6af0.184a2.webp"
+    },
+    {
+      "name": "2",
+      "rect": {
+        "x": 63,
+        "y": 620,
+        "width": 46,
+        "height": 37
+      },
+      "originalSize": {
+        "width": 46,
+        "height": 37
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/hydraulicPress/native/16/1685e6af0.184a2.webp"
+    },
+    {
+      "name": "3",
+      "rect": {
+        "x": 92,
+        "y": 61,
+        "width": 23,
+        "height": 33
+      },
+      "originalSize": {
+        "width": 23,
+        "height": 33
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/hydraulicPress/native/16/1685e6af0.184a2.webp"
+    },
+    {
+      "name": "1",
+      "rect": {
+        "x": 91,
+        "y": 173,
+        "width": 59,
+        "height": 34
+      },
+      "originalSize": {
+        "width": 59,
+        "height": 34
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/hydraulicPress/native/16/1685e6af0.184a2.webp"
+    },
+    {
+      "name": "3",
+      "rect": {
+        "x": 3,
+        "y": 452,
+        "width": 67,
+        "height": 47
+      },
+      "originalSize": {
+        "width": 68,
+        "height": 48
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/hydraulicPress/native/16/1685e6af0.184a2.webp"
+    },
+    {
+      "name": "3",
+      "rect": {
+        "x": 92,
+        "y": 112,
+        "width": 55,
+        "height": 30
+      },
+      "originalSize": {
+        "width": 55,
+        "height": 30
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/hydraulicPress/native/16/1685e6af0.184a2.webp"
+    },
+    {
+      "name": "1",
+      "rect": {
+        "x": 76,
+        "y": 483,
+        "width": 47,
+        "height": 36
+      },
+      "originalSize": {
+        "width": 47,
+        "height": 36
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/hydraulicPress/native/16/1685e6af0.184a2.webp"
+    },
+    {
+      "name": "2",
+      "rect": {
+        "x": 70,
+        "y": 525,
+        "width": 54,
+        "height": 39
+      },
+      "originalSize": {
+        "width": 54,
+        "height": 39
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/hydraulicPress/native/16/1685e6af0.184a2.webp"
+    },
+    {
+      "name": "2",
+      "rect": {
+        "x": 3,
+        "y": 396,
+        "width": 50,
+        "height": 67
+      },
+      "originalSize": {
+        "width": 50,
+        "height": 67
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/hydraulicPress/native/16/1685e6af0.184a2.webp"
+    },
+    {
+      "name": "3",
+      "rect": {
+        "x": 3,
+        "y": 647,
+        "width": 46,
+        "height": 30
+      },
+      "originalSize": {
+        "width": 46,
+        "height": 30
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/hydraulicPress/native/16/1685e6af0.184a2.webp"
+    },
+    {
+      "name": "2",
+      "rect": {
+        "x": 3,
+        "y": 554,
+        "width": 60,
+        "height": 43
+      },
+      "originalSize": {
+        "width": 60,
+        "height": 43
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/hydraulicPress/native/16/1685e6af0.184a2.webp"
+    },
+    {
+      "name": "3",
+      "rect": {
+        "x": 3,
+        "y": 267,
+        "width": 74,
+        "height": 50
+      },
+      "originalSize": {
+        "width": 74,
+        "height": 50
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/hydraulicPress/native/16/1685e6af0.184a2.webp"
+    },
+    {
+      "name": "1",
+      "rect": {
+        "x": 3,
+        "y": 3,
+        "width": 84,
+        "height": 44
+      },
+      "originalSize": {
+        "width": 84,
+        "height": 44
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/hydraulicPress/native/16/1685e6af0.184a2.webp"
+    },
+    {
+      "name": "2",
+      "rect": {
+        "x": 3,
+        "y": 757,
+        "width": 37,
+        "height": 35
+      },
+      "originalSize": {
+        "width": 37,
+        "height": 35
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/hydraulicPress/native/16/1685e6af0.184a2.webp"
+    },
+    {
+      "name": "2",
+      "rect": {
+        "x": 98,
+        "y": 712,
+        "width": 26,
+        "height": 39
+      },
+      "originalSize": {
+        "width": 26,
+        "height": 39
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/hydraulicPress/native/16/1685e6af0.184a2.webp"
+    },
+    {
+      "name": "1",
+      "rect": {
+        "x": 90,
+        "y": 238,
+        "width": 44,
+        "height": 35
+      },
+      "originalSize": {
+        "width": 44,
+        "height": 35
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/hydraulicPress/native/16/1685e6af0.184a2.webp"
+    },
+    {
+      "name": "3",
+      "rect": {
+        "x": 3,
+        "y": 209,
+        "width": 81,
+        "height": 52
+      },
+      "originalSize": {
+        "width": 81,
+        "height": 52
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/hydraulicPress/native/16/1685e6af0.184a2.webp"
+    },
+    {
+      "name": "1",
+      "rect": {
+        "x": 3,
+        "y": 323,
+        "width": 67,
+        "height": 73
+      },
+      "originalSize": {
+        "width": 67,
+        "height": 73
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/hydraulicPress/native/16/1685e6af0.184a2.webp"
+    },
+    {
+      "name": "video",
+      "rect": {
+        "x": 765,
+        "y": 3,
+        "width": 66,
+        "height": 50
+      },
+      "originalSize": {
+        "width": 66,
+        "height": 50
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/hydraulicPress/native/1f/1f1cf3461.7a209.webp"
+    },
+    {
+      "name": "conveyor_spindle_rod",
+      "rect": {
+        "x": 697,
+        "y": 473,
+        "width": 138,
+        "height": 96
+      },
+      "originalSize": {
+        "width": 138,
+        "height": 96
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/hydraulicPress/native/1f/1f1cf3461.7a209.webp"
+    },
+    {
+      "name": "bg_top",
+      "rect": {
+        "x": 3,
+        "y": 3,
+        "width": 756,
+        "height": 358
+      },
+      "originalSize": {
+        "width": 756,
+        "height": 358
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/hydraulicPress/native/1f/1f1cf3461.7a209.webp"
+    },
+    {
+      "name": "get",
+      "rect": {
+        "x": 765,
+        "y": 59,
+        "width": 63,
+        "height": 49
+      },
+      "originalSize": {
+        "width": 63,
+        "height": 49
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/hydraulicPress/native/1f/1f1cf3461.7a209.webp"
+    },
+    {
+      "name": "conveyor_spindle_circle",
+      "rect": {
+        "x": 735,
+        "y": 367,
+        "width": 100,
+        "height": 100
+      },
+      "originalSize": {
+        "width": 100,
+        "height": 100
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/hydraulicPress/native/1f/1f1cf3461.7a209.webp"
+    },
+    {
+      "name": "hydraulic",
+      "rect": {
+        "x": 3,
+        "y": 367,
+        "width": 445,
+        "height": 484
+      },
+      "originalSize": {
+        "width": 445,
+        "height": 484
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/hydraulicPress/native/1f/1f1cf3461.7a209.webp"
+    },
+    {
+      "name": "icon_bg_selected",
+      "rect": {
+        "x": 765,
+        "y": 114,
+        "width": 53,
+        "height": 53
+      },
+      "originalSize": {
+        "width": 53,
+        "height": 53
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/hydraulicPress/native/1f/1f1cf3461.7a209.webp"
+    },
+    {
+      "name": "icon_upgrade_hydraulic",
+      "rect": {
+        "x": 493,
+        "y": 658,
+        "width": 197,
+        "height": 188
+      },
+      "originalSize": {
+        "width": 198,
+        "height": 189
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/hydraulicPress/native/1f/1f1cf3461.7a209.webp"
+    },
+    {
+      "name": "icon_bg_default",
+      "rect": {
+        "x": 765,
+        "y": 173,
+        "width": 53,
+        "height": 53
+      },
+      "originalSize": {
+        "width": 53,
+        "height": 53
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/hydraulicPress/native/1f/1f1cf3461.7a209.webp"
+    },
+    {
+      "name": "bottom_triangle",
+      "rect": {
+        "x": 765,
+        "y": 232,
+        "width": 45,
+        "height": 37
+      },
+      "originalSize": {
+        "width": 45,
+        "height": 37
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/hydraulicPress/native/1f/1f1cf3461.7a209.webp"
+    },
+    {
+      "name": "icon_upgrade_conveyor",
+      "rect": {
+        "x": 493,
+        "y": 463,
+        "width": 198,
+        "height": 189
+      },
+      "originalSize": {
+        "width": 198,
+        "height": 189
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/hydraulicPress/native/1f/1f1cf3461.7a209.webp"
+    },
+    {
+      "name": "conveyor_bottom",
+      "rect": {
+        "x": 697,
+        "y": 575,
+        "width": 90,
+        "height": 117
+      },
+      "originalSize": {
+        "width": 90,
+        "height": 117
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/hydraulicPress/native/1f/1f1cf3461.7a209.webp"
+    },
+    {
+      "name": "conveyor_spindle_circle_shades",
+      "rect": {
+        "x": 696,
+        "y": 671,
+        "width": 100,
+        "height": 100
+      },
+      "originalSize": {
+        "width": 100,
+        "height": 100
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/hydraulicPress/native/1f/1f1cf3461.7a209.webp"
+    },
+    {
+      "name": "conveyor_surface",
+      "rect": {
+        "x": 493,
+        "y": 367,
+        "width": 90,
+        "height": 236
+      },
+      "originalSize": {
+        "width": 90,
+        "height": 236
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/hydraulicPress/native/1f/1f1cf3461.7a209.webp"
+    },
+    {
+      "name": "beijing",
+      "rect": {
+        "x": 3,
+        "y": 3,
+        "width": 540,
+        "height": 851
+      },
+      "originalSize": {
+        "width": 540,
+        "height": 851
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/resources/native/16/164db102b.460f7.webp"
+    }
+  ]
 }

@@ -1,42 +1,1811 @@
 {
-  "gameCode": "cutRoadToilet",
   "playId": 46,
-  "namespace": "com.nextai.technology.antistress.games.cutRoadToilet",
-  "sourceBundle": "none",
-  "totalFiles": 0,
-  "textureCount": 0,
-  "audioCount": 0,
-  "jsonCount": 0,
-  "textures": [
-    "/assets/assets/UI_2/native/03/03088621-abce-4df5-8169-159d0e3abd3a.598c7.webp",
-    "/assets/assets/UI_2/native/03/03b33d70-4f55-41f3-858e-a55006e5b286.6983c.webp",
-    "/assets/assets/UI_2/native/05/05d16576-9e88-4ee4-832b-248ddf3cd661.e228a.webp",
-    "/assets/assets/UI_2/native/09/09494a46-8d1b-49b9-ad1d-94decfb5ae57.ac6f6.webp",
-    "/assets/assets/UI_2/native/0a/0adf20e8-5992-4bf9-a56f-d7d0d00acef9.c151d.webp",
-    "/assets/assets/UI_2/native/0d/0da38c3e-78ae-446f-bdc3-b1047f8cb4aa.1a771.webp",
-    "/assets/assets/UI_2/native/11/11a3571fe.87fa3.webp",
-    "/assets/assets/UI_2/native/12/12a8e7a5e.a2211.webp",
-    "/assets/assets/UI_2/native/12/12ec433d2.d13d9.webp",
-    "/assets/assets/UI_2/native/13/130ab4cd7.b9919.webp",
-    "/assets/assets/UI_2/native/13/13330f010.d0b62.webp",
-    "/assets/assets/UI_2/native/13/13535946e.157ed.webp",
-    "/assets/assets/UI_2/native/13/13df02b78.3be5a.webp",
-    "/assets/assets/UI_2/native/14/143f8c775.9d2d4.webp",
-    "/assets/assets/UI_2/native/14/14507a302.01c4a.webp"
+  "code": "cutRoadToilet",
+  "bundle": "none",
+  "iconUrl": "/assets/assets/UI_2/native/2c/2c62cd02-01b7-4dcd-8562-57e40623d8e2.b6db9.webp",
+  "textureCount": 91,
+  "audioCount": 10,
+  "spriteFrameCount": 113,
+  "textureAssets": [
+    "/assets/assets/UI_2/native/2c/2c62cd02-01b7-4dcd-8562-57e40623d8e2.b6db9.webp",
+    "/assets/assets/drawLineToilet/native/00/00717d11-f2ed-4979-b6de-eacacc94a681.9c5cb.webp",
+    "/assets/assets/drawLineToilet/native/01/01a2b883-660d-41e1-9505-667bc16518dc.e9536.webp",
+    "/assets/assets/drawLineToilet/native/02/0246d8d6-010a-4194-b9cf-a615026cff59.76f2b.webp",
+    "/assets/assets/drawLineToilet/native/02/02e27474-8f73-4de7-b4ea-2fbfba569e26.63e55.webp",
+    "/assets/assets/drawLineToilet/native/04/04dd8a40-dd6e-4c79-8bf2-8c17c29ca515.9d650.webp",
+    "/assets/assets/drawLineToilet/native/07/07cc7736-6484-451a-87a6-10e8f6360e8e.d18a9.webp",
+    "/assets/assets/drawLineToilet/native/09/09cca1ad-f47e-4bc4-b4cc-46cc60630df6.1b1d0.webp",
+    "/assets/assets/drawLineToilet/native/0b/0b564e80-912b-4f22-836a-cffa7dd5e3b2.93244.webp",
+    "/assets/assets/drawLineToilet/native/0b/0be59e7e-a8ea-4bb3-a756-39c28bbf258e.df933.webp",
+    "/assets/assets/drawLineToilet/native/0f/0f50222f-f345-4b5e-9f1f-8355bcf6fe62.81292.webp",
+    "/assets/assets/drawLineToilet/native/0f/0fc3af33-0118-4fef-9ac2-f0f06d0fd450.fbce3.webp",
+    "/assets/assets/drawLineToilet/native/1c/1cf9ef89-c6b3-4359-8bf4-2bd0319bcfa8.20c28.webp",
+    "/assets/assets/drawLineToilet/native/1e/1e8060c1-07c5-4328-a9eb-89d1185f402c.07cd7.webp",
+    "/assets/assets/drawLineToilet/native/25/25368303-47c8-49da-90f7-0f0e5720f782.58e81.webp",
+    "/assets/assets/drawLineToilet/native/25/25b1f51f-c479-4cab-a5d3-87185949a35d.9d6e6.webp",
+    "/assets/assets/drawLineToilet/native/26/26d2e227-baf0-4fc6-8255-46aa2fd4a903.e461b.webp",
+    "/assets/assets/drawLineToilet/native/27/27b4e529-623c-4cbd-b8dc-aead8ca17ad3.cb55c.webp",
+    "/assets/assets/drawLineToilet/native/2a/2a99ca23-3b10-43d9-8a0a-e839952be179.a748b.webp",
+    "/assets/assets/drawLineToilet/native/2d/2dc2f489-1454-414b-a53a-a322ba1dc088.f48a9.webp",
+    "/assets/assets/drawLineToilet/native/3b/3b4c44db-03e1-444c-932b-aa57a060e9b8.bbcd7.webp",
+    "/assets/assets/drawLineToilet/native/41/41167f4c-a9f1-438f-8a73-13ac654c1c31.e5f7c.webp",
+    "/assets/assets/drawLineToilet/native/45/4547405a-9168-4897-b93a-716e41b71a5e.3ad76.webp",
+    "/assets/assets/drawLineToilet/native/4b/4b7ae3f9-ffff-4d31-b234-c915fed9f668.19d31.webp",
+    "/assets/assets/drawLineToilet/native/4c/4c1675e5-9d35-4bed-898c-4727375ce01d.c213e.webp",
+    "/assets/assets/drawLineToilet/native/4e/4e6a06cf-5017-4cdb-9edf-9f5065290be6.24f7a.webp",
+    "/assets/assets/drawLineToilet/native/4e/4edf0ceb-cc9d-4f93-8c67-108b9582de76.54b26.webp",
+    "/assets/assets/drawLineToilet/native/51/516597a9-5144-4023-8209-179e4101cccb.55c8f.webp",
+    "/assets/assets/drawLineToilet/native/51/51e9dbbc-500c-4687-bcf9-e2c2d49ce8a4.71dba.webp",
+    "/assets/assets/drawLineToilet/native/53/537e578d-93eb-4b70-89e5-2608f442a2d7.ce872.webp",
+    "/assets/assets/drawLineToilet/native/58/58434a77-74b4-40e5-a44d-aaff7c2a1ae6.b6b98.webp",
+    "/assets/assets/drawLineToilet/native/5b/5b5a27d2-9d8a-4276-ba3e-3ee2707d1895.14d84.webp",
+    "/assets/assets/drawLineToilet/native/5b/5bb14a33-f199-4309-9456-4ac935272890.7d99c.webp",
+    "/assets/assets/drawLineToilet/native/5d/5dac1c59-3ab9-495d-8905-0687b000a2d6.22944.webp",
+    "/assets/assets/drawLineToilet/native/60/60c02b94-8986-49a1-8c19-9cb5b2c3a057.57416.webp",
+    "/assets/assets/drawLineToilet/native/64/641300cb-6f1b-4732-9cdb-f8a939f8c0b8.c8888.webp",
+    "/assets/assets/drawLineToilet/native/67/67957e6f-c790-451b-bd51-7f9ac3816996.83d0d.webp",
+    "/assets/assets/drawLineToilet/native/6a/6a98da81-a653-4c5b-aec9-ff14fd0c0dd1.3af2f.webp",
+    "/assets/assets/drawLineToilet/native/6c/6c9e8490-a9ec-475a-b03c-6a6e8e807854.ee2b4.webp",
+    "/assets/assets/drawLineToilet/native/6e/6ec35a14-25be-4ed3-a113-6ee55817cb7e.3ebd3.webp",
+    "/assets/assets/drawLineToilet/native/6f/6fc89a00-fd0d-4de1-abb4-da0dfad941c0.7b9e6.webp",
+    "/assets/assets/drawLineToilet/native/6f/6fd3f765-ef75-4596-8b16-ab31bfacd7af.e40b7.webp",
+    "/assets/assets/drawLineToilet/native/70/703651a6-68dc-40f5-88a1-92da1039c202.23574.webp",
+    "/assets/assets/drawLineToilet/native/7b/7baa84e9-cb78-4dd6-8c78-ac2b62bd48d7.a8943.webp",
+    "/assets/assets/drawLineToilet/native/7d/7d8f9b89-4fd1-4c9f-a3ab-38ec7cded7ca.cea68.png",
+    "/assets/assets/drawLineToilet/native/7f/7f25a37f-2a67-49b9-a630-ef2d8aa8b8d0.e979a.webp",
+    "/assets/assets/drawLineToilet/native/82/82b20a27-d0b1-472e-9b0a-c3c596ca3b7a.ccfc7.webp",
+    "/assets/assets/drawLineToilet/native/86/86d25eb6-2734-4565-b696-87c857337869.3053c.webp",
+    "/assets/assets/drawLineToilet/native/89/89823cf8-e5da-4bbb-80d9-3a045a391880.b3117.webp",
+    "/assets/assets/drawLineToilet/native/8a/8a7db867-2f06-4929-842a-8e969ac05ec4.40abc.webp",
+    "/assets/assets/drawLineToilet/native/90/908a9d3e-2ea7-40a8-9e0a-b3deeed4fbbe.da3b8.webp",
+    "/assets/assets/drawLineToilet/native/90/90c847f0-e0e6-4119-b9f0-e413d4bec89f.cd2be.webp",
+    "/assets/assets/drawLineToilet/native/92/928d7551-07a9-49b8-bc18-b6da2151b9e5.9bf95.webp",
+    "/assets/assets/drawLineToilet/native/95/95f45805-cfca-4922-b061-68c4cb8510f7.83e6d.webp",
+    "/assets/assets/drawLineToilet/native/97/97432e08-4676-4825-a7a3-54c1384b31ff.4c034.webp",
+    "/assets/assets/drawLineToilet/native/98/984beeb8-a7e9-428e-ba3a-3db0ebb76ed3.8cf55.webp",
+    "/assets/assets/drawLineToilet/native/99/997c2540-3041-4192-9283-6384c9b35497.76b8c.webp",
+    "/assets/assets/drawLineToilet/native/9b/9b21b335-1a4a-4148-8464-7aa17611f018.193ca.webp",
+    "/assets/assets/drawLineToilet/native/9b/9b6370ad-ab53-4936-9f0e-1f6194b049f8.95225.webp",
+    "/assets/assets/drawLineToilet/native/a0/a07122a1-3ace-4bce-b8de-12bb6dc009f3.02378.webp",
+    "/assets/assets/drawLineToilet/native/a2/a2a40440-bb4b-49f3-a86f-9e724e5c2006.b3cfb.webp",
+    "/assets/assets/drawLineToilet/native/a7/a7a522b9-c6e7-42e8-8ac6-6735eb1e2b6e.7fb4a.webp",
+    "/assets/assets/drawLineToilet/native/a8/a82ea61d-c2e8-4aff-b545-1d87adb9394b.758b3.webp",
+    "/assets/assets/drawLineToilet/native/b8/b8cd5605-f4b5-4719-b358-b01ef5cdf984.b16f8.webp",
+    "/assets/assets/drawLineToilet/native/ba/baea229f-9650-4823-93e4-ef238082b7f7.6324f.webp",
+    "/assets/assets/drawLineToilet/native/bc/bc3b7f87-ec09-40a8-87d7-34bd6fa40053.e975e.webp",
+    "/assets/assets/drawLineToilet/native/c1/c115b798-de97-4bdc-b748-008dd63f6a46.0ba46.webp",
+    "/assets/assets/drawLineToilet/native/c6/c68f91c3-f2a8-4236-a513-f6aeb8cddd24.3114c.webp",
+    "/assets/assets/drawLineToilet/native/c6/c6db5b0b-8dc3-4877-9c4c-d5af93062f71.c4273.webp",
+    "/assets/assets/drawLineToilet/native/c7/c72637e2-5d4e-46e5-8f1c-be6b0ad55bae.7d1e0.webp",
+    "/assets/assets/drawLineToilet/native/c7/c746c9e1-8346-48c7-bccb-0f825b277ad0.13dcb.webp",
+    "/assets/assets/drawLineToilet/native/d2/d2a20359-db2e-45d3-a131-28ad05f3616a.4853c.webp",
+    "/assets/assets/drawLineToilet/native/d3/d3f117bc-24c3-426c-83fa-376f767cbafb.cf609.webp",
+    "/assets/assets/drawLineToilet/native/d6/d642f82a-af4c-4348-8497-affaa2d44e32.2d3a2.webp",
+    "/assets/assets/drawLineToilet/native/da/dacfffed-d087-41c1-9022-6a69c0f047e2.db907.webp",
+    "/assets/assets/drawLineToilet/native/db/db21503d-8f5f-463b-9a24-6cb7f41a0aea.28a8a.webp",
+    "/assets/assets/drawLineToilet/native/dc/dc854ba7-9c55-477d-b5d4-de7abcc8e897.43229.webp",
+    "/assets/assets/drawLineToilet/native/e2/e2337259-67a0-4888-885c-0b8a399e2af1.a17ed.webp",
+    "/assets/assets/drawLineToilet/native/ea/eac03c18-16e0-4acb-b068-9047d4c2a241.469c1.webp",
+    "/assets/assets/drawLineToilet/native/eb/eb8d237e-0563-467a-969f-66bac9fe7473.b1046.webp",
+    "/assets/assets/drawLineToilet/native/ed/edbada57-590d-4d9c-b20b-c7519931cf22.fb59d.webp",
+    "/assets/assets/drawLineToilet/native/f1/f1501d80-97d8-432e-8c73-be779c42e5d8.eab96.webp",
+    "/assets/assets/drawLineToilet/native/f3/f308ba69-5347-416a-a8fc-050b04fd1bc2.d67b1.webp",
+    "/assets/assets/drawLineToilet/native/f3/f33aa0c5-dd83-44e3-8211-7421f3b42358.22835.webp",
+    "/assets/assets/drawLineToilet/native/f4/f455359e-42a5-47cc-bd31-fc036eef1f2c.932af.webp",
+    "/assets/assets/drawLineToilet/native/f5/f5a75b18-aae2-4de3-9a9b-f32e83cdc083.28630.webp",
+    "/assets/assets/drawLineToilet/native/f5/f5f6b1ef-e9be-4229-9e7f-4bde53cd9070.2772e.webp",
+    "/assets/assets/drawLineToilet/native/f9/f9b8deb8-3a2b-4be5-afa5-bc1bb4fd4fcb.cf7fe.webp",
+    "/assets/assets/drawLineToilet/native/fa/fa2f64f2-b246-40aa-b4fa-b1f75b02e22a.ac046.webp",
+    "/assets/assets/drawLineToilet/native/fa/faf588be-0ba6-4b42-b65b-1be972fe1c5b.50211.webp",
+    "/assets/assets/carDrawLine/native/14/14529d1f6.ceeeb.webp"
   ],
-  "audios": [
-    "/assets/assets/UI_2/native/05/05c82bc7-cfae-4fcd-b663-5f3cac95d8df.e1a44.mp3",
-    "/assets/assets/UI_2/native/14/14384c7f-1cf0-40c5-9d20-8630bd8e3a63.0d683.mp3",
-    "/assets/assets/UI_2/native/29/291efd53-64c7-4355-88b1-cb07da0ba9ba.b4fc0.mp3",
-    "/assets/assets/UI_2/native/2a/2ae67c42-37cb-49e8-972a-f479a3839af8.451f3.mp3",
-    "/assets/assets/UI_2/native/36/36f7dac5-f428-4de0-9004-654030527f89.b397f.mp3",
-    "/assets/assets/UI_2/native/6f/6ffb1630-a383-4bfb-9161-af2ab5803780.4ba19.mp3",
-    "/assets/assets/UI_2/native/73/73b86a83-cfc6-4e0e-a094-df70d206a894.a238b.mp3",
-    "/assets/assets/UI_2/native/73/73e1f31f-700b-41e3-a0c2-87930765d1b0.8e1f6.mp3",
-    "/assets/assets/UI_2/native/7d/7dc38751-3599-4bcb-94e3-1c3ff00553e0.0afb6.mp3",
-    "/assets/assets/UI_2/native/b7/b73b67c2-490c-443a-ad40-1dbb1e1d2201.9d530.mp3",
-    "/assets/assets/UI_2/native/bb/bbbaed3a-88a5-4e59-8546-4162d55bd143.79192.mp3",
-    "/assets/assets/UI_2/native/c5/c5189f67-a1a6-403e-9138-0d425ef1ef30.ba4eb.mp3"
+  "audioAssets": [
+    "/assets/assets/drawLineToilet/native/08/08ab58a9-9f36-4fb6-9791-50556dfc2e17.e5a96.mp3",
+    "/assets/assets/drawLineToilet/native/10/109689ef-2327-474d-bff8-a26047f6bc36.7b2a3.mp3",
+    "/assets/assets/drawLineToilet/native/16/162a26d0-f71a-4c69-9b0b-b1bf9b05056d.bcf62.mp3",
+    "/assets/assets/drawLineToilet/native/76/7697d8ae-344d-4188-babc-eb98122efde3.61a4e.mp3",
+    "/assets/assets/drawLineToilet/native/90/9090ba2e-8f71-4693-836a-a95ba3dc3082.55f0f.mp3",
+    "/assets/assets/drawLineToilet/native/b5/b58dbbb6-aa74-4c16-b5db-ac5f24fbdb5b.f506a.mp3",
+    "/assets/assets/drawLineToilet/native/c6/c67e8e25-2021-40bf-b0e9-4272df7630d8.fa9d2.mp3",
+    "/assets/assets/drawLineToilet/native/e5/e531d7da-98c9-43bf-ba2d-ce9e1e3ff5d1.9a73d.mp3",
+    "/assets/assets/carDrawLine/native/ef/ef00443d-51f5-4a31-b490-6ea1cfe2dba9.affd6.mp3",
+    "/assets/assets/carDrawLine/native/fe/fe18a3a4-03b9-4b61-bd86-e3ae7e7f1b5a.9eb61.mp3"
   ],
-  "relativeDecompiledBase": "../../../../SOURCE/Decompiled/resources/assets/assets/none"
+  "spriteFrames": [
+    {
+      "name": "r-1-10",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 700,
+        "height": 720
+      },
+      "originalSize": {
+        "width": 700,
+        "height": 720
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/drawLineToilet/native/51/516597a9-5144-4023-8209-179e4101cccb.55c8f.webp"
+    },
+    {
+      "name": "r-1-6",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 709,
+        "height": 810
+      },
+      "originalSize": {
+        "width": 709,
+        "height": 810
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/drawLineToilet/native/25/25b1f51f-c479-4cab-a5d3-87185949a35d.9d6e6.webp"
+    },
+    {
+      "name": "r-1-7-2",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 40,
+        "height": 200
+      },
+      "originalSize": {
+        "width": 40,
+        "height": 200
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/drawLineToilet/native/25/25b1f51f-c479-4cab-a5d3-87185949a35d.9d6e6.webp"
+    },
+    {
+      "name": "r-1-7-1",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 200,
+        "height": 40
+      },
+      "originalSize": {
+        "width": 200,
+        "height": 40
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/drawLineToilet/native/25/25b1f51f-c479-4cab-a5d3-87185949a35d.9d6e6.webp"
+    },
+    {
+      "name": "r-1-27",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 700,
+        "height": 720
+      },
+      "originalSize": {
+        "width": 700,
+        "height": 720
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/drawLineToilet/native/25/25b1f51f-c479-4cab-a5d3-87185949a35d.9d6e6.webp"
+    },
+    {
+      "name": "r-1-20",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 720,
+        "height": 554
+      },
+      "originalSize": {
+        "width": 720,
+        "height": 554
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/drawLineToilet/native/25/25b1f51f-c479-4cab-a5d3-87185949a35d.9d6e6.webp"
+    },
+    {
+      "name": "icon-time-1",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 79,
+        "height": 84
+      },
+      "originalSize": {
+        "width": 79,
+        "height": 84
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/tictactoe/native/7d/7d8f9b89-4fd1-4c9f-a3ab-38ec7cded7ca.cea68.png"
+    },
+    {
+      "name": "success-window",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 575,
+        "height": 498
+      },
+      "originalSize": {
+        "width": 575,
+        "height": 498
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/tictactoe/native/7d/7d8f9b89-4fd1-4c9f-a3ab-38ec7cded7ca.cea68.png"
+    },
+    {
+      "name": "btn-next1",
+      "rect": {
+        "x": 143,
+        "y": 282,
+        "width": 281,
+        "height": 133
+      },
+      "originalSize": {
+        "width": 281,
+        "height": 133
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/tictactoe/native/7d/7d8f9b89-4fd1-4c9f-a3ab-38ec7cded7ca.cea68.png"
+    },
+    {
+      "name": "btn-replay",
+      "rect": {
+        "x": 291,
+        "y": 143,
+        "width": 281,
+        "height": 133
+      },
+      "originalSize": {
+        "width": 281,
+        "height": 133
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/tictactoe/native/7d/7d8f9b89-4fd1-4c9f-a3ab-38ec7cded7ca.cea68.png"
+    },
+    {
+      "name": "r-1-26",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 700,
+        "height": 720
+      },
+      "originalSize": {
+        "width": 700,
+        "height": 720
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/drawLineToilet/native/fa/faf588be-0ba6-4b42-b65b-1be972fe1c5b.50211.webp"
+    },
+    {
+      "name": "switch-4-2",
+      "rect": {
+        "x": 0,
+        "y": 4,
+        "width": 46,
+        "height": 40
+      },
+      "originalSize": {
+        "width": 46,
+        "height": 44
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/drawLineToilet/native/25/25b1f51f-c479-4cab-a5d3-87185949a35d.9d6e6.webp"
+    },
+    {
+      "name": "r-1-11",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 700,
+        "height": 720
+      },
+      "originalSize": {
+        "width": 700,
+        "height": 720
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/drawLineToilet/native/25/25b1f51f-c479-4cab-a5d3-87185949a35d.9d6e6.webp"
+    },
+    {
+      "name": "switch-4-1",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 46,
+        "height": 44
+      },
+      "originalSize": {
+        "width": 46,
+        "height": 44
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/drawLineToilet/native/25/25b1f51f-c479-4cab-a5d3-87185949a35d.9d6e6.webp"
+    },
+    {
+      "name": "switch-door-4-1",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 20,
+        "height": 90
+      },
+      "originalSize": {
+        "width": 20,
+        "height": 90
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/drawLineToilet/native/25/25b1f51f-c479-4cab-a5d3-87185949a35d.9d6e6.webp"
+    },
+    {
+      "name": "switch-door-2-1",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 20,
+        "height": 90
+      },
+      "originalSize": {
+        "width": 20,
+        "height": 90
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/drawLineToilet/native/04/04dd8a40-dd6e-4c79-8bf2-8c17c29ca515.9d650.webp"
+    },
+    {
+      "name": "r-1-17",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 700,
+        "height": 720
+      },
+      "originalSize": {
+        "width": 700,
+        "height": 720
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/drawLineToilet/native/fa/faf588be-0ba6-4b42-b65b-1be972fe1c5b.50211.webp"
+    },
+    {
+      "name": "roadImg",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 720,
+        "height": 140
+      },
+      "originalSize": {
+        "width": 720,
+        "height": 140
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/drawLineToilet/native/fa/faf588be-0ba6-4b42-b65b-1be972fe1c5b.50211.webp"
+    },
+    {
+      "name": "r-1-3",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 720,
+        "height": 720
+      },
+      "originalSize": {
+        "width": 720,
+        "height": 720
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/drawLineToilet/native/25/25b1f51f-c479-4cab-a5d3-87185949a35d.9d6e6.webp"
+    },
+    {
+      "name": "r-1-15",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 700,
+        "height": 720
+      },
+      "originalSize": {
+        "width": 700,
+        "height": 720
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/drawLineToilet/native/5b/5bb14a33-f199-4309-9456-4ac935272890.7d99c.webp"
+    },
+    {
+      "name": "Gun-2",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 30,
+        "height": 67
+      },
+      "originalSize": {
+        "width": 30,
+        "height": 67
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/drawLineToilet/native/fa/faf588be-0ba6-4b42-b65b-1be972fe1c5b.50211.webp"
+    },
+    {
+      "name": "Gun-1",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 52,
+        "height": 32
+      },
+      "originalSize": {
+        "width": 52,
+        "height": 32
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/drawLineToilet/native/fa/faf588be-0ba6-4b42-b65b-1be972fe1c5b.50211.webp"
+    },
+    {
+      "name": "r-1-30",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 700,
+        "height": 720
+      },
+      "originalSize": {
+        "width": 700,
+        "height": 720
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/drawLineToilet/native/fa/faf588be-0ba6-4b42-b65b-1be972fe1c5b.50211.webp"
+    },
+    {
+      "name": "r-1-19",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 704,
+        "height": 874
+      },
+      "originalSize": {
+        "width": 704,
+        "height": 874
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/drawLineToilet/native/25/25b1f51f-c479-4cab-a5d3-87185949a35d.9d6e6.webp"
+    },
+    {
+      "name": "r-1-12",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 700,
+        "height": 720
+      },
+      "originalSize": {
+        "width": 700,
+        "height": 720
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/drawLineToilet/native/51/516597a9-5144-4023-8209-179e4101cccb.55c8f.webp"
+    },
+    {
+      "name": "Dog-1",
+      "rect": {
+        "x": 18,
+        "y": 46,
+        "width": 131,
+        "height": 86
+      },
+      "originalSize": {
+        "width": 149,
+        "height": 132
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/drawLineToilet/native/51/516597a9-5144-4023-8209-179e4101cccb.55c8f.webp"
+    },
+    {
+      "name": "Dog-3",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 13,
+        "height": 17
+      },
+      "originalSize": {
+        "width": 13,
+        "height": 17
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/drawLineToilet/native/51/516597a9-5144-4023-8209-179e4101cccb.55c8f.webp"
+    },
+    {
+      "name": "Dog-2",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 149,
+        "height": 132
+      },
+      "originalSize": {
+        "width": 149,
+        "height": 132
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/drawLineToilet/native/51/516597a9-5144-4023-8209-179e4101cccb.55c8f.webp"
+    },
+    {
+      "name": "r-1-8",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 700,
+        "height": 720
+      },
+      "originalSize": {
+        "width": 700,
+        "height": 720
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/drawLineToilet/native/51/516597a9-5144-4023-8209-179e4101cccb.55c8f.webp"
+    },
+    {
+      "name": "r-1-18",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 700,
+        "height": 720
+      },
+      "originalSize": {
+        "width": 700,
+        "height": 720
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/drawLineToilet/native/fa/faf588be-0ba6-4b42-b65b-1be972fe1c5b.50211.webp"
+    },
+    {
+      "name": "Toilet-3-1",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 121,
+        "height": 187
+      },
+      "originalSize": {
+        "width": 121,
+        "height": 231
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/drawLineToilet/native/51/516597a9-5144-4023-8209-179e4101cccb.55c8f.webp"
+    },
+    {
+      "name": "Toilet-2-2",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 121,
+        "height": 231
+      },
+      "originalSize": {
+        "width": 121,
+        "height": 231
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/drawLineToilet/native/51/516597a9-5144-4023-8209-179e4101cccb.55c8f.webp"
+    },
+    {
+      "name": "Toilet-1-1",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 121,
+        "height": 187
+      },
+      "originalSize": {
+        "width": 121,
+        "height": 231
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/drawLineToilet/native/51/516597a9-5144-4023-8209-179e4101cccb.55c8f.webp"
+    },
+    {
+      "name": "Toilet-3-2",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 121,
+        "height": 231
+      },
+      "originalSize": {
+        "width": 121,
+        "height": 231
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/drawLineToilet/native/51/516597a9-5144-4023-8209-179e4101cccb.55c8f.webp"
+    },
+    {
+      "name": "Toilet-1-2",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 121,
+        "height": 231
+      },
+      "originalSize": {
+        "width": 121,
+        "height": 231
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/drawLineToilet/native/51/516597a9-5144-4023-8209-179e4101cccb.55c8f.webp"
+    },
+    {
+      "name": "Toilet-2-1",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 121,
+        "height": 187
+      },
+      "originalSize": {
+        "width": 121,
+        "height": 231
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/drawLineToilet/native/51/516597a9-5144-4023-8209-179e4101cccb.55c8f.webp"
+    },
+    {
+      "name": "r-1-14",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 700,
+        "height": 720
+      },
+      "originalSize": {
+        "width": 700,
+        "height": 720
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/drawLineToilet/native/fa/faf588be-0ba6-4b42-b65b-1be972fe1c5b.50211.webp"
+    },
+    {
+      "name": "r-1-23",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 698,
+        "height": 669
+      },
+      "originalSize": {
+        "width": 698,
+        "height": 669
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/drawLineToilet/native/25/25b1f51f-c479-4cab-a5d3-87185949a35d.9d6e6.webp"
+    },
+    {
+      "name": "r-1-16",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 700,
+        "height": 720
+      },
+      "originalSize": {
+        "width": 700,
+        "height": 720
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/drawLineToilet/native/25/25b1f51f-c479-4cab-a5d3-87185949a35d.9d6e6.webp"
+    },
+    {
+      "name": "Stone-1",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 125,
+        "height": 66
+      },
+      "originalSize": {
+        "width": 125,
+        "height": 66
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/drawLineToilet/native/5b/5b5a27d2-9d8a-4276-ba3e-3ee2707d1895.14d84.webp"
+    },
+    {
+      "name": "r-1-4",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 700,
+        "height": 720
+      },
+      "originalSize": {
+        "width": 700,
+        "height": 720
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/drawLineToilet/native/25/25b1f51f-c479-4cab-a5d3-87185949a35d.9d6e6.webp"
+    },
+    {
+      "name": "r-1-29",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 700,
+        "height": 720
+      },
+      "originalSize": {
+        "width": 700,
+        "height": 720
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/drawLineToilet/native/51/516597a9-5144-4023-8209-179e4101cccb.55c8f.webp"
+    },
+    {
+      "name": "r-1-5",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 700,
+        "height": 720
+      },
+      "originalSize": {
+        "width": 700,
+        "height": 720
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/drawLineToilet/native/51/516597a9-5144-4023-8209-179e4101cccb.55c8f.webp"
+    },
+    {
+      "name": "r-1-24",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 700,
+        "height": 720
+      },
+      "originalSize": {
+        "width": 700,
+        "height": 720
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/drawLineToilet/native/25/25b1f51f-c479-4cab-a5d3-87185949a35d.9d6e6.webp"
+    },
+    {
+      "name": "r-1-25",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 700,
+        "height": 720
+      },
+      "originalSize": {
+        "width": 700,
+        "height": 720
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/drawLineToilet/native/25/25b1f51f-c479-4cab-a5d3-87185949a35d.9d6e6.webp"
+    },
+    {
+      "name": "r-1-9",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 78,
+        "height": 85
+      },
+      "originalSize": {
+        "width": 78,
+        "height": 85
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/drawLineToilet/native/60/60c02b94-8986-49a1-8c19-9cb5b2c3a057.57416.webp"
+    },
+    {
+      "name": "btn-waive",
+      "rect": {
+        "x": 4,
+        "y": 4,
+        "width": 281,
+        "height": 133
+      },
+      "originalSize": {
+        "width": 281,
+        "height": 133
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/drawLineToilet/native/25/25368303-47c8-49da-90f7-0f0e5720f782.58e81.webp"
+    },
+    {
+      "name": "btn-next@tt",
+      "rect": {
+        "x": 4,
+        "y": 886,
+        "width": 281,
+        "height": 133
+      },
+      "originalSize": {
+        "width": 281,
+        "height": 133
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/drawLineToilet/native/25/25368303-47c8-49da-90f7-0f0e5720f782.58e81.webp"
+    },
+    {
+      "name": "level-item-2",
+      "rect": {
+        "x": 865,
+        "y": 158,
+        "width": 153,
+        "height": 148
+      },
+      "originalSize": {
+        "width": 153,
+        "height": 148
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/drawLineToilet/native/25/25368303-47c8-49da-90f7-0f0e5720f782.58e81.webp"
+    },
+    {
+      "name": "emoji-2",
+      "rect": {
+        "x": 698,
+        "y": 543,
+        "width": 54,
+        "height": 42
+      },
+      "originalSize": {
+        "width": 54,
+        "height": 42
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/drawLineToilet/native/25/25368303-47c8-49da-90f7-0f0e5720f782.58e81.webp"
+    },
+    {
+      "name": "emoji-3",
+      "rect": {
+        "x": 698,
+        "y": 495,
+        "width": 54,
+        "height": 42
+      },
+      "originalSize": {
+        "width": 54,
+        "height": 42
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/drawLineToilet/native/25/25368303-47c8-49da-90f7-0f0e5720f782.58e81.webp"
+    },
+    {
+      "name": "btn-return",
+      "rect": {
+        "x": 4,
+        "y": 143,
+        "width": 281,
+        "height": 133
+      },
+      "originalSize": {
+        "width": 281,
+        "height": 133
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/drawLineToilet/native/25/25368303-47c8-49da-90f7-0f0e5720f782.58e81.webp"
+    },
+    {
+      "name": "btn-try@tt",
+      "rect": {
+        "x": 291,
+        "y": 4,
+        "width": 281,
+        "height": 133
+      },
+      "originalSize": {
+        "width": 281,
+        "height": 133
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/drawLineToilet/native/25/25368303-47c8-49da-90f7-0f0e5720f782.58e81.webp"
+    },
+    {
+      "name": "btn-receive",
+      "rect": {
+        "x": 4,
+        "y": 599,
+        "width": 281,
+        "height": 133
+      },
+      "originalSize": {
+        "width": 281,
+        "height": 133
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/drawLineToilet/native/25/25368303-47c8-49da-90f7-0f0e5720f782.58e81.webp"
+    },
+    {
+      "name": "btn-already",
+      "rect": {
+        "x": 766,
+        "y": 421,
+        "width": 182,
+        "height": 68
+      },
+      "originalSize": {
+        "width": 182,
+        "height": 68
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/drawLineToilet/native/25/25368303-47c8-49da-90f7-0f0e5720f782.58e81.webp"
+    },
+    {
+      "name": "v-flag@ad",
+      "rect": {
+        "x": 331,
+        "y": 421,
+        "width": 51,
+        "height": 31
+      },
+      "originalSize": {
+        "width": 51,
+        "height": 31
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/drawLineToilet/native/25/25368303-47c8-49da-90f7-0f0e5720f782.58e81.webp"
+    },
+    {
+      "name": "role-3",
+      "rect": {
+        "x": 532,
+        "y": 609,
+        "width": 105,
+        "height": 114
+      },
+      "originalSize": {
+        "width": 105,
+        "height": 114
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/drawLineToilet/native/25/25368303-47c8-49da-90f7-0f0e5720f782.58e81.webp"
+    },
+    {
+      "name": "role-1",
+      "rect": {
+        "x": 643,
+        "y": 606,
+        "width": 105,
+        "height": 114
+      },
+      "originalSize": {
+        "width": 105,
+        "height": 114
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/drawLineToilet/native/25/25368303-47c8-49da-90f7-0f0e5720f782.58e81.webp"
+    },
+    {
+      "name": "role-2",
+      "rect": {
+        "x": 578,
+        "y": 495,
+        "width": 105,
+        "height": 114
+      },
+      "originalSize": {
+        "width": 105,
+        "height": 114
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/drawLineToilet/native/25/25368303-47c8-49da-90f7-0f0e5720f782.58e81.webp"
+    },
+    {
+      "name": "v-flag@tt",
+      "rect": {
+        "x": 282,
+        "y": 421,
+        "width": 43,
+        "height": 35
+      },
+      "originalSize": {
+        "width": 43,
+        "height": 35
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/drawLineToilet/native/25/25368303-47c8-49da-90f7-0f0e5720f782.58e81.webp"
+    },
+    {
+      "name": "emoji-4",
+      "rect": {
+        "x": 4,
+        "y": 282,
+        "width": 21,
+        "height": 43
+      },
+      "originalSize": {
+        "width": 21,
+        "height": 43
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/drawLineToilet/native/25/25368303-47c8-49da-90f7-0f0e5720f782.58e81.webp"
+    },
+    {
+      "name": "role-4",
+      "rect": {
+        "x": 504,
+        "y": 729,
+        "width": 105,
+        "height": 114
+      },
+      "originalSize": {
+        "width": 105,
+        "height": 114
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/drawLineToilet/native/25/25368303-47c8-49da-90f7-0f0e5720f782.58e81.webp"
+    },
+    {
+      "name": "flag-use",
+      "rect": {
+        "x": 578,
+        "y": 421,
+        "width": 182,
+        "height": 68
+      },
+      "originalSize": {
+        "width": 182,
+        "height": 68
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/drawLineToilet/native/25/25368303-47c8-49da-90f7-0f0e5720f782.58e81.webp"
+    },
+    {
+      "name": "level-item-1",
+      "rect": {
+        "x": 865,
+        "y": 312,
+        "width": 153,
+        "height": 148
+      },
+      "originalSize": {
+        "width": 153,
+        "height": 148
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/drawLineToilet/native/25/25368303-47c8-49da-90f7-0f0e5720f782.58e81.webp"
+    },
+    {
+      "name": "role-5",
+      "rect": {
+        "x": 421,
+        "y": 609,
+        "width": 105,
+        "height": 114
+      },
+      "originalSize": {
+        "width": 105,
+        "height": 114
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/drawLineToilet/native/25/25368303-47c8-49da-90f7-0f0e5720f782.58e81.webp"
+    },
+    {
+      "name": "btn-double-receive@ad",
+      "rect": {
+        "x": 282,
+        "y": 466,
+        "width": 281,
+        "height": 133
+      },
+      "originalSize": {
+        "width": 281,
+        "height": 133
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/drawLineToilet/native/25/25368303-47c8-49da-90f7-0f0e5720f782.58e81.webp"
+    },
+    {
+      "name": "role-7",
+      "rect": {
+        "x": 282,
+        "y": 753,
+        "width": 105,
+        "height": 114
+      },
+      "originalSize": {
+        "width": 105,
+        "height": 114
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/drawLineToilet/native/25/25368303-47c8-49da-90f7-0f0e5720f782.58e81.webp"
+    },
+    {
+      "name": "btn-cancel",
+      "rect": {
+        "x": 291,
+        "y": 873,
+        "width": 281,
+        "height": 133
+      },
+      "originalSize": {
+        "width": 281,
+        "height": 133
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/drawLineToilet/native/25/25368303-47c8-49da-90f7-0f0e5720f782.58e81.webp"
+    },
+    {
+      "name": "btn-next@ad",
+      "rect": {
+        "x": 291,
+        "y": 282,
+        "width": 281,
+        "height": 133
+      },
+      "originalSize": {
+        "width": 281,
+        "height": 133
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/drawLineToilet/native/25/25368303-47c8-49da-90f7-0f0e5720f782.58e81.webp"
+    },
+    {
+      "name": "btn-unLock@tt",
+      "rect": {
+        "x": 504,
+        "y": 421,
+        "width": 182,
+        "height": 68
+      },
+      "originalSize": {
+        "width": 182,
+        "height": 68
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/drawLineToilet/native/25/25368303-47c8-49da-90f7-0f0e5720f782.58e81.webp"
+    },
+    {
+      "name": "btn-unLock@ad",
+      "rect": {
+        "x": 421,
+        "y": 421,
+        "width": 182,
+        "height": 68
+      },
+      "originalSize": {
+        "width": 182,
+        "height": 68
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/drawLineToilet/native/25/25368303-47c8-49da-90f7-0f0e5720f782.58e81.webp"
+    },
+    {
+      "name": "btn-receive@ad",
+      "rect": {
+        "x": 4,
+        "y": 312,
+        "width": 281,
+        "height": 133
+      },
+      "originalSize": {
+        "width": 281,
+        "height": 133
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/drawLineToilet/native/25/25368303-47c8-49da-90f7-0f0e5720f782.58e81.webp"
+    },
+    {
+      "name": "btn-next2",
+      "rect": {
+        "x": 578,
+        "y": 282,
+        "width": 281,
+        "height": 133
+      },
+      "originalSize": {
+        "width": 281,
+        "height": 133
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/drawLineToilet/native/25/25368303-47c8-49da-90f7-0f0e5720f782.58e81.webp"
+    },
+    {
+      "name": "btn-receive@tt",
+      "rect": {
+        "x": 578,
+        "y": 143,
+        "width": 281,
+        "height": 133
+      },
+      "originalSize": {
+        "width": 281,
+        "height": 133
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/drawLineToilet/native/25/25368303-47c8-49da-90f7-0f0e5720f782.58e81.webp"
+    },
+    {
+      "name": "level-item-3",
+      "rect": {
+        "x": 865,
+        "y": 4,
+        "width": 153,
+        "height": 148
+      },
+      "originalSize": {
+        "width": 153,
+        "height": 148
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/drawLineToilet/native/25/25368303-47c8-49da-90f7-0f0e5720f782.58e81.webp"
+    },
+    {
+      "name": "btn-try@ad",
+      "rect": {
+        "x": 578,
+        "y": 4,
+        "width": 281,
+        "height": 133
+      },
+      "originalSize": {
+        "width": 281,
+        "height": 133
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/drawLineToilet/native/25/25368303-47c8-49da-90f7-0f0e5720f782.58e81.webp"
+    },
+    {
+      "name": "role-6",
+      "rect": {
+        "x": 393,
+        "y": 753,
+        "width": 105,
+        "height": 114
+      },
+      "originalSize": {
+        "width": 105,
+        "height": 114
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/drawLineToilet/native/25/25368303-47c8-49da-90f7-0f0e5720f782.58e81.webp"
+    },
+    {
+      "name": "emoji-1",
+      "rect": {
+        "x": 578,
+        "y": 849,
+        "width": 54,
+        "height": 42
+      },
+      "originalSize": {
+        "width": 54,
+        "height": 42
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/drawLineToilet/native/25/25368303-47c8-49da-90f7-0f0e5720f782.58e81.webp"
+    },
+    {
+      "name": "btn-double-receive@tt",
+      "rect": {
+        "x": 143,
+        "y": 569,
+        "width": 281,
+        "height": 133
+      },
+      "originalSize": {
+        "width": 281,
+        "height": 133
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/drawLineToilet/native/25/25368303-47c8-49da-90f7-0f0e5720f782.58e81.webp"
+    },
+    {
+      "name": "round-img",
+      "rect": {
+        "x": 4,
+        "y": 7,
+        "width": 92,
+        "height": 31
+      },
+      "originalSize": {
+        "width": 100,
+        "height": 43
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/drawLineToilet/native/0f/0f50222f-f345-4b5e-9f1f-8355bcf6fe62.81292.webp"
+    },
+    {
+      "name": "r-1-28",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 700,
+        "height": 720
+      },
+      "originalSize": {
+        "width": 700,
+        "height": 720
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/drawLineToilet/native/25/25b1f51f-c479-4cab-a5d3-87185949a35d.9d6e6.webp"
+    },
+    {
+      "name": "Box-1",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 110,
+        "height": 110
+      },
+      "originalSize": {
+        "width": 110,
+        "height": 110
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/drawLineToilet/native/53/537e578d-93eb-4b70-89e5-2608f442a2d7.ce872.webp"
+    },
+    {
+      "name": "Ghost-3",
+      "rect": {
+        "x": 0,
+        "y": 1,
+        "width": 91,
+        "height": 140
+      },
+      "originalSize": {
+        "width": 91,
+        "height": 142
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/drawLineToilet/native/5b/5bb14a33-f199-4309-9456-4ac935272890.7d99c.webp"
+    },
+    {
+      "name": "Ghost-2",
+      "rect": {
+        "x": 17,
+        "y": 1,
+        "width": 57,
+        "height": 141
+      },
+      "originalSize": {
+        "width": 91,
+        "height": 142
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/drawLineToilet/native/5b/5bb14a33-f199-4309-9456-4ac935272890.7d99c.webp"
+    },
+    {
+      "name": "Ghost-1",
+      "rect": {
+        "x": 17,
+        "y": 0,
+        "width": 57,
+        "height": 142
+      },
+      "originalSize": {
+        "width": 91,
+        "height": 142
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/drawLineToilet/native/5b/5bb14a33-f199-4309-9456-4ac935272890.7d99c.webp"
+    },
+    {
+      "name": "switch-door-3-2",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 90,
+        "height": 20
+      },
+      "originalSize": {
+        "width": 90,
+        "height": 20
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/drawLineToilet/native/26/26d2e227-baf0-4fc6-8255-46aa2fd4a903.e461b.webp"
+    },
+    {
+      "name": "switch-door-2-2",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 90,
+        "height": 20
+      },
+      "originalSize": {
+        "width": 90,
+        "height": 20
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/drawLineToilet/native/3b/3b4c44db-03e1-444c-932b-aa57a060e9b8.bbcd7.webp"
+    },
+    {
+      "name": "switch-door-4-2",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 90,
+        "height": 20
+      },
+      "originalSize": {
+        "width": 90,
+        "height": 20
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/drawLineToilet/native/58/58434a77-74b4-40e5-a44d-aaff7c2a1ae6.b6b98.webp"
+    },
+    {
+      "name": "switch-door-1-2",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 90,
+        "height": 20
+      },
+      "originalSize": {
+        "width": 90,
+        "height": 20
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/drawLineToilet/native/6c/6c9e8490-a9ec-475a-b03c-6a6e8e807854.ee2b4.webp"
+    },
+    {
+      "name": "btn-back",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 99,
+        "height": 72
+      },
+      "originalSize": {
+        "width": 99,
+        "height": 72
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/drawLineToilet/native/6f/6fd3f765-ef75-4596-8b16-ab31bfacd7af.e40b7.webp"
+    },
+    {
+      "name": "switch-2-2",
+      "rect": {
+        "x": 0,
+        "y": 4,
+        "width": 46,
+        "height": 40
+      },
+      "originalSize": {
+        "width": 46,
+        "height": 44
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/drawLineToilet/native/86/86d25eb6-2734-4565-b696-87c857337869.3053c.webp"
+    },
+    {
+      "name": "btn-hint",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 142,
+        "height": 154
+      },
+      "originalSize": {
+        "width": 142,
+        "height": 154
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/drawLineToilet/native/89/89823cf8-e5da-4bbb-80d9-3a045a391880.b3117.webp"
+    },
+    {
+      "name": "switch-door-3-1",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 20,
+        "height": 90
+      },
+      "originalSize": {
+        "width": 20,
+        "height": 90
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/drawLineToilet/native/9b/9b21b335-1a4a-4148-8464-7aa17611f018.193ca.webp"
+    },
+    {
+      "name": "btn-skip",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 142,
+        "height": 154
+      },
+      "originalSize": {
+        "width": 142,
+        "height": 154
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/drawLineToilet/native/a8/a82ea61d-c2e8-4aff-b545-1d87adb9394b.758b3.webp"
+    },
+    {
+      "name": "white",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 100,
+        "height": 100
+      },
+      "originalSize": {
+        "width": 100,
+        "height": 100
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/drawLineToilet/native/ba/baea229f-9650-4823-93e4-ef238082b7f7.6324f.webp"
+    },
+    {
+      "name": "switch-door-1-1",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 20,
+        "height": 90
+      },
+      "originalSize": {
+        "width": 20,
+        "height": 90
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/drawLineToilet/native/c6/c68f91c3-f2a8-4236-a513-f6aeb8cddd24.3114c.webp"
+    },
+    {
+      "name": "switch-2-1",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 46,
+        "height": 44
+      },
+      "originalSize": {
+        "width": 46,
+        "height": 44
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/drawLineToilet/native/c7/c72637e2-5d4e-46e5-8f1c-be6b0ad55bae.7d1e0.webp"
+    },
+    {
+      "name": "switch-3-2",
+      "rect": {
+        "x": 0,
+        "y": 4,
+        "width": 46,
+        "height": 40
+      },
+      "originalSize": {
+        "width": 46,
+        "height": 44
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/drawLineToilet/native/c7/c746c9e1-8346-48c7-bccb-0f825b277ad0.13dcb.webp"
+    },
+    {
+      "name": "switch-1-1",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 46,
+        "height": 44
+      },
+      "originalSize": {
+        "width": 46,
+        "height": 44
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/drawLineToilet/native/db/db21503d-8f5f-463b-9a24-6cb7f41a0aea.28a8a.webp"
+    },
+    {
+      "name": "switch-1-2",
+      "rect": {
+        "x": 0,
+        "y": 4,
+        "width": 46,
+        "height": 40
+      },
+      "originalSize": {
+        "width": 46,
+        "height": 44
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/drawLineToilet/native/eb/eb8d237e-0563-467a-969f-66bac9fe7473.b1046.webp"
+    },
+    {
+      "name": "switch-3-1",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 46,
+        "height": 44
+      },
+      "originalSize": {
+        "width": 46,
+        "height": 44
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/drawLineToilet/native/f3/f308ba69-5347-416a-a8fc-050b04fd1bc2.d67b1.webp"
+    },
+    {
+      "name": "forbidden",
+      "rect": {
+        "x": 186,
+        "y": 519,
+        "width": 57,
+        "height": 57
+      },
+      "originalSize": {
+        "width": 57,
+        "height": 57
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/gameEditor/native/14/14529d1f6.ceeeb.webp"
+    },
+    {
+      "name": "大砖块",
+      "rect": {
+        "x": 186,
+        "y": 430,
+        "width": 83,
+        "height": 63
+      },
+      "originalSize": {
+        "width": 83,
+        "height": 63
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/gameEditor/native/14/14529d1f6.ceeeb.webp"
+    },
+    {
+      "name": "黄色汽车",
+      "rect": {
+        "x": 3,
+        "y": 276,
+        "width": 190,
+        "height": 71
+      },
+      "originalSize": {
+        "width": 190,
+        "height": 71
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/gameEditor/native/14/14529d1f6.ceeeb.webp"
+    },
+    {
+      "name": "车轮",
+      "rect": {
+        "x": 80,
+        "y": 536,
+        "width": 55,
+        "height": 55
+      },
+      "originalSize": {
+        "width": 55,
+        "height": 55
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/gameEditor/native/14/14529d1f6.ceeeb.webp"
+    },
+    {
+      "name": "灰色汽车",
+      "rect": {
+        "x": 3,
+        "y": 353,
+        "width": 190,
+        "height": 71
+      },
+      "originalSize": {
+        "width": 190,
+        "height": 71
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/gameEditor/native/14/14529d1f6.ceeeb.webp"
+    },
+    {
+      "name": "white",
+      "rect": {
+        "x": 80,
+        "y": 430,
+        "width": 100,
+        "height": 100
+      },
+      "originalSize": {
+        "width": 100,
+        "height": 100
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/gameEditor/native/14/14529d1f6.ceeeb.webp"
+    },
+    {
+      "name": "蓝色汽车",
+      "rect": {
+        "x": 3,
+        "y": 430,
+        "width": 190,
+        "height": 71
+      },
+      "originalSize": {
+        "width": 190,
+        "height": 71
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/gameEditor/native/14/14529d1f6.ceeeb.webp"
+    },
+    {
+      "name": "man_02",
+      "rect": {
+        "x": 3,
+        "y": 97,
+        "width": 222,
+        "height": 173
+      },
+      "originalSize": {
+        "width": 222,
+        "height": 173
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/gameEditor/native/14/14529d1f6.ceeeb.webp"
+    },
+    {
+      "name": "man_01",
+      "rect": {
+        "x": 3,
+        "y": 3,
+        "width": 88,
+        "height": 240
+      },
+      "originalSize": {
+        "width": 88,
+        "height": 240
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/gameEditor/native/14/14529d1f6.ceeeb.webp"
+    },
+    {
+      "name": "dottedLine2",
+      "rect": {
+        "x": 591,
+        "y": 985,
+        "width": 300,
+        "height": 16
+      },
+      "originalSize": {
+        "width": 300,
+        "height": 16
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/gameEditor/native/14/14529d1f6.ceeeb.webp"
+    },
+    {
+      "name": "尾气纹理",
+      "rect": {
+        "x": 199,
+        "y": 276,
+        "width": 50,
+        "height": 46
+      },
+      "originalSize": {
+        "width": 50,
+        "height": 48
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/gameEditor/native/14/14529d1f6.ceeeb.webp"
+    },
+    {
+      "name": "finger",
+      "rect": {
+        "x": 309,
+        "y": 860,
+        "width": 153,
+        "height": 160
+      },
+      "originalSize": {
+        "width": 153,
+        "height": 160
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/gameEditor/native/14/14529d1f6.ceeeb.webp"
+    }
+  ]
 }

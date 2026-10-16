@@ -1,42 +1,1098 @@
 {
-  "gameCode": "azBallRun",
   "playId": 17,
-  "namespace": "com.nextai.technology.antistress.games.azBallRun",
-  "sourceBundle": "webView",
-  "totalFiles": 0,
-  "textureCount": 0,
-  "audioCount": 0,
-  "jsonCount": 0,
-  "textures": [
-    "/assets/assets/UI_2/native/03/03088621-abce-4df5-8169-159d0e3abd3a.598c7.webp",
-    "/assets/assets/UI_2/native/03/03b33d70-4f55-41f3-858e-a55006e5b286.6983c.webp",
-    "/assets/assets/UI_2/native/05/05d16576-9e88-4ee4-832b-248ddf3cd661.e228a.webp",
-    "/assets/assets/UI_2/native/09/09494a46-8d1b-49b9-ad1d-94decfb5ae57.ac6f6.webp",
-    "/assets/assets/UI_2/native/0a/0adf20e8-5992-4bf9-a56f-d7d0d00acef9.c151d.webp",
-    "/assets/assets/UI_2/native/0d/0da38c3e-78ae-446f-bdc3-b1047f8cb4aa.1a771.webp",
-    "/assets/assets/UI_2/native/11/11a3571fe.87fa3.webp",
-    "/assets/assets/UI_2/native/12/12a8e7a5e.a2211.webp",
-    "/assets/assets/UI_2/native/12/12ec433d2.d13d9.webp",
-    "/assets/assets/UI_2/native/13/130ab4cd7.b9919.webp",
-    "/assets/assets/UI_2/native/13/13330f010.d0b62.webp",
-    "/assets/assets/UI_2/native/13/13535946e.157ed.webp",
-    "/assets/assets/UI_2/native/13/13df02b78.3be5a.webp",
-    "/assets/assets/UI_2/native/14/143f8c775.9d2d4.webp",
-    "/assets/assets/UI_2/native/14/14507a302.01c4a.webp"
+  "code": "azBallRun",
+  "bundle": "webView",
+  "iconUrl": "/assets/assets/UI_2/native/2e/2e1f092b-930b-433f-9dd0-fd7c3de829ca.e1fb2.webp",
+  "textureCount": 17,
+  "audioCount": 16,
+  "spriteFrameCount": 70,
+  "textureAssets": [
+    "/assets/assets/UI_2/native/2e/2e1f092b-930b-433f-9dd0-fd7c3de829ca.e1fb2.webp",
+    "/assets/assets/crushBall/native/13/133b2cf05.afc24.webp",
+    "/assets/assets/billiards/native/19/1930e8820.2b548.webp",
+    "/assets/assets/billiards/native/49/4905ff96-7e07-4ed6-8d79-533da500c771.5bceb.webp",
+    "/assets/assets/billiards/native/6f/6f284ddb-0ae9-4975-9760-0ede8c850bce.0cd18.webp",
+    "/assets/assets/billiards/native/96/9652e374-1e29-41a6-955b-dc3757538e2c.03ddb.webp",
+    "/assets/assets/billiards/native/9c/9cf6697d-4581-4dc5-a475-aafb652a8945.112ff.webp",
+    "/assets/assets/billiards/native/a4/a46905fb-3f18-47ea-aaa9-c1afe57b058f.4b867.webp",
+    "/assets/assets/billiards/native/f6/f6015728-5d1b-4637-9c98-b8055c9447fa.7fd58.webp",
+    "/assets/assets/slideBall/native/11/11bdc4b0-64a8-4eb7-a2a7-9fb9e233e977.65417.png",
+    "/assets/assets/slideBall/native/15/158e7e52-3220-4cd7-9694-713e0e6e8278.7661e.png",
+    "/assets/assets/slideBall/native/17/17c90a5e5.f6d5a.webp",
+    "/assets/assets/slideBall/native/1c/1cd1e6be2.c2512.webp",
+    "/assets/assets/slideBall/native/7d/7d8f9b89-4fd1-4c9f-a3ab-38ec7cded7ca.cea68.png",
+    "/assets/assets/slideBall/native/90/90e889d4-20fa-4026-bf6e-80912db119d1.54024.webp",
+    "/assets/assets/slideBall/native/af/af380fd1-7b5e-426b-a203-63e2683bd230.2190f.webp",
+    "/assets/assets/slideBall/native/bd/bd1bcaba-bd7d-4a71-b143-997c882383e4.17df6.png"
   ],
-  "audios": [
-    "/assets/assets/UI_2/native/05/05c82bc7-cfae-4fcd-b663-5f3cac95d8df.e1a44.mp3",
-    "/assets/assets/UI_2/native/14/14384c7f-1cf0-40c5-9d20-8630bd8e3a63.0d683.mp3",
-    "/assets/assets/UI_2/native/29/291efd53-64c7-4355-88b1-cb07da0ba9ba.b4fc0.mp3",
-    "/assets/assets/UI_2/native/2a/2ae67c42-37cb-49e8-972a-f479a3839af8.451f3.mp3",
-    "/assets/assets/UI_2/native/36/36f7dac5-f428-4de0-9004-654030527f89.b397f.mp3",
-    "/assets/assets/UI_2/native/6f/6ffb1630-a383-4bfb-9161-af2ab5803780.4ba19.mp3",
-    "/assets/assets/UI_2/native/73/73b86a83-cfc6-4e0e-a094-df70d206a894.a238b.mp3",
-    "/assets/assets/UI_2/native/73/73e1f31f-700b-41e3-a0c2-87930765d1b0.8e1f6.mp3",
-    "/assets/assets/UI_2/native/7d/7dc38751-3599-4bcb-94e3-1c3ff00553e0.0afb6.mp3",
-    "/assets/assets/UI_2/native/b7/b73b67c2-490c-443a-ad40-1dbb1e1d2201.9d530.mp3",
-    "/assets/assets/UI_2/native/bb/bbbaed3a-88a5-4e59-8546-4162d55bd143.79192.mp3",
-    "/assets/assets/UI_2/native/c5/c5189f67-a1a6-403e-9138-0d425ef1ef30.ba4eb.mp3"
+  "audioAssets": [
+    "/assets/assets/crushBall/native/0d/0d0d2522-4dff-4abf-9b4a-30009965df09.766ca.wav",
+    "/assets/assets/crushBall/native/27/274f3c90-3c6f-4929-9139-557edd4dba5a.3d0f3.wav",
+    "/assets/assets/crushBall/native/35/35f0f8b9-4012-417b-94a4-808dcd885063.6fc8e.mp3",
+    "/assets/assets/crushBall/native/37/370e0397-8393-4682-9502-ee9cd509a538.9e9dd.mp3",
+    "/assets/assets/crushBall/native/69/69874157-4a2e-4319-810b-266aa885dc78.f9edb.wav",
+    "/assets/assets/crushBall/native/c4/c4ea438b-b730-4551-b8ba-2be60aa2a556.a75b5.wav",
+    "/assets/assets/crushBall/native/cd/cd1e9f83-3d62-4027-ba2a-21631b0298c2.f0037.wav",
+    "/assets/assets/crushBall/native/e3/e3d84d6c-6235-407f-807a-74cfafaba495.66daa.wav",
+    "/assets/assets/billiards/native/31/31385f09-1d2c-4d14-8a24-fccdb00645b1.e9192.mp3",
+    "/assets/assets/billiards/native/b2/b29ba676-eeeb-4bf4-b704-b01eafe5b0ed.b1616.mp3",
+    "/assets/assets/billiards/native/b8/b87966eb-2610-49f8-a852-fd9cd6993ebd.3aade.mp3",
+    "/assets/assets/billiards/native/db/db8b8478-1501-4f27-955d-bbf2f0f5d706.787b8.mp3",
+    "/assets/assets/slideBall/native/24/241d45ea-82e2-4daa-8bd8-88f7a013f512.81f1d.mp3",
+    "/assets/assets/slideBall/native/88/88964e64-5a83-4a59-a471-49d92b4a0984.fb529.mp3",
+    "/assets/assets/slideBall/native/92/9219604a-9a52-4a78-8565-6d69abba0846.b46f9.mp3",
+    "/assets/assets/slideBall/native/9f/9f4a23c5-91ed-467b-a113-7c48cae1917e.cb671.mp3"
   ],
-  "relativeDecompiledBase": "../../../../SOURCE/Decompiled/resources/assets/assets/webView"
+  "spriteFrames": [
+    {
+      "name": "0",
+      "rect": {
+        "x": 3,
+        "y": 3,
+        "width": 736,
+        "height": 728
+      },
+      "originalSize": {
+        "width": 736,
+        "height": 728
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/crushBall/native/13/133b2cf05.afc24.webp"
+    },
+    {
+      "name": "Ball_7",
+      "rect": {
+        "x": 851,
+        "y": 359,
+        "width": 95,
+        "height": 99
+      },
+      "originalSize": {
+        "width": 95,
+        "height": 99
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/crushBall/native/13/133b2cf05.afc24.webp"
+    },
+    {
+      "name": "图层 1",
+      "rect": {
+        "x": 745,
+        "y": 239,
+        "width": 114,
+        "height": 117
+      },
+      "originalSize": {
+        "width": 114,
+        "height": 117
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/crushBall/native/13/133b2cf05.afc24.webp"
+    },
+    {
+      "name": "Ball_0",
+      "rect": {
+        "x": 851,
+        "y": 460,
+        "width": 95,
+        "height": 99
+      },
+      "originalSize": {
+        "width": 95,
+        "height": 99
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/crushBall/native/13/133b2cf05.afc24.webp"
+    },
+    {
+      "name": "图层 2",
+      "rect": {
+        "x": 850,
+        "y": 763,
+        "width": 78,
+        "height": 76
+      },
+      "originalSize": {
+        "width": 78,
+        "height": 76
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/crushBall/native/13/133b2cf05.afc24.webp"
+    },
+    {
+      "name": "固定点",
+      "rect": {
+        "x": 956,
+        "y": 359,
+        "width": 55,
+        "height": 56
+      },
+      "originalSize": {
+        "width": 55,
+        "height": 56
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/crushBall/native/13/133b2cf05.afc24.webp"
+    },
+    {
+      "name": "gamepage_direction_bg",
+      "rect": {
+        "x": 3,
+        "y": 737,
+        "width": 361,
+        "height": 361
+      },
+      "originalSize": {
+        "width": 361,
+        "height": 361
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/crushBall/native/13/133b2cf05.afc24.webp"
+    },
+    {
+      "name": "刺球",
+      "rect": {
+        "x": 868,
+        "y": 239,
+        "width": 114,
+        "height": 117
+      },
+      "originalSize": {
+        "width": 116,
+        "height": 117
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/crushBall/native/13/133b2cf05.afc24.webp"
+    },
+    {
+      "name": "效果-球破碎",
+      "rect": {
+        "x": 745,
+        "y": 3,
+        "width": 230,
+        "height": 235
+      },
+      "originalSize": {
+        "width": 230,
+        "height": 235
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/crushBall/native/13/133b2cf05.afc24.webp"
+    },
+    {
+      "name": "Ball_1",
+      "rect": {
+        "x": 745,
+        "y": 461,
+        "width": 95,
+        "height": 99
+      },
+      "originalSize": {
+        "width": 95,
+        "height": 99
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/crushBall/native/13/133b2cf05.afc24.webp"
+    },
+    {
+      "name": "Ball_2",
+      "rect": {
+        "x": 850,
+        "y": 561,
+        "width": 95,
+        "height": 99
+      },
+      "originalSize": {
+        "width": 95,
+        "height": 99
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/crushBall/native/13/133b2cf05.afc24.webp"
+    },
+    {
+      "name": "抛物线",
+      "rect": {
+        "x": 986,
+        "y": 3,
+        "width": 127,
+        "height": 11
+      },
+      "originalSize": {
+        "width": 136,
+        "height": 11
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/crushBall/native/13/133b2cf05.afc24.webp"
+    },
+    {
+      "name": "Ball_5",
+      "rect": {
+        "x": 745,
+        "y": 562,
+        "width": 95,
+        "height": 99
+      },
+      "originalSize": {
+        "width": 95,
+        "height": 99
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/crushBall/native/13/133b2cf05.afc24.webp"
+    },
+    {
+      "name": "Ball_4",
+      "rect": {
+        "x": 745,
+        "y": 359,
+        "width": 96,
+        "height": 100
+      },
+      "originalSize": {
+        "width": 96,
+        "height": 100
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/crushBall/native/13/133b2cf05.afc24.webp"
+    },
+    {
+      "name": "Ball_6",
+      "rect": {
+        "x": 850,
+        "y": 662,
+        "width": 95,
+        "height": 99
+      },
+      "originalSize": {
+        "width": 95,
+        "height": 99
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/crushBall/native/13/133b2cf05.afc24.webp"
+    },
+    {
+      "name": "Ball_3",
+      "rect": {
+        "x": 745,
+        "y": 663,
+        "width": 95,
+        "height": 99
+      },
+      "originalSize": {
+        "width": 95,
+        "height": 99
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/crushBall/native/13/133b2cf05.afc24.webp"
+    },
+    {
+      "name": "延伸线",
+      "rect": {
+        "x": 1003,
+        "y": 3,
+        "width": 5,
+        "height": 5
+      },
+      "originalSize": {
+        "width": 5,
+        "height": 5
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/crushBall/native/13/133b2cf05.afc24.webp"
+    },
+    {
+      "name": "hand",
+      "rect": {
+        "x": 697,
+        "y": 881,
+        "width": 88,
+        "height": 95
+      },
+      "originalSize": {
+        "width": 88,
+        "height": 95
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/resources/native/16/164db102b.460f7.webp"
+    },
+    {
+      "name": "长方形",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 268,
+        "height": 357
+      },
+      "originalSize": {
+        "width": 268,
+        "height": 357
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/billiards/native/6f/6f284ddb-0ae9-4975-9760-0ede8c850bce.0cd18.webp"
+    },
+    {
+      "name": "六边形",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 122,
+        "height": 140
+      },
+      "originalSize": {
+        "width": 122,
+        "height": 140
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/billiards/native/96/9652e374-1e29-41a6-955b-dc3757538e2c.03ddb.webp"
+    },
+    {
+      "name": "三角形",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 138,
+        "height": 121
+      },
+      "originalSize": {
+        "width": 138,
+        "height": 121
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/billiards/native/f6/f6015728-5d1b-4637-9c98-b8055c9447fa.7fd58.webp"
+    },
+    {
+      "name": "拖拽",
+      "rect": {
+        "x": 3,
+        "y": 1027,
+        "width": 92,
+        "height": 994
+      },
+      "originalSize": {
+        "width": 92,
+        "height": 994
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/billiards/native/19/1930e8820.2b548.webp"
+    },
+    {
+      "name": "洞",
+      "rect": {
+        "x": 3,
+        "y": 719,
+        "width": 302,
+        "height": 302
+      },
+      "originalSize": {
+        "width": 302,
+        "height": 302
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/billiards/native/19/1930e8820.2b548.webp"
+    },
+    {
+      "name": "台球杆",
+      "rect": {
+        "x": 370,
+        "y": 3,
+        "width": 52,
+        "height": 1075
+      },
+      "originalSize": {
+        "width": 52,
+        "height": 1075
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/billiards/native/19/1930e8820.2b548.webp"
+    },
+    {
+      "name": "抛物线",
+      "rect": {
+        "x": 354,
+        "y": 370,
+        "width": 181,
+        "height": 8
+      },
+      "originalSize": {
+        "width": 181,
+        "height": 8
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/billiards/native/19/1930e8820.2b548.webp"
+    },
+    {
+      "name": "桌D",
+      "rect": {
+        "x": 3,
+        "y": 370,
+        "width": 343,
+        "height": 345
+      },
+      "originalSize": {
+        "width": 343,
+        "height": 345
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/billiards/native/19/1930e8820.2b548.webp"
+    },
+    {
+      "name": "YY",
+      "rect": {
+        "x": 101,
+        "y": 1027,
+        "width": 262,
+        "height": 164
+      },
+      "originalSize": {
+        "width": 282,
+        "height": 176
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/billiards/native/19/1930e8820.2b548.webp"
+    },
+    {
+      "name": "椭圆1",
+      "rect": {
+        "x": 101,
+        "y": 1197,
+        "width": 268,
+        "height": 268
+      },
+      "originalSize": {
+        "width": 268,
+        "height": 268
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/billiards/native/19/1930e8820.2b548.webp"
+    },
+    {
+      "name": "白1",
+      "rect": {
+        "x": 101,
+        "y": 1673,
+        "width": 170,
+        "height": 171
+      },
+      "originalSize": {
+        "width": 170,
+        "height": 171
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/billiards/native/19/1930e8820.2b548.webp"
+    },
+    {
+      "name": "台球icon",
+      "rect": {
+        "x": 101,
+        "y": 1471,
+        "width": 196,
+        "height": 197
+      },
+      "originalSize": {
+        "width": 196,
+        "height": 197
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/billiards/native/19/1930e8820.2b548.webp"
+    },
+    {
+      "name": "gamepage_direction_bg",
+      "rect": {
+        "x": 3,
+        "y": 3,
+        "width": 361,
+        "height": 361
+      },
+      "originalSize": {
+        "width": 361,
+        "height": 361
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/billiards/native/19/1930e8820.2b548.webp"
+    },
+    {
+      "name": "红1",
+      "rect": {
+        "x": 101,
+        "y": 1849,
+        "width": 169,
+        "height": 170
+      },
+      "originalSize": {
+        "width": 170,
+        "height": 171
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/billiards/native/19/1930e8820.2b548.webp"
+    },
+    {
+      "name": "正方形",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 268,
+        "height": 268
+      },
+      "originalSize": {
+        "width": 268,
+        "height": 268
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/billiards/native/a4/a46905fb-3f18-47ea-aaa9-c1afe57b058f.4b867.webp"
+    },
+    {
+      "name": "beijing",
+      "rect": {
+        "x": 3,
+        "y": 3,
+        "width": 540,
+        "height": 851
+      },
+      "originalSize": {
+        "width": 540,
+        "height": 851
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/resources/native/16/164db102b.460f7.webp"
+    },
+    {
+      "name": "长长形",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 176,
+        "height": 357
+      },
+      "originalSize": {
+        "width": 176,
+        "height": 357
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/billiards/native/9c/9cf6697d-4581-4dc5-a475-aafb652a8945.112ff.webp"
+    },
+    {
+      "name": "3",
+      "rect": {
+        "x": 106,
+        "y": 553,
+        "width": 113,
+        "height": 115
+      },
+      "originalSize": {
+        "width": 113,
+        "height": 115
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/slideBall/native/17/17c90a5e5.f6d5a.webp"
+    },
+    {
+      "name": "7",
+      "rect": {
+        "x": 122,
+        "y": 3,
+        "width": 116,
+        "height": 97
+      },
+      "originalSize": {
+        "width": 116,
+        "height": 97
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/slideBall/native/17/17c90a5e5.f6d5a.webp"
+    },
+    {
+      "name": "8",
+      "rect": {
+        "x": 3,
+        "y": 553,
+        "width": 116,
+        "height": 97
+      },
+      "originalSize": {
+        "width": 116,
+        "height": 97
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/slideBall/native/17/17c90a5e5.f6d5a.webp"
+    },
+    {
+      "name": "13",
+      "rect": {
+        "x": 3,
+        "y": 3,
+        "width": 133,
+        "height": 113
+      },
+      "originalSize": {
+        "width": 133,
+        "height": 113
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/slideBall/native/17/17c90a5e5.f6d5a.webp"
+    },
+    {
+      "name": "11",
+      "rect": {
+        "x": 121,
+        "y": 403,
+        "width": 97,
+        "height": 115
+      },
+      "originalSize": {
+        "width": 97,
+        "height": 115
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/slideBall/native/17/17c90a5e5.f6d5a.webp"
+    },
+    {
+      "name": "14",
+      "rect": {
+        "x": 3,
+        "y": 142,
+        "width": 133,
+        "height": 97
+      },
+      "originalSize": {
+        "width": 133,
+        "height": 97
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/slideBall/native/17/17c90a5e5.f6d5a.webp"
+    },
+    {
+      "name": "10",
+      "rect": {
+        "x": 106,
+        "y": 142,
+        "width": 114,
+        "height": 115
+      },
+      "originalSize": {
+        "width": 114,
+        "height": 115
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/slideBall/native/17/17c90a5e5.f6d5a.webp"
+    },
+    {
+      "name": "9",
+      "rect": {
+        "x": 105,
+        "y": 281,
+        "width": 116,
+        "height": 115
+      },
+      "originalSize": {
+        "width": 116,
+        "height": 115
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/slideBall/native/17/17c90a5e5.f6d5a.webp"
+    },
+    {
+      "name": "4",
+      "rect": {
+        "x": 123,
+        "y": 672,
+        "width": 97,
+        "height": 97
+      },
+      "originalSize": {
+        "width": 97,
+        "height": 97
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/slideBall/native/17/17c90a5e5.f6d5a.webp"
+    },
+    {
+      "name": "6",
+      "rect": {
+        "x": 3,
+        "y": 796,
+        "width": 97,
+        "height": 115
+      },
+      "originalSize": {
+        "width": 97,
+        "height": 115
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/slideBall/native/17/17c90a5e5.f6d5a.webp"
+    },
+    {
+      "name": "0",
+      "rect": {
+        "x": 3,
+        "y": 420,
+        "width": 127,
+        "height": 112
+      },
+      "originalSize": {
+        "width": 127,
+        "height": 112
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/slideBall/native/17/17c90a5e5.f6d5a.webp"
+    },
+    {
+      "name": "1",
+      "rect": {
+        "x": 3,
+        "y": 917,
+        "width": 113,
+        "height": 97
+      },
+      "originalSize": {
+        "width": 113,
+        "height": 97
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/slideBall/native/17/17c90a5e5.f6d5a.webp"
+    },
+    {
+      "name": "12",
+      "rect": {
+        "x": 3,
+        "y": 675,
+        "width": 114,
+        "height": 115
+      },
+      "originalSize": {
+        "width": 114,
+        "height": 115
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/slideBall/native/17/17c90a5e5.f6d5a.webp"
+    },
+    {
+      "name": "15",
+      "rect": {
+        "x": 3,
+        "y": 281,
+        "width": 133,
+        "height": 96
+      },
+      "originalSize": {
+        "width": 133,
+        "height": 96
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/slideBall/native/17/17c90a5e5.f6d5a.webp"
+    },
+    {
+      "name": "2",
+      "rect": {
+        "x": 106,
+        "y": 796,
+        "width": 113,
+        "height": 97
+      },
+      "originalSize": {
+        "width": 113,
+        "height": 97
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/slideBall/native/17/17c90a5e5.f6d5a.webp"
+    },
+    {
+      "name": "5",
+      "rect": {
+        "x": 122,
+        "y": 899,
+        "width": 97,
+        "height": 97
+      },
+      "originalSize": {
+        "width": 97,
+        "height": 97
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/slideBall/native/17/17c90a5e5.f6d5a.webp"
+    },
+    {
+      "name": "橙-凸起",
+      "rect": {
+        "x": 3,
+        "y": 211,
+        "width": 97,
+        "height": 98
+      },
+      "originalSize": {
+        "width": 97,
+        "height": 98
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/slideBall/native/1c/1cd1e6be2.c2512.webp"
+    },
+    {
+      "name": "SP_Ball",
+      "rect": {
+        "x": 3,
+        "y": 623,
+        "width": 95,
+        "height": 95
+      },
+      "originalSize": {
+        "width": 95,
+        "height": 95
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/slideBall/native/1c/1cd1e6be2.c2512.webp"
+    },
+    {
+      "name": "红-圆球",
+      "rect": {
+        "x": 104,
+        "y": 623,
+        "width": 84,
+        "height": 84
+      },
+      "originalSize": {
+        "width": 84,
+        "height": 84
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/slideBall/native/1c/1cd1e6be2.c2512.webp"
+    },
+    {
+      "name": "红-凹陷",
+      "rect": {
+        "x": 3,
+        "y": 3,
+        "width": 98,
+        "height": 98
+      },
+      "originalSize": {
+        "width": 98,
+        "height": 98
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/slideBall/native/1c/1cd1e6be2.c2512.webp"
+    },
+    {
+      "name": "绿-圆球",
+      "rect": {
+        "x": 104,
+        "y": 713,
+        "width": 84,
+        "height": 84
+      },
+      "originalSize": {
+        "width": 84,
+        "height": 84
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/slideBall/native/1c/1cd1e6be2.c2512.webp"
+    },
+    {
+      "name": "粉-凹陷",
+      "rect": {
+        "x": 107,
+        "y": 3,
+        "width": 98,
+        "height": 98
+      },
+      "originalSize": {
+        "width": 98,
+        "height": 98
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/slideBall/native/1c/1cd1e6be2.c2512.webp"
+    },
+    {
+      "name": "SP_Normal",
+      "rect": {
+        "x": 3,
+        "y": 520,
+        "width": 97,
+        "height": 97
+      },
+      "originalSize": {
+        "width": 97,
+        "height": 97
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/slideBall/native/1c/1cd1e6be2.c2512.webp"
+    },
+    {
+      "name": "绿-凸起",
+      "rect": {
+        "x": 107,
+        "y": 211,
+        "width": 97,
+        "height": 98
+      },
+      "originalSize": {
+        "width": 97,
+        "height": 98
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/slideBall/native/1c/1cd1e6be2.c2512.webp"
+    },
+    {
+      "name": "蓝-圆球",
+      "rect": {
+        "x": 3,
+        "y": 724,
+        "width": 84,
+        "height": 84
+      },
+      "originalSize": {
+        "width": 84,
+        "height": 84
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/slideBall/native/1c/1cd1e6be2.c2512.webp"
+    },
+    {
+      "name": "SP_Silde",
+      "rect": {
+        "x": 3,
+        "y": 314,
+        "width": 98,
+        "height": 97
+      },
+      "originalSize": {
+        "width": 98,
+        "height": 97
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/slideBall/native/1c/1cd1e6be2.c2512.webp"
+    },
+    {
+      "name": "蓝-凹陷",
+      "rect": {
+        "x": 3,
+        "y": 107,
+        "width": 98,
+        "height": 98
+      },
+      "originalSize": {
+        "width": 98,
+        "height": 98
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/slideBall/native/1c/1cd1e6be2.c2512.webp"
+    },
+    {
+      "name": "橙-凹陷",
+      "rect": {
+        "x": 106,
+        "y": 520,
+        "width": 97,
+        "height": 97
+      },
+      "originalSize": {
+        "width": 97,
+        "height": 97
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/slideBall/native/1c/1cd1e6be2.c2512.webp"
+    },
+    {
+      "name": "蓝-凸起",
+      "rect": {
+        "x": 107,
+        "y": 314,
+        "width": 97,
+        "height": 98
+      },
+      "originalSize": {
+        "width": 97,
+        "height": 98
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/slideBall/native/1c/1cd1e6be2.c2512.webp"
+    },
+    {
+      "name": "粉-凸起",
+      "rect": {
+        "x": 107,
+        "y": 107,
+        "width": 98,
+        "height": 98
+      },
+      "originalSize": {
+        "width": 98,
+        "height": 98
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/slideBall/native/1c/1cd1e6be2.c2512.webp"
+    },
+    {
+      "name": "橙-圆球",
+      "rect": {
+        "x": 93,
+        "y": 803,
+        "width": 84,
+        "height": 84
+      },
+      "originalSize": {
+        "width": 84,
+        "height": 84
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/slideBall/native/1c/1cd1e6be2.c2512.webp"
+    },
+    {
+      "name": "粉-圆球",
+      "rect": {
+        "x": 3,
+        "y": 814,
+        "width": 84,
+        "height": 84
+      },
+      "originalSize": {
+        "width": 84,
+        "height": 84
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/slideBall/native/1c/1cd1e6be2.c2512.webp"
+    },
+    {
+      "name": "紫-凸起",
+      "rect": {
+        "x": 3,
+        "y": 417,
+        "width": 98,
+        "height": 97
+      },
+      "originalSize": {
+        "width": 98,
+        "height": 97
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/slideBall/native/1c/1cd1e6be2.c2512.webp"
+    },
+    {
+      "name": "绿-凹陷",
+      "rect": {
+        "x": 107,
+        "y": 417,
+        "width": 97,
+        "height": 98
+      },
+      "originalSize": {
+        "width": 97,
+        "height": 98
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/slideBall/native/1c/1cd1e6be2.c2512.webp"
+    },
+    {
+      "name": "dottedLine2",
+      "rect": {
+        "x": 591,
+        "y": 985,
+        "width": 300,
+        "height": 16
+      },
+      "originalSize": {
+        "width": 300,
+        "height": 16
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/resources/native/16/164db102b.460f7.webp"
+    }
+  ]
 }

@@ -13,14 +13,24 @@
   ],
   "recordType": "time_seconds",
   "defaultSort": 31,
-  "defaultUnlocked": false,
+  "defaultUnlocked": true,
   "unlockKeyCost": 20,
   "emoji": "🎹",
+  "paletteIndex": 0,
   "archetype": "Polyphonic Grand Piano Keyboard & Falling Rhythm Notes",
   "controls": "Tap white and black piano keys or activate Auto Melody Guide to play classic relaxing tunes",
   "descriptionEn": "Full grand piano keyboard with rich acoustic harmonics plus guided falling-note melody mode.",
   "descriptionVi": "Đàn Piano đa âm sắc kết hợp chế độ nốt nhạc rơi giúp bạn dễ dàng chơi những bản nhạc êm dịu.",
   "descriptionCn": "多八度钢琴键盘模拟器，支持自由弹奏与下落音符跟弹模式。",
+  "namespace": "com.nextai.technology.antistress.games.piano",
+  "standaloneUrl": "/games/piano/index.html",
+  "portalHashUrl": "#game=piano",
+  "textureAssets": [
+    "/assets/assets/UI_2/native/c4/c48813bc-cb81-42d4-8ea8-a1c203cc4d23.e86f4.webp",
+    "/assets/assets/piano/native/12/121b56e90.4658e.webp",
+    "/assets/assets/piano/native/5c/5c041e0f-5511-4486-9b9f-7618c06777c4.effd1.webp",
+    "/assets/assets/piano/native/fc/fc1d2d30-d195-439c-8ceb-8f5a7f30b3cc.dc4d2.webp"
+  ],
   "audioAssets": [
     "/assets/assets/piano/native/17/17bc6dfc-236f-4709-9e2c-ccedb338eafc.86dc3.mp3",
     "/assets/assets/piano/native/1d/1d801764-c046-4d59-b150-8d32927981b1.cbfbd.mp3",
@@ -35,19 +45,323 @@
     "/assets/assets/piano/native/e4/e4f38a32-fd60-44e9-b0dd-d15571de0b3c.b345d.mp3",
     "/assets/assets/piano/native/e8/e87715c0-bb73-4481-b421-c028454cc49f.33a9a.mp3"
   ],
-  "textureAssets": [
-    "/assets/assets/piano/native/12/121b56e90.4658e.webp",
-    "/assets/assets/piano/native/5c/5c041e0f-5511-4486-9b9f-7618c06777c4.effd1.webp",
-    "/assets/assets/piano/native/fc/fc1d2d30-d195-439c-8ceb-8f5a7f30b3cc.dc4d2.webp"
-  ],
-  "namespace": "com.nextai.technology.antistress.games.piano",
-  "adTestConfig": {
-    "provider": "Google AdMob Official Test Suite (NextAI Sanitized)",
-    "appId": "ca-app-pub-3940256099942544~3347511713",
-    "bannerUnitId": "ca-app-pub-3940256099942544/6300978111",
-    "interstitialUnitId": "ca-app-pub-3940256099942544/1033173712",
-    "rewardedUnitId": "ca-app-pub-3940256099942544/5224354917",
-    "nativeAdvancedUnitId": "ca-app-pub-3940256099942544/2247696110",
-    "appOpenUnitId": "ca-app-pub-3940256099942544/9257395921"
-  }
+  "bundleTotalFiles": 34,
+  "iconUrl": "/assets/assets/UI_2/native/c4/c48813bc-cb81-42d4-8ea8-a1c203cc4d23.e86f4.webp",
+  "spriteFrames": [
+    {
+      "name": "you1",
+      "rect": {
+        "x": 421,
+        "y": 3,
+        "width": 58,
+        "height": 184
+      },
+      "originalSize": {
+        "width": 58,
+        "height": 184
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/piano/native/12/121b56e90.4658e.webp"
+    },
+    {
+      "name": "ra2",
+      "rect": {
+        "x": 3,
+        "y": 64,
+        "width": 93,
+        "height": 296
+      },
+      "originalSize": {
+        "width": 93,
+        "height": 296
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/piano/native/12/121b56e90.4658e.webp"
+    },
+    {
+      "name": "si2",
+      "rect": {
+        "x": 599,
+        "y": 68,
+        "width": 94,
+        "height": 297
+      },
+      "originalSize": {
+        "width": 95,
+        "height": 297
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/piano/native/12/121b56e90.4658e.webp"
+    },
+    {
+      "name": "re2",
+      "rect": {
+        "x": 3,
+        "y": 163,
+        "width": 94,
+        "height": 296
+      },
+      "originalSize": {
+        "width": 94,
+        "height": 296
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/piano/native/12/121b56e90.4658e.webp"
+    },
+    {
+      "name": "you2",
+      "rect": {
+        "x": 611,
+        "y": 3,
+        "width": 59,
+        "height": 221
+      },
+      "originalSize": {
+        "width": 59,
+        "height": 221
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/piano/native/12/121b56e90.4658e.webp"
+    },
+    {
+      "name": "mi2",
+      "rect": {
+        "x": 3,
+        "y": 475,
+        "width": 101,
+        "height": 296
+      },
+      "originalSize": {
+        "width": 101,
+        "height": 296
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/piano/native/12/121b56e90.4658e.webp"
+    },
+    {
+      "name": "so1",
+      "rect": {
+        "x": 902,
+        "y": 3,
+        "width": 100,
+        "height": 288
+      },
+      "originalSize": {
+        "width": 100,
+        "height": 288
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/piano/native/12/121b56e90.4658e.webp"
+    },
+    {
+      "name": "ra1",
+      "rect": {
+        "x": 305,
+        "y": 67,
+        "width": 93,
+        "height": 288
+      },
+      "originalSize": {
+        "width": 93,
+        "height": 288
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/piano/native/12/121b56e90.4658e.webp"
+    },
+    {
+      "name": "zuo1",
+      "rect": {
+        "x": 3,
+        "y": 3,
+        "width": 55,
+        "height": 186
+      },
+      "originalSize": {
+        "width": 56,
+        "height": 186
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/piano/native/12/121b56e90.4658e.webp"
+    },
+    {
+      "name": "si1",
+      "rect": {
+        "x": 305,
+        "y": 166,
+        "width": 94,
+        "height": 288
+      },
+      "originalSize": {
+        "width": 95,
+        "height": 288
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/piano/native/12/121b56e90.4658e.webp"
+    },
+    {
+      "name": "fa1",
+      "rect": {
+        "x": 608,
+        "y": 268,
+        "width": 99,
+        "height": 288
+      },
+      "originalSize": {
+        "width": 99,
+        "height": 288
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/piano/native/12/121b56e90.4658e.webp"
+    },
+    {
+      "name": "fa2",
+      "rect": {
+        "x": 297,
+        "y": 370,
+        "width": 99,
+        "height": 296
+      },
+      "originalSize": {
+        "width": 99,
+        "height": 296
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/piano/native/12/121b56e90.4658e.webp"
+    },
+    {
+      "name": "zuo2",
+      "rect": {
+        "x": 195,
+        "y": 3,
+        "width": 55,
+        "height": 220
+      },
+      "originalSize": {
+        "width": 55,
+        "height": 220
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/piano/native/12/121b56e90.4658e.webp"
+    },
+    {
+      "name": "do1",
+      "rect": {
+        "x": 3,
+        "y": 263,
+        "width": 96,
+        "height": 290
+      },
+      "originalSize": {
+        "width": 97,
+        "height": 290
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/piano/native/12/121b56e90.4658e.webp"
+    },
+    {
+      "name": "mi1",
+      "rect": {
+        "x": 3,
+        "y": 365,
+        "width": 101,
+        "height": 288
+      },
+      "originalSize": {
+        "width": 101,
+        "height": 288
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/piano/native/12/121b56e90.4658e.webp"
+    },
+    {
+      "name": "do2",
+      "rect": {
+        "x": 299,
+        "y": 268,
+        "width": 96,
+        "height": 303
+      },
+      "originalSize": {
+        "width": 97,
+        "height": 303
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/piano/native/12/121b56e90.4658e.webp"
+    },
+    {
+      "name": "so2",
+      "rect": {
+        "x": 599,
+        "y": 373,
+        "width": 100,
+        "height": 296
+      },
+      "originalSize": {
+        "width": 100,
+        "height": 296
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/piano/native/12/121b56e90.4658e.webp"
+    },
+    {
+      "name": "re1",
+      "rect": {
+        "x": 599,
+        "y": 168,
+        "width": 94,
+        "height": 288
+      },
+      "originalSize": {
+        "width": 94,
+        "height": 288
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/piano/native/12/121b56e90.4658e.webp"
+    },
+    {
+      "name": "bottom",
+      "rect": {
+        "x": 2,
+        "y": 0,
+        "width": 1073,
+        "height": 133
+      },
+      "originalSize": {
+        "width": 1077,
+        "height": 133
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/piano/native/5c/5c041e0f-5511-4486-9b9f-7618c06777c4.effd1.webp"
+    },
+    {
+      "name": "top",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 1080,
+        "height": 807
+      },
+      "originalSize": {
+        "width": 1080,
+        "height": 807
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/piano/native/5c/5c041e0f-5511-4486-9b9f-7618c06777c4.effd1.webp"
+    },
+    {
+      "name": "beijing",
+      "rect": {
+        "x": 3,
+        "y": 3,
+        "width": 540,
+        "height": 851
+      },
+      "originalSize": {
+        "width": 540,
+        "height": 851
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/resources/native/16/164db102b.460f7.webp"
+    }
+  ]
 }

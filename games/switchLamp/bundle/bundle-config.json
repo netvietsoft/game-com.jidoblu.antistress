@@ -1,18 +1,114 @@
 {
-  "gameCode": "switchLamp",
   "playId": 23,
-  "namespace": "com.nextai.technology.antistress.games.switchLamp",
-  "sourceBundle": "switchLamp",
-  "totalFiles": 6,
-  "textureCount": 2,
-  "audioCount": 1,
-  "jsonCount": 2,
-  "textures": [
+  "code": "switchLamp",
+  "bundle": "switchLamp",
+  "iconUrl": "/assets/assets/UI_2/native/82/82ab7e11-becb-4e6e-96b8-7d19add1352b.85bc5.webp",
+  "textureCount": 3,
+  "audioCount": 6,
+  "spriteFrameCount": 6,
+  "textureAssets": [
+    "/assets/assets/UI_2/native/82/82ab7e11-becb-4e6e-96b8-7d19add1352b.85bc5.webp",
     "/assets/assets/switchLamp/native/12/129506f51.cc141.webp",
     "/assets/assets/switchLamp/native/13/13690d7cb.a519a.webp"
   ],
-  "audios": [
-    "/assets/assets/switchLamp/native/c9/c92fdfc8-9a1e-4cfc-8e7e-955569d11578.990c3.mp3"
+  "audioAssets": [
+    "/assets/assets/switchLamp/native/c9/c92fdfc8-9a1e-4cfc-8e7e-955569d11578.990c3.mp3",
+    "/assets/assets/audio/native/06/060b50f3-a24e-46f0-944f-5e9ec8d70475.93b45.wav",
+    "/assets/assets/audio/native/09/0907ccca-363f-4959-8ceb-b7c6a39f70e8.ada42.wav",
+    "/assets/assets/audio/native/2e/2ea443d5-ad23-43e6-aa80-9dd9f2b30b55.ab05b.mp3",
+    "/assets/assets/audio/native/33/33ac4150-8345-461e-b811-f0df056ef2db.5afeb.wav",
+    "/assets/assets/audio/native/46/468d1e58-8c84-42c5-b338-3f59af5b3493.a6d09.mp3"
   ],
-  "relativeDecompiledBase": "../../../../SOURCE/Decompiled/resources/assets/assets/switchLamp"
+  "spriteFrames": [
+    {
+      "name": "beijing",
+      "rect": {
+        "x": 3,
+        "y": 3,
+        "width": 540,
+        "height": 851
+      },
+      "originalSize": {
+        "width": 540,
+        "height": 851
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/switchLamp/native/13/13690d7cb.a519a.webp"
+    },
+    {
+      "name": "on_en",
+      "rect": {
+        "x": 3,
+        "y": 3,
+        "width": 318,
+        "height": 383
+      },
+      "originalSize": {
+        "width": 318,
+        "height": 383
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/switchLamp/native/13/13690d7cb.a519a.webp"
+    },
+    {
+      "name": "base",
+      "rect": {
+        "x": 3,
+        "y": 3,
+        "width": 750,
+        "height": 748
+      },
+      "originalSize": {
+        "width": 750,
+        "height": 756
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/switchLamp/native/13/13690d7cb.a519a.webp"
+    },
+    {
+      "name": "off",
+      "rect": {
+        "x": 3,
+        "y": 392,
+        "width": 318,
+        "height": 383
+      },
+      "originalSize": {
+        "width": 318,
+        "height": 383
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/switchLamp/native/13/13690d7cb.a519a.webp"
+    },
+    {
+      "name": "on",
+      "rect": {
+        "x": 327,
+        "y": 3,
+        "width": 318,
+        "height": 383
+      },
+      "originalSize": {
+        "width": 318,
+        "height": 383
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/switchLamp/native/13/13690d7cb.a519a.webp"
+    },
+    {
+      "name": "off_en",
+      "rect": {
+        "x": 392,
+        "y": 327,
+        "width": 318,
+        "height": 383
+      },
+      "originalSize": {
+        "width": 318,
+        "height": 383
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/switchLamp/native/13/13690d7cb.a519a.webp"
+    }
+  ]
 }

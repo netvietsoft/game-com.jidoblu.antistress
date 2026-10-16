@@ -13,29 +13,228 @@
   ],
   "recordType": "catch_count",
   "defaultSort": 26,
-  "defaultUnlocked": false,
+  "defaultUnlocked": true,
   "unlockKeyCost": 3,
   "emoji": "🚓",
+  "paletteIndex": 4,
   "archetype": "Turn-Based Grid Roadblock Trap Strategy Puzzle",
   "controls": "Tap an empty street intersection each turn to place a police barrier and surround the getaway car",
   "descriptionEn": "20 tactical levels where you place roadblocks on a city grid to trap the escaping suspect vehicle.",
   "descriptionVi": "20 màn chơi đấu trí đặt chốt chặn cảnh sát trên bàn cờ để bao vây xe tội phạm trước khi thoát.",
   "descriptionCn": "20关警匪围堵策略解谜，每回合布置路障将逃跑的嫌犯车辆彻底封锁。",
-  "audioAssets": [
-    "/assets/assets/policeGame/native/5c/5c328bee-4059-4c9d-84bb-274731135190.21b48.mp3"
-  ],
+  "namespace": "com.nextai.technology.antistress.games.policeGame",
+  "standaloneUrl": "/games/policeGame/index.html",
+  "portalHashUrl": "#game=policeGame",
   "textureAssets": [
+    "/assets/assets/UI_2/native/77/77c5bcf2-036c-437f-9798-a9a8f7b25633.8cd63.webp",
     "/assets/assets/policeGame/native/1b/1bcb13210.7dc86.webp",
     "/assets/assets/policeGame/native/bc/bcfd56ed-e28f-4208-ba6c-e0cf51c914b4.e4532.webp"
   ],
-  "namespace": "com.nextai.technology.antistress.games.policeGame",
-  "adTestConfig": {
-    "provider": "Google AdMob Official Test Suite (NextAI Sanitized)",
-    "appId": "ca-app-pub-3940256099942544~3347511713",
-    "bannerUnitId": "ca-app-pub-3940256099942544/6300978111",
-    "interstitialUnitId": "ca-app-pub-3940256099942544/1033173712",
-    "rewardedUnitId": "ca-app-pub-3940256099942544/5224354917",
-    "nativeAdvancedUnitId": "ca-app-pub-3940256099942544/2247696110",
-    "appOpenUnitId": "ca-app-pub-3940256099942544/9257395921"
-  }
+  "audioAssets": [
+    "/assets/assets/policeGame/native/5c/5c328bee-4059-4c9d-84bb-274731135190.21b48.mp3",
+    "/assets/assets/audio/native/06/060b50f3-a24e-46f0-944f-5e9ec8d70475.93b45.wav",
+    "/assets/assets/audio/native/09/0907ccca-363f-4959-8ceb-b7c6a39f70e8.ada42.wav",
+    "/assets/assets/audio/native/2e/2ea443d5-ad23-43e6-aa80-9dd9f2b30b55.ab05b.mp3",
+    "/assets/assets/audio/native/33/33ac4150-8345-461e-b811-f0df056ef2db.5afeb.wav",
+    "/assets/assets/audio/native/46/468d1e58-8c84-42c5-b338-3f59af5b3493.a6d09.mp3"
+  ],
+  "bundleTotalFiles": 35,
+  "iconUrl": "/assets/assets/UI_2/native/77/77c5bcf2-036c-437f-9798-a9a8f7b25633.8cd63.webp",
+  "spriteFrames": [
+    {
+      "name": "xin",
+      "rect": {
+        "x": 571,
+        "y": 287,
+        "width": 279,
+        "height": 278
+      },
+      "originalSize": {
+        "width": 281,
+        "height": 278
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/policeGame/native/1b/1bcb13210.7dc86.webp"
+    },
+    {
+      "name": "guideLight",
+      "rect": {
+        "x": 107,
+        "y": 3,
+        "width": 158,
+        "height": 158
+      },
+      "originalSize": {
+        "width": 158,
+        "height": 158
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/policeGame/native/1b/1bcb13210.7dc86.webp"
+    },
+    {
+      "name": "road",
+      "rect": {
+        "x": 3,
+        "y": 3,
+        "width": 81,
+        "height": 71
+      },
+      "originalSize": {
+        "width": 81,
+        "height": 71
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/policeGame/native/1b/1bcb13210.7dc86.webp"
+    },
+    {
+      "name": "juese2",
+      "rect": {
+        "x": 3,
+        "y": 203,
+        "width": 241,
+        "height": 239
+      },
+      "originalSize": {
+        "width": 241,
+        "height": 239
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/policeGame/native/1b/1bcb13210.7dc86.webp"
+    },
+    {
+      "name": "yue",
+      "rect": {
+        "x": 3,
+        "y": 448,
+        "width": 278,
+        "height": 277
+      },
+      "originalSize": {
+        "width": 281,
+        "height": 278
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/policeGame/native/1b/1bcb13210.7dc86.webp"
+    },
+    {
+      "name": "img_dialogbox",
+      "rect": {
+        "x": 3,
+        "y": 90,
+        "width": 107,
+        "height": 98
+      },
+      "originalSize": {
+        "width": 107,
+        "height": 98
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/policeGame/native/1b/1bcb13210.7dc86.webp"
+    },
+    {
+      "name": "juese1",
+      "rect": {
+        "x": 271,
+        "y": 3,
+        "width": 249,
+        "height": 251
+      },
+      "originalSize": {
+        "width": 249,
+        "height": 251
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/policeGame/native/1b/1bcb13210.7dc86.webp"
+    },
+    {
+      "name": "wujiaoxing",
+      "rect": {
+        "x": 571,
+        "y": 572,
+        "width": 279,
+        "height": 278
+      },
+      "originalSize": {
+        "width": 281,
+        "height": 278
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/policeGame/native/1b/1bcb13210.7dc86.webp"
+    },
+    {
+      "name": "yuan",
+      "rect": {
+        "x": 3,
+        "y": 731,
+        "width": 279,
+        "height": 278
+      },
+      "originalSize": {
+        "width": 281,
+        "height": 278
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/policeGame/native/1b/1bcb13210.7dc86.webp"
+    },
+    {
+      "name": "emptyItem",
+      "rect": {
+        "x": 287,
+        "y": 260,
+        "width": 278,
+        "height": 278
+      },
+      "originalSize": {
+        "width": 281,
+        "height": 278
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/policeGame/native/1b/1bcb13210.7dc86.webp"
+    },
+    {
+      "name": "fang",
+      "rect": {
+        "x": 571,
+        "y": 3,
+        "width": 278,
+        "height": 278
+      },
+      "originalSize": {
+        "width": 281,
+        "height": 278
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/policeGame/native/1b/1bcb13210.7dc86.webp"
+    },
+    {
+      "name": "sanjiao",
+      "rect": {
+        "x": 287,
+        "y": 544,
+        "width": 278,
+        "height": 278
+      },
+      "originalSize": {
+        "width": 281,
+        "height": 278
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/policeGame/native/1b/1bcb13210.7dc86.webp"
+    },
+    {
+      "name": "beijing",
+      "rect": {
+        "x": 3,
+        "y": 3,
+        "width": 540,
+        "height": 851
+      },
+      "originalSize": {
+        "width": 540,
+        "height": 851
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/resources/native/16/164db102b.460f7.webp"
+    }
+  ]
 }

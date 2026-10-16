@@ -13,29 +13,20 @@
   ],
   "recordType": "win_count",
   "defaultSort": 42,
-  "defaultUnlocked": false,
+  "defaultUnlocked": true,
   "unlockKeyCost": 130,
   "emoji": "🔫",
+  "paletteIndex": 5,
   "archetype": "Tactical Firearm Showcase & Moving Target Range",
   "controls": "Select a weapon (P18C, MP5, SPAS, AUG, AWM, RPG), tap targets to fire, and click Reload when empty",
   "descriptionEn": "Interactive firearm range featuring 6 tactical weapons with recoil physics, muzzle flash, brass ejection, and moving targets.",
   "descriptionVi": "Trường bắn mô phỏng 6 loại vũ khí chiến thuật với hiệu ứng giật nòng, tia lửa, vỏ đạn văng và bia di động.",
   "descriptionCn": "战术枪支靶场模拟，收录6款经典枪械，还原后坐力、枪口焰、抛壳与移动靶射击。",
-  "audioAssets": [
-    "/assets/assets/gunSimulator/native/03/03ef8a09-2598-488a-ac5c-47fb835206c6.6d2d2.mp3",
-    "/assets/assets/gunSimulator/native/04/0471d0b0-f56a-437e-9e0c-72fd8ea2ef8d.36782.mp3",
-    "/assets/assets/gunSimulator/native/1a/1a7f22a0-2e5d-4b7c-bee8-2f196585c9f0.0a66b.mp3",
-    "/assets/assets/gunSimulator/native/30/30054703-3898-4a45-baf7-b943d468f122.701bc.mp3",
-    "/assets/assets/gunSimulator/native/32/3286cd93-cd7d-43a2-913c-f245ca1c8091.e9271.mp3",
-    "/assets/assets/gunSimulator/native/4b/4b59d44d-9e46-4ab9-a1e2-500cc7abec51.a8e95.mp3",
-    "/assets/assets/gunSimulator/native/4f/4fba8253-d614-4489-94ef-ec3eddf6c19f.81b79.mp3",
-    "/assets/assets/gunSimulator/native/60/604c02a4-59f0-4071-bd8f-53c697c81211.7e94c.mp3",
-    "/assets/assets/gunSimulator/native/70/707904aa-a8b2-457c-809b-7f6d44123557.9ec3d.mp3",
-    "/assets/assets/gunSimulator/native/80/8042d0d7-b37e-4f47-aa98-6f766c918301.90d44.mp3",
-    "/assets/assets/gunSimulator/native/8b/8bb0c491-44b2-4c4c-8cb4-4be0f0d8218c.a404f.mp3",
-    "/assets/assets/gunSimulator/native/9a/9a631ed8-70c4-418c-8841-979710602e34.8d789.mp3"
-  ],
+  "namespace": "com.nextai.technology.antistress.games.gunSimulator",
+  "standaloneUrl": "/games/gunSimulator/index.html",
+  "portalHashUrl": "#game=gunSimulator",
   "textureAssets": [
+    "/assets/assets/UI_2/native/a5/a5ba5995-a2c5-4ca0-8646-dc2daa2d12fb.c13f2.webp",
     "/assets/assets/gunSimulator/native/00/00389833-281f-44d7-9fb5-27bf30dc4b1c.8da1d.webp",
     "/assets/assets/gunSimulator/native/04/04ee1e39-02bf-462a-a83b-542a7b92b130.ebacd.webp",
     "/assets/assets/gunSimulator/native/11/1178e797-2a49-431e-99cb-b21f759f5ba4.037c7.webp",
@@ -50,16 +41,830 @@
     "/assets/assets/gunSimulator/native/6b/6b388f84-b5e9-477e-926d-97014de35792.22ef6.webp",
     "/assets/assets/gunSimulator/native/75/75f20887-cb5c-4649-afbe-ae75734ca46c.31d36.webp",
     "/assets/assets/gunSimulator/native/7d/7d8f9b89-4fd1-4c9f-a3ab-38ec7cded7ca.cea68.png",
-    "/assets/assets/gunSimulator/native/9c/9c1eb921-a725-4bf3-a7ab-915e03f4de2e.48221.webp"
+    "/assets/assets/gunSimulator/native/9c/9c1eb921-a725-4bf3-a7ab-915e03f4de2e.48221.webp",
+    "/assets/assets/gunSimulator/native/a1/a18348c5-3168-4db0-9c00-265d635a1fb2.b89a1.webp",
+    "/assets/assets/gunSimulator/native/ab/ab83e00f-c65f-4f37-83c7-8e0ed0cbf60c.3dd09.webp",
+    "/assets/assets/gunSimulator/native/bd/bd11627b-9278-4c8c-ae41-4dae8f73795d.5084f.webp",
+    "/assets/assets/gunSimulator/native/c9/c9c86eac-8703-419d-be8c-2b4c023ade8e.f4519.webp",
+    "/assets/assets/gunSimulator/native/ca/ca1bd46a-8154-4a8e-80b0-d719ad1a4532.15fdb.webp",
+    "/assets/assets/gunSimulator/native/d6/d61b0b24-bc3f-4942-8a76-577846a66468.c9f74.webp",
+    "/assets/assets/gunSimulator/native/e8/e8c04d94-ee0d-4746-bf2a-d27b1ffc2239.8bd72.webp",
+    "/assets/assets/gunSimulator/native/f4/f41825f3-b306-4028-b80b-1653fc32d0f9.83f28.webp"
   ],
-  "namespace": "com.nextai.technology.antistress.games.gunSimulator",
-  "adTestConfig": {
-    "provider": "Google AdMob Official Test Suite (NextAI Sanitized)",
-    "appId": "ca-app-pub-3940256099942544~3347511713",
-    "bannerUnitId": "ca-app-pub-3940256099942544/6300978111",
-    "interstitialUnitId": "ca-app-pub-3940256099942544/1033173712",
-    "rewardedUnitId": "ca-app-pub-3940256099942544/5224354917",
-    "nativeAdvancedUnitId": "ca-app-pub-3940256099942544/2247696110",
-    "appOpenUnitId": "ca-app-pub-3940256099942544/9257395921"
-  }
+  "audioAssets": [
+    "/assets/assets/gunSimulator/native/03/03ef8a09-2598-488a-ac5c-47fb835206c6.6d2d2.mp3",
+    "/assets/assets/gunSimulator/native/04/0471d0b0-f56a-437e-9e0c-72fd8ea2ef8d.36782.mp3",
+    "/assets/assets/gunSimulator/native/1a/1a7f22a0-2e5d-4b7c-bee8-2f196585c9f0.0a66b.mp3",
+    "/assets/assets/gunSimulator/native/30/30054703-3898-4a45-baf7-b943d468f122.701bc.mp3",
+    "/assets/assets/gunSimulator/native/32/3286cd93-cd7d-43a2-913c-f245ca1c8091.e9271.mp3",
+    "/assets/assets/gunSimulator/native/4b/4b59d44d-9e46-4ab9-a1e2-500cc7abec51.a8e95.mp3",
+    "/assets/assets/gunSimulator/native/4f/4fba8253-d614-4489-94ef-ec3eddf6c19f.81b79.mp3",
+    "/assets/assets/gunSimulator/native/60/604c02a4-59f0-4071-bd8f-53c697c81211.7e94c.mp3",
+    "/assets/assets/gunSimulator/native/70/707904aa-a8b2-457c-809b-7f6d44123557.9ec3d.mp3",
+    "/assets/assets/gunSimulator/native/80/8042d0d7-b37e-4f47-aa98-6f766c918301.90d44.mp3",
+    "/assets/assets/gunSimulator/native/8b/8bb0c491-44b2-4c4c-8cb4-4be0f0d8218c.a404f.mp3",
+    "/assets/assets/gunSimulator/native/9a/9a631ed8-70c4-418c-8841-979710602e34.8d789.mp3",
+    "/assets/assets/gunSimulator/native/c6/c61d678c-5f66-4a92-af62-de3fe1c9d2c5.d322a.mp3",
+    "/assets/assets/gunSimulator/native/ca/ca46e930-5802-4a0c-aa30-d58f1c82a5fa.14b5b.mp3",
+    "/assets/assets/gunSimulator/native/ce/ce908d38-f7f2-4577-b2bd-dfdb227045a2.48830.mp3"
+  ],
+  "bundleTotalFiles": 97,
+  "iconUrl": "/assets/assets/UI_2/native/a5/a5ba5995-a2c5-4ca0-8646-dc2daa2d12fb.c13f2.webp",
+  "spriteFrames": [
+    {
+      "name": "DesertEagle_clip",
+      "rect": {
+        "x": 3,
+        "y": 921,
+        "width": 93,
+        "height": 162
+      },
+      "originalSize": {
+        "width": 93,
+        "height": 162
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/gunSimulator/native/12/12a86580d.cdf66.webp"
+    },
+    {
+      "name": "DesertEagle_gunrack",
+      "rect": {
+        "x": 3,
+        "y": 462,
+        "width": 453,
+        "height": 255
+      },
+      "originalSize": {
+        "width": 453,
+        "height": 255
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/gunSimulator/native/12/12a86580d.cdf66.webp"
+    },
+    {
+      "name": "DesertEagle_trigger",
+      "rect": {
+        "x": 271,
+        "y": 3,
+        "width": 50,
+        "height": 113
+      },
+      "originalSize": {
+        "width": 50,
+        "height": 113
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/gunSimulator/native/12/12a86580d.cdf66.webp"
+    },
+    {
+      "name": "DesertEagle",
+      "rect": {
+        "x": 3,
+        "y": 3,
+        "width": 453,
+        "height": 262
+      },
+      "originalSize": {
+        "width": 540,
+        "height": 315
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/gunSimulator/native/12/12a86580d.cdf66.webp"
+    },
+    {
+      "name": "DesertEagle_bullet",
+      "rect": {
+        "x": 271,
+        "y": 122,
+        "width": 78,
+        "height": 41
+      },
+      "originalSize": {
+        "width": 78,
+        "height": 41
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/gunSimulator/native/12/12a86580d.cdf66.webp"
+    },
+    {
+      "name": "DesertEagle_bolt",
+      "rect": {
+        "x": 264,
+        "y": 462,
+        "width": 365,
+        "height": 76
+      },
+      "originalSize": {
+        "width": 365,
+        "height": 76
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/gunSimulator/native/12/12a86580d.cdf66.webp"
+    },
+    {
+      "name": "akm",
+      "rect": {
+        "x": 0,
+        "y": 30,
+        "width": 110,
+        "height": 52
+      },
+      "originalSize": {
+        "width": 110,
+        "height": 110
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/gunSimulator/native/04/04ee1e39-02bf-462a-a83b-542a7b92b130.ebacd.webp"
+    },
+    {
+      "name": "2",
+      "rect": {
+        "x": 12,
+        "y": 0,
+        "width": 201,
+        "height": 118
+      },
+      "originalSize": {
+        "width": 213,
+        "height": 127
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/gunSimulator/native/00/00389833-281f-44d7-9fb5-27bf30dc4b1c.8da1d.webp"
+    },
+    {
+      "name": "1",
+      "rect": {
+        "x": 3,
+        "y": 33,
+        "width": 210,
+        "height": 62
+      },
+      "originalSize": {
+        "width": 213,
+        "height": 127
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/gunSimulator/native/00/00389833-281f-44d7-9fb5-27bf30dc4b1c.8da1d.webp"
+    },
+    {
+      "name": "1",
+      "rect": {
+        "x": 35,
+        "y": 123,
+        "width": 45,
+        "height": 154
+      },
+      "originalSize": {
+        "width": 114,
+        "height": 282
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/gunSimulator/native/00/00389833-281f-44d7-9fb5-27bf30dc4b1c.8da1d.webp"
+    },
+    {
+      "name": "3",
+      "rect": {
+        "x": 42,
+        "y": 41,
+        "width": 43,
+        "height": 239
+      },
+      "originalSize": {
+        "width": 114,
+        "height": 282
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/gunSimulator/native/00/00389833-281f-44d7-9fb5-27bf30dc4b1c.8da1d.webp"
+    },
+    {
+      "name": "4",
+      "rect": {
+        "x": 42,
+        "y": 18,
+        "width": 41,
+        "height": 264
+      },
+      "originalSize": {
+        "width": 114,
+        "height": 282
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/gunSimulator/native/00/00389833-281f-44d7-9fb5-27bf30dc4b1c.8da1d.webp"
+    },
+    {
+      "name": "2",
+      "rect": {
+        "x": 32,
+        "y": 97,
+        "width": 53,
+        "height": 180
+      },
+      "originalSize": {
+        "width": 114,
+        "height": 282
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/gunSimulator/native/00/00389833-281f-44d7-9fb5-27bf30dc4b1c.8da1d.webp"
+    },
+    {
+      "name": "3",
+      "rect": {
+        "x": 20,
+        "y": 0,
+        "width": 193,
+        "height": 127
+      },
+      "originalSize": {
+        "width": 213,
+        "height": 127
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/gunSimulator/native/00/00389833-281f-44d7-9fb5-27bf30dc4b1c.8da1d.webp"
+    },
+    {
+      "name": "video",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 66,
+        "height": 50
+      },
+      "originalSize": {
+        "width": 66,
+        "height": 50
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/gunSimulator/native/4c/4ce8b58b-7436-4d7d-a41a-af427f2d5085.2f59a.webp"
+    },
+    {
+      "name": "icon_bg_default",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 53,
+        "height": 53
+      },
+      "originalSize": {
+        "width": 53,
+        "height": 53
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/gunSimulator/native/4c/4ce8b58b-7436-4d7d-a41a-af427f2d5085.2f59a.webp"
+    },
+    {
+      "name": "gat",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 63,
+        "height": 49
+      },
+      "originalSize": {
+        "width": 63,
+        "height": 49
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/gunSimulator/native/4c/4ce8b58b-7436-4d7d-a41a-af427f2d5085.2f59a.webp"
+    },
+    {
+      "name": "icon_bg_selected",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 53,
+        "height": 53
+      },
+      "originalSize": {
+        "width": 53,
+        "height": 53
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/gunSimulator/native/4c/4ce8b58b-7436-4d7d-a41a-af427f2d5085.2f59a.webp"
+    },
+    {
+      "name": "bottom_triangle",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 45,
+        "height": 37
+      },
+      "originalSize": {
+        "width": 45,
+        "height": 37
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/gunSimulator/native/4c/4ce8b58b-7436-4d7d-a41a-af427f2d5085.2f59a.webp"
+    },
+    {
+      "name": "Akm_trigger",
+      "rect": {
+        "x": 222,
+        "y": 139,
+        "width": 37,
+        "height": 36
+      },
+      "originalSize": {
+        "width": 37,
+        "height": 36
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/gunSimulator/native/1c/1c20c95f2.de683.webp"
+    },
+    {
+      "name": "Akm_window",
+      "rect": {
+        "x": 3,
+        "y": 703,
+        "width": 125,
+        "height": 28
+      },
+      "originalSize": {
+        "width": 125,
+        "height": 28
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/gunSimulator/native/1c/1c20c95f2.de683.webp"
+    },
+    {
+      "name": "Akm_clip",
+      "rect": {
+        "x": 3,
+        "y": 3,
+        "width": 168,
+        "height": 213
+      },
+      "originalSize": {
+        "width": 168,
+        "height": 213
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/gunSimulator/native/1c/1c20c95f2.de683.webp"
+    },
+    {
+      "name": "Akm_bullet",
+      "rect": {
+        "x": 134,
+        "y": 707,
+        "width": 84,
+        "height": 25
+      },
+      "originalSize": {
+        "width": 84,
+        "height": 25
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/gunSimulator/native/1c/1c20c95f2.de683.webp"
+    },
+    {
+      "name": "Akm_gunrack",
+      "rect": {
+        "x": 162,
+        "y": 181,
+        "width": 520,
+        "height": 113
+      },
+      "originalSize": {
+        "width": 520,
+        "height": 125
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/gunSimulator/native/1c/1c20c95f2.de683.webp"
+    },
+    {
+      "name": "Akm",
+      "rect": {
+        "x": 3,
+        "y": 177,
+        "width": 520,
+        "height": 153
+      },
+      "originalSize": {
+        "width": 540,
+        "height": 315
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/gunSimulator/native/1c/1c20c95f2.de683.webp"
+    },
+    {
+      "name": "Akm_deck",
+      "rect": {
+        "x": 222,
+        "y": 3,
+        "width": 130,
+        "height": 41
+      },
+      "originalSize": {
+        "width": 130,
+        "height": 41
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/gunSimulator/native/1c/1c20c95f2.de683.webp"
+    },
+    {
+      "name": "Revolver_gunrack",
+      "rect": {
+        "x": 3,
+        "y": 3,
+        "width": 441,
+        "height": 223
+      },
+      "originalSize": {
+        "width": 441,
+        "height": 223
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/gunSimulator/native/1e/1eef7c025.171e6.webp"
+    },
+    {
+      "name": "Revolver_bolt",
+      "rect": {
+        "x": 249,
+        "y": 591,
+        "width": 94,
+        "height": 81
+      },
+      "originalSize": {
+        "width": 94,
+        "height": 81
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/gunSimulator/native/1e/1eef7c025.171e6.webp"
+    },
+    {
+      "name": "Revolver_trigger",
+      "rect": {
+        "x": 349,
+        "y": 591,
+        "width": 74,
+        "height": 101
+      },
+      "originalSize": {
+        "width": 74,
+        "height": 101
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/gunSimulator/native/1e/1eef7c025.171e6.webp"
+    },
+    {
+      "name": "Revolver_stuff_2",
+      "rect": {
+        "x": 126,
+        "y": 461,
+        "width": 136,
+        "height": 117
+      },
+      "originalSize": {
+        "width": 136,
+        "height": 117
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/gunSimulator/native/1e/1eef7c025.171e6.webp"
+    },
+    {
+      "name": "Revolver",
+      "rect": {
+        "x": 3,
+        "y": 232,
+        "width": 441,
+        "height": 223
+      },
+      "originalSize": {
+        "width": 540,
+        "height": 315
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/gunSimulator/native/1e/1eef7c025.171e6.webp"
+    },
+    {
+      "name": "Revolver_clip_1",
+      "rect": {
+        "x": 249,
+        "y": 461,
+        "width": 124,
+        "height": 117
+      },
+      "originalSize": {
+        "width": 124,
+        "height": 117
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/gunSimulator/native/1e/1eef7c025.171e6.webp"
+    },
+    {
+      "name": "Revolver_stuff_1",
+      "rect": {
+        "x": 3,
+        "y": 461,
+        "width": 194,
+        "height": 117
+      },
+      "originalSize": {
+        "width": 194,
+        "height": 117
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/gunSimulator/native/1e/1eef7c025.171e6.webp"
+    },
+    {
+      "name": "Revolver_clip_2",
+      "rect": {
+        "x": 372,
+        "y": 461,
+        "width": 124,
+        "height": 117
+      },
+      "originalSize": {
+        "width": 124,
+        "height": 117
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/gunSimulator/native/1e/1eef7c025.171e6.webp"
+    },
+    {
+      "name": "M416_trigger",
+      "rect": {
+        "x": 318,
+        "y": 241,
+        "width": 11,
+        "height": 29
+      },
+      "originalSize": {
+        "width": 11,
+        "height": 29
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/gunSimulator/native/1e/1efa42b80.89572.webp"
+    },
+    {
+      "name": "M416_bolt_2",
+      "rect": {
+        "x": 299,
+        "y": 216,
+        "width": 81,
+        "height": 13
+      },
+      "originalSize": {
+        "width": 81,
+        "height": 13
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/gunSimulator/native/1e/1efa42b80.89572.webp"
+    },
+    {
+      "name": "M416_gunrack",
+      "rect": {
+        "x": 161,
+        "y": 3,
+        "width": 485,
+        "height": 132
+      },
+      "originalSize": {
+        "width": 485,
+        "height": 132
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/gunSimulator/native/1e/1efa42b80.89572.webp"
+    },
+    {
+      "name": "M416_bullet",
+      "rect": {
+        "x": 299,
+        "y": 303,
+        "width": 55,
+        "height": 26
+      },
+      "originalSize": {
+        "width": 55,
+        "height": 26
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/gunSimulator/native/1e/1efa42b80.89572.webp"
+    },
+    {
+      "name": "M416_clip",
+      "rect": {
+        "x": 299,
+        "y": 3,
+        "width": 115,
+        "height": 207
+      },
+      "originalSize": {
+        "width": 115,
+        "height": 207
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/gunSimulator/native/1e/1efa42b80.89572.webp"
+    },
+    {
+      "name": "M416_bolt_1",
+      "rect": {
+        "x": 318,
+        "y": 216,
+        "width": 31,
+        "height": 19
+      },
+      "originalSize": {
+        "width": 31,
+        "height": 19
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/gunSimulator/native/1e/1efa42b80.89572.webp"
+    },
+    {
+      "name": "M416",
+      "rect": {
+        "x": 3,
+        "y": 3,
+        "width": 485,
+        "height": 152
+      },
+      "originalSize": {
+        "width": 540,
+        "height": 315
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/gunSimulator/native/1e/1efa42b80.89572.webp"
+    },
+    {
+      "name": "P90_trigger",
+      "rect": {
+        "x": 196,
+        "y": 630,
+        "width": 79,
+        "height": 61
+      },
+      "originalSize": {
+        "width": 79,
+        "height": 61
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/gunSimulator/native/1f/1f7c85b01.1183b.webp"
+    },
+    {
+      "name": "P90_clip",
+      "rect": {
+        "x": 196,
+        "y": 3,
+        "width": 529,
+        "height": 43
+      },
+      "originalSize": {
+        "width": 529,
+        "height": 43
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/gunSimulator/native/1f/1f7c85b01.1183b.webp"
+    },
+    {
+      "name": "P90_bolt_1",
+      "rect": {
+        "x": 102,
+        "y": 981,
+        "width": 32,
+        "height": 26
+      },
+      "originalSize": {
+        "width": 32,
+        "height": 26
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/gunSimulator/native/1f/1f7c85b01.1183b.webp"
+    },
+    {
+      "name": "P90_bullet",
+      "rect": {
+        "x": 3,
+        "y": 981,
+        "width": 93,
+        "height": 25
+      },
+      "originalSize": {
+        "width": 93,
+        "height": 25
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/gunSimulator/native/1f/1f7c85b01.1183b.webp"
+    },
+    {
+      "name": "P90_bolt_2",
+      "rect": {
+        "x": 196,
+        "y": 538,
+        "width": 86,
+        "height": 70
+      },
+      "originalSize": {
+        "width": 86,
+        "height": 70
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/gunSimulator/native/1f/1f7c85b01.1183b.webp"
+    },
+    {
+      "name": "P90",
+      "rect": {
+        "x": 3,
+        "y": 3,
+        "width": 483,
+        "height": 187
+      },
+      "originalSize": {
+        "width": 540,
+        "height": 315
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/gunSimulator/native/1f/1f7c85b01.1183b.webp"
+    },
+    {
+      "name": "P90_gunrack",
+      "rect": {
+        "x": 3,
+        "y": 492,
+        "width": 483,
+        "height": 187
+      },
+      "originalSize": {
+        "width": 483,
+        "height": 187
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/gunSimulator/native/1f/1f7c85b01.1183b.webp"
+    },
+    {
+      "name": "revolver",
+      "rect": {
+        "x": 9,
+        "y": 17,
+        "width": 89,
+        "height": 83
+      },
+      "originalSize": {
+        "width": 110,
+        "height": 110
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/gunSimulator/native/20/203a5f04-5b4c-4544-97de-1ab3022f70a2.5a674.webp"
+    },
+    {
+      "name": "beijing",
+      "rect": {
+        "x": 3,
+        "y": 3,
+        "width": 540,
+        "height": 851
+      },
+      "originalSize": {
+        "width": 540,
+        "height": 851
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/resources/native/16/164db102b.460f7.webp"
+    },
+    {
+      "name": "m416",
+      "rect": {
+        "x": 1,
+        "y": 34,
+        "width": 107,
+        "height": 50
+      },
+      "originalSize": {
+        "width": 110,
+        "height": 110
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/gunSimulator/native/75/75f20887-cb5c-4649-afbe-ae75734ca46c.31d36.webp"
+    },
+    {
+      "name": "p90",
+      "rect": {
+        "x": 3,
+        "y": 21,
+        "width": 105,
+        "height": 66
+      },
+      "originalSize": {
+        "width": 110,
+        "height": 110
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/gunSimulator/native/9c/9c1eb921-a725-4bf3-a7ab-915e03f4de2e.48221.webp"
+    },
+    {
+      "name": "desertEagle",
+      "rect": {
+        "x": 5,
+        "y": 15,
+        "width": 101,
+        "height": 88
+      },
+      "originalSize": {
+        "width": 110,
+        "height": 110
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/gunSimulator/native/d6/d61b0b24-bc3f-4942-8a76-577846a66468.c9f74.webp"
+    }
+  ]
 }

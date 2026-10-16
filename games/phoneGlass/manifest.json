@@ -13,33 +13,246 @@
   ],
   "recordType": "broken_screens",
   "defaultSort": 29,
-  "defaultUnlocked": false,
+  "defaultUnlocked": true,
   "unlockKeyCost": 6,
   "emoji": "📱",
+  "paletteIndex": 4,
   "archetype": "Tempered Glass Spiderweb Shatter & Laser Repair Toy",
   "controls": "Tap anywhere on the smartphone glass to shatter spiderweb cracks; click Laser Repair to restore",
   "descriptionEn": "Strike tempered smartphone screens to create realistic spiderweb glass fractures and LCD color glitches.",
   "descriptionVi": "Chạm để làm nứt vỡ kính cường lực điện thoại với vết rạn mạng nhện và tia laser phục hồi.",
   "descriptionCn": "手机钢化膜碎屏模拟器，点击敲出逼真蛛网裂纹与液晶故障特效。",
-  "audioAssets": [
-    "/assets/assets/phoneGlass/native/33/33371aec-aeb5-4423-a1b7-acae43e991eb.ecc8d.mp3",
-    "/assets/assets/phoneGlass/native/f2/f23639c3-ca27-4bd9-8c9b-89477d466d2c.6d7dc.mp3"
-  ],
+  "namespace": "com.nextai.technology.antistress.games.phoneGlass",
+  "standaloneUrl": "/games/phoneGlass/index.html",
+  "portalHashUrl": "#game=phoneGlass",
   "textureAssets": [
+    "/assets/assets/UI_2/native/e4/e4949510-d88b-4138-8b5f-82472ee8227f.576c6.webp",
     "/assets/assets/phoneGlass/native/15/15d9da3d-975f-44d5-9d90-750811a799a1.c120c.webp",
     "/assets/assets/phoneGlass/native/1c/1c3bf889-b257-42ed-a14d-06638b025d94.859b9.webp",
     "/assets/assets/phoneGlass/native/1e/1e092efcd.0467c.webp",
     "/assets/assets/phoneGlass/native/31/31bc32e0-6a04-4a7d-97e7-7f6678098b0c.2c852.webp",
     "/assets/assets/phoneGlass/native/50/50834a37-0f20-4831-8dbc-a6836428b029.f7856.webp"
   ],
-  "namespace": "com.nextai.technology.antistress.games.phoneGlass",
-  "adTestConfig": {
-    "provider": "Google AdMob Official Test Suite (NextAI Sanitized)",
-    "appId": "ca-app-pub-3940256099942544~3347511713",
-    "bannerUnitId": "ca-app-pub-3940256099942544/6300978111",
-    "interstitialUnitId": "ca-app-pub-3940256099942544/1033173712",
-    "rewardedUnitId": "ca-app-pub-3940256099942544/5224354917",
-    "nativeAdvancedUnitId": "ca-app-pub-3940256099942544/2247696110",
-    "appOpenUnitId": "ca-app-pub-3940256099942544/9257395921"
-  }
+  "audioAssets": [
+    "/assets/assets/phoneGlass/native/33/33371aec-aeb5-4423-a1b7-acae43e991eb.ecc8d.mp3",
+    "/assets/assets/phoneGlass/native/f2/f23639c3-ca27-4bd9-8c9b-89477d466d2c.6d7dc.mp3",
+    "/assets/assets/audio/native/06/060b50f3-a24e-46f0-944f-5e9ec8d70475.93b45.wav",
+    "/assets/assets/audio/native/09/0907ccca-363f-4959-8ceb-b7c6a39f70e8.ada42.wav",
+    "/assets/assets/audio/native/2e/2ea443d5-ad23-43e6-aa80-9dd9f2b30b55.ab05b.mp3",
+    "/assets/assets/audio/native/33/33ac4150-8345-461e-b811-f0df056ef2db.5afeb.wav"
+  ],
+  "bundleTotalFiles": 16,
+  "iconUrl": "/assets/assets/UI_2/native/e4/e4949510-d88b-4138-8b5f-82472ee8227f.576c6.webp",
+  "spriteFrames": [
+    {
+      "name": "screen1",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 352,
+        "height": 752
+      },
+      "originalSize": {
+        "width": 352,
+        "height": 752
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/phoneGlass/native/1c/1c3bf889-b257-42ed-a14d-06638b025d94.859b9.webp"
+    },
+    {
+      "name": "break",
+      "rect": {
+        "x": 0,
+        "y": 1,
+        "width": 140,
+        "height": 183
+      },
+      "originalSize": {
+        "width": 140,
+        "height": 187
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/phoneGlass/native/1c/1c3bf889-b257-42ed-a14d-06638b025d94.859b9.webp"
+    },
+    {
+      "name": "screen2",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 352,
+        "height": 752
+      },
+      "originalSize": {
+        "width": 352,
+        "height": 752
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/phoneGlass/native/1c/1c3bf889-b257-42ed-a14d-06638b025d94.859b9.webp"
+    },
+    {
+      "name": "phone",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 389,
+        "height": 783
+      },
+      "originalSize": {
+        "width": 389,
+        "height": 783
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/phoneGlass/native/1c/1c3bf889-b257-42ed-a14d-06638b025d94.859b9.webp"
+    },
+    {
+      "name": "break5",
+      "rect": {
+        "x": 3,
+        "y": 3,
+        "width": 253,
+        "height": 394
+      },
+      "originalSize": {
+        "width": 253,
+        "height": 394
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/phoneGlass/native/1e/1e092efcd.0467c.webp"
+    },
+    {
+      "name": "break8",
+      "rect": {
+        "x": 3,
+        "y": 403,
+        "width": 253,
+        "height": 394
+      },
+      "originalSize": {
+        "width": 253,
+        "height": 394
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/phoneGlass/native/1e/1e092efcd.0467c.webp"
+    },
+    {
+      "name": "break9",
+      "rect": {
+        "x": 3,
+        "y": 803,
+        "width": 253,
+        "height": 394
+      },
+      "originalSize": {
+        "width": 253,
+        "height": 394
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/phoneGlass/native/1e/1e092efcd.0467c.webp"
+    },
+    {
+      "name": "break1",
+      "rect": {
+        "x": 3,
+        "y": 1203,
+        "width": 253,
+        "height": 394
+      },
+      "originalSize": {
+        "width": 253,
+        "height": 394
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/phoneGlass/native/1e/1e092efcd.0467c.webp"
+    },
+    {
+      "name": "break3",
+      "rect": {
+        "x": 3,
+        "y": 1603,
+        "width": 253,
+        "height": 394
+      },
+      "originalSize": {
+        "width": 253,
+        "height": 394
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/phoneGlass/native/1e/1e092efcd.0467c.webp"
+    },
+    {
+      "name": "break2",
+      "rect": {
+        "x": 262,
+        "y": 3,
+        "width": 253,
+        "height": 394
+      },
+      "originalSize": {
+        "width": 253,
+        "height": 394
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/phoneGlass/native/1e/1e092efcd.0467c.webp"
+    },
+    {
+      "name": "break6",
+      "rect": {
+        "x": 262,
+        "y": 403,
+        "width": 253,
+        "height": 394
+      },
+      "originalSize": {
+        "width": 253,
+        "height": 394
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/phoneGlass/native/1e/1e092efcd.0467c.webp"
+    },
+    {
+      "name": "break7",
+      "rect": {
+        "x": 262,
+        "y": 803,
+        "width": 253,
+        "height": 394
+      },
+      "originalSize": {
+        "width": 253,
+        "height": 394
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/phoneGlass/native/1e/1e092efcd.0467c.webp"
+    },
+    {
+      "name": "break4",
+      "rect": {
+        "x": 262,
+        "y": 1203,
+        "width": 253,
+        "height": 394
+      },
+      "originalSize": {
+        "width": 253,
+        "height": 394
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/phoneGlass/native/1e/1e092efcd.0467c.webp"
+    },
+    {
+      "name": "beijing",
+      "rect": {
+        "x": 3,
+        "y": 3,
+        "width": 540,
+        "height": 851
+      },
+      "originalSize": {
+        "width": 540,
+        "height": 851
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/resources/native/16/164db102b.460f7.webp"
+    }
+  ]
 }

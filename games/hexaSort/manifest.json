@@ -13,29 +13,20 @@
   ],
   "recordType": "level",
   "defaultSort": 16,
-  "defaultUnlocked": false,
+  "defaultUnlocked": true,
   "unlockKeyCost": 3,
   "emoji": "🐝",
+  "paletteIndex": 4,
   "archetype": "Hexagonal Color Tile Stack Merge Puzzle",
   "controls": "Tap a hex stack from the dock, then tap an empty hex board cell to place and auto-merge adjacent top colors",
   "descriptionEn": "40 levels of placing hexagonal color stacks onto the honeycomb board to trigger cascading 10-tile merges.",
   "descriptionVi": "40 cấp độ đặt các chồng gạch lục giác lên bàn tổ ong để tự động gộp các màu giống nhau.",
   "descriptionCn": "40关六边形叠叠乐消除，将彩色六边形堆叠放入棋盘触发相邻同色连锁合成。",
-  "audioAssets": [
-    "/assets/assets/hexaSort/native/06/069b32db-580d-4895-8926-7683c1130362.646c1.mp3",
-    "/assets/assets/hexaSort/native/3f/3f22fb0e-f03b-42a1-bf77-8fab9898f107.c68d4.mp3",
-    "/assets/assets/hexaSort/native/44/44886815-4876-4def-a0a0-9bff913802a1.1d397.mp3",
-    "/assets/assets/hexaSort/native/59/59de8f44-66ca-4431-8004-01a0994de748.908e8.mp3",
-    "/assets/assets/hexaSort/native/5f/5f2ced88-e7c5-4583-a351-574aa0f23d8c.b5b12.mp3",
-    "/assets/assets/hexaSort/native/68/6857f788-fe64-466d-8121-e03f5f319ea8.f89de.mp3",
-    "/assets/assets/hexaSort/native/81/81ee4c07-5300-4ab1-b4c6-755399105082.bb7f0.mp3",
-    "/assets/assets/hexaSort/native/8e/8e8827e5-ec7a-48f0-b733-4367feeb5193.9adb2.mp3",
-    "/assets/assets/hexaSort/native/a5/a5e2e4fd-3771-4ce6-bf3a-94c6f563d614.01cc6.mp3",
-    "/assets/assets/hexaSort/native/c8/c849c697-0d52-4474-92b8-9a6077d8896a.e5521.mp3",
-    "/assets/assets/hexaSort/native/cc/cc62733b-77bd-438e-b7bc-471a1242ba88.8ae9e.mp3",
-    "/assets/assets/hexaSort/native/d2/d290b501-8b82-41f9-9bbb-f4ae9f85b53b.bb7f0.mp3"
-  ],
+  "namespace": "com.nextai.technology.antistress.games.hexaSort",
+  "standaloneUrl": "/games/hexaSort/index.html",
+  "portalHashUrl": "#game=hexaSort",
   "textureAssets": [
+    "/assets/assets/UI_2/native/e3/e391b417-3bdf-44a1-970d-577d12470aec.58067.webp",
     "/assets/assets/hexaSort/native/0a/0a3e126f-bb64-4a28-9a07-313db0497419.af797.webp",
     "/assets/assets/hexaSort/native/1d/1de083878.ccf1f.webp",
     "/assets/assets/hexaSort/native/2c/2cfa0c99-2517-4c3c-a78b-16530775eaab.41e48.webp",
@@ -50,16 +41,792 @@
     "/assets/assets/hexaSort/native/af/af99e48e-a410-4c53-b9e2-7849ec8257b3.646fa.webp",
     "/assets/assets/hexaSort/native/b9/b929cb09-4979-4f71-815c-c28ab9d9bff8.c4acb.webp",
     "/assets/assets/hexaSort/native/cd/cda33da4-7a3d-4a94-98f3-70688bc9d5d9.8e2c1.webp",
-    "/assets/assets/hexaSort/native/ce/ce26da0f-7953-4acf-a602-5f417dac2d45.ca058.webp"
+    "/assets/assets/hexaSort/native/ce/ce26da0f-7953-4acf-a602-5f417dac2d45.ca058.webp",
+    "/assets/assets/hexaSort/native/e8/e8b9ad12-0c7b-4c0c-9f05-58e0a8d5f40a.6fb66.webp",
+    "/assets/assets/hexaSort/native/fb/fb8d3562-2b09-4921-8e5a-d3494f6bc6c6.66f13.webp"
   ],
-  "namespace": "com.nextai.technology.antistress.games.hexaSort",
-  "adTestConfig": {
-    "provider": "Google AdMob Official Test Suite (NextAI Sanitized)",
-    "appId": "ca-app-pub-3940256099942544~3347511713",
-    "bannerUnitId": "ca-app-pub-3940256099942544/6300978111",
-    "interstitialUnitId": "ca-app-pub-3940256099942544/1033173712",
-    "rewardedUnitId": "ca-app-pub-3940256099942544/5224354917",
-    "nativeAdvancedUnitId": "ca-app-pub-3940256099942544/2247696110",
-    "appOpenUnitId": "ca-app-pub-3940256099942544/9257395921"
-  }
+  "audioAssets": [
+    "/assets/assets/hexaSort/native/06/069b32db-580d-4895-8926-7683c1130362.646c1.mp3",
+    "/assets/assets/hexaSort/native/3f/3f22fb0e-f03b-42a1-bf77-8fab9898f107.c68d4.mp3",
+    "/assets/assets/hexaSort/native/44/44886815-4876-4def-a0a0-9bff913802a1.1d397.mp3",
+    "/assets/assets/hexaSort/native/59/59de8f44-66ca-4431-8004-01a0994de748.908e8.mp3",
+    "/assets/assets/hexaSort/native/5f/5f2ced88-e7c5-4583-a351-574aa0f23d8c.b5b12.mp3",
+    "/assets/assets/hexaSort/native/68/6857f788-fe64-466d-8121-e03f5f319ea8.f89de.mp3",
+    "/assets/assets/hexaSort/native/81/81ee4c07-5300-4ab1-b4c6-755399105082.bb7f0.mp3",
+    "/assets/assets/hexaSort/native/8e/8e8827e5-ec7a-48f0-b733-4367feeb5193.9adb2.mp3",
+    "/assets/assets/hexaSort/native/a5/a5e2e4fd-3771-4ce6-bf3a-94c6f563d614.01cc6.mp3",
+    "/assets/assets/hexaSort/native/c8/c849c697-0d52-4474-92b8-9a6077d8896a.e5521.mp3",
+    "/assets/assets/hexaSort/native/cc/cc62733b-77bd-438e-b7bc-471a1242ba88.8ae9e.mp3",
+    "/assets/assets/hexaSort/native/d2/d290b501-8b82-41f9-9bbb-f4ae9f85b53b.bb7f0.mp3",
+    "/assets/assets/hexaSort/native/de/deab6b9e-885f-443a-bc12-bd18edc8319a.a2ee2.mp3"
+  ],
+  "bundleTotalFiles": 117,
+  "iconUrl": "/assets/assets/UI_2/native/e3/e391b417-3bdf-44a1-970d-577d12470aec.58067.webp",
+  "spriteFrames": [
+    {
+      "name": "xx",
+      "rect": {
+        "x": 1,
+        "y": 1,
+        "width": 65,
+        "height": 62
+      },
+      "originalSize": {
+        "width": 67,
+        "height": 64
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/hexaSort/native/2c/2cfa0c99-2517-4c3c-a78b-16530775eaab.41e48.webp"
+    },
+    {
+      "name": "guang",
+      "rect": {
+        "x": 1,
+        "y": 1,
+        "width": 490,
+        "height": 474
+      },
+      "originalSize": {
+        "width": 492,
+        "height": 476
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/hexaSort/native/2c/2cfa0c99-2517-4c3c-a78b-16530775eaab.41e48.webp"
+    },
+    {
+      "name": "nei",
+      "rect": {
+        "x": 1,
+        "y": 1,
+        "width": 406,
+        "height": 267
+      },
+      "originalSize": {
+        "width": 408,
+        "height": 269
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/hexaSort/native/2c/2cfa0c99-2517-4c3c-a78b-16530775eaab.41e48.webp"
+    },
+    {
+      "name": "xt",
+      "rect": {
+        "x": 11,
+        "y": 11,
+        "width": 444,
+        "height": 221
+      },
+      "originalSize": {
+        "width": 465,
+        "height": 242
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/hexaSort/native/2c/2cfa0c99-2517-4c3c-a78b-16530775eaab.41e48.webp"
+    },
+    {
+      "name": "beihou",
+      "rect": {
+        "x": 1,
+        "y": 1,
+        "width": 113,
+        "height": 199
+      },
+      "originalSize": {
+        "width": 115,
+        "height": 201
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/hexaSort/native/2c/2cfa0c99-2517-4c3c-a78b-16530775eaab.41e48.webp"
+    },
+    {
+      "name": "shang",
+      "rect": {
+        "x": 1,
+        "y": 1,
+        "width": 450,
+        "height": 248
+      },
+      "originalSize": {
+        "width": 452,
+        "height": 250
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/hexaSort/native/2c/2cfa0c99-2517-4c3c-a78b-16530775eaab.41e48.webp"
+    },
+    {
+      "name": "popups_title_bg",
+      "rect": {
+        "x": 730,
+        "y": 305,
+        "width": 594,
+        "height": 298
+      },
+      "originalSize": {
+        "width": 594,
+        "height": 298
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/hexaSort/native/1d/1de083878.ccf1f.webp"
+    },
+    {
+      "name": "btn_big_yellow",
+      "rect": {
+        "x": 236,
+        "y": 510,
+        "width": 130,
+        "height": 165
+      },
+      "originalSize": {
+        "width": 130,
+        "height": 165
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/hexaSort/native/1d/1de083878.ccf1f.webp"
+    },
+    {
+      "name": "edge_purple",
+      "rect": {
+        "x": 3,
+        "y": 220,
+        "width": 7,
+        "height": 721
+      },
+      "originalSize": {
+        "width": 7,
+        "height": 721
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/hexaSort/native/1d/1de083878.ccf1f.webp"
+    },
+    {
+      "name": "collect_task_icon_merge",
+      "rect": {
+        "x": 381,
+        "y": 1103,
+        "width": 107,
+        "height": 99
+      },
+      "originalSize": {
+        "width": 107,
+        "height": 99
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/hexaSort/native/1d/1de083878.ccf1f.webp"
+    },
+    {
+      "name": "dialog_title_bg",
+      "rect": {
+        "x": 331,
+        "y": 955,
+        "width": 83,
+        "height": 84
+      },
+      "originalSize": {
+        "width": 83,
+        "height": 84
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/hexaSort/native/1d/1de083878.ccf1f.webp"
+    },
+    {
+      "name": "btn_small_yellow",
+      "rect": {
+        "x": 236,
+        "y": 375,
+        "width": 133,
+        "height": 129
+      },
+      "originalSize": {
+        "width": 133,
+        "height": 129
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/hexaSort/native/1d/1de083878.ccf1f.webp"
+    },
+    {
+      "name": "panel_bg",
+      "rect": {
+        "x": 3,
+        "y": 3,
+        "width": 211,
+        "height": 737
+      },
+      "originalSize": {
+        "width": 211,
+        "height": 737
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/hexaSort/native/1d/1de083878.ccf1f.webp"
+    },
+    {
+      "name": "prop_lock",
+      "rect": {
+        "x": 989,
+        "y": 1072,
+        "width": 64,
+        "height": 71
+      },
+      "originalSize": {
+        "width": 64,
+        "height": 71
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/hexaSort/native/1d/1de083878.ccf1f.webp"
+    },
+    {
+      "name": "icon_prop_hammer",
+      "rect": {
+        "x": 163,
+        "y": 747,
+        "width": 149,
+        "height": 168
+      },
+      "originalSize": {
+        "width": 149,
+        "height": 168
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/hexaSort/native/1d/1de083878.ccf1f.webp"
+    },
+    {
+      "name": "settle_bar_icon_reward",
+      "rect": {
+        "x": 596,
+        "y": 789,
+        "width": 147,
+        "height": 123
+      },
+      "originalSize": {
+        "width": 147,
+        "height": 123
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/hexaSort/native/1d/1de083878.ccf1f.webp"
+    },
+    {
+      "name": "prop_btn_swap",
+      "rect": {
+        "x": 189,
+        "y": 1265,
+        "width": 180,
+        "height": 228
+      },
+      "originalSize": {
+        "width": 180,
+        "height": 228
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/hexaSort/native/1d/1de083878.ccf1f.webp"
+    },
+    {
+      "name": "btn_big_green",
+      "rect": {
+        "x": 889,
+        "y": 1214,
+        "width": 146,
+        "height": 165
+      },
+      "originalSize": {
+        "width": 146,
+        "height": 165
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/hexaSort/native/1d/1de083878.ccf1f.webp"
+    },
+    {
+      "name": "prop_btn_refresh",
+      "rect": {
+        "x": 375,
+        "y": 375,
+        "width": 180,
+        "height": 225
+      },
+      "originalSize": {
+        "width": 180,
+        "height": 225
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/hexaSort/native/1d/1de083878.ccf1f.webp"
+    },
+    {
+      "name": "collect_task_icon_Ice",
+      "rect": {
+        "x": 596,
+        "y": 942,
+        "width": 107,
+        "height": 105
+      },
+      "originalSize": {
+        "width": 107,
+        "height": 105
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/hexaSort/native/1d/1de083878.ccf1f.webp"
+    },
+    {
+      "name": "collect_bar_empty",
+      "rect": {
+        "x": 725,
+        "y": 905,
+        "width": 283,
+        "height": 76
+      },
+      "originalSize": {
+        "width": 283,
+        "height": 76
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/hexaSort/native/1d/1de083878.ccf1f.webp"
+    },
+    {
+      "name": "FONT",
+      "rect": {
+        "x": 3,
+        "y": 905,
+        "width": 354,
+        "height": 227
+      },
+      "originalSize": {
+        "width": 512,
+        "height": 256
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/hexaSort/native/1d/1de083878.ccf1f.webp"
+    },
+    {
+      "name": "eft",
+      "rect": {
+        "x": 636,
+        "y": 1214,
+        "width": 248,
+        "height": 247
+      },
+      "originalSize": {
+        "width": 248,
+        "height": 247
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/hexaSort/native/1d/1de083878.ccf1f.webp"
+    },
+    {
+      "name": "score_icon_planks",
+      "rect": {
+        "x": 606,
+        "y": 438,
+        "width": 113,
+        "height": 111
+      },
+      "originalSize": {
+        "width": 113,
+        "height": 111
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/hexaSort/native/1d/1de083878.ccf1f.webp"
+    },
+    {
+      "name": "prop_num_bg",
+      "rect": {
+        "x": 638,
+        "y": 233,
+        "width": 86,
+        "height": 86
+      },
+      "originalSize": {
+        "width": 86,
+        "height": 86
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/hexaSort/native/1d/1de083878.ccf1f.webp"
+    },
+    {
+      "name": "score_icon_Ice",
+      "rect": {
+        "x": 606,
+        "y": 555,
+        "width": 113,
+        "height": 111
+      },
+      "originalSize": {
+        "width": 113,
+        "height": 111
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/hexaSort/native/1d/1de083878.ccf1f.webp"
+    },
+    {
+      "name": "dialog_bg",
+      "rect": {
+        "x": 705,
+        "y": 1069,
+        "width": 139,
+        "height": 278
+      },
+      "originalSize": {
+        "width": 139,
+        "height": 278
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/hexaSort/native/1d/1de083878.ccf1f.webp"
+    },
+    {
+      "name": "score_icon_merge",
+      "rect": {
+        "x": 603,
+        "y": 672,
+        "width": 121,
+        "height": 111
+      },
+      "originalSize": {
+        "width": 121,
+        "height": 111
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/hexaSort/native/1d/1de083878.ccf1f.webp"
+    },
+    {
+      "name": "popups_score_bg",
+      "rect": {
+        "x": 236,
+        "y": 902,
+        "width": 89,
+        "height": 138
+      },
+      "originalSize": {
+        "width": 89,
+        "height": 138
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/hexaSort/native/1d/1de083878.ccf1f.webp"
+    },
+    {
+      "name": "collect_task_bg",
+      "rect": {
+        "x": 1014,
+        "y": 905,
+        "width": 80,
+        "height": 68
+      },
+      "originalSize": {
+        "width": 80,
+        "height": 68
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/hexaSort/native/1d/1de083878.ccf1f.webp"
+    },
+    {
+      "name": "level_bg",
+      "rect": {
+        "x": 1056,
+        "y": 3,
+        "width": 3,
+        "height": 280
+      },
+      "originalSize": {
+        "width": 3,
+        "height": 280
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/hexaSort/native/1d/1de083878.ccf1f.webp"
+    },
+    {
+      "name": "popups_props_bg",
+      "rect": {
+        "x": 381,
+        "y": 1214,
+        "width": 267,
+        "height": 249
+      },
+      "originalSize": {
+        "width": 267,
+        "height": 249
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/hexaSort/native/1d/1de083878.ccf1f.webp"
+    },
+    {
+      "name": "eft_ collect",
+      "rect": {
+        "x": 337,
+        "y": 747,
+        "width": 253,
+        "height": 202
+      },
+      "originalSize": {
+        "width": 253,
+        "height": 202
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/hexaSort/native/1d/1de083878.ccf1f.webp"
+    },
+    {
+      "name": "guide",
+      "rect": {
+        "x": 236,
+        "y": 1046,
+        "width": 139,
+        "height": 201
+      },
+      "originalSize": {
+        "width": 139,
+        "height": 201
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/hexaSort/native/1d/1de083878.ccf1f.webp"
+    },
+    {
+      "name": "settle_bar_fill",
+      "rect": {
+        "x": 3,
+        "y": 315,
+        "width": 607,
+        "height": 54
+      },
+      "originalSize": {
+        "width": 607,
+        "height": 54
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/hexaSort/native/1d/1de083878.ccf1f.webp"
+    },
+    {
+      "name": "prop_lock_hammer",
+      "rect": {
+        "x": 3,
+        "y": 375,
+        "width": 180,
+        "height": 222
+      },
+      "originalSize": {
+        "width": 180,
+        "height": 222
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/hexaSort/native/1d/1de083878.ccf1f.webp"
+    },
+    {
+      "name": "prop_lock_swap",
+      "rect": {
+        "x": 3,
+        "y": 561,
+        "width": 180,
+        "height": 222
+      },
+      "originalSize": {
+        "width": 180,
+        "height": 222
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/hexaSort/native/1d/1de083878.ccf1f.webp"
+    },
+    {
+      "name": "settle_bar_bg",
+      "rect": {
+        "x": 494,
+        "y": 1103,
+        "width": 96,
+        "height": 73
+      },
+      "originalSize": {
+        "width": 96,
+        "height": 73
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/hexaSort/native/1d/1de083878.ccf1f.webp"
+    },
+    {
+      "name": "prop_btn_hammer",
+      "rect": {
+        "x": 3,
+        "y": 1265,
+        "width": 180,
+        "height": 230
+      },
+      "originalSize": {
+        "width": 180,
+        "height": 230
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/hexaSort/native/1d/1de083878.ccf1f.webp"
+    },
+    {
+      "name": "icon_prop_swap",
+      "rect": {
+        "x": 420,
+        "y": 955,
+        "width": 142,
+        "height": 166
+      },
+      "originalSize": {
+        "width": 142,
+        "height": 166
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/hexaSort/native/1d/1de083878.ccf1f.webp"
+    },
+    {
+      "name": "settle_bar_empty",
+      "rect": {
+        "x": 3,
+        "y": 233,
+        "width": 629,
+        "height": 76
+      },
+      "originalSize": {
+        "width": 629,
+        "height": 76
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/hexaSort/native/1d/1de083878.ccf1f.webp"
+    },
+    {
+      "name": "edge_warning",
+      "rect": {
+        "x": 746,
+        "y": 3,
+        "width": 304,
+        "height": 296
+      },
+      "originalSize": {
+        "width": 304,
+        "height": 296
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/hexaSort/native/1d/1de083878.ccf1f.webp"
+    },
+    {
+      "name": "collect_task_icon_planks",
+      "rect": {
+        "x": 592,
+        "y": 1053,
+        "width": 107,
+        "height": 105
+      },
+      "originalSize": {
+        "width": 107,
+        "height": 105
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/hexaSort/native/1d/1de083878.ccf1f.webp"
+    },
+    {
+      "name": "collect_eft_aperture",
+      "rect": {
+        "x": 998,
+        "y": 991,
+        "width": 75,
+        "height": 76
+      },
+      "originalSize": {
+        "width": 75,
+        "height": 76
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/hexaSort/native/1d/1de083878.ccf1f.webp"
+    },
+    {
+      "name": "collect_bar_fill",
+      "rect": {
+        "x": 709,
+        "y": 987,
+        "width": 283,
+        "height": 76
+      },
+      "originalSize": {
+        "width": 283,
+        "height": 76
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/hexaSort/native/1d/1de083878.ccf1f.webp"
+    },
+    {
+      "name": "btn_small_green",
+      "rect": {
+        "x": 889,
+        "y": 1366,
+        "width": 135,
+        "height": 129
+      },
+      "originalSize": {
+        "width": 135,
+        "height": 129
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/hexaSort/native/1d/1de083878.ccf1f.webp"
+    },
+    {
+      "name": "icon_prop_refresh",
+      "rect": {
+        "x": 3,
+        "y": 747,
+        "width": 154,
+        "height": 150
+      },
+      "originalSize": {
+        "width": 154,
+        "height": 150
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/hexaSort/native/1d/1de083878.ccf1f.webp"
+    },
+    {
+      "name": "prop_lock_refresh",
+      "rect": {
+        "x": 375,
+        "y": 561,
+        "width": 180,
+        "height": 222
+      },
+      "originalSize": {
+        "width": 180,
+        "height": 222
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/hexaSort/native/1d/1de083878.ccf1f.webp"
+    },
+    {
+      "name": "settle_bar_split",
+      "rect": {
+        "x": 730,
+        "y": 220,
+        "width": 7,
+        "height": 60
+      },
+      "originalSize": {
+        "width": 7,
+        "height": 60
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/hexaSort/native/1d/1de083878.ccf1f.webp"
+    },
+    {
+      "name": "icon_video",
+      "rect": {
+        "x": 231,
+        "y": 681,
+        "width": 66,
+        "height": 50
+      },
+      "originalSize": {
+        "width": 66,
+        "height": 50
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/hexaSort/native/1d/1de083878.ccf1f.webp"
+    },
+    {
+      "name": "btn_close",
+      "rect": {
+        "x": 616,
+        "y": 325,
+        "width": 107,
+        "height": 108
+      },
+      "originalSize": {
+        "width": 107,
+        "height": 108
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/hexaSort/native/1d/1de083878.ccf1f.webp"
+    }
+  ]
 }

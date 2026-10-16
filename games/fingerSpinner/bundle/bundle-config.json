@@ -1,17 +1,68 @@
 {
-  "gameCode": "fingerSpinner",
   "playId": 22,
-  "namespace": "com.nextai.technology.antistress.games.fingerSpinner",
-  "sourceBundle": "fingerSpinner",
-  "totalFiles": 5,
-  "textureCount": 1,
-  "audioCount": 1,
-  "jsonCount": 2,
-  "textures": [
+  "code": "fingerSpinner",
+  "bundle": "fingerSpinner",
+  "iconUrl": "/assets/assets/UI_2/native/dc/dcbf8e9a-ac5b-4607-8f45-aa264fcd877c.d2ed8.webp",
+  "textureCount": 2,
+  "audioCount": 6,
+  "spriteFrameCount": 3,
+  "textureAssets": [
+    "/assets/assets/UI_2/native/dc/dcbf8e9a-ac5b-4607-8f45-aa264fcd877c.d2ed8.webp",
     "/assets/assets/fingerSpinner/native/1a/1a06f0a06.1ad87.webp"
   ],
-  "audios": [
-    "/assets/assets/fingerSpinner/native/55/5503ff9f-bc38-42c9-9258-19e873d2623d.d2a58.mp3"
+  "audioAssets": [
+    "/assets/assets/fingerSpinner/native/55/5503ff9f-bc38-42c9-9258-19e873d2623d.d2a58.mp3",
+    "/assets/assets/audio/native/06/060b50f3-a24e-46f0-944f-5e9ec8d70475.93b45.wav",
+    "/assets/assets/audio/native/09/0907ccca-363f-4959-8ceb-b7c6a39f70e8.ada42.wav",
+    "/assets/assets/audio/native/2e/2ea443d5-ad23-43e6-aa80-9dd9f2b30b55.ab05b.mp3",
+    "/assets/assets/audio/native/33/33ac4150-8345-461e-b811-f0df056ef2db.5afeb.wav",
+    "/assets/assets/audio/native/46/468d1e58-8c84-42c5-b338-3f59af5b3493.a6d09.mp3"
   ],
-  "relativeDecompiledBase": "../../../../SOURCE/Decompiled/resources/assets/assets/fingerSpinner"
+  "spriteFrames": [
+    {
+      "name": "beijing",
+      "rect": {
+        "x": 3,
+        "y": 3,
+        "width": 540,
+        "height": 851
+      },
+      "originalSize": {
+        "width": 540,
+        "height": 851
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/fingerSpinner/native/1a/1a06f0a06.1ad87.webp"
+    },
+    {
+      "name": "top1",
+      "rect": {
+        "x": 3,
+        "y": 3,
+        "width": 668,
+        "height": 668
+      },
+      "originalSize": {
+        "width": 668,
+        "height": 668
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/fingerSpinner/native/1a/1a06f0a06.1ad87.webp"
+    },
+    {
+      "name": "top2",
+      "rect": {
+        "x": 3,
+        "y": 677,
+        "width": 214,
+        "height": 215
+      },
+      "originalSize": {
+        "width": 668,
+        "height": 668
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/fingerSpinner/native/1a/1a06f0a06.1ad87.webp"
+    }
+  ]
 }

@@ -1,13 +1,13 @@
 {
-  "gameCode": "detectivePuzzle",
   "playId": 47,
-  "namespace": "com.nextai.technology.antistress.games.detectivePuzzle",
-  "sourceBundle": "detectivePuzzle",
-  "totalFiles": 57,
-  "textureCount": 22,
+  "code": "detectivePuzzle",
+  "bundle": "detectivePuzzle",
+  "iconUrl": "/assets/assets/UI_2/native/82/82017de7-819b-4253-a534-aafc94abafe0.a1c17.webp",
+  "textureCount": 23,
   "audioCount": 10,
-  "jsonCount": 22,
-  "textures": [
+  "spriteFrameCount": 67,
+  "textureAssets": [
+    "/assets/assets/UI_2/native/82/82017de7-819b-4253-a534-aafc94abafe0.a1c17.webp",
     "/assets/assets/detectivePuzzle/native/07/07ae4bd4-0aa9-441e-b564-c6b639015606.95a15.webp",
     "/assets/assets/detectivePuzzle/native/12/1216dd923.ea2fb.webp",
     "/assets/assets/detectivePuzzle/native/14/14488d724.58ab4.webp",
@@ -22,9 +22,16 @@
     "/assets/assets/detectivePuzzle/native/54/546e67a9-4145-4673-b7b9-be94a497047d.bbb97.webp",
     "/assets/assets/detectivePuzzle/native/57/5773940c-1a40-4922-947c-fc7b08e75f4f.acd4f.webp",
     "/assets/assets/detectivePuzzle/native/60/602b589c-bbbf-4a39-925c-558b13003bf0.0addc.webp",
-    "/assets/assets/detectivePuzzle/native/64/64018189-1b34-4d8d-931b-2e202c203636.a5e8c.webp"
+    "/assets/assets/detectivePuzzle/native/64/64018189-1b34-4d8d-931b-2e202c203636.a5e8c.webp",
+    "/assets/assets/detectivePuzzle/native/7d/7d8f9b89-4fd1-4c9f-a3ab-38ec7cded7ca.cea68.png",
+    "/assets/assets/detectivePuzzle/native/80/804a67c1-d193-4ee2-8cd3-fc400becdea1.b88f6.webp",
+    "/assets/assets/detectivePuzzle/native/ab/ab4d4e37-f40b-49c4-bc25-998714348783.8b740.webp",
+    "/assets/assets/detectivePuzzle/native/c7/c784bfc0-a880-4a4f-a4af-e285f3b071e5.5ac9a.webp",
+    "/assets/assets/detectivePuzzle/native/cf/cf28088a-733c-4dfe-abf5-e4512b2bc0d3.77b67.webp",
+    "/assets/assets/detectivePuzzle/native/d9/d91561b5-6d1a-4406-8129-0e1098876adc.ed12f.webp",
+    "/assets/assets/detectivePuzzle/native/e9/e934dc4f-3681-4915-80ae-a9a5506dcb8b.7dc01.webp"
   ],
-  "audios": [
+  "audioAssets": [
     "/assets/assets/detectivePuzzle/native/00/003e92a0-c208-4858-ba4a-b751ecd9af2a.a618b.mp3",
     "/assets/assets/detectivePuzzle/native/1e/1e5099dc-bf42-4acf-8e37-502ff6204921.347d3.mp3",
     "/assets/assets/detectivePuzzle/native/24/249cb02c-323b-42b0-95ed-0e085fdda26c.7449b.mp3",
@@ -36,5 +43,1011 @@
     "/assets/assets/detectivePuzzle/native/c7/c7faf493-0f7b-45ee-8fdc-0d2392483a40.4e03c.mp3",
     "/assets/assets/detectivePuzzle/native/e7/e7b5ab1c-07fb-43d7-8282-2b7f412e693f.fba6d.mp3"
   ],
-  "relativeDecompiledBase": "../../../../SOURCE/Decompiled/resources/assets/assets/detectivePuzzle"
+  "spriteFrames": [
+    {
+      "name": "4",
+      "rect": {
+        "x": 415,
+        "y": 415,
+        "width": 415,
+        "height": 415
+      },
+      "originalSize": {
+        "width": 415,
+        "height": 415
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/detectivePuzzle/native/2f/2f032f8f-8793-4137-8081-cbb4777217bb.3295c.webp"
+    },
+    {
+      "name": "1",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 415,
+        "height": 415
+      },
+      "originalSize": {
+        "width": 415,
+        "height": 415
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/detectivePuzzle/native/2f/2f032f8f-8793-4137-8081-cbb4777217bb.3295c.webp"
+    },
+    {
+      "name": "2",
+      "rect": {
+        "x": 415,
+        "y": 0,
+        "width": 415,
+        "height": 415
+      },
+      "originalSize": {
+        "width": 415,
+        "height": 415
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/detectivePuzzle/native/2f/2f032f8f-8793-4137-8081-cbb4777217bb.3295c.webp"
+    },
+    {
+      "name": "3",
+      "rect": {
+        "x": 0,
+        "y": 415,
+        "width": 415,
+        "height": 415
+      },
+      "originalSize": {
+        "width": 415,
+        "height": 415
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/detectivePuzzle/native/2f/2f032f8f-8793-4137-8081-cbb4777217bb.3295c.webp"
+    },
+    {
+      "name": "19",
+      "rect": {
+        "x": 0,
+        "y": 415,
+        "width": 415,
+        "height": 415
+      },
+      "originalSize": {
+        "width": 415,
+        "height": 415
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/detectivePuzzle/native/24/24c9e5fa-8056-4a03-a8b0-2bf028693390.87a4a.webp"
+    },
+    {
+      "name": "18",
+      "rect": {
+        "x": 415,
+        "y": 0,
+        "width": 415,
+        "height": 415
+      },
+      "originalSize": {
+        "width": 415,
+        "height": 415
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/detectivePuzzle/native/24/24c9e5fa-8056-4a03-a8b0-2bf028693390.87a4a.webp"
+    },
+    {
+      "name": "17",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 415,
+        "height": 415
+      },
+      "originalSize": {
+        "width": 415,
+        "height": 415
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/detectivePuzzle/native/24/24c9e5fa-8056-4a03-a8b0-2bf028693390.87a4a.webp"
+    },
+    {
+      "name": "20",
+      "rect": {
+        "x": 415,
+        "y": 415,
+        "width": 415,
+        "height": 415
+      },
+      "originalSize": {
+        "width": 415,
+        "height": 415
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/detectivePuzzle/native/24/24c9e5fa-8056-4a03-a8b0-2bf028693390.87a4a.webp"
+    },
+    {
+      "name": "img_ribbons_robe",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 540,
+        "height": 519
+      },
+      "originalSize": {
+        "width": 540,
+        "height": 540
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/tictactoe/native/7d/7d8f9b89-4fd1-4c9f-a3ab-38ec7cded7ca.cea68.png"
+    },
+    {
+      "name": "detective_victory",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 302,
+        "height": 67
+      },
+      "originalSize": {
+        "width": 302,
+        "height": 68
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/tictactoe/native/7d/7d8f9b89-4fd1-4c9f-a3ab-38ec7cded7ca.cea68.png"
+    },
+    {
+      "name": "img_flag_robe",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 540,
+        "height": 136
+      },
+      "originalSize": {
+        "width": 540,
+        "height": 136
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/tictactoe/native/7d/7d8f9b89-4fd1-4c9f-a3ab-38ec7cded7ca.cea68.png"
+    },
+    {
+      "name": "detective_lose_base",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 445,
+        "height": 95
+      },
+      "originalSize": {
+        "width": 446,
+        "height": 96
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/tictactoe/native/7d/7d8f9b89-4fd1-4c9f-a3ab-38ec7cded7ca.cea68.png"
+    },
+    {
+      "name": "ani_eft_light",
+      "rect": {
+        "x": 1,
+        "y": 0,
+        "width": 498,
+        "height": 500
+      },
+      "originalSize": {
+        "width": 500,
+        "height": 500
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/tictactoe/native/7d/7d8f9b89-4fd1-4c9f-a3ab-38ec7cded7ca.cea68.png"
+    },
+    {
+      "name": "detective_lose",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 209,
+        "height": 68
+      },
+      "originalSize": {
+        "width": 210,
+        "height": 68
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/tictactoe/native/7d/7d8f9b89-4fd1-4c9f-a3ab-38ec7cded7ca.cea68.png"
+    },
+    {
+      "name": "detective_line",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 210,
+        "height": 4
+      },
+      "originalSize": {
+        "width": 210,
+        "height": 4
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/tictactoe/native/7d/7d8f9b89-4fd1-4c9f-a3ab-38ec7cded7ca.cea68.png"
+    },
+    {
+      "name": "detective_victory_base",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 445,
+        "height": 95
+      },
+      "originalSize": {
+        "width": 446,
+        "height": 96
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/tictactoe/native/7d/7d8f9b89-4fd1-4c9f-a3ab-38ec7cded7ca.cea68.png"
+    },
+    {
+      "name": "font_0",
+      "rect": {
+        "x": 1,
+        "y": 1,
+        "width": 1198,
+        "height": 980
+      },
+      "originalSize": {
+        "width": 1200,
+        "height": 1200
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/detectivePuzzle/native/d9/d91561b5-6d1a-4406-8129-0e1098876adc.ed12f.webp"
+    },
+    {
+      "name": "texture_bg_2",
+      "rect": {
+        "x": 3,
+        "y": 685,
+        "width": 540,
+        "height": 217
+      },
+      "originalSize": {
+        "width": 540,
+        "height": 217
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/detectivePuzzle/native/1a/1a1f577ae.fd34e.webp"
+    },
+    {
+      "name": "2",
+      "rect": {
+        "x": 493,
+        "y": 401,
+        "width": 409,
+        "height": 231
+      },
+      "originalSize": {
+        "width": 409,
+        "height": 231
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/detectivePuzzle/native/1a/1a1f577ae.fd34e.webp"
+    },
+    {
+      "name": "texture_bg_2_desk",
+      "rect": {
+        "x": 908,
+        "y": 387,
+        "width": 88,
+        "height": 101
+      },
+      "originalSize": {
+        "width": 88,
+        "height": 101
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/detectivePuzzle/native/1a/1a1f577ae.fd34e.webp"
+    },
+    {
+      "name": "texture_guide",
+      "rect": {
+        "x": 3,
+        "y": 908,
+        "width": 192,
+        "height": 75
+      },
+      "originalSize": {
+        "width": 192,
+        "height": 75
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/detectivePuzzle/native/1a/1a1f577ae.fd34e.webp"
+    },
+    {
+      "name": "texture_line",
+      "rect": {
+        "x": 288,
+        "y": 1004,
+        "width": 170,
+        "height": 14
+      },
+      "originalSize": {
+        "width": 170,
+        "height": 14
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/detectivePuzzle/native/1a/1a1f577ae.fd34e.webp"
+    },
+    {
+      "name": "texture_deskdiary",
+      "rect": {
+        "x": 201,
+        "y": 908,
+        "width": 202,
+        "height": 70
+      },
+      "originalSize": {
+        "width": 202,
+        "height": 70
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/detectivePuzzle/native/1a/1a1f577ae.fd34e.webp"
+    },
+    {
+      "name": "texture_circle",
+      "rect": {
+        "x": 480,
+        "y": 978,
+        "width": 40,
+        "height": 40
+      },
+      "originalSize": {
+        "width": 40,
+        "height": 40
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/detectivePuzzle/native/1a/1a1f577ae.fd34e.webp"
+    },
+    {
+      "name": "1",
+      "rect": {
+        "x": 549,
+        "y": 638,
+        "width": 409,
+        "height": 230
+      },
+      "originalSize": {
+        "width": 409,
+        "height": 230
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/detectivePuzzle/native/1a/1a1f577ae.fd34e.webp"
+    },
+    {
+      "name": "4",
+      "rect": {
+        "x": 891,
+        "y": 3,
+        "width": 378,
+        "height": 128
+      },
+      "originalSize": {
+        "width": 378,
+        "height": 128
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/detectivePuzzle/native/1a/1a1f577ae.fd34e.webp"
+    },
+    {
+      "name": "icon_detector",
+      "rect": {
+        "x": 3,
+        "y": 3,
+        "width": 484,
+        "height": 676
+      },
+      "originalSize": {
+        "width": 484,
+        "height": 676
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/detectivePuzzle/native/1a/1a1f577ae.fd34e.webp"
+    },
+    {
+      "name": "texture_photoframe_base",
+      "rect": {
+        "x": 464,
+        "y": 1004,
+        "width": 10,
+        "height": 10
+      },
+      "originalSize": {
+        "width": 10,
+        "height": 10
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/detectivePuzzle/native/1a/1a1f577ae.fd34e.webp"
+    },
+    {
+      "name": "1",
+      "rect": {
+        "x": 560,
+        "y": 874,
+        "width": 377,
+        "height": 127
+      },
+      "originalSize": {
+        "width": 377,
+        "height": 127
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/detectivePuzzle/native/1a/1a1f577ae.fd34e.webp"
+    },
+    {
+      "name": "icon_time",
+      "rect": {
+        "x": 491,
+        "y": 908,
+        "width": 55,
+        "height": 57
+      },
+      "originalSize": {
+        "width": 56,
+        "height": 58
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/detectivePuzzle/native/1a/1a1f577ae.fd34e.webp"
+    },
+    {
+      "name": "icon_lose",
+      "rect": {
+        "x": 493,
+        "y": 3,
+        "width": 392,
+        "height": 392
+      },
+      "originalSize": {
+        "width": 392,
+        "height": 392
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/detectivePuzzle/native/1a/1a1f577ae.fd34e.webp"
+    },
+    {
+      "name": "texture_base",
+      "rect": {
+        "x": 409,
+        "y": 908,
+        "width": 76,
+        "height": 64
+      },
+      "originalSize": {
+        "width": 76,
+        "height": 64
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/detectivePuzzle/native/1a/1a1f577ae.fd34e.webp"
+    },
+    {
+      "name": "texture_bg_1",
+      "rect": {
+        "x": 3,
+        "y": 989,
+        "width": 279,
+        "height": 30
+      },
+      "originalSize": {
+        "width": 280,
+        "height": 30
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/detectivePuzzle/native/1a/1a1f577ae.fd34e.webp"
+    },
+    {
+      "name": "texture_line (2)",
+      "rect": {
+        "x": 288,
+        "y": 984,
+        "width": 178,
+        "height": 14
+      },
+      "originalSize": {
+        "width": 178,
+        "height": 14
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/detectivePuzzle/native/1a/1a1f577ae.fd34e.webp"
+    },
+    {
+      "name": "icon_video",
+      "rect": {
+        "x": 526,
+        "y": 971,
+        "width": 39,
+        "height": 28
+      },
+      "originalSize": {
+        "width": 40,
+        "height": 28
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/detectivePuzzle/native/1a/1a1f577ae.fd34e.webp"
+    },
+    {
+      "name": "bg_time",
+      "rect": {
+        "x": 908,
+        "y": 481,
+        "width": 72,
+        "height": 72
+      },
+      "originalSize": {
+        "width": 72,
+        "height": 72
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/detectivePuzzle/native/1a/1a1f577ae.fd34e.webp"
+    },
+    {
+      "name": "2",
+      "rect": {
+        "x": 3,
+        "y": 362,
+        "width": 409,
+        "height": 190
+      },
+      "originalSize": {
+        "width": 409,
+        "height": 190
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/detectivePuzzle/native/12/1216dd923.ea2fb.webp"
+    },
+    {
+      "name": "2",
+      "rect": {
+        "x": 333,
+        "y": 3,
+        "width": 409,
+        "height": 153
+      },
+      "originalSize": {
+        "width": 409,
+        "height": 153
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/detectivePuzzle/native/12/1216dd923.ea2fb.webp"
+    },
+    {
+      "name": "texture_flowerpot",
+      "rect": {
+        "x": 273,
+        "y": 558,
+        "width": 137,
+        "height": 170
+      },
+      "originalSize": {
+        "width": 138,
+        "height": 170
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/detectivePuzzle/native/12/1216dd923.ea2fb.webp"
+    },
+    {
+      "name": "1",
+      "rect": {
+        "x": 416,
+        "y": 613,
+        "width": 399,
+        "height": 160
+      },
+      "originalSize": {
+        "width": 399,
+        "height": 160
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/detectivePuzzle/native/12/1216dd923.ea2fb.webp"
+    },
+    {
+      "name": "btn_tip",
+      "rect": {
+        "x": 671,
+        "y": 321,
+        "width": 216,
+        "height": 206
+      },
+      "originalSize": {
+        "width": 216,
+        "height": 206
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/detectivePuzzle/native/12/1216dd923.ea2fb.webp"
+    },
+    {
+      "name": "icon_finger",
+      "rect": {
+        "x": 3,
+        "y": 828,
+        "width": 158,
+        "height": 185
+      },
+      "originalSize": {
+        "width": 158,
+        "height": 185
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/detectivePuzzle/native/12/1216dd923.ea2fb.webp"
+    },
+    {
+      "name": "3",
+      "rect": {
+        "x": 821,
+        "y": 533,
+        "width": 399,
+        "height": 159
+      },
+      "originalSize": {
+        "width": 399,
+        "height": 159
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/detectivePuzzle/native/12/1216dd923.ea2fb.webp"
+    },
+    {
+      "name": "texture_dialog",
+      "rect": {
+        "x": 273,
+        "y": 734,
+        "width": 134,
+        "height": 161
+      },
+      "originalSize": {
+        "width": 134,
+        "height": 161
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/detectivePuzzle/native/12/1216dd923.ea2fb.webp"
+    },
+    {
+      "name": "3",
+      "rect": {
+        "x": 333,
+        "y": 162,
+        "width": 409,
+        "height": 153
+      },
+      "originalSize": {
+        "width": 409,
+        "height": 153
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/detectivePuzzle/native/12/1216dd923.ea2fb.webp"
+    },
+    {
+      "name": "texture_bg_2_shadow",
+      "rect": {
+        "x": 3,
+        "y": 3,
+        "width": 324,
+        "height": 353
+      },
+      "originalSize": {
+        "width": 324,
+        "height": 353
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/detectivePuzzle/native/12/1216dd923.ea2fb.webp"
+    },
+    {
+      "name": "texture_magnifier",
+      "rect": {
+        "x": 3,
+        "y": 558,
+        "width": 264,
+        "height": 264
+      },
+      "originalSize": {
+        "width": 264,
+        "height": 264
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/detectivePuzzle/native/12/1216dd923.ea2fb.webp"
+    },
+    {
+      "name": "texture_lamp",
+      "rect": {
+        "x": 413,
+        "y": 779,
+        "width": 158,
+        "height": 385
+      },
+      "originalSize": {
+        "width": 158,
+        "height": 386
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/detectivePuzzle/native/12/1216dd923.ea2fb.webp"
+    },
+    {
+      "name": "texture_handle",
+      "rect": {
+        "x": 418,
+        "y": 321,
+        "width": 286,
+        "height": 247
+      },
+      "originalSize": {
+        "width": 286,
+        "height": 248
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/detectivePuzzle/native/12/1216dd923.ea2fb.webp"
+    },
+    {
+      "name": "btn_next",
+      "rect": {
+        "x": 748,
+        "y": 3,
+        "width": 216,
+        "height": 206
+      },
+      "originalSize": {
+        "width": 216,
+        "height": 206
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/detectivePuzzle/native/12/1216dd923.ea2fb.webp"
+    },
+    {
+      "name": "6",
+      "rect": {
+        "x": 415,
+        "y": 0,
+        "width": 415,
+        "height": 415
+      },
+      "originalSize": {
+        "width": 415,
+        "height": 415
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/detectivePuzzle/native/80/804a67c1-d193-4ee2-8cd3-fc400becdea1.b88f6.webp"
+    },
+    {
+      "name": "7",
+      "rect": {
+        "x": 0,
+        "y": 415,
+        "width": 415,
+        "height": 415
+      },
+      "originalSize": {
+        "width": 415,
+        "height": 415
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/detectivePuzzle/native/80/804a67c1-d193-4ee2-8cd3-fc400becdea1.b88f6.webp"
+    },
+    {
+      "name": "8",
+      "rect": {
+        "x": 415,
+        "y": 415,
+        "width": 415,
+        "height": 415
+      },
+      "originalSize": {
+        "width": 415,
+        "height": 415
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/detectivePuzzle/native/80/804a67c1-d193-4ee2-8cd3-fc400becdea1.b88f6.webp"
+    },
+    {
+      "name": "5",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 415,
+        "height": 415
+      },
+      "originalSize": {
+        "width": 415,
+        "height": 415
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/detectivePuzzle/native/80/804a67c1-d193-4ee2-8cd3-fc400becdea1.b88f6.webp"
+    },
+    {
+      "name": "9",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 415,
+        "height": 415
+      },
+      "originalSize": {
+        "width": 415,
+        "height": 415
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/detectivePuzzle/native/64/64018189-1b34-4d8d-931b-2e202c203636.a5e8c.webp"
+    },
+    {
+      "name": "11",
+      "rect": {
+        "x": 0,
+        "y": 415,
+        "width": 415,
+        "height": 415
+      },
+      "originalSize": {
+        "width": 415,
+        "height": 415
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/detectivePuzzle/native/64/64018189-1b34-4d8d-931b-2e202c203636.a5e8c.webp"
+    },
+    {
+      "name": "12",
+      "rect": {
+        "x": 415,
+        "y": 415,
+        "width": 415,
+        "height": 415
+      },
+      "originalSize": {
+        "width": 415,
+        "height": 415
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/detectivePuzzle/native/64/64018189-1b34-4d8d-931b-2e202c203636.a5e8c.webp"
+    },
+    {
+      "name": "10",
+      "rect": {
+        "x": 415,
+        "y": 0,
+        "width": 415,
+        "height": 415
+      },
+      "originalSize": {
+        "width": 415,
+        "height": 415
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/detectivePuzzle/native/64/64018189-1b34-4d8d-931b-2e202c203636.a5e8c.webp"
+    },
+    {
+      "name": "texture_photoframe",
+      "rect": {
+        "x": 3,
+        "y": 3,
+        "width": 162,
+        "height": 179
+      },
+      "originalSize": {
+        "width": 162,
+        "height": 180
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/detectivePuzzle/native/14/14488d724.58ab4.webp"
+    },
+    {
+      "name": "24",
+      "rect": {
+        "x": 415,
+        "y": 415,
+        "width": 415,
+        "height": 415
+      },
+      "originalSize": {
+        "width": 415,
+        "height": 415
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/detectivePuzzle/native/54/546e67a9-4145-4673-b7b9-be94a497047d.bbb97.webp"
+    },
+    {
+      "name": "21",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 415,
+        "height": 415
+      },
+      "originalSize": {
+        "width": 415,
+        "height": 415
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/detectivePuzzle/native/54/546e67a9-4145-4673-b7b9-be94a497047d.bbb97.webp"
+    },
+    {
+      "name": "23",
+      "rect": {
+        "x": 0,
+        "y": 415,
+        "width": 415,
+        "height": 415
+      },
+      "originalSize": {
+        "width": 415,
+        "height": 415
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/detectivePuzzle/native/54/546e67a9-4145-4673-b7b9-be94a497047d.bbb97.webp"
+    },
+    {
+      "name": "22",
+      "rect": {
+        "x": 415,
+        "y": 0,
+        "width": 415,
+        "height": 415
+      },
+      "originalSize": {
+        "width": 415,
+        "height": 415
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/detectivePuzzle/native/54/546e67a9-4145-4673-b7b9-be94a497047d.bbb97.webp"
+    },
+    {
+      "name": "15",
+      "rect": {
+        "x": 0,
+        "y": 415,
+        "width": 415,
+        "height": 415
+      },
+      "originalSize": {
+        "width": 415,
+        "height": 415
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/detectivePuzzle/native/cf/cf28088a-733c-4dfe-abf5-e4512b2bc0d3.77b67.webp"
+    },
+    {
+      "name": "14",
+      "rect": {
+        "x": 415,
+        "y": 0,
+        "width": 415,
+        "height": 415
+      },
+      "originalSize": {
+        "width": 415,
+        "height": 415
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/detectivePuzzle/native/cf/cf28088a-733c-4dfe-abf5-e4512b2bc0d3.77b67.webp"
+    },
+    {
+      "name": "13",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 415,
+        "height": 415
+      },
+      "originalSize": {
+        "width": 415,
+        "height": 415
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/detectivePuzzle/native/cf/cf28088a-733c-4dfe-abf5-e4512b2bc0d3.77b67.webp"
+    },
+    {
+      "name": "16",
+      "rect": {
+        "x": 415,
+        "y": 415,
+        "width": 415,
+        "height": 415
+      },
+      "originalSize": {
+        "width": 415,
+        "height": 415
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/detectivePuzzle/native/cf/cf28088a-733c-4dfe-abf5-e4512b2bc0d3.77b67.webp"
+    }
+  ]
 }

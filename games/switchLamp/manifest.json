@@ -13,29 +13,123 @@
   ],
   "recordType": "switch_count",
   "defaultSort": 34,
-  "defaultUnlocked": false,
+  "defaultUnlocked": true,
   "unlockKeyCost": 46,
   "emoji": "🔌",
+  "paletteIndex": 1,
   "archetype": "Tactile Wall Rocker Switch & Room Lighting Simulator",
   "controls": "Tap the wall switches to toggle warm, neon, and dark room lighting with crisp mechanical clicks",
   "descriptionEn": "Satisfying mechanical rocker switches with authentic spring-click acoustics and room illumination.",
   "descriptionVi": "Trải nghiệm bấm công tắc điện tường với tiếng tách cơ học chân thực và hiệu ứng ánh sáng phòng.",
   "descriptionCn": "清脆墙面照明开关模拟，反复按压享受机械回弹声与灯光切换。",
-  "audioAssets": [
-    "/assets/assets/switchLamp/native/c9/c92fdfc8-9a1e-4cfc-8e7e-955569d11578.990c3.mp3"
-  ],
+  "namespace": "com.nextai.technology.antistress.games.switchLamp",
+  "standaloneUrl": "/games/switchLamp/index.html",
+  "portalHashUrl": "#game=switchLamp",
   "textureAssets": [
+    "/assets/assets/UI_2/native/82/82ab7e11-becb-4e6e-96b8-7d19add1352b.85bc5.webp",
     "/assets/assets/switchLamp/native/12/129506f51.cc141.webp",
     "/assets/assets/switchLamp/native/13/13690d7cb.a519a.webp"
   ],
-  "namespace": "com.nextai.technology.antistress.games.switchLamp",
-  "adTestConfig": {
-    "provider": "Google AdMob Official Test Suite (NextAI Sanitized)",
-    "appId": "ca-app-pub-3940256099942544~3347511713",
-    "bannerUnitId": "ca-app-pub-3940256099942544/6300978111",
-    "interstitialUnitId": "ca-app-pub-3940256099942544/1033173712",
-    "rewardedUnitId": "ca-app-pub-3940256099942544/5224354917",
-    "nativeAdvancedUnitId": "ca-app-pub-3940256099942544/2247696110",
-    "appOpenUnitId": "ca-app-pub-3940256099942544/9257395921"
-  }
+  "audioAssets": [
+    "/assets/assets/switchLamp/native/c9/c92fdfc8-9a1e-4cfc-8e7e-955569d11578.990c3.mp3",
+    "/assets/assets/audio/native/06/060b50f3-a24e-46f0-944f-5e9ec8d70475.93b45.wav",
+    "/assets/assets/audio/native/09/0907ccca-363f-4959-8ceb-b7c6a39f70e8.ada42.wav",
+    "/assets/assets/audio/native/2e/2ea443d5-ad23-43e6-aa80-9dd9f2b30b55.ab05b.mp3",
+    "/assets/assets/audio/native/33/33ac4150-8345-461e-b811-f0df056ef2db.5afeb.wav",
+    "/assets/assets/audio/native/46/468d1e58-8c84-42c5-b338-3f59af5b3493.a6d09.mp3"
+  ],
+  "bundleTotalFiles": 6,
+  "iconUrl": "/assets/assets/UI_2/native/82/82ab7e11-becb-4e6e-96b8-7d19add1352b.85bc5.webp",
+  "spriteFrames": [
+    {
+      "name": "beijing",
+      "rect": {
+        "x": 3,
+        "y": 3,
+        "width": 540,
+        "height": 851
+      },
+      "originalSize": {
+        "width": 540,
+        "height": 851
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/switchLamp/native/13/13690d7cb.a519a.webp"
+    },
+    {
+      "name": "on_en",
+      "rect": {
+        "x": 3,
+        "y": 3,
+        "width": 318,
+        "height": 383
+      },
+      "originalSize": {
+        "width": 318,
+        "height": 383
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/switchLamp/native/13/13690d7cb.a519a.webp"
+    },
+    {
+      "name": "base",
+      "rect": {
+        "x": 3,
+        "y": 3,
+        "width": 750,
+        "height": 748
+      },
+      "originalSize": {
+        "width": 750,
+        "height": 756
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/switchLamp/native/13/13690d7cb.a519a.webp"
+    },
+    {
+      "name": "off",
+      "rect": {
+        "x": 3,
+        "y": 392,
+        "width": 318,
+        "height": 383
+      },
+      "originalSize": {
+        "width": 318,
+        "height": 383
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/switchLamp/native/13/13690d7cb.a519a.webp"
+    },
+    {
+      "name": "on",
+      "rect": {
+        "x": 327,
+        "y": 3,
+        "width": 318,
+        "height": 383
+      },
+      "originalSize": {
+        "width": 318,
+        "height": 383
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/switchLamp/native/13/13690d7cb.a519a.webp"
+    },
+    {
+      "name": "off_en",
+      "rect": {
+        "x": 392,
+        "y": 327,
+        "width": 318,
+        "height": 383
+      },
+      "originalSize": {
+        "width": 318,
+        "height": 383
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/switchLamp/native/13/13690d7cb.a519a.webp"
+    }
+  ]
 }

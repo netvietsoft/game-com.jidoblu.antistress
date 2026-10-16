@@ -12,14 +12,27 @@
   ],
   "recordType": "piece_count",
   "defaultSort": 27,
-  "defaultUnlocked": false,
+  "defaultUnlocked": true,
   "unlockKeyCost": 3,
   "emoji": "🎧",
+  "paletteIndex": 4,
   "archetype": "12-Pad Electronic Launchpad & Scratch Turntable Mixer",
   "controls": "Tap the 12 neon beat/synth pads, scratch the vinyl turntable, and adjust BPM/pitch",
   "descriptionEn": "Electronic DJ launchpad and vinyl scratch turntable powered by 91 multi-track beat loops and WebAudio synth pads.",
   "descriptionVi": "Bàn DJ 12 phím neon kết hợp đĩa than xoay và bộ trộn âm thanh điện tử sống động.",
   "descriptionCn": "DJ黑胶搓盘与12键电子音乐打击垫，内置真实律动音轨与频谱可视化。",
+  "namespace": "com.nextai.technology.antistress.games.musicLaunchpad",
+  "standaloneUrl": "/games/musicLaunchpad/index.html",
+  "portalHashUrl": "#game=musicLaunchpad",
+  "textureAssets": [
+    "/assets/assets/UI_2/native/a9/a995ceaf-4569-487d-bb69-f3dec9a7dbed.63db3.webp",
+    "/assets/assets/musicDisc/native/06/06512833-6df0-42fc-82d1-cbfc27a96852.f3383.webp",
+    "/assets/assets/musicDisc/native/16/16599be8e.b9317.webp",
+    "/assets/assets/musicDisc/native/6d/6dd47326-9877-4fd7-95dc-c1e66bca0b81.d86c4.webp",
+    "/assets/assets/musicDisc/native/77/77884da9-91f7-4911-b6c1-242591c69754.b2660.webp",
+    "/assets/assets/musicDisc/native/7d/7d8f9b89-4fd1-4c9f-a3ab-38ec7cded7ca.cea68.png",
+    "/assets/assets/musicDisc/native/cc/ccfa16f1-4085-4b1d-b55f-8e3710396b7d.bc981.webp"
+  ],
   "audioAssets": [
     "/assets/assets/musicDisc/native/00/0059dcba-5b7f-4dcf-afbc-5a4d1806a613.bd70b.mp3",
     "/assets/assets/musicDisc/native/01/01a92bcb-2460-4a19-a382-96251c8b2578.2fb2f.mp3",
@@ -32,24 +45,299 @@
     "/assets/assets/musicDisc/native/12/122c9ff1-f5a3-4352-97d5-b4ceb2e8cb06.f9675.mp3",
     "/assets/assets/musicDisc/native/17/17959959-98b2-4640-8a2a-960ce14a7a38.51f84.mp3",
     "/assets/assets/musicDisc/native/1a/1aa51b89-c177-4964-9701-2d86b485e4b0.69782.mp3",
-    "/assets/assets/musicDisc/native/1c/1c45f8e3-392c-493e-aaa9-4c362d77032a.85350.mp3"
+    "/assets/assets/musicDisc/native/1c/1c45f8e3-392c-493e-aaa9-4c362d77032a.85350.mp3",
+    "/assets/assets/musicDisc/native/1c/1c666dbc-34fe-4302-a924-d8864564c9e3.8a7bc.mp3",
+    "/assets/assets/musicDisc/native/1d/1d26c7cd-31cb-41a4-a9e4-10b038baf38a.982e9.mp3",
+    "/assets/assets/musicDisc/native/20/20e6f904-a40f-4c6a-b5f3-cccd699232ac.53f45.mp3",
+    "/assets/assets/musicDisc/native/22/22b43be0-6fc2-4691-9cd7-345d17fe8f99.cc198.mp3",
+    "/assets/assets/musicDisc/native/29/29fb23b2-5aaf-4c7e-8513-10cead70f88a.b1220.mp3",
+    "/assets/assets/musicDisc/native/2e/2eee1338-f08a-4af9-9a83-ba172d608f37.ebfa4.mp3",
+    "/assets/assets/musicDisc/native/2f/2f198ddd-1671-497f-a4fb-824636952614.6fb60.mp3",
+    "/assets/assets/musicDisc/native/2f/2f5bb499-ff14-4b12-ba45-f7679ca0a02a.82c0c.mp3",
+    "/assets/assets/musicDisc/native/2f/2fc931eb-11cb-4269-bc92-4e3a9ae36548.22318.mp3",
+    "/assets/assets/musicDisc/native/3a/3a0f8bce-cdd1-4b2e-a563-7d925035654f.90ad3.mp3",
+    "/assets/assets/musicDisc/native/3d/3d265955-12f6-45bf-b64b-13b2f5db61f2.fb083.mp3",
+    "/assets/assets/musicDisc/native/3e/3e60223c-4ecb-40df-b28d-341e75c1c605.4403e.mp3",
+    "/assets/assets/musicDisc/native/41/4133b6b1-3c22-4f8f-8846-ba05d386106e.295e0.mp3",
+    "/assets/assets/musicDisc/native/43/43c9101e-6c07-4e23-8162-5a17be22115e.4273a.mp3",
+    "/assets/assets/musicDisc/native/49/4992743f-b10f-4dda-8214-087126e4687f.64c8a.mp3",
+    "/assets/assets/musicDisc/native/4c/4c06a8f6-b40c-4bc3-aec3-5e26b9e6d0c8.a44e3.mp3",
+    "/assets/assets/musicDisc/native/4c/4c63a5bd-4b16-4461-8fae-b04859828006.d1c5e.mp3",
+    "/assets/assets/musicDisc/native/53/5317ef99-19a6-4681-a25f-707ce1fbdea3.d73e3.mp3",
+    "/assets/assets/musicDisc/native/53/53a21e9e-ae9c-4c90-9935-40129ccc2894.5bc34.mp3",
+    "/assets/assets/musicDisc/native/53/53ed3882-c5b2-4fd8-b7f6-999116a20936.ff8aa.mp3",
+    "/assets/assets/musicDisc/native/56/5653b850-aaca-4abf-99c8-46d34e1478b9.da80e.mp3",
+    "/assets/assets/musicDisc/native/56/56c5e9f8-57da-448f-8c93-625cba03895d.d50fe.mp3",
+    "/assets/assets/musicDisc/native/57/571c8358-be82-4d46-896b-5aa90ae9a724.35274.mp3",
+    "/assets/assets/musicDisc/native/57/57cd26b2-03c0-4681-b6ff-8e212f5c8f80.6a25d.mp3",
+    "/assets/assets/musicDisc/native/5d/5d14920d-de87-40bb-bc31-c1bf874784f0.23e84.mp3",
+    "/assets/assets/musicDisc/native/5d/5db774bc-74ae-489d-b760-0b948f06261a.2a836.mp3",
+    "/assets/assets/musicDisc/native/65/650c34c0-ef69-429e-91c8-1ec3195b45f1.9671e.mp3",
+    "/assets/assets/musicDisc/native/66/667351e4-b49a-45d8-b630-451e86c7b018.019ba.mp3",
+    "/assets/assets/musicDisc/native/69/69018c94-f4d4-4cb3-8cce-9ecce0f3c0ae.c7ec7.mp3",
+    "/assets/assets/musicDisc/native/6a/6ae148da-86ee-42cd-9705-257e72c4a181.b015a.mp3",
+    "/assets/assets/musicDisc/native/76/763911cf-8527-4340-aa42-5f8b4f244bdd.10813.mp3",
+    "/assets/assets/musicDisc/native/78/7831eafd-7997-4200-bc03-1151c1004266.f691f.mp3",
+    "/assets/assets/musicDisc/native/79/793afe0a-efdd-4f02-a905-a4e8d5ca2975.d02d4.mp3",
+    "/assets/assets/musicDisc/native/7a/7abac85f-98a8-40a1-b3e9-6fa07efa1d5a.859c8.mp3",
+    "/assets/assets/musicDisc/native/7d/7d9fa118-7cca-4734-91ff-bcc5ad8bb644.58951.mp3",
+    "/assets/assets/musicDisc/native/81/8179fab8-f26a-476f-8199-1a9f9df1efa9.dbf45.mp3",
+    "/assets/assets/musicDisc/native/85/85a58083-87bd-4ae9-953c-313a307922a8.f92c5.mp3",
+    "/assets/assets/musicDisc/native/85/85f87b64-bf60-49a2-ab69-f19d3f4d5fa2.4527e.mp3",
+    "/assets/assets/musicDisc/native/88/888dab03-eb8e-45b9-befa-246c7d0cbfd8.9e415.mp3",
+    "/assets/assets/musicDisc/native/8b/8b3a4f5d-4847-4940-9637-280b11b31577.aaf95.mp3",
+    "/assets/assets/musicDisc/native/8b/8bee699a-61fe-4f6c-9f63-5bd5badcfb5d.2f08d.mp3",
+    "/assets/assets/musicDisc/native/8c/8c7f023a-702c-4878-a933-7cfdd8c31954.b781e.mp3",
+    "/assets/assets/musicDisc/native/8d/8df8251d-6720-4fe2-8368-f2c1fa6b611f.1cfee.mp3",
+    "/assets/assets/musicDisc/native/90/90dbb494-a47e-4f90-ac64-90ae0a6d02fb.f42a0.mp3",
+    "/assets/assets/musicDisc/native/91/9157bb53-20b0-436a-886b-599f6b4a09bc.1d648.mp3",
+    "/assets/assets/musicDisc/native/93/939e0077-5393-4e10-90e1-aa3441ad55ed.a337e.mp3",
+    "/assets/assets/musicDisc/native/98/985b8f7f-a56c-4637-a16c-a6d900aecf45.1b4d0.mp3",
+    "/assets/assets/musicDisc/native/9c/9c84f793-f00f-4bc5-9a20-c4540221b32b.1a5ae.mp3",
+    "/assets/assets/musicDisc/native/9c/9c88ecd1-6b65-4a3b-a627-d3d43f3f016f.0b05a.mp3",
+    "/assets/assets/musicDisc/native/9c/9cdc6466-4464-453b-8ff0-a850df71e659.a1a22.mp3",
+    "/assets/assets/musicDisc/native/9d/9d8a87cf-3283-48f8-a097-d71732361ece.9781d.mp3",
+    "/assets/assets/musicDisc/native/9d/9df6613c-ca8d-45d9-971d-4c5fbcf69b47.5d2f3.mp3",
+    "/assets/assets/musicDisc/native/a4/a4a2fd40-644a-47ba-9109-2715e267b20b.678a8.mp3",
+    "/assets/assets/musicDisc/native/a4/a4c2e122-f268-4a40-b704-ac919c26175e.a4a6c.mp3",
+    "/assets/assets/musicDisc/native/aa/aae93330-62bc-4c7b-8c62-27bef27b0800.747a8.mp3",
+    "/assets/assets/musicDisc/native/b0/b09a0c14-76ea-4109-b6bf-f0c785f4055c.f27b1.mp3",
+    "/assets/assets/musicDisc/native/b1/b1e59a8e-b720-402b-a3ab-5d29ebe8fd28.6e9d1.mp3",
+    "/assets/assets/musicDisc/native/b2/b29ecb76-2298-41bc-84ea-e9082109f861.1fbe2.mp3",
+    "/assets/assets/musicDisc/native/b6/b6cb475d-8f4b-48a2-ad13-5f675f4b3803.2e24b.mp3",
+    "/assets/assets/musicDisc/native/ba/baa4bd6a-218c-4a0f-aa28-e7cb57d73c5a.7284c.mp3",
+    "/assets/assets/musicDisc/native/ba/bab03701-fd90-47a8-9aa7-175ed5c48512.74527.mp3",
+    "/assets/assets/musicDisc/native/bd/bd29bc02-fa91-4109-b7e2-26a6d4b10062.81b71.mp3",
+    "/assets/assets/musicDisc/native/c3/c398525e-9bc7-4295-b21d-ae5907dd7df1.c260b.mp3",
+    "/assets/assets/musicDisc/native/cd/cd3c5171-9599-4cf8-8ac6-b9ce61592d1a.d5005.mp3",
+    "/assets/assets/musicDisc/native/d2/d23f2135-d3f2-457c-806d-7fdae232d5b4.85cc8.mp3",
+    "/assets/assets/musicDisc/native/d3/d3338203-23c8-4287-9e7c-b193e8f493ba.7bfe1.mp3",
+    "/assets/assets/musicDisc/native/d8/d8136176-a745-43fc-bda8-23de17dc8775.5d4d0.mp3",
+    "/assets/assets/musicDisc/native/d8/d8b90696-0a39-4761-8190-de0b2a3d3252.82616.mp3",
+    "/assets/assets/musicDisc/native/d8/d8bc6d1d-7899-4397-b9e8-164431c54da3.5d24f.mp3",
+    "/assets/assets/musicDisc/native/dc/dc7b1ace-9592-4f6a-bf14-ff77b2d1b382.2b6d1.mp3",
+    "/assets/assets/musicDisc/native/dd/ddb28456-849f-4f4e-84f8-466e2e3eb3a1.1a312.mp3",
+    "/assets/assets/musicDisc/native/e6/e6954706-8734-4517-bb5a-984c64926645.ff15c.mp3",
+    "/assets/assets/musicDisc/native/ed/ed48f331-f05b-4474-846d-03fdc2d07d65.6899c.mp3",
+    "/assets/assets/musicDisc/native/f0/f0c02e1f-fa90-4d18-b0df-50d884763d4c.aed97.mp3",
+    "/assets/assets/musicDisc/native/f3/f3f3236d-7e0b-4e0a-8a6f-e7df44b8b327.5c3d0.mp3",
+    "/assets/assets/musicDisc/native/f5/f56a0b1c-4a92-4dde-b1a0-4469aed91b55.71ae4.mp3",
+    "/assets/assets/musicDisc/native/f6/f6317c79-92ae-46ab-a8b2-4b35ec2f9711.1a9fa.mp3",
+    "/assets/assets/musicDisc/native/f8/f85eb18f-0c9f-4c37-a1a1-7d3029c53a47.1aeb1.mp3",
+    "/assets/assets/musicDisc/native/fe/fe8dfed3-2cdf-4eac-b9b4-be34157a82af.fc2f6.mp3"
   ],
-  "textureAssets": [
-    "/assets/assets/musicDisc/native/06/06512833-6df0-42fc-82d1-cbfc27a96852.f3383.webp",
-    "/assets/assets/musicDisc/native/16/16599be8e.b9317.webp",
-    "/assets/assets/musicDisc/native/6d/6dd47326-9877-4fd7-95dc-c1e66bca0b81.d86c4.webp",
-    "/assets/assets/musicDisc/native/77/77884da9-91f7-4911-b6c1-242591c69754.b2660.webp",
-    "/assets/assets/musicDisc/native/7d/7d8f9b89-4fd1-4c9f-a3ab-38ec7cded7ca.cea68.png",
-    "/assets/assets/musicDisc/native/cc/ccfa16f1-4085-4b1d-b55f-8e3710396b7d.bc981.webp"
-  ],
-  "namespace": "com.nextai.technology.antistress.games.musicLaunchpad",
-  "adTestConfig": {
-    "provider": "Google AdMob Official Test Suite (NextAI Sanitized)",
-    "appId": "ca-app-pub-3940256099942544~3347511713",
-    "bannerUnitId": "ca-app-pub-3940256099942544/6300978111",
-    "interstitialUnitId": "ca-app-pub-3940256099942544/1033173712",
-    "rewardedUnitId": "ca-app-pub-3940256099942544/5224354917",
-    "nativeAdvancedUnitId": "ca-app-pub-3940256099942544/2247696110",
-    "appOpenUnitId": "ca-app-pub-3940256099942544/9257395921"
-  }
+  "bundleTotalFiles": 200,
+  "iconUrl": "/assets/assets/UI_2/native/a9/a995ceaf-4569-487d-bb69-f3dec9a7dbed.63db3.webp",
+  "spriteFrames": [
+    {
+      "name": "blue2",
+      "rect": {
+        "x": 3,
+        "y": 3,
+        "width": 338,
+        "height": 338
+      },
+      "originalSize": {
+        "width": 338,
+        "height": 338
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/musicDisc/native/16/16599be8e.b9317.webp"
+    },
+    {
+      "name": "button-focus",
+      "rect": {
+        "x": 347,
+        "y": 517,
+        "width": 276,
+        "height": 80
+      },
+      "originalSize": {
+        "width": 276,
+        "height": 80
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/musicDisc/native/16/16599be8e.b9317.webp"
+    },
+    {
+      "name": "yellow2",
+      "rect": {
+        "x": 3,
+        "y": 347,
+        "width": 338,
+        "height": 338
+      },
+      "originalSize": {
+        "width": 338,
+        "height": 338
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/musicDisc/native/16/16599be8e.b9317.webp"
+    },
+    {
+      "name": "purple1",
+      "rect": {
+        "x": 347,
+        "y": 347,
+        "width": 164,
+        "height": 164
+      },
+      "originalSize": {
+        "width": 164,
+        "height": 164
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/musicDisc/native/16/16599be8e.b9317.webp"
+    },
+    {
+      "name": "blue1",
+      "rect": {
+        "x": 629,
+        "y": 414,
+        "width": 164,
+        "height": 164
+      },
+      "originalSize": {
+        "width": 164,
+        "height": 164
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/musicDisc/native/16/16599be8e.b9317.webp"
+    },
+    {
+      "name": "purple2",
+      "rect": {
+        "x": 347,
+        "y": 3,
+        "width": 338,
+        "height": 338
+      },
+      "originalSize": {
+        "width": 338,
+        "height": 338
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/musicDisc/native/16/16599be8e.b9317.webp"
+    },
+    {
+      "name": "button-defualt",
+      "rect": {
+        "x": 517,
+        "y": 347,
+        "width": 167,
+        "height": 61
+      },
+      "originalSize": {
+        "width": 167,
+        "height": 61
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/musicDisc/native/16/16599be8e.b9317.webp"
+    },
+    {
+      "name": "black",
+      "rect": {
+        "x": 629,
+        "y": 584,
+        "width": 164,
+        "height": 164
+      },
+      "originalSize": {
+        "width": 164,
+        "height": 164
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/musicDisc/native/16/16599be8e.b9317.webp"
+    },
+    {
+      "name": "yellow1",
+      "rect": {
+        "x": 347,
+        "y": 603,
+        "width": 164,
+        "height": 164
+      },
+      "originalSize": {
+        "width": 164,
+        "height": 164
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/musicDisc/native/16/16599be8e.b9317.webp"
+    },
+    {
+      "name": "g3",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 675,
+        "height": 1468
+      },
+      "originalSize": {
+        "width": 675,
+        "height": 1500
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/musicDisc/native/06/06512833-6df0-42fc-82d1-cbfc27a96852.f3383.webp"
+    },
+    {
+      "name": "g1",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 749,
+        "height": 1294
+      },
+      "originalSize": {
+        "width": 750,
+        "height": 1294
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/musicDisc/native/06/06512833-6df0-42fc-82d1-cbfc27a96852.f3383.webp"
+    },
+    {
+      "name": "g2",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 675,
+        "height": 1468
+      },
+      "originalSize": {
+        "width": 675,
+        "height": 1500
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/musicDisc/native/06/06512833-6df0-42fc-82d1-cbfc27a96852.f3383.webp"
+    },
+    {
+      "name": "bg",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 744,
+        "height": 744
+      },
+      "originalSize": {
+        "width": 744,
+        "height": 744
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/musicDisc/native/06/06512833-6df0-42fc-82d1-cbfc27a96852.f3383.webp"
+    },
+    {
+      "name": "beijing",
+      "rect": {
+        "x": 3,
+        "y": 3,
+        "width": 540,
+        "height": 851
+      },
+      "originalSize": {
+        "width": 540,
+        "height": 851
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/resources/native/16/164db102b.460f7.webp"
+    }
+  ]
 }

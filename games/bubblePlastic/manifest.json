@@ -13,28 +13,827 @@
   ],
   "recordType": "press_count",
   "defaultSort": 24,
-  "defaultUnlocked": false,
+  "defaultUnlocked": true,
   "unlockKeyCost": 3,
   "emoji": "📦",
+  "paletteIndex": 0,
   "archetype": "Plastic Air Bubble Sheet Popping ASMR Simulator",
   "controls": "Tap individual air bubbles or swipe across the plastic sheet for rapid-fire pops",
   "descriptionEn": "61 sheets of crisp plastic bubble wrap with realistic air-pocket pop acoustics and chain-swipe mode.",
   "descriptionVi": "61 tấm màng xốp hơi với tiếng nổ lách tách cực kỳ thư giãn khi chạm hoặc vuốt nhanh.",
   "descriptionCn": "61张真实感充气泡泡膜，支持单点按压与滑动连环捏爆ASMR。",
-  "audioAssets": [
-    "/assets/assets/bubblePlastic/native/f0/f029e31e-d9e8-455c-bfea-f7926002f3de.57bce.mp3"
-  ],
+  "namespace": "com.nextai.technology.antistress.games.bubblePlastic",
+  "standaloneUrl": "/games/bubblePlastic/index.html",
+  "portalHashUrl": "#game=bubblePlastic",
   "textureAssets": [
+    "/assets/assets/UI_2/native/9d/9df26ea7-2ca6-4685-89e1-b10132f63683.5cfd2.webp",
     "/assets/assets/bubblePlastic/native/16/1667d5382.8994b.webp"
   ],
-  "namespace": "com.nextai.technology.antistress.games.bubblePlastic",
-  "adTestConfig": {
-    "provider": "Google AdMob Official Test Suite (NextAI Sanitized)",
-    "appId": "ca-app-pub-3940256099942544~3347511713",
-    "bannerUnitId": "ca-app-pub-3940256099942544/6300978111",
-    "interstitialUnitId": "ca-app-pub-3940256099942544/1033173712",
-    "rewardedUnitId": "ca-app-pub-3940256099942544/5224354917",
-    "nativeAdvancedUnitId": "ca-app-pub-3940256099942544/2247696110",
-    "appOpenUnitId": "ca-app-pub-3940256099942544/9257395921"
-  }
+  "audioAssets": [
+    "/assets/assets/bubblePlastic/native/f0/f029e31e-d9e8-455c-bfea-f7926002f3de.57bce.mp3",
+    "/assets/assets/audio/native/06/060b50f3-a24e-46f0-944f-5e9ec8d70475.93b45.wav",
+    "/assets/assets/audio/native/09/0907ccca-363f-4959-8ceb-b7c6a39f70e8.ada42.wav",
+    "/assets/assets/audio/native/2e/2ea443d5-ad23-43e6-aa80-9dd9f2b30b55.ab05b.mp3",
+    "/assets/assets/audio/native/33/33ac4150-8345-461e-b811-f0df056ef2db.5afeb.wav",
+    "/assets/assets/audio/native/46/468d1e58-8c84-42c5-b338-3f59af5b3493.a6d09.mp3"
+  ],
+  "bundleTotalFiles": 70,
+  "iconUrl": "/assets/assets/UI_2/native/9d/9df26ea7-2ca6-4685-89e1-b10132f63683.5cfd2.webp",
+  "spriteFrames": [
+    {
+      "name": "P10a",
+      "rect": {
+        "x": 485,
+        "y": 262,
+        "width": 77,
+        "height": 78
+      },
+      "originalSize": {
+        "width": 86,
+        "height": 86
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/bubblePlastic/native/16/1667d5382.8994b.webp"
+    },
+    {
+      "name": "P7a",
+      "rect": {
+        "x": 819,
+        "y": 334,
+        "width": 86,
+        "height": 59
+      },
+      "originalSize": {
+        "width": 86,
+        "height": 86
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/bubblePlastic/native/16/1667d5382.8994b.webp"
+    },
+    {
+      "name": "P4",
+      "rect": {
+        "x": 3,
+        "y": 771,
+        "width": 82,
+        "height": 83
+      },
+      "originalSize": {
+        "width": 86,
+        "height": 86
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/bubblePlastic/native/16/1667d5382.8994b.webp"
+    },
+    {
+      "name": "P23",
+      "rect": {
+        "x": 569,
+        "y": 432,
+        "width": 69,
+        "height": 83
+      },
+      "originalSize": {
+        "width": 86,
+        "height": 86
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/bubblePlastic/native/16/1667d5382.8994b.webp"
+    },
+    {
+      "name": "P20",
+      "rect": {
+        "x": 530,
+        "y": 770,
+        "width": 72,
+        "height": 68
+      },
+      "originalSize": {
+        "width": 86,
+        "height": 86
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/bubblePlastic/native/16/1667d5382.8994b.webp"
+    },
+    {
+      "name": "P5",
+      "rect": {
+        "x": 740,
+        "y": 259,
+        "width": 86,
+        "height": 69
+      },
+      "originalSize": {
+        "width": 86,
+        "height": 86
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/bubblePlastic/native/16/1667d5382.8994b.webp"
+    },
+    {
+      "name": "P12",
+      "rect": {
+        "x": 660,
+        "y": 178,
+        "width": 74,
+        "height": 84
+      },
+      "originalSize": {
+        "width": 86,
+        "height": 86
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/bubblePlastic/native/16/1667d5382.8994b.webp"
+    },
+    {
+      "name": "P4a",
+      "rect": {
+        "x": 91,
+        "y": 771,
+        "width": 82,
+        "height": 83
+      },
+      "originalSize": {
+        "width": 86,
+        "height": 86
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/bubblePlastic/native/16/1667d5382.8994b.webp"
+    },
+    {
+      "name": "P18a",
+      "rect": {
+        "x": 749,
+        "y": 89,
+        "width": 82,
+        "height": 79
+      },
+      "originalSize": {
+        "width": 86,
+        "height": 86
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/bubblePlastic/native/16/1667d5382.8994b.webp"
+    },
+    {
+      "name": "P19",
+      "rect": {
+        "x": 569,
+        "y": 350,
+        "width": 78,
+        "height": 76
+      },
+      "originalSize": {
+        "width": 86,
+        "height": 86
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/bubblePlastic/native/16/1667d5382.8994b.webp"
+    },
+    {
+      "name": "BG1",
+      "rect": {
+        "x": 3,
+        "y": 3,
+        "width": 476,
+        "height": 762
+      },
+      "originalSize": {
+        "width": 476,
+        "height": 762
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/bubblePlastic/native/16/1667d5382.8994b.webp"
+    },
+    {
+      "name": "P2a",
+      "rect": {
+        "x": 717,
+        "y": 646,
+        "width": 72,
+        "height": 72
+      },
+      "originalSize": {
+        "width": 86,
+        "height": 86
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/bubblePlastic/native/16/1667d5382.8994b.webp"
+    },
+    {
+      "name": "P15",
+      "rect": {
+        "x": 485,
+        "y": 89,
+        "width": 82,
+        "height": 81
+      },
+      "originalSize": {
+        "width": 86,
+        "height": 86
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/bubblePlastic/native/16/1667d5382.8994b.webp"
+    },
+    {
+      "name": "paopao1",
+      "rect": {
+        "x": 442,
+        "y": 771,
+        "width": 82,
+        "height": 82
+      },
+      "originalSize": {
+        "width": 82,
+        "height": 83
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/bubblePlastic/native/16/1667d5382.8994b.webp"
+    },
+    {
+      "name": "P10",
+      "rect": {
+        "x": 485,
+        "y": 345,
+        "width": 77,
+        "height": 78
+      },
+      "originalSize": {
+        "width": 86,
+        "height": 86
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/bubblePlastic/native/16/1667d5382.8994b.webp"
+    },
+    {
+      "name": "P17",
+      "rect": {
+        "x": 729,
+        "y": 334,
+        "width": 70,
+        "height": 84
+      },
+      "originalSize": {
+        "width": 86,
+        "height": 86
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/bubblePlastic/native/16/1667d5382.8994b.webp"
+    },
+    {
+      "name": "P16a",
+      "rect": {
+        "x": 485,
+        "y": 176,
+        "width": 80,
+        "height": 83
+      },
+      "originalSize": {
+        "width": 86,
+        "height": 86
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/bubblePlastic/native/16/1667d5382.8994b.webp"
+    },
+    {
+      "name": "P15a",
+      "rect": {
+        "x": 662,
+        "y": 3,
+        "width": 81,
+        "height": 81
+      },
+      "originalSize": {
+        "width": 86,
+        "height": 86
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/bubblePlastic/native/16/1667d5382.8994b.webp"
+    },
+    {
+      "name": "P14a",
+      "rect": {
+        "x": 574,
+        "y": 175,
+        "width": 79,
+        "height": 80
+      },
+      "originalSize": {
+        "width": 86,
+        "height": 86
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/bubblePlastic/native/16/1667d5382.8994b.webp"
+    },
+    {
+      "name": "P8a",
+      "rect": {
+        "x": 485,
+        "y": 3,
+        "width": 80,
+        "height": 84
+      },
+      "originalSize": {
+        "width": 86,
+        "height": 86
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/bubblePlastic/native/16/1667d5382.8994b.webp"
+    },
+    {
+      "name": "P11",
+      "rect": {
+        "x": 634,
+        "y": 540,
+        "width": 59,
+        "height": 83
+      },
+      "originalSize": {
+        "width": 86,
+        "height": 86
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/bubblePlastic/native/16/1667d5382.8994b.webp"
+    },
+    {
+      "name": "P16",
+      "rect": {
+        "x": 573,
+        "y": 89,
+        "width": 80,
+        "height": 83
+      },
+      "originalSize": {
+        "width": 86,
+        "height": 86
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/bubblePlastic/native/16/1667d5382.8994b.webp"
+    },
+    {
+      "name": "P6",
+      "rect": {
+        "x": 575,
+        "y": 3,
+        "width": 80,
+        "height": 81
+      },
+      "originalSize": {
+        "width": 86,
+        "height": 86
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/bubblePlastic/native/16/1667d5382.8994b.webp"
+    },
+    {
+      "name": "P24a",
+      "rect": {
+        "x": 485,
+        "y": 686,
+        "width": 72,
+        "height": 76
+      },
+      "originalSize": {
+        "width": 86,
+        "height": 86
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/bubblePlastic/native/16/1667d5382.8994b.webp"
+    },
+    {
+      "name": "P21",
+      "rect": {
+        "x": 560,
+        "y": 521,
+        "width": 68,
+        "height": 81
+      },
+      "originalSize": {
+        "width": 86,
+        "height": 86
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/bubblePlastic/native/16/1667d5382.8994b.webp"
+    },
+    {
+      "name": "P2",
+      "rect": {
+        "x": 637,
+        "y": 688,
+        "width": 72,
+        "height": 72
+      },
+      "originalSize": {
+        "width": 86,
+        "height": 86
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/bubblePlastic/native/16/1667d5382.8994b.webp"
+    },
+    {
+      "name": "P1a",
+      "rect": {
+        "x": 795,
+        "y": 671,
+        "width": 72,
+        "height": 72
+      },
+      "originalSize": {
+        "width": 86,
+        "height": 86
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/bubblePlastic/native/16/1667d5382.8994b.webp"
+    },
+    {
+      "name": "P17a",
+      "rect": {
+        "x": 653,
+        "y": 360,
+        "width": 70,
+        "height": 84
+      },
+      "originalSize": {
+        "width": 86,
+        "height": 86
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/bubblePlastic/native/16/1667d5382.8994b.webp"
+    },
+    {
+      "name": "P3a",
+      "rect": {
+        "x": 729,
+        "y": 410,
+        "width": 84,
+        "height": 68
+      },
+      "originalSize": {
+        "width": 86,
+        "height": 86
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/bubblePlastic/native/16/1667d5382.8994b.webp"
+    },
+    {
+      "name": "P3",
+      "rect": {
+        "x": 644,
+        "y": 450,
+        "width": 84,
+        "height": 68
+      },
+      "originalSize": {
+        "width": 86,
+        "height": 86
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/bubblePlastic/native/16/1667d5382.8994b.webp"
+    },
+    {
+      "name": "P14",
+      "rect": {
+        "x": 747,
+        "y": 174,
+        "width": 79,
+        "height": 80
+      },
+      "originalSize": {
+        "width": 86,
+        "height": 86
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/bubblePlastic/native/16/1667d5382.8994b.webp"
+    },
+    {
+      "name": "P11a",
+      "rect": {
+        "x": 637,
+        "y": 766,
+        "width": 59,
+        "height": 83
+      },
+      "originalSize": {
+        "width": 86,
+        "height": 86
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/bubblePlastic/native/16/1667d5382.8994b.webp"
+    },
+    {
+      "name": "P7",
+      "rect": {
+        "x": 819,
+        "y": 426,
+        "width": 86,
+        "height": 59
+      },
+      "originalSize": {
+        "width": 86,
+        "height": 86
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/bubblePlastic/native/16/1667d5382.8994b.webp"
+    },
+    {
+      "name": "P12a",
+      "rect": {
+        "x": 574,
+        "y": 260,
+        "width": 74,
+        "height": 84
+      },
+      "originalSize": {
+        "width": 86,
+        "height": 86
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/bubblePlastic/native/16/1667d5382.8994b.webp"
+    },
+    {
+      "name": "P22a",
+      "rect": {
+        "x": 563,
+        "y": 686,
+        "width": 68,
+        "height": 78
+      },
+      "originalSize": {
+        "width": 86,
+        "height": 86
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/bubblePlastic/native/16/1667d5382.8994b.webp"
+    },
+    {
+      "name": "P22",
+      "rect": {
+        "x": 799,
+        "y": 597,
+        "width": 68,
+        "height": 78
+      },
+      "originalSize": {
+        "width": 86,
+        "height": 86
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/bubblePlastic/native/16/1667d5382.8994b.webp"
+    },
+    {
+      "name": "P9",
+      "rect": {
+        "x": 723,
+        "y": 484,
+        "width": 73,
+        "height": 74
+      },
+      "originalSize": {
+        "width": 86,
+        "height": 86
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/bubblePlastic/native/16/1667d5382.8994b.webp"
+    },
+    {
+      "name": "P5a",
+      "rect": {
+        "x": 654,
+        "y": 268,
+        "width": 86,
+        "height": 69
+      },
+      "originalSize": {
+        "width": 86,
+        "height": 86
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/bubblePlastic/native/16/1667d5382.8994b.webp"
+    },
+    {
+      "name": "P8",
+      "rect": {
+        "x": 355,
+        "y": 771,
+        "width": 81,
+        "height": 84
+      },
+      "originalSize": {
+        "width": 86,
+        "height": 86
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/bubblePlastic/native/16/1667d5382.8994b.webp"
+    },
+    {
+      "name": "P9a",
+      "rect": {
+        "x": 803,
+        "y": 518,
+        "width": 73,
+        "height": 74
+      },
+      "originalSize": {
+        "width": 86,
+        "height": 86
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/bubblePlastic/native/16/1667d5382.8994b.webp"
+    },
+    {
+      "name": "P1",
+      "rect": {
+        "x": 715,
+        "y": 724,
+        "width": 72,
+        "height": 72
+      },
+      "originalSize": {
+        "width": 86,
+        "height": 86
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/bubblePlastic/native/16/1667d5382.8994b.webp"
+    },
+    {
+      "name": "P23a",
+      "rect": {
+        "x": 485,
+        "y": 510,
+        "width": 69,
+        "height": 83
+      },
+      "originalSize": {
+        "width": 86,
+        "height": 86
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/bubblePlastic/native/16/1667d5382.8994b.webp"
+    },
+    {
+      "name": "P21a",
+      "rect": {
+        "x": 485,
+        "y": 599,
+        "width": 68,
+        "height": 81
+      },
+      "originalSize": {
+        "width": 86,
+        "height": 86
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/bubblePlastic/native/16/1667d5382.8994b.webp"
+    },
+    {
+      "name": "P19a",
+      "rect": {
+        "x": 485,
+        "y": 428,
+        "width": 78,
+        "height": 76
+      },
+      "originalSize": {
+        "width": 86,
+        "height": 86
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/bubblePlastic/native/16/1667d5382.8994b.webp"
+    },
+    {
+      "name": "P25a",
+      "rect": {
+        "x": 723,
+        "y": 563,
+        "width": 70,
+        "height": 77
+      },
+      "originalSize": {
+        "width": 86,
+        "height": 86
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/bubblePlastic/native/16/1667d5382.8994b.webp"
+    },
+    {
+      "name": "P13a",
+      "rect": {
+        "x": 179,
+        "y": 771,
+        "width": 82,
+        "height": 83
+      },
+      "originalSize": {
+        "width": 86,
+        "height": 86
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/bubblePlastic/native/16/1667d5382.8994b.webp"
+    },
+    {
+      "name": "P24",
+      "rect": {
+        "x": 559,
+        "y": 608,
+        "width": 72,
+        "height": 76
+      },
+      "originalSize": {
+        "width": 86,
+        "height": 86
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/bubblePlastic/native/16/1667d5382.8994b.webp"
+    },
+    {
+      "name": "P25",
+      "rect": {
+        "x": 641,
+        "y": 605,
+        "width": 70,
+        "height": 77
+      },
+      "originalSize": {
+        "width": 86,
+        "height": 86
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/bubblePlastic/native/16/1667d5382.8994b.webp"
+    },
+    {
+      "name": "P6a",
+      "rect": {
+        "x": 749,
+        "y": 3,
+        "width": 80,
+        "height": 81
+      },
+      "originalSize": {
+        "width": 86,
+        "height": 86
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/bubblePlastic/native/16/1667d5382.8994b.webp"
+    },
+    {
+      "name": "P13",
+      "rect": {
+        "x": 267,
+        "y": 771,
+        "width": 82,
+        "height": 83
+      },
+      "originalSize": {
+        "width": 86,
+        "height": 86
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/bubblePlastic/native/16/1667d5382.8994b.webp"
+    },
+    {
+      "name": "P20a",
+      "rect": {
+        "x": 793,
+        "y": 749,
+        "width": 72,
+        "height": 68
+      },
+      "originalSize": {
+        "width": 86,
+        "height": 86
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/bubblePlastic/native/16/1667d5382.8994b.webp"
+    },
+    {
+      "name": "P18",
+      "rect": {
+        "x": 662,
+        "y": 90,
+        "width": 82,
+        "height": 79
+      },
+      "originalSize": {
+        "width": 86,
+        "height": 86
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/bubblePlastic/native/16/1667d5382.8994b.webp"
+    },
+    {
+      "name": "beijing",
+      "rect": {
+        "x": 3,
+        "y": 3,
+        "width": 540,
+        "height": 851
+      },
+      "originalSize": {
+        "width": 540,
+        "height": 851
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/resources/native/16/164db102b.460f7.webp"
+    }
+  ]
 }

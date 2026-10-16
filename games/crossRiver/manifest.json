@@ -12,30 +12,274 @@
   ],
   "recordType": "level",
   "defaultSort": 32,
-  "defaultUnlocked": false,
+  "defaultUnlocked": true,
   "unlockKeyCost": 28,
   "emoji": "🚣",
+  "paletteIndex": 2,
   "archetype": "Classic River Crossing Boat Logic Puzzle",
   "controls": "Tap passengers to load/unload the boat, then tap ROW BOAT to cross without forbidden pairings",
   "descriptionEn": "Solve the classic Wolf, Sheep, and Cabbage river crossing riddle and the Midnight Torch Bridge puzzle!",
   "descriptionVi": "Giải bài toán kinh điển đưa Sói, Cừu và Bắp Cải qua sông an toàn trên chiếc thuyền nhỏ.",
   "descriptionCn": "经典狼羊菜过河逻辑解谜，合理安排船只载客顺序安全渡河。",
-  "audioAssets": [
-    "/assets/assets/crossRiver/native/5e/5e650cf4-e288-43b2-a0ed-6bc13011242a.8f892.mp3"
-  ],
+  "namespace": "com.nextai.technology.antistress.games.crossRiver",
+  "standaloneUrl": "/games/crossRiver/index.html",
+  "portalHashUrl": "#game=crossRiver",
   "textureAssets": [
+    "/assets/assets/UI_2/native/0d/0da38c3e-78ae-446f-bdc3-b1047f8cb4aa.1a771.webp",
     "/assets/assets/crossRiver/native/1a/1a188ab8a.3ce2c.webp",
     "/assets/assets/crossRiver/native/7d/7d8f9b89-4fd1-4c9f-a3ab-38ec7cded7ca.cea68.png",
     "/assets/assets/crossRiver/native/b4/b45b8c77-f747-4f3e-9b17-cfb468d86adb.8172a.webp"
   ],
-  "namespace": "com.nextai.technology.antistress.games.crossRiver",
-  "adTestConfig": {
-    "provider": "Google AdMob Official Test Suite (NextAI Sanitized)",
-    "appId": "ca-app-pub-3940256099942544~3347511713",
-    "bannerUnitId": "ca-app-pub-3940256099942544/6300978111",
-    "interstitialUnitId": "ca-app-pub-3940256099942544/1033173712",
-    "rewardedUnitId": "ca-app-pub-3940256099942544/5224354917",
-    "nativeAdvancedUnitId": "ca-app-pub-3940256099942544/2247696110",
-    "appOpenUnitId": "ca-app-pub-3940256099942544/9257395921"
-  }
+  "audioAssets": [
+    "/assets/assets/crossRiver/native/5e/5e650cf4-e288-43b2-a0ed-6bc13011242a.8f892.mp3",
+    "/assets/assets/audio/native/06/060b50f3-a24e-46f0-944f-5e9ec8d70475.93b45.wav",
+    "/assets/assets/audio/native/09/0907ccca-363f-4959-8ceb-b7c6a39f70e8.ada42.wav",
+    "/assets/assets/audio/native/2e/2ea443d5-ad23-43e6-aa80-9dd9f2b30b55.ab05b.mp3",
+    "/assets/assets/audio/native/33/33ac4150-8345-461e-b811-f0df056ef2db.5afeb.wav",
+    "/assets/assets/audio/native/46/468d1e58-8c84-42c5-b338-3f59af5b3493.a6d09.mp3"
+  ],
+  "bundleTotalFiles": 12,
+  "iconUrl": "/assets/assets/UI_2/native/0d/0da38c3e-78ae-446f-bdc3-b1047f8cb4aa.1a771.webp",
+  "spriteFrames": [
+    {
+      "name": "正确",
+      "rect": {
+        "x": 3,
+        "y": 3,
+        "width": 514,
+        "height": 187
+      },
+      "originalSize": {
+        "width": 514,
+        "height": 187
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/crossRiver/native/1a/1a188ab8a.3ce2c.webp"
+    },
+    {
+      "name": "欧狼",
+      "rect": {
+        "x": 780,
+        "y": 108,
+        "width": 219,
+        "height": 104
+      },
+      "originalSize": {
+        "width": 219,
+        "height": 104
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/crossRiver/native/1a/1a188ab8a.3ce2c.webp"
+    },
+    {
+      "name": "木船",
+      "rect": {
+        "x": 523,
+        "y": 107,
+        "width": 225,
+        "height": 251
+      },
+      "originalSize": {
+        "width": 225,
+        "height": 251
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/crossRiver/native/1a/1a188ab8a.3ce2c.webp"
+    },
+    {
+      "name": "农夫",
+      "rect": {
+        "x": 780,
+        "y": 218,
+        "width": 88,
+        "height": 185
+      },
+      "originalSize": {
+        "width": 88,
+        "height": 185
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/crossRiver/native/1a/1a188ab8a.3ce2c.webp"
+    },
+    {
+      "name": "影子",
+      "rect": {
+        "x": 523,
+        "y": 3,
+        "width": 304,
+        "height": 98
+      },
+      "originalSize": {
+        "width": 308,
+        "height": 101
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/crossRiver/native/1a/1a188ab8a.3ce2c.webp"
+    },
+    {
+      "name": "狼",
+      "rect": {
+        "x": 347,
+        "y": 196,
+        "width": 120,
+        "height": 155
+      },
+      "originalSize": {
+        "width": 120,
+        "height": 156
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/crossRiver/native/1a/1a188ab8a.3ce2c.webp"
+    },
+    {
+      "name": "通用牧羊女",
+      "rect": {
+        "x": 833,
+        "y": 3,
+        "width": 99,
+        "height": 188
+      },
+      "originalSize": {
+        "width": 99,
+        "height": 188
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/crossRiver/native/1a/1a188ab8a.3ce2c.webp"
+    },
+    {
+      "name": "×",
+      "rect": {
+        "x": 469,
+        "y": 338,
+        "width": 101,
+        "height": 101
+      },
+      "originalSize": {
+        "width": 101,
+        "height": 101
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/crossRiver/native/1a/1a188ab8a.3ce2c.webp"
+    },
+    {
+      "name": "羊",
+      "rect": {
+        "x": 343,
+        "y": 322,
+        "width": 107,
+        "height": 120
+      },
+      "originalSize": {
+        "width": 109,
+        "height": 121
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/crossRiver/native/1a/1a188ab8a.3ce2c.webp"
+    },
+    {
+      "name": "牛",
+      "rect": {
+        "x": 780,
+        "y": 312,
+        "width": 175,
+        "height": 150
+      },
+      "originalSize": {
+        "width": 177,
+        "height": 151
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/crossRiver/native/1a/1a188ab8a.3ce2c.webp"
+    },
+    {
+      "name": "肉",
+      "rect": {
+        "x": 140,
+        "y": 399,
+        "width": 103,
+        "height": 67
+      },
+      "originalSize": {
+        "width": 103,
+        "height": 67
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/crossRiver/native/1a/1a188ab8a.3ce2c.webp"
+    },
+    {
+      "name": "欧羊",
+      "rect": {
+        "x": 3,
+        "y": 357,
+        "width": 120,
+        "height": 131
+      },
+      "originalSize": {
+        "width": 120,
+        "height": 131
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/crossRiver/native/1a/1a188ab8a.3ce2c.webp"
+    },
+    {
+      "name": "通用猎人",
+      "rect": {
+        "x": 182,
+        "y": 196,
+        "width": 85,
+        "height": 159
+      },
+      "originalSize": {
+        "width": 85,
+        "height": 159
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/crossRiver/native/1a/1a188ab8a.3ce2c.webp"
+    },
+    {
+      "name": "木船影子",
+      "rect": {
+        "x": 3,
+        "y": 196,
+        "width": 155,
+        "height": 173
+      },
+      "originalSize": {
+        "width": 155,
+        "height": 173
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/crossRiver/native/1a/1a188ab8a.3ce2c.webp"
+    },
+    {
+      "name": "菜",
+      "rect": {
+        "x": 182,
+        "y": 287,
+        "width": 155,
+        "height": 106
+      },
+      "originalSize": {
+        "width": 155,
+        "height": 106
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/crossRiver/native/1a/1a188ab8a.3ce2c.webp"
+    },
+    {
+      "name": "地面",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 900,
+        "height": 1080
+      },
+      "originalSize": {
+        "width": 900,
+        "height": 1080
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/crossRiver/native/b4/b45b8c77-f747-4f3e-9b17-cfb468d86adb.8172a.webp"
+    }
+  ]
 }

@@ -1,19 +1,385 @@
 {
-  "gameCode": "mazeRuler",
   "playId": 33,
-  "namespace": "com.nextai.technology.antistress.games.mazeRuler",
-  "sourceBundle": "mazeRuler",
-  "totalFiles": 42,
-  "textureCount": 3,
-  "audioCount": 1,
-  "jsonCount": 34,
-  "textures": [
+  "code": "mazeRuler",
+  "bundle": "mazeRuler",
+  "iconUrl": "/assets/assets/UI_2/native/ad/ad085111-dc55-4792-891d-4793acb749f6.a5c54.webp",
+  "textureCount": 4,
+  "audioCount": 6,
+  "spriteFrameCount": 24,
+  "textureAssets": [
+    "/assets/assets/UI_2/native/ad/ad085111-dc55-4792-891d-4793acb749f6.a5c54.webp",
     "/assets/assets/mazeRuler/native/15/15fab4520.9dc34.webp",
     "/assets/assets/mazeRuler/native/1b/1b892bad9.444b4.webp",
     "/assets/assets/mazeRuler/native/f9/f9c103f1-5c7a-4210-8700-47e7f8f2205c.7ac97.webp"
   ],
-  "audios": [
-    "/assets/assets/mazeRuler/native/48/488ad4fe-1679-4c4e-a253-1c9fa33550a8.fc8d2.mp3"
+  "audioAssets": [
+    "/assets/assets/mazeRuler/native/48/488ad4fe-1679-4c4e-a253-1c9fa33550a8.fc8d2.mp3",
+    "/assets/assets/audio/native/06/060b50f3-a24e-46f0-944f-5e9ec8d70475.93b45.wav",
+    "/assets/assets/audio/native/09/0907ccca-363f-4959-8ceb-b7c6a39f70e8.ada42.wav",
+    "/assets/assets/audio/native/2e/2ea443d5-ad23-43e6-aa80-9dd9f2b30b55.ab05b.mp3",
+    "/assets/assets/audio/native/33/33ac4150-8345-461e-b811-f0df056ef2db.5afeb.wav",
+    "/assets/assets/audio/native/46/468d1e58-8c84-42c5-b338-3f59af5b3493.a6d09.mp3"
   ],
-  "relativeDecompiledBase": "../../../../SOURCE/Decompiled/resources/assets/assets/mazeRuler"
+  "spriteFrames": [
+    {
+      "name": "metal ball",
+      "rect": {
+        "x": 157,
+        "y": 821,
+        "width": 114,
+        "height": 114
+      },
+      "originalSize": {
+        "width": 114,
+        "height": 114
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/mazeRuler/native/15/15fab4520.9dc34.webp"
+    },
+    {
+      "name": "scroll_04",
+      "rect": {
+        "x": 3,
+        "y": 317,
+        "width": 264,
+        "height": 252
+      },
+      "originalSize": {
+        "width": 264,
+        "height": 252
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/mazeRuler/native/15/15fab4520.9dc34.webp"
+    },
+    {
+      "name": "scroll_01",
+      "rect": {
+        "x": 3,
+        "y": 575,
+        "width": 240,
+        "height": 240
+      },
+      "originalSize": {
+        "width": 240,
+        "height": 240
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/mazeRuler/native/15/15fab4520.9dc34.webp"
+    },
+    {
+      "name": "hole_dead",
+      "rect": {
+        "x": 249,
+        "y": 730,
+        "width": 85,
+        "height": 85
+      },
+      "originalSize": {
+        "width": 85,
+        "height": 85
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/mazeRuler/native/15/15fab4520.9dc34.webp"
+    },
+    {
+      "name": "scroll_02",
+      "rect": {
+        "x": 3,
+        "y": 3,
+        "width": 308,
+        "height": 340
+      },
+      "originalSize": {
+        "width": 308,
+        "height": 340
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/mazeRuler/native/15/15fab4520.9dc34.webp"
+    },
+    {
+      "name": "Portal entrance",
+      "rect": {
+        "x": 277,
+        "y": 821,
+        "width": 68,
+        "height": 70
+      },
+      "originalSize": {
+        "width": 68,
+        "height": 70
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/mazeRuler/native/15/15fab4520.9dc34.webp"
+    },
+    {
+      "name": "scroll_05",
+      "rect": {
+        "x": 273,
+        "y": 317,
+        "width": 316,
+        "height": 36
+      },
+      "originalSize": {
+        "width": 316,
+        "height": 36
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/mazeRuler/native/15/15fab4520.9dc34.webp"
+    },
+    {
+      "name": "Portal exit",
+      "rect": {
+        "x": 277,
+        "y": 897,
+        "width": 67,
+        "height": 67
+      },
+      "originalSize": {
+        "width": 67,
+        "height": 67
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/mazeRuler/native/15/15fab4520.9dc34.webp"
+    },
+    {
+      "name": "hole_win",
+      "rect": {
+        "x": 249,
+        "y": 639,
+        "width": 85,
+        "height": 87
+      },
+      "originalSize": {
+        "width": 85,
+        "height": 87
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/mazeRuler/native/15/15fab4520.9dc34.webp"
+    },
+    {
+      "name": "btn_01",
+      "rect": {
+        "x": 3,
+        "y": 821,
+        "width": 148,
+        "height": 148
+      },
+      "originalSize": {
+        "width": 148,
+        "height": 148
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/mazeRuler/native/15/15fab4520.9dc34.webp"
+    },
+    {
+      "name": "plank_03",
+      "rect": {
+        "x": 3,
+        "y": 3,
+        "width": 420,
+        "height": 800
+      },
+      "originalSize": {
+        "width": 420,
+        "height": 800
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/mazeRuler/native/1b/1b892bad9.444b4.webp"
+    },
+    {
+      "name": "shadow_04",
+      "rect": {
+        "x": 269,
+        "y": 1779,
+        "width": 220,
+        "height": 222
+      },
+      "originalSize": {
+        "width": 220,
+        "height": 222
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/mazeRuler/native/1b/1b892bad9.444b4.webp"
+    },
+    {
+      "name": "plank_01",
+      "rect": {
+        "x": 470,
+        "y": 1273,
+        "width": 416,
+        "height": 416
+      },
+      "originalSize": {
+        "width": 416,
+        "height": 416
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/mazeRuler/native/1b/1b892bad9.444b4.webp"
+    },
+    {
+      "name": "plank_04",
+      "rect": {
+        "x": 3,
+        "y": 429,
+        "width": 792,
+        "height": 412
+      },
+      "originalSize": {
+        "width": 792,
+        "height": 412
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/mazeRuler/native/1b/1b892bad9.444b4.webp"
+    },
+    {
+      "name": "shadow_02",
+      "rect": {
+        "x": 495,
+        "y": 1695,
+        "width": 182,
+        "height": 300
+      },
+      "originalSize": {
+        "width": 182,
+        "height": 300
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/mazeRuler/native/1b/1b892bad9.444b4.webp"
+    },
+    {
+      "name": "plank_05",
+      "rect": {
+        "x": 3,
+        "y": 1779,
+        "width": 260,
+        "height": 260
+      },
+      "originalSize": {
+        "width": 260,
+        "height": 260
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/mazeRuler/native/1b/1b892bad9.444b4.webp"
+    },
+    {
+      "name": "board_up",
+      "rect": {
+        "x": 3,
+        "y": 1313,
+        "width": 460,
+        "height": 460
+      },
+      "originalSize": {
+        "width": 460,
+        "height": 460
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/mazeRuler/native/1b/1b892bad9.444b4.webp"
+    },
+    {
+      "name": "plank_02",
+      "rect": {
+        "x": 470,
+        "y": 847,
+        "width": 420,
+        "height": 420
+      },
+      "originalSize": {
+        "width": 420,
+        "height": 420
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/mazeRuler/native/1b/1b892bad9.444b4.webp"
+    },
+    {
+      "name": "board_down",
+      "rect": {
+        "x": 3,
+        "y": 847,
+        "width": 460,
+        "height": 461
+      },
+      "originalSize": {
+        "width": 460,
+        "height": 461
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/mazeRuler/native/1b/1b892bad9.444b4.webp"
+    },
+    {
+      "name": "shadow",
+      "rect": {
+        "x": 809,
+        "y": 3,
+        "width": 170,
+        "height": 60
+      },
+      "originalSize": {
+        "width": 170,
+        "height": 60
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/mazeRuler/native/1b/1b892bad9.444b4.webp"
+    },
+    {
+      "name": "shadow_06",
+      "rect": {
+        "x": 809,
+        "y": 179,
+        "width": 102,
+        "height": 51
+      },
+      "originalSize": {
+        "width": 102,
+        "height": 51
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/mazeRuler/native/1b/1b892bad9.444b4.webp"
+    },
+    {
+      "name": "shadow_05",
+      "rect": {
+        "x": 875,
+        "y": 3,
+        "width": 100,
+        "height": 17
+      },
+      "originalSize": {
+        "width": 100,
+        "height": 17
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/mazeRuler/native/1b/1b892bad9.444b4.webp"
+    },
+    {
+      "name": "shadow_03",
+      "rect": {
+        "x": 683,
+        "y": 1695,
+        "width": 218,
+        "height": 217
+      },
+      "originalSize": {
+        "width": 218,
+        "height": 217
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/mazeRuler/native/1b/1b892bad9.444b4.webp"
+    },
+    {
+      "name": "msg_gravity",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 697,
+        "height": 332
+      },
+      "originalSize": {
+        "width": 697,
+        "height": 332
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/mazeRuler/native/f9/f9c103f1-5c7a-4210-8700-47e7f8f2205c.7ac97.webp"
+    }
+  ]
 }

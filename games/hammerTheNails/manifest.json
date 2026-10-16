@@ -13,21 +13,20 @@
   ],
   "recordType": "press_count",
   "defaultSort": 36,
-  "defaultUnlocked": false,
+  "defaultUnlocked": true,
   "unlockKeyCost": 66,
   "emoji": "🔨",
+  "paletteIndex": 6,
   "archetype": "Rhythmic Carpenter Hammer Nail-Driving Challenge",
   "controls": "Tap anywhere right as a protruding nail passes underneath the hammer head",
   "descriptionEn": "Drive iron nails flush into moving oak planks with rhythmic hammer strikes and spark combos!",
   "descriptionVi": "Canh chuẩn nhịp gõ búa đóng ngập từng chiếc đinh sắt vào thanh gỗ đang di chuyển.",
   "descriptionCn": "节奏钉钉子挑战，看准时机挥动铁锤将木板上的铁钉一击砸平。",
-  "audioAssets": [
-    "/assets/assets/hammerTheNails/native/3e/3eb1bce0-fa48-4c1e-bf95-c4655b0e9300.d27b6.mp3",
-    "/assets/assets/hammerTheNails/native/6a/6a58fde4-5938-4cee-8b47-33131e0e9ac9.a618b.mp3",
-    "/assets/assets/hammerTheNails/native/6e/6e3ef140-5c14-4140-87c8-7a1f4d98b7ef.520c2.mp3",
-    "/assets/assets/hammerTheNails/native/e0/e0a97234-d7ee-40de-82bc-bd0f356fa290.81e5d.mp3"
-  ],
+  "namespace": "com.nextai.technology.antistress.games.hammerTheNails",
+  "standaloneUrl": "/games/hammerTheNails/index.html",
+  "portalHashUrl": "#game=hammerTheNails",
   "textureAssets": [
+    "/assets/assets/UI_2/native/ae/ae86eb4a-a766-4146-90ff-0a338d7ebdfa.3e57e.webp",
     "/assets/assets/hammerTheNails/native/10/106817b1-8474-4e36-818a-61ef4c27f8c8.02fd1.webp",
     "/assets/assets/hammerTheNails/native/15/15ad2bfc-4fc9-487e-9c0b-3b30d579f9e0.9f76c.webp",
     "/assets/assets/hammerTheNails/native/1f/1f2e78f2-e58a-4b6e-bc09-008eb9313f5b.d2b8e.webp",
@@ -41,14 +40,196 @@
     "/assets/assets/hammerTheNails/native/e3/e37dbbb3-569c-40f4-8f8b-c06dc37d917c.d2c06.webp",
     "/assets/assets/hammerTheNails/native/f3/f39f2002-cd80-46ea-9c38-343fd2438764.9ae24.webp"
   ],
-  "namespace": "com.nextai.technology.antistress.games.hammerTheNails",
-  "adTestConfig": {
-    "provider": "Google AdMob Official Test Suite (NextAI Sanitized)",
-    "appId": "ca-app-pub-3940256099942544~3347511713",
-    "bannerUnitId": "ca-app-pub-3940256099942544/6300978111",
-    "interstitialUnitId": "ca-app-pub-3940256099942544/1033173712",
-    "rewardedUnitId": "ca-app-pub-3940256099942544/5224354917",
-    "nativeAdvancedUnitId": "ca-app-pub-3940256099942544/2247696110",
-    "appOpenUnitId": "ca-app-pub-3940256099942544/9257395921"
-  }
+  "audioAssets": [
+    "/assets/assets/hammerTheNails/native/3e/3eb1bce0-fa48-4c1e-bf95-c4655b0e9300.d27b6.mp3",
+    "/assets/assets/hammerTheNails/native/6a/6a58fde4-5938-4cee-8b47-33131e0e9ac9.a618b.mp3",
+    "/assets/assets/hammerTheNails/native/6e/6e3ef140-5c14-4140-87c8-7a1f4d98b7ef.520c2.mp3",
+    "/assets/assets/hammerTheNails/native/e0/e0a97234-d7ee-40de-82bc-bd0f356fa290.81e5d.mp3",
+    "/assets/assets/audio/native/06/060b50f3-a24e-46f0-944f-5e9ec8d70475.93b45.wav",
+    "/assets/assets/audio/native/09/0907ccca-363f-4959-8ceb-b7c6a39f70e8.ada42.wav"
+  ],
+  "bundleTotalFiles": 36,
+  "iconUrl": "/assets/assets/UI_2/native/ae/ae86eb4a-a766-4146-90ff-0a338d7ebdfa.3e57e.webp",
+  "spriteFrames": [
+    {
+      "name": "1",
+      "rect": {
+        "x": 52,
+        "y": 52,
+        "width": 65,
+        "height": 64
+      },
+      "originalSize": {
+        "width": 174,
+        "height": 174
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/hammerTheNails/native/10/106817b1-8474-4e36-818a-61ef4c27f8c8.02fd1.webp"
+    },
+    {
+      "name": "2",
+      "rect": {
+        "x": 28,
+        "y": 26,
+        "width": 117,
+        "height": 121
+      },
+      "originalSize": {
+        "width": 174,
+        "height": 174
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/hammerTheNails/native/10/106817b1-8474-4e36-818a-61ef4c27f8c8.02fd1.webp"
+    },
+    {
+      "name": "3",
+      "rect": {
+        "x": 15,
+        "y": 15,
+        "width": 136,
+        "height": 141
+      },
+      "originalSize": {
+        "width": 174,
+        "height": 174
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/hammerTheNails/native/10/106817b1-8474-4e36-818a-61ef4c27f8c8.02fd1.webp"
+    },
+    {
+      "name": "4",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 174,
+        "height": 173
+      },
+      "originalSize": {
+        "width": 174,
+        "height": 174
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/hammerTheNails/native/10/106817b1-8474-4e36-818a-61ef4c27f8c8.02fd1.webp"
+    },
+    {
+      "name": "nail_2",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 62,
+        "height": 62
+      },
+      "originalSize": {
+        "width": 62,
+        "height": 62
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/UI_2/native/72/72a6f354-51cc-438d-92c2-41060096688a.d7d13.webp"
+    },
+    {
+      "name": "shadow",
+      "rect": {
+        "x": 0,
+        "y": 3,
+        "width": 83,
+        "height": 78
+      },
+      "originalSize": {
+        "width": 84,
+        "height": 84
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/UI_2/native/72/72a6f354-51cc-438d-92c2-41060096688a.d7d13.webp"
+    },
+    {
+      "name": "nail_1",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 31,
+        "height": 130
+      },
+      "originalSize": {
+        "width": 32,
+        "height": 130
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/UI_2/native/72/72a6f354-51cc-438d-92c2-41060096688a.d7d13.webp"
+    },
+    {
+      "name": "hammer_up",
+      "rect": {
+        "x": 12,
+        "y": 0,
+        "width": 297,
+        "height": 382
+      },
+      "originalSize": {
+        "width": 310,
+        "height": 382
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/UI_2/native/72/72a6f354-51cc-438d-92c2-41060096688a.d7d13.webp"
+    },
+    {
+      "name": "bg",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 324,
+        "height": 648
+      },
+      "originalSize": {
+        "width": 324,
+        "height": 648
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/UI_2/native/72/72a6f354-51cc-438d-92c2-41060096688a.d7d13.webp"
+    },
+    {
+      "name": "bar_slider",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 28,
+        "height": 52
+      },
+      "originalSize": {
+        "width": 28,
+        "height": 52
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/UI_2/native/72/72a6f354-51cc-438d-92c2-41060096688a.d7d13.webp"
+    },
+    {
+      "name": "bar",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 325,
+        "height": 60
+      },
+      "originalSize": {
+        "width": 325,
+        "height": 60
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/UI_2/native/72/72a6f354-51cc-438d-92c2-41060096688a.d7d13.webp"
+    },
+    {
+      "name": "hammer_down",
+      "rect": {
+        "x": 0,
+        "y": 66,
+        "width": 301,
+        "height": 313
+      },
+      "originalSize": {
+        "width": 310,
+        "height": 382
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/UI_2/native/72/72a6f354-51cc-438d-92c2-41060096688a.d7d13.webp"
+    }
+  ]
 }
