@@ -49,7 +49,7 @@ export function checkPortAvailable(port: number): Promise<boolean> {
       .once('listening', () => {
         tester.close(() => resolve(true));
       })
-      .listen(port, '0.0.0.0');
+      .listen(port);
   });
 }
 

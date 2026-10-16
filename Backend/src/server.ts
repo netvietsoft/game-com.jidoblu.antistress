@@ -723,6 +723,40 @@ export async function createServerApp(): Promise<{ app: express.Express; activeP
     });
   });
 
+  // CMS Live Management Endpoints
+  app.post('/api/v1/cms/games/:code/toggle-unlock', (req: Request, res: Response) => {
+    const { code } = req.params;
+    const game = queryOne<any>('SELECT * FROM toys_and_minigames WHERE code = ?', [code]);
+    if (!game) {
+      res.status(404).json({ errorCode: 'NEXTAI-ERR-4001', message: `Game not found: ${code}` });
+      return;
+    }
+    const nextUnlocked = game.default_unlocked ? 0 : 1;
+    executeSql('UPDATE toys_and_minigames SET default_unlocked = ? WHERE code = ?', [nextUnlocked, code]);
+    res.json({
+      status: 'ok',
+      code,
+      default_unlocked: nextUnlocked,
+    });
+  });
+
+  app.post('/api/v1/cms/config/update', (req: Request, res: Response) => {
+    const { param_key, default_value } = req.body || {};
+    if (!param_key || default_value === undefined) {
+      res.status(400).json({ errorCode: 'NEXTAI-ERR-4000', message: 'Missing param_key or default_value' });
+      return;
+    }
+    executeSql('UPDATE remote_config_params SET default_value = ? WHERE param_key = ?', [
+      String(default_value),
+      String(param_key),
+    ]);
+    res.json({
+      status: 'ok',
+      param_key,
+      default_value: String(default_value),
+    });
+  });
+
   return {
     app,
     get activePort() {
@@ -735,12 +769,13 @@ export async function createServerApp(): Promise<{ app: express.Express; activeP
 }
 
 export async function startServer(preferredPort = 3188): Promise<{ server: http.Server; port: number }> {
-  const { app } = await createServerApp();
+  const srv = await createServerApp();
   const port = await discoverAvailablePort(preferredPort, 1000, 10000);
+  srv.activePort = port;
 
   return new Promise((resolve) => {
-    const server = app.listen(port, '0.0.0.0', () => {
-      console.log(`[NextAI Backend] Listening on http://localhost:${port}`);
+    const server = srv.app.listen(port, () => {
+      console.log(`[NextAI Backend] Listening on http://localhost:${port} (Dual-Stack IPv4 + IPv6)`);
       console.log(`[NextAI CMS]     Dashboard at http://localhost:${port}/cms`);
       resolve({ server, port });
     });
