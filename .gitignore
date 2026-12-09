@@ -22,3 +22,6 @@ Backend/.runtime-port
 *.iml
 .DS_Store
 Thumbs.db
+
+# Local build/tool caches
+.cache/

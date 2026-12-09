@@ -5,7 +5,7 @@
   "iconUrl": "/assets/assets/UI_2/native/b8/b841cedc-391a-440b-a144-b9528a227590.e6a60.webp",
   "textureCount": 143,
   "audioCount": 6,
-  "spriteFrameCount": 56,
+  "spriteFrameCount": 152,
   "textureAssets": [
     "/assets/assets/UI_2/native/b8/b841cedc-391a-440b-a144-b9528a227590.e6a60.webp",
     "/assets/assets/haircut/native/00/00a3b086-b1f0-42d1-8f19-e840351db6af.939ac.webp",
@@ -188,7 +188,7 @@
         "height": 524
       },
       "rotated": false,
-      "textureUrl": "/assets/assets/resources/native/20/20835ba4-6145-4fbc-a58a-051ce700aa3e.90cf4.png"
+      "textureUrl": "/assets/assets/haircut/native/07/07b1a134-18ee-43c1-8457-fa9301a2a636.8439d.webp"
     },
     {
       "name": "over",
@@ -203,7 +203,22 @@
         "height": 188
       },
       "rotated": false,
-      "textureUrl": "/assets/assets/resources/native/20/20835ba4-6145-4fbc-a58a-051ce700aa3e.90cf4.png"
+      "textureUrl": "/assets/assets/haircut/native/0f/0fd7ae23-5623-4b4d-ad78-7da38273a49a.e1b1a.webp"
+    },
+    {
+      "name": "12",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 530,
+        "height": 523
+      },
+      "originalSize": {
+        "width": 530,
+        "height": 523
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/haircut/native/1f/1fb1a44f-8eef-4e98-a1ff-7e48872ebaca.ade53.webp"
     },
     {
       "name": "1",
@@ -218,7 +233,7 @@
         "height": 244
       },
       "rotated": false,
-      "textureUrl": "/assets/assets/resources/native/20/20835ba4-6145-4fbc-a58a-051ce700aa3e.90cf4.png"
+      "textureUrl": "/assets/assets/haircut/native/49/494c1b9f-98b7-4102-b93a-995a502f6912.cb13c.webp"
     },
     {
       "name": "head_6",
@@ -233,7 +248,7 @@
         "height": 511
       },
       "rotated": false,
-      "textureUrl": "/assets/assets/resources/native/20/20835ba4-6145-4fbc-a58a-051ce700aa3e.90cf4.png"
+      "textureUrl": "/assets/assets/haircut/native/88/88799c5b-6858-40e7-9fd6-7cc00d81e5b6.2df59.webp"
     },
     {
       "name": "sliders_fill",
@@ -248,7 +263,7 @@
         "height": 14
       },
       "rotated": false,
-      "textureUrl": "/assets/assets/resources/native/20/20835ba4-6145-4fbc-a58a-051ce700aa3e.90cf4.png"
+      "textureUrl": "/assets/assets/haircut/native/99/99981cc2-e450-47c1-b318-b3ff7dc49174.d9f66.webp"
     },
     {
       "name": "girl_3",
@@ -263,7 +278,7 @@
         "height": 490
       },
       "rotated": false,
-      "textureUrl": "/assets/assets/resources/native/20/20835ba4-6145-4fbc-a58a-051ce700aa3e.90cf4.png"
+      "textureUrl": "/assets/assets/haircut/native/a4/a4020423-9518-4572-8fc6-2bc925e16892.f9293.webp"
     },
     {
       "name": "body",
@@ -278,7 +293,7 @@
         "height": 488
       },
       "rotated": false,
-      "textureUrl": "/assets/assets/resources/native/20/20835ba4-6145-4fbc-a58a-051ce700aa3e.90cf4.png"
+      "textureUrl": "/assets/assets/haircut/native/ae/ae044be6-abc2-4e65-b5ff-21f4469a751b.01b77.webp"
     },
     {
       "name": "bg",
@@ -293,7 +308,22 @@
         "height": 735
       },
       "rotated": false,
-      "textureUrl": "/assets/assets/resources/native/20/20835ba4-6145-4fbc-a58a-051ce700aa3e.90cf4.png"
+      "textureUrl": "/assets/assets/haircut/native/c2/c23578b4-c164-42d1-802c-f373cf0cee7e.6e4b7.webp"
+    },
+    {
+      "name": "12",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 529,
+        "height": 524
+      },
+      "originalSize": {
+        "width": 529,
+        "height": 524
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/haircut/native/d4/d4388a0a-fac3-4491-8ed1-257159d15ac6.b9813.webp"
     },
     {
       "name": "desks",
@@ -308,7 +338,7 @@
         "height": 527
       },
       "rotated": false,
-      "textureUrl": "/assets/assets/resources/native/20/20835ba4-6145-4fbc-a58a-051ce700aa3e.90cf4.png"
+      "textureUrl": "/assets/assets/haircut/native/df/df9c9ec6-a62e-49af-b8b2-c64c58317e10.28c0a.webp"
     },
     {
       "name": "sliders_empty",
@@ -323,7 +353,7 @@
         "height": 14
       },
       "rotated": false,
-      "textureUrl": "/assets/assets/resources/native/20/20835ba4-6145-4fbc-a58a-051ce700aa3e.90cf4.png"
+      "textureUrl": "/assets/assets/haircut/native/ea/eae2285e-bdd3-4dde-af06-6e38bdc226e0.7ddb5.webp"
     },
     {
       "name": "album",
@@ -338,7 +368,22 @@
         "height": 340
       },
       "rotated": false,
-      "textureUrl": "/assets/assets/resources/native/20/20835ba4-6145-4fbc-a58a-051ce700aa3e.90cf4.png"
+      "textureUrl": "/assets/assets/haircut/native/eb/ebbe9321-e338-4991-94d8-ac56663cbafd.a4f43.webp"
+    },
+    {
+      "name": "1",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 111,
+        "height": 112
+      },
+      "originalSize": {
+        "width": 111,
+        "height": 112
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/haircut/native/f2/f2775f29-8848-4eeb-a289-c8c5ef1f316b.30be8.webp"
     },
     {
       "name": "2",
@@ -563,7 +608,7 @@
         "height": 195
       },
       "rotated": false,
-      "textureUrl": "/assets/assets/haircut/native/2d/2de71f9a-ec67-42e3-abce-e600eb4ff300.2f59a.webp"
+      "textureUrl": "/assets/assets/haircut/native/3b/3ba663e2-763d-42c1-aadb-d4e44d0ca08e.1bf47.webp"
     },
     {
       "name": "9",
@@ -626,6 +671,21 @@
       "textureUrl": "/assets/assets/haircut/native/0e/0eb3b97f-34c8-4df8-a8be-3180d2f8b04f.b3d70.webp"
     },
     {
+      "name": "17",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 529,
+        "height": 524
+      },
+      "originalSize": {
+        "width": 529,
+        "height": 524
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/haircut/native/10/10be088f-ea22-4007-ae0f-35898b69ca2c.0c534.webp"
+    },
+    {
       "name": "4",
       "rect": {
         "x": 0,
@@ -686,6 +746,51 @@
       "textureUrl": "/assets/assets/haircut/native/18/18439665-7ce1-43f1-a4a4-a127fe00aaaa.3d5e4.webp"
     },
     {
+      "name": "2",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 436,
+        "height": 251
+      },
+      "originalSize": {
+        "width": 436,
+        "height": 251
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/haircut/native/1a/1a3aab86-9983-45a0-b69a-a9a668b006db.1409c.webp"
+    },
+    {
+      "name": "5",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 517,
+        "height": 388
+      },
+      "originalSize": {
+        "width": 517,
+        "height": 388
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/haircut/native/1f/1fcc8cf0-ad71-4768-b60b-1d432f406724.0396a.webp"
+    },
+    {
+      "name": "18",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 529,
+        "height": 524
+      },
+      "originalSize": {
+        "width": 529,
+        "height": 524
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/haircut/native/20/20c80b61-4f3d-40c5-aef2-da59bce12184.fe6f1.webp"
+    },
+    {
       "name": "7",
       "rect": {
         "x": 0,
@@ -714,6 +819,36 @@
       },
       "rotated": false,
       "textureUrl": "/assets/assets/haircut/native/22/22d831c4-8041-441d-a486-9419c4d1d005.65e80.webp"
+    },
+    {
+      "name": "4",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 529,
+        "height": 524
+      },
+      "originalSize": {
+        "width": 529,
+        "height": 524
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/haircut/native/23/23eb0c54-affb-4d68-bd87-6ca8c767e62b.3073d.webp"
+    },
+    {
+      "name": "3",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 529,
+        "height": 524
+      },
+      "originalSize": {
+        "width": 529,
+        "height": 524
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/haircut/native/28/28f3aa16-6091-4c69-972c-37107be7c3ab.35891.webp"
     },
     {
       "name": "16",
@@ -746,6 +881,21 @@
       "textureUrl": "/assets/assets/haircut/native/2d/2d9a07da-3564-435f-811a-2faa95c1a29b.f9299.webp"
     },
     {
+      "name": "3",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 529,
+        "height": 524
+      },
+      "originalSize": {
+        "width": 529,
+        "height": 524
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/haircut/native/2f/2f1a7336-0f3d-46ec-8345-f9b3a3e68f94.c0f33.webp"
+    },
+    {
       "name": "boy_1",
       "rect": {
         "x": 0,
@@ -776,6 +926,36 @@
       "textureUrl": "/assets/assets/haircut/native/33/337a1119-b75b-4776-b23e-81d17b396a07.e1a8e.webp"
     },
     {
+      "name": "7",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 529,
+        "height": 524
+      },
+      "originalSize": {
+        "width": 529,
+        "height": 524
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/haircut/native/33/338d0296-1db9-4143-8534-893aa71ea1e7.0ec19.webp"
+    },
+    {
+      "name": "2",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 112,
+        "height": 112
+      },
+      "originalSize": {
+        "width": 112,
+        "height": 112
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/haircut/native/34/3455df49-51ce-4c3a-82d8-eee94c9dc20c.832f3.webp"
+    },
+    {
       "name": "19",
       "rect": {
         "x": 0,
@@ -791,6 +971,21 @@
       "textureUrl": "/assets/assets/haircut/native/37/37f0ace2-5a43-4f33-be6a-5e6db2281825.ebb87.webp"
     },
     {
+      "name": "12",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 280,
+        "height": 254
+      },
+      "originalSize": {
+        "width": 280,
+        "height": 254
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/haircut/native/38/38d21d99-c01c-44d2-bd79-d7f1da689a31.47c26.webp"
+    },
+    {
       "name": "15",
       "rect": {
         "x": 0,
@@ -804,6 +999,36 @@
       },
       "rotated": false,
       "textureUrl": "/assets/assets/haircut/native/39/398675f6-3122-4b2d-bc2e-3894163e3e5a.2010d.webp"
+    },
+    {
+      "name": "4",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 530,
+        "height": 523
+      },
+      "originalSize": {
+        "width": 530,
+        "height": 523
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/haircut/native/3a/3a216b72-6b1c-4227-8f49-6ca2e4cc85f2.87be5.webp"
+    },
+    {
+      "name": "9",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 530,
+        "height": 523
+      },
+      "originalSize": {
+        "width": 530,
+        "height": 523
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/haircut/native/3c/3c3374cf-1b1d-4844-85f4-6f1ad4046954.0f175.webp"
     },
     {
       "name": "head_1",
@@ -834,6 +1059,51 @@
       },
       "rotated": false,
       "textureUrl": "/assets/assets/haircut/native/45/45bfad97-758b-4d48-afec-00d9fe59a55e.927dc.webp"
+    },
+    {
+      "name": "4",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 460,
+        "height": 255
+      },
+      "originalSize": {
+        "width": 460,
+        "height": 255
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/haircut/native/46/4664226e-c8ff-4782-81b5-a18ab062e524.2dda2.webp"
+    },
+    {
+      "name": "4",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 484,
+        "height": 246
+      },
+      "originalSize": {
+        "width": 484,
+        "height": 246
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/haircut/native/46/46a0dda4-d6b4-406f-b86d-a0aa07975192.fb4cf.webp"
+    },
+    {
+      "name": "3",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 429,
+        "height": 289
+      },
+      "originalSize": {
+        "width": 429,
+        "height": 289
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/haircut/native/48/4897e09b-9f26-486d-978a-ee9b5997b77d.08ac5.webp"
     },
     {
       "name": "head_2",
@@ -881,6 +1151,36 @@
       "textureUrl": "/assets/assets/haircut/native/4f/4fb11f7b-cbf3-49d1-99a4-94ec78091f5e.7959b.webp"
     },
     {
+      "name": "5",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 530,
+        "height": 523
+      },
+      "originalSize": {
+        "width": 530,
+        "height": 523
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/haircut/native/56/560f1ea1-2e94-4ae3-8d53-d52992d55a59.c7eb2.webp"
+    },
+    {
+      "name": "16",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 529,
+        "height": 524
+      },
+      "originalSize": {
+        "width": 529,
+        "height": 524
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/haircut/native/5f/5fb3ab5b-4141-499c-904d-b19fe8f6fa70.05776.webp"
+    },
+    {
       "name": "head",
       "rect": {
         "x": 0,
@@ -896,6 +1196,66 @@
       "textureUrl": "/assets/assets/haircut/native/60/60102329-c0e7-4f9d-87fb-c9504b8773f8.d212a.webp"
     },
     {
+      "name": "4",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 112,
+        "height": 112
+      },
+      "originalSize": {
+        "width": 112,
+        "height": 112
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/haircut/native/62/62b5558b-1fb5-488c-8d28-e9627782ee58.6a438.webp"
+    },
+    {
+      "name": "19",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 529,
+        "height": 524
+      },
+      "originalSize": {
+        "width": 529,
+        "height": 524
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/haircut/native/64/64495a5b-32e0-492f-8f36-1fc580ead14e.bda4c.webp"
+    },
+    {
+      "name": "2",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 424,
+        "height": 262
+      },
+      "originalSize": {
+        "width": 424,
+        "height": 262
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/haircut/native/65/651fa8dd-8176-42f8-9539-50d0706ffb25.d4f76.webp"
+    },
+    {
+      "name": "1",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 517,
+        "height": 252
+      },
+      "originalSize": {
+        "width": 517,
+        "height": 252
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/haircut/native/66/66a39888-4a8d-433e-b606-1bf7d3e7429f.3c5b1.webp"
+    },
+    {
       "name": "20",
       "rect": {
         "x": 0,
@@ -909,6 +1269,36 @@
       },
       "rotated": false,
       "textureUrl": "/assets/assets/haircut/native/69/6938e50a-8e86-4cde-afe8-5162c89c2ba0.25d3a.webp"
+    },
+    {
+      "name": "4",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 493,
+        "height": 246
+      },
+      "originalSize": {
+        "width": 493,
+        "height": 246
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/haircut/native/6c/6c3bd552-dd48-497f-9794-1b348a4327f2.416b1.webp"
+    },
+    {
+      "name": "5",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 439,
+        "height": 387
+      },
+      "originalSize": {
+        "width": 439,
+        "height": 387
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/haircut/native/6c/6c63fda3-e891-4c7e-8045-73de71826864.56ecf.webp"
     },
     {
       "name": "8",
@@ -941,6 +1331,501 @@
       "textureUrl": "/assets/assets/haircut/native/6e/6eea9cb2-210a-44d4-b784-a10c263c66d6.2f74a.webp"
     },
     {
+      "name": "17",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 529,
+        "height": 524
+      },
+      "originalSize": {
+        "width": 529,
+        "height": 524
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/haircut/native/71/7190da7e-4d78-4598-9262-afcc97fa2be8.146e6.webp"
+    },
+    {
+      "name": "1",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 462,
+        "height": 252
+      },
+      "originalSize": {
+        "width": 462,
+        "height": 252
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/haircut/native/71/71de987f-5888-44f0-bf8f-d73333b6d47e.9aca0.webp"
+    },
+    {
+      "name": "4",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 465,
+        "height": 286
+      },
+      "originalSize": {
+        "width": 465,
+        "height": 286
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/haircut/native/71/71eb6504-3ac7-4cdf-991c-e1dee1c518ee.bcc98.webp"
+    },
+    {
+      "name": "20",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 529,
+        "height": 524
+      },
+      "originalSize": {
+        "width": 529,
+        "height": 524
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/haircut/native/72/72bb6edb-745e-4006-8bc8-6c73646b1897.c335b.webp"
+    },
+    {
+      "name": "15",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 529,
+        "height": 524
+      },
+      "originalSize": {
+        "width": 529,
+        "height": 524
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/haircut/native/73/739a5cd2-ec96-4ca0-85f6-2a1344c937e5.c3877.webp"
+    },
+    {
+      "name": "18",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 280,
+        "height": 254
+      },
+      "originalSize": {
+        "width": 280,
+        "height": 254
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/haircut/native/77/77a6cf79-4003-48dd-bcd9-f19858608994.5e23e.webp"
+    },
+    {
+      "name": "2",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 529,
+        "height": 524
+      },
+      "originalSize": {
+        "width": 529,
+        "height": 524
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/haircut/native/78/785a3448-96b2-465b-906e-59ff1ef7edb5.4e3ce.webp"
+    },
+    {
+      "name": "1",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 529,
+        "height": 524
+      },
+      "originalSize": {
+        "width": 529,
+        "height": 524
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/haircut/native/79/791ae5cb-0ddc-44bf-952d-8b225bbece09.2b32b.webp"
+    },
+    {
+      "name": "4",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 540,
+        "height": 278
+      },
+      "originalSize": {
+        "width": 540,
+        "height": 278
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/haircut/native/79/79edee81-4966-478e-a804-ce1bc9d4bca3.c395e.webp"
+    },
+    {
+      "name": "3",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 436,
+        "height": 275
+      },
+      "originalSize": {
+        "width": 436,
+        "height": 275
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/haircut/native/7b/7b8dd446-34dd-43cd-8cd8-69bba62fd6aa.91b4a.webp"
+    },
+    {
+      "name": "16",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 529,
+        "height": 524
+      },
+      "originalSize": {
+        "width": 529,
+        "height": 524
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/haircut/native/7d/7db8b50e-22a4-4173-a0fc-bdec54a0d058.05007.webp"
+    },
+    {
+      "name": "7",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 529,
+        "height": 524
+      },
+      "originalSize": {
+        "width": 529,
+        "height": 524
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/haircut/native/84/849077ee-7068-416f-9500-1343867d71b0.b9768.webp"
+    },
+    {
+      "name": "4",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 529,
+        "height": 524
+      },
+      "originalSize": {
+        "width": 529,
+        "height": 524
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/haircut/native/85/85084728-56b9-485e-92ec-b9c5953f6d59.46013.webp"
+    },
+    {
+      "name": "8",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 530,
+        "height": 523
+      },
+      "originalSize": {
+        "width": 530,
+        "height": 523
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/haircut/native/87/87d9761b-3719-4272-a2df-d506654d7f10.08926.webp"
+    },
+    {
+      "name": "13",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 529,
+        "height": 524
+      },
+      "originalSize": {
+        "width": 529,
+        "height": 524
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/haircut/native/8b/8bec63a5-9a02-4286-a81b-ceafe151a516.1cf43.webp"
+    },
+    {
+      "name": "5",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 462,
+        "height": 300
+      },
+      "originalSize": {
+        "width": 462,
+        "height": 300
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/haircut/native/90/901660a5-4583-4d04-bfb7-8dc978685f30.16440.webp"
+    },
+    {
+      "name": "1",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 530,
+        "height": 523
+      },
+      "originalSize": {
+        "width": 530,
+        "height": 523
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/haircut/native/90/9058a357-c1c4-47f6-b828-3d779b132d86.de82c.webp"
+    },
+    {
+      "name": "11",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 530,
+        "height": 523
+      },
+      "originalSize": {
+        "width": 530,
+        "height": 523
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/haircut/native/92/9238357c-d460-4852-a7d4-8302bae8e734.4fade.webp"
+    },
+    {
+      "name": "8",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 529,
+        "height": 524
+      },
+      "originalSize": {
+        "width": 529,
+        "height": 524
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/haircut/native/95/95d2fed9-1ca1-46cc-98f5-27bc4087524f.bb7b6.webp"
+    },
+    {
+      "name": "3",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 435,
+        "height": 269
+      },
+      "originalSize": {
+        "width": 435,
+        "height": 269
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/haircut/native/95/95fc51c4-7cee-4277-8720-072d48a522fa.c63a9.webp"
+    },
+    {
+      "name": "2",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 530,
+        "height": 523
+      },
+      "originalSize": {
+        "width": 530,
+        "height": 523
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/haircut/native/97/97216119-4fef-46e0-a096-8f6bbdd90088.5ea0e.webp"
+    },
+    {
+      "name": "14",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 280,
+        "height": 254
+      },
+      "originalSize": {
+        "width": 280,
+        "height": 254
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/haircut/native/9a/9a718e9c-53ea-40dd-869b-88179194aa1e.afdfb.webp"
+    },
+    {
+      "name": "5",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 112,
+        "height": 112
+      },
+      "originalSize": {
+        "width": 112,
+        "height": 112
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/haircut/native/9f/9fc97751-bf33-4ddc-83e3-86ea21b47394.04103.webp"
+    },
+    {
+      "name": "4",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 280,
+        "height": 254
+      },
+      "originalSize": {
+        "width": 280,
+        "height": 254
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/haircut/native/a0/a096ff11-708b-4f7d-82ad-3928cb1f895f.4783f.webp"
+    },
+    {
+      "name": "3",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 530,
+        "height": 523
+      },
+      "originalSize": {
+        "width": 530,
+        "height": 523
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/haircut/native/a6/a694b19a-7d09-4dc8-b399-b86c7fa95fa6.9db33.webp"
+    },
+    {
+      "name": "5",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 470,
+        "height": 349
+      },
+      "originalSize": {
+        "width": 470,
+        "height": 349
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/haircut/native/aa/aabf79c6-ed08-4c9c-8a81-d22d1c04742a.d3233.webp"
+    },
+    {
+      "name": "13",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 530,
+        "height": 523
+      },
+      "originalSize": {
+        "width": 530,
+        "height": 523
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/haircut/native/ab/ab3465d8-5a51-44e2-92f5-18a7591cc62f.fb1d2.webp"
+    },
+    {
+      "name": "9",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 529,
+        "height": 524
+      },
+      "originalSize": {
+        "width": 529,
+        "height": 524
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/haircut/native/ad/ad4b7761-8d24-4fad-9340-54ebbc972d08.4c19b.webp"
+    },
+    {
+      "name": "15",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 280,
+        "height": 254
+      },
+      "originalSize": {
+        "width": 280,
+        "height": 254
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/haircut/native/ad/adc6ff5d-450d-47c3-be11-1c0d354952fb.81cb4.webp"
+    },
+    {
+      "name": "14",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 530,
+        "height": 523
+      },
+      "originalSize": {
+        "width": 530,
+        "height": 523
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/haircut/native/ae/ae0aea6c-996c-4dd1-8396-945d58a2b5bc.bee27.webp"
+    },
+    {
+      "name": "13",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 529,
+        "height": 524
+      },
+      "originalSize": {
+        "width": 529,
+        "height": 524
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/haircut/native/ae/ae939802-5f86-4205-8f84-d905661e2ca9.b15af.webp"
+    },
+    {
+      "name": "15",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 530,
+        "height": 523
+      },
+      "originalSize": {
+        "width": 530,
+        "height": 523
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/haircut/native/b2/b23e0884-382e-4b97-bfd5-11fa5028c3fc.3c0dd.webp"
+    },
+    {
+      "name": "10",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 530,
+        "height": 523
+      },
+      "originalSize": {
+        "width": 530,
+        "height": 523
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/haircut/native/b5/b5564a23-b5f9-445b-a46d-eed82564e0fc.03a28.webp"
+    },
+    {
       "name": "head_5",
       "rect": {
         "x": 0,
@@ -954,6 +1839,66 @@
       },
       "rotated": false,
       "textureUrl": "/assets/assets/haircut/native/b7/b7cc6d50-7e67-4cf5-8f7f-576b839172ca.27d47.webp"
+    },
+    {
+      "name": "17",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 280,
+        "height": 254
+      },
+      "originalSize": {
+        "width": 280,
+        "height": 254
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/haircut/native/ba/ba0498e7-e4a4-44db-815d-d132b2c43d56.f52c6.webp"
+    },
+    {
+      "name": "2",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 280,
+        "height": 254
+      },
+      "originalSize": {
+        "width": 280,
+        "height": 254
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/haircut/native/bc/bc13c60a-ec4e-41f1-a321-2a7e7c501c9e.ed90f.webp"
+    },
+    {
+      "name": "10",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 280,
+        "height": 254
+      },
+      "originalSize": {
+        "width": 280,
+        "height": 254
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/haircut/native/bc/bc141869-73cc-4cc9-bbbd-79219598b5b0.da232.webp"
+    },
+    {
+      "name": "20",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 529,
+        "height": 524
+      },
+      "originalSize": {
+        "width": 529,
+        "height": 524
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/haircut/native/c2/c2f4580c-d6b9-47a6-954b-de872bb08ff7.ae775.webp"
     },
     {
       "name": "girl_2",
@@ -971,6 +1916,66 @@
       "textureUrl": "/assets/assets/haircut/native/c4/c4acef7c-47a8-45b9-b75e-0d98a051b324.48c68.webp"
     },
     {
+      "name": "3",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 427,
+        "height": 278
+      },
+      "originalSize": {
+        "width": 427,
+        "height": 278
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/haircut/native/c5/c53a710a-74f8-4575-854e-73bffa323c01.d59d7.webp"
+    },
+    {
+      "name": "6",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 529,
+        "height": 524
+      },
+      "originalSize": {
+        "width": 529,
+        "height": 524
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/haircut/native/c5/c5d3b0ad-a5d6-410f-bea4-6cad4d78c76c.b2484.webp"
+    },
+    {
+      "name": "3",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 521,
+        "height": 251
+      },
+      "originalSize": {
+        "width": 521,
+        "height": 251
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/haircut/native/cb/cbb5e6e7-9a88-4f2a-a721-c588dbdbc2fc.9a66a.webp"
+    },
+    {
+      "name": "1",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 280,
+        "height": 254
+      },
+      "originalSize": {
+        "width": 280,
+        "height": 254
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/haircut/native/cc/cc393eea-f249-4c59-9f2d-126ce93a7dc4.6f6d1.webp"
+    },
+    {
       "name": "hair_flake_3",
       "rect": {
         "x": 0,
@@ -986,6 +1991,336 @@
       "textureUrl": "/assets/assets/haircut/native/ce/ce5fc5d8-a717-4402-8d17-15a224044230.dd254.webp"
     },
     {
+      "name": "5",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 492,
+        "height": 391
+      },
+      "originalSize": {
+        "width": 492,
+        "height": 391
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/haircut/native/d1/d11d07fa-3ddb-4336-a915-f6e8c5508616.c7dff.webp"
+    },
+    {
+      "name": "7",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 280,
+        "height": 254
+      },
+      "originalSize": {
+        "width": 280,
+        "height": 254
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/haircut/native/d2/d2279443-cf8f-420c-bcae-f59488222c9c.3b83a.webp"
+    },
+    {
+      "name": "10",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 529,
+        "height": 524
+      },
+      "originalSize": {
+        "width": 529,
+        "height": 524
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/haircut/native/d2/d2c2bded-48ec-49b1-9efb-8aeefc1001bb.98a09.webp"
+    },
+    {
+      "name": "3",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 461,
+        "height": 270
+      },
+      "originalSize": {
+        "width": 461,
+        "height": 270
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/haircut/native/d3/d332636f-c00c-4272-9556-c1ab8f8d7c86.1c58e.webp"
+    },
+    {
+      "name": "2",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 435,
+        "height": 234
+      },
+      "originalSize": {
+        "width": 435,
+        "height": 234
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/haircut/native/d3/d3a3ff3f-b9d6-4292-8f26-06253cd54718.eef65.webp"
+    },
+    {
+      "name": "16",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 530,
+        "height": 523
+      },
+      "originalSize": {
+        "width": 530,
+        "height": 523
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/haircut/native/d4/d41f059c-83d1-4a38-8d3c-71e5ec2ad094.ba915.webp"
+    },
+    {
+      "name": "11",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 529,
+        "height": 524
+      },
+      "originalSize": {
+        "width": 529,
+        "height": 524
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/haircut/native/d4/d4f99ded-656d-447d-b1bf-dde62473e220.f437d.webp"
+    },
+    {
+      "name": "19",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 280,
+        "height": 254
+      },
+      "originalSize": {
+        "width": 280,
+        "height": 254
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/haircut/native/d5/d5240db3-f844-4b57-a803-43fd9bbf0146.389ee.webp"
+    },
+    {
+      "name": "1",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 112,
+        "height": 112
+      },
+      "originalSize": {
+        "width": 112,
+        "height": 112
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/haircut/native/d5/d5e04238-7cf0-44bb-a768-b8b0484aa42f.04103.webp"
+    },
+    {
+      "name": "1",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 401,
+        "height": 271
+      },
+      "originalSize": {
+        "width": 401,
+        "height": 271
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/haircut/native/d6/d638a2ed-9382-42af-9ca1-70a4b055a1e2.18517.webp"
+    },
+    {
+      "name": "14",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 529,
+        "height": 524
+      },
+      "originalSize": {
+        "width": 529,
+        "height": 524
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/haircut/native/d8/d805d1bf-ffef-4ca6-93ed-5356bc98ead9.9bc7c.webp"
+    },
+    {
+      "name": "6",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 280,
+        "height": 254
+      },
+      "originalSize": {
+        "width": 280,
+        "height": 254
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/haircut/native/de/de471bb4-a68d-4adf-b243-26539db663ea.c671b.webp"
+    },
+    {
+      "name": "9",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 280,
+        "height": 254
+      },
+      "originalSize": {
+        "width": 280,
+        "height": 254
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/haircut/native/de/de967a24-20f5-4d9b-a941-3d9ac95c6993.42696.webp"
+    },
+    {
+      "name": "5",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 529,
+        "height": 524
+      },
+      "originalSize": {
+        "width": 529,
+        "height": 524
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/haircut/native/e0/e0990b5c-c72f-4012-972c-3e3cb7d2555f.e07a6.webp"
+    },
+    {
+      "name": "11",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 529,
+        "height": 524
+      },
+      "originalSize": {
+        "width": 529,
+        "height": 524
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/haircut/native/e1/e1370fcb-8042-4149-9c16-fbf9960864d3.0c0d0.webp"
+    },
+    {
+      "name": "6",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 529,
+        "height": 524
+      },
+      "originalSize": {
+        "width": 529,
+        "height": 524
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/haircut/native/e1/e189d087-18e3-4ac3-8863-7030f2f84649.5c1ee.webp"
+    },
+    {
+      "name": "2",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 462,
+        "height": 235
+      },
+      "originalSize": {
+        "width": 462,
+        "height": 235
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/haircut/native/e1/e1ae96ba-53f9-494d-a605-99d20e79d4c5.6f3b9.webp"
+    },
+    {
+      "name": "1",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 529,
+        "height": 524
+      },
+      "originalSize": {
+        "width": 529,
+        "height": 524
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/haircut/native/e4/e4b78a72-24cd-4ae3-b0d5-523e72ae5db5.c86d8.webp"
+    },
+    {
+      "name": "2",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 522,
+        "height": 235
+      },
+      "originalSize": {
+        "width": 522,
+        "height": 235
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/haircut/native/e6/e6ab9e47-ff9d-474c-8b83-89f949bfeb4c.7ed93.webp"
+    },
+    {
+      "name": "1",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 424,
+        "height": 246
+      },
+      "originalSize": {
+        "width": 424,
+        "height": 246
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/haircut/native/e9/e99e3d72-d52f-4592-8e95-2fabc1a9072e.a0b74.webp"
+    },
+    {
+      "name": "5",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 280,
+        "height": 254
+      },
+      "originalSize": {
+        "width": 280,
+        "height": 254
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/haircut/native/ee/eef57719-e200-4654-8ae5-a2b8b9642b0e.ab18b.webp"
+    },
+    {
+      "name": "3",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 112,
+        "height": 112
+      },
+      "originalSize": {
+        "width": 112,
+        "height": 112
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/haircut/native/f1/f1484a56-88b6-4027-8199-29c47346d85b.05cf2.webp"
+    },
+    {
       "name": "head_3",
       "rect": {
         "x": 0,
@@ -999,6 +2334,111 @@
       },
       "rotated": false,
       "textureUrl": "/assets/assets/haircut/native/f2/f241eeef-e6c5-4dfc-8bd0-d5a98b1f6c62.1523d.webp"
+    },
+    {
+      "name": "8",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 280,
+        "height": 254
+      },
+      "originalSize": {
+        "width": 280,
+        "height": 254
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/haircut/native/f2/f277bde9-2d12-44c9-b0da-57f5cb247ee9.dcb9f.webp"
+    },
+    {
+      "name": "2",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 529,
+        "height": 524
+      },
+      "originalSize": {
+        "width": 529,
+        "height": 524
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/haircut/native/f4/f438438e-f157-46b4-b440-15dfe0e152b7.b2de4.webp"
+    },
+    {
+      "name": "20",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 530,
+        "height": 523
+      },
+      "originalSize": {
+        "width": 530,
+        "height": 523
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/haircut/native/f5/f5e56e7b-54ec-4343-85a7-6bb81f499b03.a8605.webp"
+    },
+    {
+      "name": "5",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 529,
+        "height": 524
+      },
+      "originalSize": {
+        "width": 529,
+        "height": 524
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/haircut/native/f6/f61d88be-9889-4414-846a-2643ac5679cd.406c0.webp"
+    },
+    {
+      "name": "1",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 439,
+        "height": 253
+      },
+      "originalSize": {
+        "width": 439,
+        "height": 253
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/haircut/native/fe/feab9a86-2ea7-4a7b-91ed-9dc36ec979a7.71b2f.webp"
+    },
+    {
+      "name": "19",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 530,
+        "height": 523
+      },
+      "originalSize": {
+        "width": 530,
+        "height": 523
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/haircut/native/ff/ff5c7d1d-0430-4c98-8e18-f16a3fb9422d.7ffd2.webp"
+    },
+    {
+      "name": "18",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 529,
+        "height": 524
+      },
+      "originalSize": {
+        "width": 529,
+        "height": 524
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/haircut/native/ff/ff93c5e8-be34-4959-a9ff-58e13419f68d.c81c8.webp"
     }
   ]
 }

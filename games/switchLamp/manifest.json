@@ -54,7 +54,7 @@
         "height": 851
       },
       "rotated": false,
-      "textureUrl": "/assets/assets/switchLamp/native/13/13690d7cb.a519a.webp"
+      "textureUrl": "/assets/assets/resources/native/16/164db102b.460f7.webp"
     },
     {
       "name": "on_en",
@@ -84,7 +84,7 @@
         "height": 756
       },
       "rotated": false,
-      "textureUrl": "/assets/assets/switchLamp/native/13/13690d7cb.a519a.webp"
+      "textureUrl": "/assets/assets/switchLamp/native/12/129506f51.cc141.webp"
     },
     {
       "name": "off",

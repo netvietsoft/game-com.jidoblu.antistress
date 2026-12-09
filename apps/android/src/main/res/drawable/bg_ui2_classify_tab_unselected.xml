@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android" android:shape="rectangle">
+    <solid android:color="@color/ui2_classify_tab_unselected_bg" />
+    <corners android:topLeftRadius="@dimen/ui2_classify_tab_top_radius" android:topRightRadius="@dimen/ui2_classify_tab_top_radius" />
+</shape>

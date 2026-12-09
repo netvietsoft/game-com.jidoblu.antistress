@@ -37,7 +37,7 @@ data class NextAiUserState(
     val selectedCategory: String = "ALL",
     val searchQuery: String = "",
     val activeGameCode: String? = null,
-    val useWebViewEngine: Boolean = false,
+    val useWebViewEngine: Boolean = true,
     val playerLevel: Int = 1,
     val currentExp: Int = 3,
     val coins: Int = (AntistressCatalog.BASE_COIN * AntistressCatalog.NEW_USER_POW).roundToInt(), // 160 Coins

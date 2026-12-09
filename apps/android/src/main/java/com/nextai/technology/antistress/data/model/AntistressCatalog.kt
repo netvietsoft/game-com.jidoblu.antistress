@@ -229,7 +229,7 @@ object AntistressCatalog {
             descriptionEn = "100 silicone Push Pop boards (Heart, Octagon, Astronaut, Flower, Dinosaur, Star) with pitch-shifted ASMR pop audio and AI turn battle.",
             descriptionVi = "100 bảng Pop It silicon nhiều hình dạng với âm thanh ASMR sống động và chế độ đấu trí cùng AI.",
             descriptionCn = "100款硅胶指压泡泡板（爱心、八边形、宇航员、花朵、恐龙），支持自由解压与AI回合对战。",
-            textureAssets = listOf("assets/thinkingChess_0/native/00/00a32a9d-2e54-44ba-8fd5-c9898deb0da0.a04cd.webp", "assets/thinkingChess_0/native/05/055a2b99-b862-4083-abcf-bd2005e38a40.c9044.webp", "assets/thinkingChess_0/native/11/1137eba34.73022.webp", "assets/thinkingChess_0/native/13/133c1382f.4bcf5.webp", "assets/thinkingChess_0/native/18/182b915af.a926b.webp", "assets/thinkingChess_0/native/18/18bf47294.e7eec.webp"),
+            textureAssets = listOf("ui2_extracted/ui2/gameIcon/指压泡泡.png", "assets/thinkingChess_0/native/00/00a32a9d-2e54-44ba-8fd5-c9898deb0da0.a04cd.webp", "assets/thinkingChess_0/native/05/055a2b99-b862-4083-abcf-bd2005e38a40.c9044.webp", "assets/thinkingChess_0/native/11/1137eba34.73022.webp", "assets/thinkingChess_0/native/13/133c1382f.4bcf5.webp", "assets/thinkingChess_0/native/18/182b915af.a926b.webp", "assets/thinkingChess_0/native/18/18bf47294.e7eec.webp"),
             audioAssets = listOf("assets/thinkingChess_0/native/07/07460412-d653-42ec-98aa-17ba327bf02a.35e81.wav", "assets/thinkingChess_0/native/1b/1bc8c363-67e7-4df6-8b11-d53193ac408e.12662.wav", "assets/thinkingChess_0/native/61/61185fe1-00c0-42a9-987e-fb6838896a37.6e515.wav", "assets/thinkingChess_0/native/6d/6dd2cb73-0648-4c17-97b5-73238f247260.1fa49.wav", "assets/thinkingChess_0/native/78/78b00c9b-8f24-4d25-96e1-52fb0c6fa17d.6f414.wav", "assets/thinkingChess_0/native/9a/9a5d0b97-9b21-4274-b336-42193d4e3521.a6f39.wav"),
             bundleTotalFiles = 594
         ),
@@ -252,7 +252,7 @@ object AntistressCatalog {
             descriptionEn = "300 levels of neon TicTacToe across 3x3, 4x4, and 5x5 boards against adaptive Minimax AI or local 2-player.",
             descriptionVi = "300 cấp độ cờ Ca-rô trên bàn 3x3, 4x4, 5x5 đấu với AI thông minh hoặc 2 người chơi.",
             descriptionCn = "300关霓虹井字棋挑战，支持3x3、4x4、5x5棋盘与AI或双人对战。",
-            textureAssets = listOf("assets/tictactoe/native/1b/1beebf229.2c6cb.webp", "assets/tictactoe/native/7d/7d8f9b89-4fd1-4c9f-a3ab-38ec7cded7ca.cea68.png"),
+            textureAssets = listOf("ui2_extracted/ui2/gameIcon/井字棋.png", "assets/tictactoe/native/1b/1beebf229.2c6cb.webp", "assets/tictactoe/native/7d/7d8f9b89-4fd1-4c9f-a3ab-38ec7cded7ca.cea68.png"),
             audioAssets = listOf("assets/tictactoe/native/5d/5dab02ca-3f0b-4952-8d0a-d7d4b01ca2ce.37863.mp3", "assets/tictactoe/native/ef/ef1a6739-40dd-4945-8682-c1bcddca9607.9eb61.mp3"),
             bundleTotalFiles = 9
         ),
@@ -275,7 +275,7 @@ object AntistressCatalog {
             descriptionEn = "101 physics levels where you sketch bridges and shields to guide Stickman safely past spikes and chasms.",
             descriptionVi = "101 màn chơi vẽ cầu và khiên vật lý giúp người que vượt qua chướng ngại vật về đích.",
             descriptionCn = "101关物理画线解谜，绘制桥梁与护盾帮助火柴人安全抵达终点旗帜。",
-            textureAssets = listOf("assets/matchman/native/00/00134d1d-1931-46b8-bd54-156e430e4de3.8d803.webp", "assets/matchman/native/02/02ca4e42-f762-435d-b762-72ce11677eb0.c621a.webp", "assets/matchman/native/05/057e9035-0204-4d12-96fa-23da988d228b.b20aa.webp", "assets/matchman/native/07/0733c091-3a41-4183-94c9-71381c2588d6.95ac8.webp", "assets/matchman/native/0a/0a1655e6-4306-48a0-95a7-d2bd42334fda.660b1.webp", "assets/matchman/native/0c/0caefe90-4344-4972-8696-e4da12f9a932.9735c.webp"),
+            textureAssets = listOf("ui2_extracted/ui2/gameIcon/火柴人.png", "assets/matchman/native/00/00134d1d-1931-46b8-bd54-156e430e4de3.8d803.webp", "assets/matchman/native/02/02ca4e42-f762-435d-b762-72ce11677eb0.c621a.webp", "assets/matchman/native/05/057e9035-0204-4d12-96fa-23da988d228b.b20aa.webp", "assets/matchman/native/07/0733c091-3a41-4183-94c9-71381c2588d6.95ac8.webp", "assets/matchman/native/0a/0a1655e6-4306-48a0-95a7-d2bd42334fda.660b1.webp", "assets/matchman/native/0c/0caefe90-4344-4972-8696-e4da12f9a932.9735c.webp"),
             audioAssets = listOf("assets/matchman/native/01/01ee7543-ccf2-4338-8322-f1c6bc134c44.e6a65.mp3", "assets/matchman/native/07/0792bdfc-712d-47a6-8953-74391bd0bc0a.03946.mp3", "assets/matchman/native/1f/1fced2fa-8b2f-429c-afad-87ca0e1cd5ea.9eb61.mp3", "assets/matchman/native/27/2741460c-d3b3-4059-ae19-1d97d61f4431.1a61d.mp3", "assets/matchman/native/34/34a7ee06-487c-41c0-afc1-7689f3107dec.5442b.mp3", "assets/matchman/native/4d/4dc7a6aa-34c3-42af-8755-845896c753b6.327ff.mp3"),
             bundleTotalFiles = 184
         ),
@@ -298,7 +298,7 @@ object AntistressCatalog {
             descriptionEn = "Electronic DJ launchpad and vinyl scratch turntable powered by 91 multi-track beat loops and WebAudio synth pads.",
             descriptionVi = "Bàn DJ 12 phím neon kết hợp đĩa than xoay và bộ trộn âm thanh điện tử sống động.",
             descriptionCn = "DJ黑胶搓盘与12键电子音乐打击垫，内置真实律动音轨与频谱可视化。",
-            textureAssets = listOf("assets/musicDisc/native/06/06512833-6df0-42fc-82d1-cbfc27a96852.f3383.webp", "assets/musicDisc/native/16/16599be8e.b9317.webp", "assets/musicDisc/native/6d/6dd47326-9877-4fd7-95dc-c1e66bca0b81.d86c4.webp", "assets/musicDisc/native/77/77884da9-91f7-4911-b6c1-242591c69754.b2660.webp", "assets/musicDisc/native/7d/7d8f9b89-4fd1-4c9f-a3ab-38ec7cded7ca.cea68.png", "assets/musicDisc/native/cc/ccfa16f1-4085-4b1d-b55f-8e3710396b7d.bc981.webp"),
+            textureAssets = listOf("ui2_extracted/ui2/gameIcon/音乐盒.png", "assets/musicDisc/native/06/06512833-6df0-42fc-82d1-cbfc27a96852.f3383.webp", "assets/musicDisc/native/16/16599be8e.b9317.webp", "assets/musicDisc/native/6d/6dd47326-9877-4fd7-95dc-c1e66bca0b81.d86c4.webp", "assets/musicDisc/native/77/77884da9-91f7-4911-b6c1-242591c69754.b2660.webp", "assets/musicDisc/native/7d/7d8f9b89-4fd1-4c9f-a3ab-38ec7cded7ca.cea68.png", "assets/musicDisc/native/cc/ccfa16f1-4085-4b1d-b55f-8e3710396b7d.bc981.webp"),
             audioAssets = listOf("assets/musicDisc/native/00/0059dcba-5b7f-4dcf-afbc-5a4d1806a613.bd70b.mp3", "assets/musicDisc/native/01/01a92bcb-2460-4a19-a382-96251c8b2578.2fb2f.mp3", "assets/musicDisc/native/01/01b348c8-50f9-45f0-a965-c9e0c4b0dd52.d2160.mp3", "assets/musicDisc/native/03/03bb9423-4999-4db1-bede-35eea9d7a863.db154.mp3", "assets/musicDisc/native/07/0706d855-4dec-4b00-9caa-67d604d57df3.ed5d1.mp3", "assets/musicDisc/native/07/07087ae9-05dd-43bb-9e08-0b46ff364ab2.14476.mp3"),
             bundleTotalFiles = 200
         ),
@@ -321,7 +321,7 @@ object AntistressCatalog {
             descriptionEn = "61 grid logic levels where you connect matching colored nodes and fill 100% of the board without crossing paths.",
             descriptionVi = "61 cấp độ nối các cặp điểm cùng màu sao cho lấp đầy bảng mà không cắt ngang nhau.",
             descriptionCn = "61关颜色连线解谜，连接相同颜色的端点并填满整个网格且互不交叉。",
-            textureAssets = listOf("assets/colorDrawLink/native/1c/1c487a53-3228-4dee-9b92-6b9220807317.fe3c0.webp", "assets/colorDrawLink/native/3d/3d061187-1755-483a-9cb8-731dd6f1e905.89613.webp", "assets/colorDrawLink/native/55/5505d00b-a869-4bf5-9821-0c7180ed9a21.0b610.webp", "assets/colorDrawLink/native/61/6116b600-830c-4ca4-94af-ba5588fe2032.9c070.webp", "assets/colorDrawLink/native/65/651e3004-57a0-4a86-9be9-36d42bb33782.6ff7f.webp", "assets/colorDrawLink/native/77/77955af5-4670-49ee-8d51-114e576cdb03.854f8.webp"),
+            textureAssets = listOf("ui2_extracted/ui2/gameIcon/连线.png", "assets/colorDrawLink/native/1c/1c487a53-3228-4dee-9b92-6b9220807317.fe3c0.webp", "assets/colorDrawLink/native/3d/3d061187-1755-483a-9cb8-731dd6f1e905.89613.webp", "assets/colorDrawLink/native/55/5505d00b-a869-4bf5-9821-0c7180ed9a21.0b610.webp", "assets/colorDrawLink/native/61/6116b600-830c-4ca4-94af-ba5588fe2032.9c070.webp", "assets/colorDrawLink/native/65/651e3004-57a0-4a86-9be9-36d42bb33782.6ff7f.webp", "assets/colorDrawLink/native/77/77955af5-4670-49ee-8d51-114e576cdb03.854f8.webp"),
             audioAssets = listOf("assets/colorDrawLink/native/7b/7b83eab7-2645-4edf-a041-df39d5cff706.8f892.mp3", "assets/colorDrawLink/native/be/be552a9a-2782-4cfc-92ab-4f848839c71a.eb14b.mp3"),
             bundleTotalFiles = 17
         ),
@@ -344,7 +344,7 @@ object AntistressCatalog {
             descriptionEn = "70 levels of drawing custom ink roads and ramps to drive your physics car over canyons and mines.",
             descriptionVi = "70 màn chơi vẽ đường dốc vượt địa hình đưa siêu xe về đích an toàn.",
             descriptionCn = "70关画线越野赛车，绘制专属道路跨越鸿沟抵达终点。",
-            textureAssets = listOf("assets/carDrawLine/native/14/14529d1f6.ceeeb.webp"),
+            textureAssets = listOf("ui2_extracted/ui2/gameIcon/画线赛车.png", "assets/carDrawLine/native/14/14529d1f6.ceeeb.webp"),
             audioAssets = listOf("assets/carDrawLine/native/ef/ef00443d-51f5-4a31-b490-6ea1cfe2dba9.affd6.mp3", "assets/carDrawLine/native/fe/fe18a3a4-03b9-4b61-bd86-e3ae7e7f1b5a.9eb61.mp3"),
             bundleTotalFiles = 10
         ),
@@ -367,7 +367,7 @@ object AntistressCatalog {
             descriptionEn = "100 sliding tile puzzles where you align straight and curved pipe channels to roll the steel ball home.",
             descriptionVi = "100 cấp độ trượt các ô đường ống gỗ để dẫn bóng thép lăn vào lỗ đích.",
             descriptionCn = "100关滑动拼图解谜，移动轨道方块连通起点与终点让钢球顺利滚入。",
-            textureAssets = listOf("assets/slideBall/native/11/11bdc4b0-64a8-4eb7-a2a7-9fb9e233e977.65417.png", "assets/slideBall/native/15/158e7e52-3220-4cd7-9694-713e0e6e8278.7661e.png", "assets/slideBall/native/17/17c90a5e5.f6d5a.webp", "assets/slideBall/native/1c/1cd1e6be2.c2512.webp", "assets/slideBall/native/7d/7d8f9b89-4fd1-4c9f-a3ab-38ec7cded7ca.cea68.png", "assets/slideBall/native/90/90e889d4-20fa-4026-bf6e-80912db119d1.54024.webp"),
+            textureAssets = listOf("ui2_extracted/ui2/gameIcon/滑动泡泡.png", "assets/slideBall/native/11/11bdc4b0-64a8-4eb7-a2a7-9fb9e233e977.65417.png", "assets/slideBall/native/15/158e7e52-3220-4cd7-9694-713e0e6e8278.7661e.png", "assets/slideBall/native/17/17c90a5e5.f6d5a.webp", "assets/slideBall/native/1c/1cd1e6be2.c2512.webp", "assets/slideBall/native/7d/7d8f9b89-4fd1-4c9f-a3ab-38ec7cded7ca.cea68.png", "assets/slideBall/native/90/90e889d4-20fa-4026-bf6e-80912db119d1.54024.webp"),
             audioAssets = listOf("assets/slideBall/native/24/241d45ea-82e2-4daa-8bd8-88f7a013f512.81f1d.mp3", "assets/slideBall/native/88/88964e64-5a83-4a59-a471-49d92b4a0984.fb529.mp3", "assets/slideBall/native/92/9219604a-9a52-4a78-8565-6d69abba0846.b46f9.mp3", "assets/slideBall/native/9f/9f4a23c5-91ed-467b-a113-7c48cae1917e.cb671.mp3"),
             bundleTotalFiles = 54
         ),
@@ -390,7 +390,7 @@ object AntistressCatalog {
             descriptionEn = "Compare the police witness composite sketch against the suspect lineup to arrest the right culprit!",
             descriptionVi = "Quan sát bức phác họa của nhân chứng và指认 đúng nghi phạm trong hàng đối질.",
             descriptionCn = "根据目击者提供的特征画像，在嫌疑人队列中找出真正的罪犯！",
-            textureAssets = listOf("assets/suspect/native/11/114cb7d82.3369e.webp", "assets/suspect/native/14/14b3ae9ed.17dbf.webp", "assets/suspect/native/14/14b4899d9.ac815.webp", "assets/suspect/native/1e/1e6dafb68.7737e.webp", "assets/suspect/native/1f/1f9cb3fcb.dddce.webp", "assets/suspect/native/7d/7d8f9b89-4fd1-4c9f-a3ab-38ec7cded7ca.cea68.png"),
+            textureAssets = listOf("ui2_extracted/ui2/gameIcon/嫌疑人.png", "assets/suspect/native/11/114cb7d82.3369e.webp", "assets/suspect/native/14/14b3ae9ed.17dbf.webp", "assets/suspect/native/14/14b4899d9.ac815.webp", "assets/suspect/native/1e/1e6dafb68.7737e.webp", "assets/suspect/native/1f/1f9cb3fcb.dddce.webp", "assets/suspect/native/7d/7d8f9b89-4fd1-4c9f-a3ab-38ec7cded7ca.cea68.png"),
             audioAssets = listOf("assets/suspect/native/37/37e132e5-d3a3-4b58-ad09-ba8080b5df69.818cb.mp3", "assets/suspect/native/6a/6ac15267-ab75-46ef-97d8-4f37ab688fef.1bb28.mp3", "assets/suspect/native/9b/9b61f53b-8bce-4360-a8b0-0e2a59a986e3.8f892.mp3"),
             bundleTotalFiles = 21
         ),
@@ -413,7 +413,7 @@ object AntistressCatalog {
             descriptionEn = "Drop sizzling pizzas and pancakes from a swinging crane to build the tallest balanced tower possible.",
             descriptionVi = "Canh chuẩn thời điểm thả từng chiếc bánh pizza từ cần cẩu để xếp tháp cao kỷ lục.",
             descriptionCn = "找准时机放下摇摆的披萨与煎饼，堆叠出最高的不倒美食塔。",
-            textureAssets = listOf("assets/flodCake/native/15/15f886e06.22a5f.webp"),
+            textureAssets = listOf("ui2_extracted/ui2/gameIcon/堆煎饼.png", "assets/flodCake/native/15/15f886e06.22a5f.webp"),
             audioAssets = listOf("assets/flodCake/native/12/124a55cd-e994-440c-a985-a22478d7a41d.eb14b.mp3", "assets/flodCake/native/51/51036570-89cf-47f8-bb1f-9068993857eb.b10e5.mp3"),
             bundleTotalFiles = 11
         ),
@@ -436,7 +436,7 @@ object AntistressCatalog {
             descriptionEn = "61 sheets of crisp plastic bubble wrap with realistic air-pocket pop acoustics and chain-swipe mode.",
             descriptionVi = "61 tấm màng xốp hơi với tiếng nổ lách tách cực kỳ thư giãn khi chạm hoặc vuốt nhanh.",
             descriptionCn = "61张真实感充气泡泡膜，支持单点按压与滑动连环捏爆ASMR。",
-            textureAssets = listOf("assets/bubblePlastic/native/16/1667d5382.8994b.webp"),
+            textureAssets = listOf("ui2_extracted/ui2/gameIcon/气泡膜.png", "assets/bubblePlastic/native/16/1667d5382.8994b.webp"),
             audioAssets = listOf("assets/bubblePlastic/native/f0/f029e31e-d9e8-455c-bfea-f7926002f3de.57bce.mp3"),
             bundleTotalFiles = 70
         ),
@@ -459,7 +459,7 @@ object AntistressCatalog {
             descriptionEn = "Sizzle eggs in a cast-iron pan and time your flips in the sweet spot for golden perfection.",
             descriptionVi = "Chiên trứng trên chảo nóng và căn đúng vạch xanh để hất trứng chín vàng hoàn hảo.",
             descriptionCn = "平底锅煎蛋模拟，在温度指针到达绿色区域时精准翻面！",
-            textureAssets = listOf("assets/friedEggs/native/1d/1d075901d.e1d19.webp", "assets/friedEggs/native/db/dbe1c188-4c96-4b93-bd98-ea6528360b74.9f61c.webp"),
+            textureAssets = listOf("ui2_extracted/ui2/gameIcon/煎蛋.png", "assets/friedEggs/native/1d/1d075901d.e1d19.webp", "assets/friedEggs/native/db/dbe1c188-4c96-4b93-bd98-ea6528360b74.9f61c.webp"),
             audioAssets = listOf("assets/friedEggs/native/01/013b6e71-c373-4359-b76b-75b408769760.d78c0.mp3", "assets/friedEggs/native/0a/0a3f7aba-332b-4817-8ac9-b0b56d5bba8d.8f870.mp3", "assets/friedEggs/native/64/64a98e8e-3632-4b37-8e7e-ce4dca259224.27ae4.mp3", "assets/friedEggs/native/71/716a97d5-ce88-43d2-8b78-8ce511c950c0.9eb61.mp3"),
             bundleTotalFiles = 11
         ),
@@ -482,7 +482,7 @@ object AntistressCatalog {
             descriptionEn = "40 levels of placing hexagonal color stacks onto the honeycomb board to trigger cascading 10-tile merges.",
             descriptionVi = "40 cấp độ đặt các chồng gạch lục giác lên bàn tổ ong để tự động gộp các màu giống nhau.",
             descriptionCn = "40关六边形叠叠乐消除，将彩色六边形堆叠放入棋盘触发相邻同色连锁合成。",
-            textureAssets = listOf("assets/hexaSort/native/0a/0a3e126f-bb64-4a28-9a07-313db0497419.af797.webp", "assets/hexaSort/native/1d/1de083878.ccf1f.webp", "assets/hexaSort/native/2c/2cfa0c99-2517-4c3c-a78b-16530775eaab.41e48.webp", "assets/hexaSort/native/34/34e358f4-0d1f-452d-9e01-fe86be2c2367.563f4.webp", "assets/hexaSort/native/4f/4f0a18f5-7c5e-4cb8-8942-290f09aa2c66.e746a.webp", "assets/hexaSort/native/55/55a4e1c4-5354-45c1-80da-b97739a400da.306fa.webp"),
+            textureAssets = listOf("ui2_extracted/ui2/gameIcon/icon_hexaSort.png", "assets/hexaSort/native/0a/0a3e126f-bb64-4a28-9a07-313db0497419.af797.webp", "assets/hexaSort/native/1d/1de083878.ccf1f.webp", "assets/hexaSort/native/2c/2cfa0c99-2517-4c3c-a78b-16530775eaab.41e48.webp", "assets/hexaSort/native/34/34e358f4-0d1f-452d-9e01-fe86be2c2367.563f4.webp", "assets/hexaSort/native/4f/4f0a18f5-7c5e-4cb8-8942-290f09aa2c66.e746a.webp", "assets/hexaSort/native/55/55a4e1c4-5354-45c1-80da-b97739a400da.306fa.webp"),
             audioAssets = listOf("assets/hexaSort/native/06/069b32db-580d-4895-8926-7683c1130362.646c1.mp3", "assets/hexaSort/native/3f/3f22fb0e-f03b-42a1-bf77-8fab9898f107.c68d4.mp3", "assets/hexaSort/native/44/44886815-4876-4def-a0a0-9bff913802a1.1d397.mp3", "assets/hexaSort/native/59/59de8f44-66ca-4431-8004-01a0994de748.908e8.mp3", "assets/hexaSort/native/5f/5f2ced88-e7c5-4583-a351-574aa0f23d8c.b5b12.mp3", "assets/hexaSort/native/68/6857f788-fe64-466d-8121-e03f5f319ea8.f89de.mp3"),
             bundleTotalFiles = 117
         ),
@@ -505,7 +505,7 @@ object AntistressCatalog {
             descriptionEn = "Endless 8x8 block puzzle with full row and column blast combos, streak multipliers, and high-score tracking.",
             descriptionVi = "Xếp các khối gạch đa sắc vào bàn 8x8 để phá hủy hàng ngang và cột dọc ghi điểm kỷ lục.",
             descriptionCn = "经典8x8方块消除挑战，填满整行或整列触发连击爆炸刷新最高分。",
-            textureAssets = listOf("assets/blockBlast/native/04/04b5ec9f-ae79-4d0c-aec3-dc1b4faad6cf.23898.png", "assets/blockBlast/native/16/164b89190.30070.webp", "assets/blockBlast/native/1f/1f808eef-ba73-438b-9c1c-b259750c819e.2c641.png", "assets/blockBlast/native/1f/1fba04c0-3ceb-4f69-9a3a-d87a76b2fa27.b8388.webp", "assets/blockBlast/native/20/207bc7fc-b71d-4459-a887-7266a47311e6.f8634.webp", "assets/blockBlast/native/25/252c5b99-5824-4d8a-81e2-add0e2b4c259.5172a.png"),
+            textureAssets = listOf("ui2_extracted/ui2/gameIcon/BlockBlast.png", "assets/blockBlast/native/04/04b5ec9f-ae79-4d0c-aec3-dc1b4faad6cf.23898.png", "assets/blockBlast/native/16/164b89190.30070.webp", "assets/blockBlast/native/1f/1f808eef-ba73-438b-9c1c-b259750c819e.2c641.png", "assets/blockBlast/native/1f/1fba04c0-3ceb-4f69-9a3a-d87a76b2fa27.b8388.webp", "assets/blockBlast/native/20/207bc7fc-b71d-4459-a887-7266a47311e6.f8634.webp", "assets/blockBlast/native/25/252c5b99-5824-4d8a-81e2-add0e2b4c259.5172a.png"),
             audioAssets = listOf("assets/blockBlast/native/0e/0e60fe57-b61c-44de-8fb3-ff6cf04203d2.35b0e.mp3", "assets/blockBlast/native/20/202da058-0b14-4792-b740-54052a466d59.d8506.mp3", "assets/blockBlast/native/22/228e95eb-d45a-42ba-b682-e27bd17e2b58.adf36.mp3", "assets/blockBlast/native/2e/2e8fbbb5-1f20-4953-8523-ee7d720ea5f5.1d209.mp3", "assets/blockBlast/native/34/34069288-e237-42f0-a6d5-5752286daca0.1198c.mp3", "assets/blockBlast/native/39/39e02ca6-9e7a-4be6-8a60-f9ebddfb92d0.113c0.mp3"),
             bundleTotalFiles = 210
         ),
@@ -528,7 +528,7 @@ object AntistressCatalog {
             descriptionEn = "49 levels of sorting and matching 3D-rendered toys, fruits, and gadgets with Magnet and Shuffle boosters.",
             descriptionVi = "49 màn chơi tìm và ghép các món đồ chơi 3D giống nhau trên bàn trước khi hết giờ.",
             descriptionCn = "49关3D物品配对消除，在杂乱桌面中找出成对玩具清空全场。",
-            textureAssets = listOf("assets/matching3D/native/00/00799cc1-df3f-4848-a944-e5984c23a6ed.9f4bd.webp", "assets/matching3D/native/12/12c0e5080.68a5c.webp", "assets/matching3D/native/2a/2a4cc5b7-ceb2-487d-84e6-30802ab2988c.b9bb8.webp", "assets/matching3D/native/3a/3a01587a-52f2-47e1-acb8-98d73a6fbfb2.6f5d2.webp", "assets/matching3D/native/3a/3a3a1d0a-38e7-4620-9dfb-9f63b9297afa.7e6f9.webp", "assets/matching3D/native/3f/3f3783a0-13d7-4929-9a83-614c5a8bbdc2.1652a.webp"),
+            textureAssets = listOf("ui2_extracted/ui2/gameIcon/matching3D.png", "assets/matching3D/native/00/00799cc1-df3f-4848-a944-e5984c23a6ed.9f4bd.webp", "assets/matching3D/native/12/12c0e5080.68a5c.webp", "assets/matching3D/native/2a/2a4cc5b7-ceb2-487d-84e6-30802ab2988c.b9bb8.webp", "assets/matching3D/native/3a/3a01587a-52f2-47e1-acb8-98d73a6fbfb2.6f5d2.webp", "assets/matching3D/native/3a/3a3a1d0a-38e7-4620-9dfb-9f63b9297afa.7e6f9.webp", "assets/matching3D/native/3f/3f3783a0-13d7-4929-9a83-614c5a8bbdc2.1652a.webp"),
             audioAssets = listOf("assets/matching3D/native/62/626fbb9e-3be1-46dc-94cc-aefedb616f44.afff0.mp3", "assets/matching3D/native/70/705959e9-f7c3-4832-8f40-87702fd0b2cb.ef71e.mp3", "assets/matching3D/native/7a/7ad31a87-e305-4b49-937e-0624f3751876.3e090.mp3", "assets/matching3D/native/9b/9bafb3a6-1f69-49e3-8baf-7fb366bd90bb.1c175.mp3", "assets/matching3D/native/a5/a50bacb4-a934-42e3-af2f-ba7cb9a1cd27.68984.mp3", "assets/matching3D/native/c8/c8ca9344-41b2-46e9-abc2-f4e55d79eb66.37863.mp3"),
             bundleTotalFiles = 463
         ),
@@ -551,7 +551,7 @@ object AntistressCatalog {
             descriptionEn = "Crisp ASMR kitchen chopping simulator — slice through crunchy radishes and vegetables at high speed.",
             descriptionVi = "Mô phỏng dao đầu bếp thái củ cải và rau củ giòn tan trên thớt gỗ với âm thanh ASMR.",
             descriptionCn = "爽快切萝卜与蔬果模拟器，体验清脆刀工与飞溅切片的解压快感。",
-            textureAssets = listOf("assets/cutRadish/native/14/1445a14f2.d4163.webp", "assets/cutRadish/native/14/14d89f46b.731b4.webp", "assets/cutRadish/native/17/173dabf21.a4577.webp", "assets/cutRadish/native/17/17db8d796.5f0c8.webp", "assets/cutRadish/native/18/18f84d376.19220.webp", "assets/cutRadish/native/18/18fb3c763.af668.webp"),
+            textureAssets = listOf("ui2_extracted/ui2/gameIcon/icon_cutRadish.png", "assets/cutRadish/native/14/1445a14f2.d4163.webp", "assets/cutRadish/native/14/14d89f46b.731b4.webp", "assets/cutRadish/native/17/173dabf21.a4577.webp", "assets/cutRadish/native/17/17db8d796.5f0c8.webp", "assets/cutRadish/native/18/18f84d376.19220.webp", "assets/cutRadish/native/18/18fb3c763.af668.webp"),
             audioAssets = listOf("assets/cutRadish/native/4f/4f97bb5c-0aa4-4355-9015-2f32e6fe5ae5.47e55.mp3"),
             bundleTotalFiles = 52
         ),
@@ -574,7 +574,7 @@ object AntistressCatalog {
             descriptionEn = "Carve out Umbrella, Star, Heart, and Circle shapes from brittle honeycomb sugar candy without snapping it!",
             descriptionVi = "Dùng kim tách hình chiếc ô, ngôi sao, trái tim khỏi bánh kẹo đường giòn mà không làm vỡ.",
             descriptionCn = "经典抠糖饼挑战，用绣花针沿着虚线小心剥离雨伞、五角星与爱心图案。",
-            textureAssets = listOf("assets/rockSugarGourd/native/11/110510c44.90d7e.webp", "assets/rockSugarGourd/native/11/11eab13e3.4c117.webp", "assets/rockSugarGourd/native/15/15f74176b.9e55d.webp", "assets/rockSugarGourd/native/16/16500d588.840d0.webp", "assets/rockSugarGourd/native/16/1659b42ed.b9674.webp", "assets/rockSugarGourd/native/1a/1a1cbfd9c.3f6c5.webp"),
+            textureAssets = listOf("ui2_extracted/ui2/gameIcon/icon_rockSugarGourd.png", "assets/rockSugarGourd/native/11/110510c44.90d7e.webp", "assets/rockSugarGourd/native/11/11eab13e3.4c117.webp", "assets/rockSugarGourd/native/15/15f74176b.9e55d.webp", "assets/rockSugarGourd/native/16/16500d588.840d0.webp", "assets/rockSugarGourd/native/16/1659b42ed.b9674.webp", "assets/rockSugarGourd/native/1a/1a1cbfd9c.3f6c5.webp"),
             audioAssets = listOf("assets/audio/native/06/060b50f3-a24e-46f0-944f-5e9ec8d70475.93b45.wav", "assets/audio/native/09/0907ccca-363f-4959-8ceb-b7c6a39f70e8.ada42.wav", "assets/audio/native/2e/2ea443d5-ad23-43e6-aa80-9dd9f2b30b55.ab05b.mp3", "assets/audio/native/33/33ac4150-8345-461e-b811-f0df056ef2db.5afeb.wav", "assets/audio/native/46/468d1e58-8c84-42c5-b338-3f59af5b3493.a6d09.mp3", "assets/audio/native/68/68facbe8-8788-4591-9375-ec923d49b46d.65fea.mp3"),
             bundleTotalFiles = 53
         ),
@@ -597,7 +597,7 @@ object AntistressCatalog {
             descriptionEn = "100 levels of steering your rolling ball along a 3D track, merging 2->4->8->...->2048 to smash the goal wall.",
             descriptionVi = "100 cấp độ điều khiển bóng số lăn trên đường đua, hợp nhất 2->4->8...->2048 vượt chướng ngại vật.",
             descriptionCn = "100关2048球球跑酷，左右滑动合并相同数字球冲破终点防线。",
-            textureAssets = listOf("assets/UI_2/native/03/03088621-abce-4df5-8169-159d0e3abd3a.598c7.webp", "assets/UI_2/native/03/03b33d70-4f55-41f3-858e-a55006e5b286.6983c.webp", "assets/UI_2/native/05/05d16576-9e88-4ee4-832b-248ddf3cd661.e228a.webp", "assets/UI_2/native/09/09494a46-8d1b-49b9-ad1d-94decfb5ae57.ac6f6.webp", "assets/UI_2/native/0a/0adf20e8-5992-4bf9-a56f-d7d0d00acef9.c151d.webp", "assets/UI_2/native/0d/0da38c3e-78ae-446f-bdc3-b1047f8cb4aa.1a771.webp"),
+            textureAssets = listOf("ui2_extracted/ui2/gameIcon/icon_ballRun2048.png", "assets/UI_2/native/03/03088621-abce-4df5-8169-159d0e3abd3a.598c7.webp", "assets/UI_2/native/03/03b33d70-4f55-41f3-858e-a55006e5b286.6983c.webp", "assets/UI_2/native/05/05d16576-9e88-4ee4-832b-248ddf3cd661.e228a.webp", "assets/UI_2/native/09/09494a46-8d1b-49b9-ad1d-94decfb5ae57.ac6f6.webp", "assets/UI_2/native/0a/0adf20e8-5992-4bf9-a56f-d7d0d00acef9.c151d.webp", "assets/UI_2/native/0d/0da38c3e-78ae-446f-bdc3-b1047f8cb4aa.1a771.webp"),
             audioAssets = listOf("assets/UI_2/native/05/05c82bc7-cfae-4fcd-b663-5f3cac95d8df.e1a44.mp3", "assets/UI_2/native/14/14384c7f-1cf0-40c5-9d20-8630bd8e3a63.0d683.mp3", "assets/UI_2/native/29/291efd53-64c7-4355-88b1-cb07da0ba9ba.b4fc0.mp3", "assets/UI_2/native/2a/2ae67c42-37cb-49e8-972a-f479a3839af8.451f3.mp3", "assets/UI_2/native/36/36f7dac5-f428-4de0-9004-654030527f89.b397f.mp3", "assets/UI_2/native/6f/6ffb1630-a383-4bfb-9161-af2ab5803780.4ba19.mp3"),
             bundleTotalFiles = 391
         ),
@@ -620,7 +620,7 @@ object AntistressCatalog {
             descriptionEn = "200 formations of glowing incandescent and neon bulbs ready to shatter with crisp glass-break acoustics.",
             descriptionVi = "200 màn chơi đập vỡ hàng loạt bóng đèn thủy tinh phát sáng với âm thanh vỡ giòn tan.",
             descriptionCn = "200关灯泡爆破解压，点击或弹射击碎各式发光玻璃灯泡。",
-            textureAssets = listOf("assets/bulbBreak/native/15/1563bec15.d7008.webp"),
+            textureAssets = listOf("ui2_extracted/ui2/gameIcon/灯泡.png", "assets/bulbBreak/native/15/1563bec15.d7008.webp"),
             audioAssets = listOf("assets/bulbBreak/native/0c/0c8e7912-bcd4-4c9d-a1a9-25c04fa0daa3.16db9.mp3", "assets/bulbBreak/native/9b/9b25fa0f-b730-40de-bde4-d2effeec5a9e.68236.mp3", "assets/bulbBreak/native/c1/c1921a95-9857-4f71-a624-c74407b60e4c.f7ebc.mp3"),
             bundleTotalFiles = 211
         ),
@@ -643,7 +643,7 @@ object AntistressCatalog {
             descriptionEn = "Relax with a swinging vintage gold pocket watch, realistic pendulum damping, and soothing tick-tock ASMR.",
             descriptionVi = "Thư giãn cùng chiếc đồng hồ quả quýt đung đưa nhịp nhàng và âm thanh tích tắc êm dịu.",
             descriptionCn = "复古黄金怀表钟摆模拟，伴随清脆滴答声享受视觉与听觉催眠放松。",
-            textureAssets = listOf("assets/pocketWatch/native/1b/1bb1b5c90.3f8ad.webp"),
+            textureAssets = listOf("ui2_extracted/ui2/gameIcon/怀表.png", "assets/pocketWatch/native/1b/1bb1b5c90.3f8ad.webp"),
             audioAssets = listOf("assets/pocketWatch/native/c9/c98afcd3-b8fa-427a-a52f-00bf82ae4493.20531.mp3"),
             bundleTotalFiles = 11
         ),
@@ -666,7 +666,7 @@ object AntistressCatalog {
             descriptionEn = "Tumble and clink 12 heavy brushed-iron magnetic cubes inside a wooden tray with metallic impact audio.",
             descriptionVi = "Lắc và kéo 12 khối sắt từ tính va chạm vào nhau tạo âm thanh kim loại đanh gọn.",
             descriptionCn = "重金属铁块碰撞盒，拖动或改变重力方向聆听清脆悦耳的金属撞击声。",
-            textureAssets = listOf("assets/feCube/native/18/18b9cc430.dc549.webp"),
+            textureAssets = listOf("ui2_extracted/ui2/gameIcon/重力铁块.png", "assets/feCube/native/18/18b9cc430.dc549.webp"),
             audioAssets = listOf("assets/feCube/native/93/93144415-134a-4c9d-8c36-9541c98f67f4.53bf3.mp3"),
             bundleTotalFiles = 10
         ),
@@ -689,7 +689,7 @@ object AntistressCatalog {
             descriptionEn = "Realistic electric trimmer with continuous motor hum, contact pitch shift, haptic buzz, and beard shaving.",
             descriptionVi = "Mô phỏng tông đơ điện rung thực tế, kéo qua khuôn mặt để cạo sạch râu cực đã tay.",
             descriptionCn = "真实电动剃须刀模拟，开启电源体验高频震动反馈与刮胡子乐趣。",
-            textureAssets = listOf("assets/razor/native/4e/4e71fccb-5dbb-49fe-a0aa-beebaafe3383.b91bd.webp"),
+            textureAssets = listOf("ui2_extracted/ui2/gameIcon/剃须刀.png", "assets/razor/native/4e/4e71fccb-5dbb-49fe-a0aa-beebaafe3383.b91bd.webp"),
             audioAssets = listOf("assets/razor/native/fb/fb346c2b-4445-438b-87e5-319b092c31d0.278c5.mp3"),
             bundleTotalFiles = 7
         ),
@@ -712,7 +712,7 @@ object AntistressCatalog {
             descriptionEn = "Flick to spin precision ball-bearing fidget spinners past 5,000 RPM with strobe blur and neon trails.",
             descriptionVi = "Vuốt mạnh để quay con quay Fidget Spinner đạt tốc độ hàng ngàn vòng/phút với hiệu ứng neon.",
             descriptionCn = "高转速指尖陀螺模拟器，滑动加速突破5000转并解锁炫彩光轨皮肤。",
-            textureAssets = listOf("assets/fingerSpinner/native/1a/1a06f0a06.1ad87.webp"),
+            textureAssets = listOf("ui2_extracted/ui2/gameIcon/指尖陀螺.png", "assets/fingerSpinner/native/1a/1a06f0a06.1ad87.webp"),
             audioAssets = listOf("assets/fingerSpinner/native/55/5503ff9f-bc38-42c9-9258-19e873d2623d.d2a58.mp3"),
             bundleTotalFiles = 5
         ),
@@ -735,7 +735,7 @@ object AntistressCatalog {
             descriptionEn = "Satisfying mechanical rocker switches with authentic spring-click acoustics and room illumination.",
             descriptionVi = "Trải nghiệm bấm công tắc điện tường với tiếng tách cơ học chân thực và hiệu ứng ánh sáng phòng.",
             descriptionCn = "清脆墙面照明开关模拟，反复按压享受机械回弹声与灯光切换。",
-            textureAssets = listOf("assets/switchLamp/native/12/129506f51.cc141.webp", "assets/switchLamp/native/13/13690d7cb.a519a.webp"),
+            textureAssets = listOf("ui2_extracted/ui2/gameIcon/开关.png", "assets/switchLamp/native/12/129506f51.cc141.webp", "assets/switchLamp/native/13/13690d7cb.a519a.webp"),
             audioAssets = listOf("assets/switchLamp/native/c9/c92fdfc8-9a1e-4cfc-8e7e-955569d11578.990c3.mp3"),
             bundleTotalFiles = 6
         ),
@@ -758,7 +758,7 @@ object AntistressCatalog {
             descriptionEn = "Pull the trigger on the electric bubble blaster to fill the sky with shimmering rainbow soap bubbles.",
             descriptionVi = "Nhấn giữ cò súng để thổi hàng trăm bong bóng xà phòng bảy sắc cầu vồng bay lơ lửng.",
             descriptionCn = "七彩电动泡泡枪，按住扳机喷射漫天彩虹肥皂泡并点击戳破。",
-            textureAssets = listOf("assets/bubbleGun/native/17/17e7ea11d.d57d6.webp", "assets/bubbleGun/native/24/24c419ea-63a8-4ea1-a9d0-7fc469489bbc.841f5.png"),
+            textureAssets = listOf("ui2_extracted/ui2/gameIcon/泡泡枪.png", "assets/bubbleGun/native/17/17e7ea11d.d57d6.webp", "assets/bubbleGun/native/24/24c419ea-63a8-4ea1-a9d0-7fc469489bbc.841f5.png"),
             audioAssets = listOf("assets/bubbleGun/native/f9/f97c42c0-822b-43ba-96ba-7c2666284d6e.69c80.mp3"),
             bundleTotalFiles = 7
         ),
@@ -781,7 +781,7 @@ object AntistressCatalog {
             descriptionEn = "Pluck vibrant daisy and rose petals one by one as they flutter away in the breeze.",
             descriptionVi = "Bứt từng cánh hoa cúc trắng theo nhịp \"Yêu / Không Yêu\" bay theo làn gió nhẹ.",
             descriptionCn = "浪漫摘花瓣占卜，一片片摘下雏菊花瓣看它们随风飘落。",
-            textureAssets = listOf("assets/pickPetals/native/1e/1ea018af0.2582b.webp"),
+            textureAssets = listOf("ui2_extracted/ui2/gameIcon/摘花瓣.png", "assets/pickPetals/native/1e/1ea018af0.2582b.webp"),
             audioAssets = listOf("assets/pickPetals/native/39/399b31ec-65df-47e0-94db-0cf38fe91f4f.d2a58.mp3"),
             bundleTotalFiles = 7
         ),
@@ -804,7 +804,7 @@ object AntistressCatalog {
             descriptionEn = "20 trick-shot levels where you bank ping-pong balls off tables and walls into red party cups.",
             descriptionVi = "20 màn chơi căn góc ném bóng bàn nảy qua các bậc tường rơi chuẩn xác vào chiếc cốc đỏ.",
             descriptionCn = "20关乒乓球花式投杯，调整抛物线借助墙壁反弹将小球投入红杯。",
-            textureAssets = listOf("assets/pingpongToCup/native/14/14180ce20.c387f.webp"),
+            textureAssets = listOf("ui2_extracted/ui2/gameIcon/乒乓球.png", "assets/pingpongToCup/native/14/14180ce20.c387f.webp"),
             audioAssets = listOf("assets/pingpongToCup/native/93/93e20a81-46c4-426d-9143-a13962edce2b.3fabf.mp3"),
             bundleTotalFiles = 10
         ),
@@ -827,7 +827,7 @@ object AntistressCatalog {
             descriptionEn = "65 brain-teasing gravity grid puzzles — grow longer by eating apples so your body can bridge gaps!",
             descriptionVi = "65 cấp độ giải đố điều khiển chú mèo/rắn ăn táo dài ra để vắt người qua các vách đá.",
             descriptionCn = "65关重力贪吃蛇与液体的猫解谜，吃下苹果增长身体跨越悬崖进入传送门。",
-            textureAssets = listOf("assets/appleSnake/native/11/11d46cbfa.9375f.webp", "assets/appleSnake/native/14/14d1b06f3.e5676.webp", "assets/appleSnake/native/16/16a632429.47f95.webp", "assets/appleSnake/native/17/17c64b641.9135d.webp", "assets/appleSnake/native/18/180aed50e.10344.webp", "assets/appleSnake/native/18/181fb3b90.06c96.webp"),
+            textureAssets = listOf("ui2_extracted/ui2/gameIcon/icon_AppleSnake.png", "assets/appleSnake/native/11/11d46cbfa.9375f.webp", "assets/appleSnake/native/14/14d1b06f3.e5676.webp", "assets/appleSnake/native/16/16a632429.47f95.webp", "assets/appleSnake/native/17/17c64b641.9135d.webp", "assets/appleSnake/native/18/180aed50e.10344.webp", "assets/appleSnake/native/18/181fb3b90.06c96.webp"),
             audioAssets = listOf("assets/appleSnake/native/1b/1b61bc41-63ff-45bd-bf39-1c8408c39385.b7218.mp3", "assets/appleSnake/native/4d/4d837901-7da2-49e2-bb6a-5bee4278142a.af335.mp3", "assets/appleSnake/native/51/51488ae0-9dd6-44eb-9a4e-55b856eda64d.07d3d.mp3", "assets/appleSnake/native/55/55a79c17-8780-4cee-a58b-21aacab96c2c.1d6b7.mp3", "assets/appleSnake/native/60/60d4d113-5ac5-4407-8cdf-d540677ac942.5a062.mp3", "assets/appleSnake/native/8a/8ac175ee-8fe5-4cea-b75f-16014feab55c.d0d1c.mp3"),
             bundleTotalFiles = 57
         ),
@@ -850,7 +850,7 @@ object AntistressCatalog {
             descriptionEn = "20 tactical levels where you place roadblocks on a city grid to trap the escaping suspect vehicle.",
             descriptionVi = "20 màn chơi đấu trí đặt chốt chặn cảnh sát trên bàn cờ để bao vây xe tội phạm trước khi thoát.",
             descriptionCn = "20关警匪围堵策略解谜，每回合布置路障将逃跑的嫌犯车辆彻底封锁。",
-            textureAssets = listOf("assets/policeGame/native/1b/1bcb13210.7dc86.webp", "assets/policeGame/native/bc/bcfd56ed-e28f-4208-ba6c-e0cf51c914b4.e4532.webp"),
+            textureAssets = listOf("ui2_extracted/ui2/gameIcon/抓小偷.png", "assets/policeGame/native/1b/1bcb13210.7dc86.webp", "assets/policeGame/native/bc/bcfd56ed-e28f-4208-ba6c-e0cf51c914b4.e4532.webp"),
             audioAssets = listOf("assets/policeGame/native/5c/5c328bee-4059-4c9d-84bb-274731135190.21b48.mp3"),
             bundleTotalFiles = 35
         ),
@@ -873,7 +873,7 @@ object AntistressCatalog {
             descriptionEn = "Activate the 100-ton industrial hydraulic press to flatten rubber ducks, alarm clocks, and diamonds!",
             descriptionVi = "Vận hành máy ép thủy lực 100 tấn nghiền nát vịt cao su, đồng hồ báo thức và kim cương.",
             descriptionCn = "百吨重型液压机模拟，将橡皮鸭、闹钟、保龄球与钻石瞬间压扁粉碎！",
-            textureAssets = listOf("assets/hydraulicPress/native/03/03fd01bc-11d4-46ca-a3f9-9f14ebf2a72c.9eeef.webp", "assets/hydraulicPress/native/11/1160d82e8.9aad0.webp", "assets/hydraulicPress/native/11/118bece67.235b9.webp", "assets/hydraulicPress/native/16/1685e6af0.184a2.webp", "assets/hydraulicPress/native/1f/1f1cf3461.7a209.webp", "assets/hydraulicPress/native/42/42baa35c-fca5-4fb0-ad60-f3dd301d218a.80700.webp"),
+            textureAssets = listOf("ui2_extracted/ui2/gameIcon/icon_hydraulicPress.png", "assets/hydraulicPress/native/03/03fd01bc-11d4-46ca-a3f9-9f14ebf2a72c.9eeef.webp", "assets/hydraulicPress/native/11/1160d82e8.9aad0.webp", "assets/hydraulicPress/native/11/118bece67.235b9.webp", "assets/hydraulicPress/native/16/1685e6af0.184a2.webp", "assets/hydraulicPress/native/1f/1f1cf3461.7a209.webp", "assets/hydraulicPress/native/42/42baa35c-fca5-4fb0-ad60-f3dd301d218a.80700.webp"),
             audioAssets = listOf("assets/hydraulicPress/native/00/002213d4-f2ea-4871-87aa-eb4bc5e71fd7.09379.mp3", "assets/hydraulicPress/native/11/11f7667b-79d9-43a8-a8a9-4c3a6580da8d.7da8b.mp3", "assets/hydraulicPress/native/12/122c0898-51d9-4cb0-b15b-926a0d3975c3.aefd9.mp3", "assets/hydraulicPress/native/4a/4a9dcca1-2cf9-4a43-ba79-d7fc822a78e9.32848.mp3", "assets/hydraulicPress/native/64/644cb4eb-db58-4159-a975-6b2e4dcefda2.20f72.mp3", "assets/hydraulicPress/native/65/65878cfd-9292-4690-8b53-291dbd452ed0.52068.mp3"),
             bundleTotalFiles = 55
         ),
@@ -896,7 +896,7 @@ object AntistressCatalog {
             descriptionEn = "Classic Crocodile Dentist party toy — press teeth down one by one until the jaws snap shut!",
             descriptionVi = "Trò chơi khám răng cá sấu kinh điển — nhấn từng chiếc răng và hồi hộp tránh chiếc răng đau!",
             descriptionCn = "经典鳄鱼拔牙轮盘玩具，逐个按下牙齿看谁会触发鳄鱼大嘴合拢！",
-            textureAssets = listOf("assets/tooth/native/15/155420790.12931.webp", "assets/tooth/native/15/15f1899bb.6c396.webp", "assets/tooth/native/19/19c721662.2ec13.webp", "assets/tooth/native/1a/1a1e367a4.f44c4.webp", "assets/tooth/native/1c/1c8351f36.93cd9.webp", "assets/tooth/native/1d/1debd7521.d3a24.webp"),
+            textureAssets = listOf("ui2_extracted/ui2/gameIcon/icon_tooth.png", "assets/tooth/native/15/155420790.12931.webp", "assets/tooth/native/15/15f1899bb.6c396.webp", "assets/tooth/native/19/19c721662.2ec13.webp", "assets/tooth/native/1a/1a1e367a4.f44c4.webp", "assets/tooth/native/1c/1c8351f36.93cd9.webp", "assets/tooth/native/1d/1debd7521.d3a24.webp"),
             audioAssets = listOf("assets/tooth/native/7e/7eb6c42c-d334-406f-be42-5fc19bcc365a.2c087.mp3", "assets/tooth/native/90/90511de1-bde6-4471-b5cc-45c82425d22a.a285a.mp3"),
             bundleTotalFiles = 23
         ),
@@ -919,7 +919,7 @@ object AntistressCatalog {
             descriptionEn = "Rev up the high-RPM diamond circular saw and slice cleanly through timber, ice, and metal with sparks.",
             descriptionVi = "Điều khiển lưỡi cưa đĩa tốc độ cao cắt đôi khúc gỗ, tảng băng với hiệu ứng mùn cưa và tia lửa.",
             descriptionCn = "高速旋转电锯切割模拟，划过木块与冰砖迸发炫目火花与木屑。",
-            textureAssets = listOf("assets/UI_2/native/03/03088621-abce-4df5-8169-159d0e3abd3a.598c7.webp", "assets/UI_2/native/03/03b33d70-4f55-41f3-858e-a55006e5b286.6983c.webp", "assets/UI_2/native/05/05d16576-9e88-4ee4-832b-248ddf3cd661.e228a.webp", "assets/UI_2/native/09/09494a46-8d1b-49b9-ad1d-94decfb5ae57.ac6f6.webp", "assets/UI_2/native/0a/0adf20e8-5992-4bf9-a56f-d7d0d00acef9.c151d.webp", "assets/UI_2/native/0d/0da38c3e-78ae-446f-bdc3-b1047f8cb4aa.1a771.webp"),
+            textureAssets = listOf("ui2_extracted/ui2/gameIcon/icon_cutRadish.png", "assets/UI_2/native/03/03088621-abce-4df5-8169-159d0e3abd3a.598c7.webp", "assets/UI_2/native/03/03b33d70-4f55-41f3-858e-a55006e5b286.6983c.webp", "assets/UI_2/native/05/05d16576-9e88-4ee4-832b-248ddf3cd661.e228a.webp", "assets/UI_2/native/09/09494a46-8d1b-49b9-ad1d-94decfb5ae57.ac6f6.webp", "assets/UI_2/native/0a/0adf20e8-5992-4bf9-a56f-d7d0d00acef9.c151d.webp", "assets/UI_2/native/0d/0da38c3e-78ae-446f-bdc3-b1047f8cb4aa.1a771.webp"),
             audioAssets = listOf("assets/audio/native/06/060b50f3-a24e-46f0-944f-5e9ec8d70475.93b45.wav", "assets/audio/native/09/0907ccca-363f-4959-8ceb-b7c6a39f70e8.ada42.wav", "assets/audio/native/2e/2ea443d5-ad23-43e6-aa80-9dd9f2b30b55.ab05b.mp3", "assets/audio/native/33/33ac4150-8345-461e-b811-f0df056ef2db.5afeb.wav", "assets/audio/native/46/468d1e58-8c84-42c5-b338-3f59af5b3493.a6d09.mp3", "assets/audio/native/68/68facbe8-8788-4591-9375-ec923d49b46d.65fea.mp3"),
             bundleTotalFiles = 2
         ),
@@ -942,7 +942,7 @@ object AntistressCatalog {
             descriptionEn = "Brush your hand across hundreds of reversible iridescent fish scales and metallic sequins.",
             descriptionVi = "Vuốt tay qua lớp vảy cá/kim sa đổi màu lấp lánh để tạo hình nghệ thuật và nghe tiếng sột soạt.",
             descriptionCn = "双色亮片与逆鳞抚摸模拟，手指划过即可翻转鳞片绘制图案。",
-            textureAssets = listOf("assets/reverse/native/11/11a47afe2.be495.webp"),
+            textureAssets = listOf("ui2_extracted/ui2/gameIcon/逆鳞.png", "assets/reverse/native/11/11a47afe2.be495.webp"),
             audioAssets = listOf("assets/reverse/native/a7/a793f19f-6ddb-4538-af90-f1dc0e25c812.08a9a.mp3"),
             bundleTotalFiles = 9
         ),
@@ -965,7 +965,7 @@ object AntistressCatalog {
             descriptionEn = "25 levels of rotating concentric labyrinth rings to guide the gravity marble into the core.",
             descriptionVi = "25 cấp độ xoay vòng mê cung đồng tâm để dẫn viên bi sắt lọt qua các khe cửa về tâm.",
             descriptionCn = "25关旋转圆环迷宫，转动迷宫轮盘引导重力小球穿过缺口抵达中心。",
-            textureAssets = listOf("assets/mazeRuler/native/15/15fab4520.9dc34.webp", "assets/mazeRuler/native/1b/1b892bad9.444b4.webp", "assets/mazeRuler/native/f9/f9c103f1-5c7a-4210-8700-47e7f8f2205c.7ac97.webp"),
+            textureAssets = listOf("ui2_extracted/ui2/gameIcon/滚迷宫.png", "assets/mazeRuler/native/15/15fab4520.9dc34.webp", "assets/mazeRuler/native/1b/1b892bad9.444b4.webp", "assets/mazeRuler/native/f9/f9c103f1-5c7a-4210-8700-47e7f8f2205c.7ac97.webp"),
             audioAssets = listOf("assets/mazeRuler/native/48/488ad4fe-1679-4c4e-a253-1c9fa33550a8.fc8d2.mp3"),
             bundleTotalFiles = 42
         ),
@@ -988,7 +988,7 @@ object AntistressCatalog {
             descriptionEn = "Full grand piano keyboard with rich acoustic harmonics plus guided falling-note melody mode.",
             descriptionVi = "Đàn Piano đa âm sắc kết hợp chế độ nốt nhạc rơi giúp bạn dễ dàng chơi những bản nhạc êm dịu.",
             descriptionCn = "多八度钢琴键盘模拟器，支持自由弹奏与下落音符跟弹模式。",
-            textureAssets = listOf("assets/piano/native/12/121b56e90.4658e.webp", "assets/piano/native/5c/5c041e0f-5511-4486-9b9f-7618c06777c4.effd1.webp", "assets/piano/native/fc/fc1d2d30-d195-439c-8ceb-8f5a7f30b3cc.dc4d2.webp"),
+            textureAssets = listOf("ui2_extracted/ui2/gameIcon/钢琴.png", "assets/piano/native/12/121b56e90.4658e.webp", "assets/piano/native/5c/5c041e0f-5511-4486-9b9f-7618c06777c4.effd1.webp", "assets/piano/native/fc/fc1d2d30-d195-439c-8ceb-8f5a7f30b3cc.dc4d2.webp"),
             audioAssets = listOf("assets/piano/native/17/17bc6dfc-236f-4709-9e2c-ccedb338eafc.86dc3.mp3", "assets/piano/native/1d/1d801764-c046-4d59-b150-8d32927981b1.cbfbd.mp3", "assets/piano/native/2e/2ed175ea-a970-40a3-9ebf-6ba21161e019.d535e.mp3", "assets/piano/native/38/389df92a-8643-4c59-8847-4260f7103a71.06e04.mp3", "assets/piano/native/5f/5f44384e-f7da-414a-8148-175d8c15c455.f6650.mp3", "assets/piano/native/61/61546ffe-2076-4686-92cb-681bf53fda13.59672.mp3"),
             bundleTotalFiles = 34
         ),
@@ -1011,7 +1011,7 @@ object AntistressCatalog {
             descriptionEn = "Solve the classic Wolf, Sheep, and Cabbage river crossing riddle and the Midnight Torch Bridge puzzle!",
             descriptionVi = "Giải bài toán kinh điển đưa Sói, Cừu và Bắp Cải qua sông an toàn trên chiếc thuyền nhỏ.",
             descriptionCn = "经典狼羊菜过河逻辑解谜，合理安排船只载客顺序安全渡河。",
-            textureAssets = listOf("assets/crossRiver/native/1a/1a188ab8a.3ce2c.webp", "assets/crossRiver/native/7d/7d8f9b89-4fd1-4c9f-a3ab-38ec7cded7ca.cea68.png", "assets/crossRiver/native/b4/b45b8c77-f747-4f3e-9b17-cfb468d86adb.8172a.webp"),
+            textureAssets = listOf("ui2_extracted/ui2/gameIcon/过河大师.png", "assets/crossRiver/native/1a/1a188ab8a.3ce2c.webp", "assets/crossRiver/native/7d/7d8f9b89-4fd1-4c9f-a3ab-38ec7cded7ca.cea68.png", "assets/crossRiver/native/b4/b45b8c77-f747-4f3e-9b17-cfb468d86adb.8172a.webp"),
             audioAssets = listOf("assets/crossRiver/native/5e/5e650cf4-e288-43b2-a0ed-6bc13011242a.8f892.mp3"),
             bundleTotalFiles = 12
         ),
@@ -1034,7 +1034,7 @@ object AntistressCatalog {
             descriptionEn = "Strike tempered smartphone screens to create realistic spiderweb glass fractures and LCD color glitches.",
             descriptionVi = "Chạm để làm nứt vỡ kính cường lực điện thoại với vết rạn mạng nhện và tia laser phục hồi.",
             descriptionCn = "手机钢化膜碎屏模拟器，点击敲出逼真蛛网裂纹与液晶故障特效。",
-            textureAssets = listOf("assets/phoneGlass/native/15/15d9da3d-975f-44d5-9d90-750811a799a1.c120c.webp", "assets/phoneGlass/native/1c/1c3bf889-b257-42ed-a14d-06638b025d94.859b9.webp", "assets/phoneGlass/native/1e/1e092efcd.0467c.webp", "assets/phoneGlass/native/31/31bc32e0-6a04-4a7d-97e7-7f6678098b0c.2c852.webp", "assets/phoneGlass/native/50/50834a37-0f20-4831-8dbc-a6836428b029.f7856.webp"),
+            textureAssets = listOf("ui2_extracted/ui2/gameIcon/手机屏幕.png", "assets/phoneGlass/native/15/15d9da3d-975f-44d5-9d90-750811a799a1.c120c.webp", "assets/phoneGlass/native/1c/1c3bf889-b257-42ed-a14d-06638b025d94.859b9.webp", "assets/phoneGlass/native/1e/1e092efcd.0467c.webp", "assets/phoneGlass/native/31/31bc32e0-6a04-4a7d-97e7-7f6678098b0c.2c852.webp", "assets/phoneGlass/native/50/50834a37-0f20-4831-8dbc-a6836428b029.f7856.webp"),
             audioAssets = listOf("assets/phoneGlass/native/33/33371aec-aeb5-4423-a1b7-acae43e991eb.ecc8d.mp3", "assets/phoneGlass/native/f2/f23639c3-ca27-4bd9-8c9b-89477d466d2c.6d7dc.mp3"),
             bundleTotalFiles = 16
         ),
@@ -1057,7 +1057,7 @@ object AntistressCatalog {
             descriptionEn = "68 billiards puzzle levels with realistic cushion restitution, aim reflection guides, and 6 pockets.",
             descriptionVi = "68 cấp độ Bi-a giải đố với đường ngắm phản xạ chuẩn xác và vật lý va chạm chân thực.",
             descriptionCn = "68关花式台球解谜，拖拽球杆瞄准反弹路线将目标球全部击入袋中。",
-            textureAssets = listOf("assets/billiards/native/19/1930e8820.2b548.webp", "assets/billiards/native/49/4905ff96-7e07-4ed6-8d79-533da500c771.5bceb.webp", "assets/billiards/native/6f/6f284ddb-0ae9-4975-9760-0ede8c850bce.0cd18.webp", "assets/billiards/native/96/9652e374-1e29-41a6-955b-dc3757538e2c.03ddb.webp", "assets/billiards/native/9c/9cf6697d-4581-4dc5-a475-aafb652a8945.112ff.webp", "assets/billiards/native/a4/a46905fb-3f18-47ea-aaa9-c1afe57b058f.4b867.webp"),
+            textureAssets = listOf("ui2_extracted/ui2/gameIcon/台球.png", "assets/billiards/native/19/1930e8820.2b548.webp", "assets/billiards/native/49/4905ff96-7e07-4ed6-8d79-533da500c771.5bceb.webp", "assets/billiards/native/6f/6f284ddb-0ae9-4975-9760-0ede8c850bce.0cd18.webp", "assets/billiards/native/96/9652e374-1e29-41a6-955b-dc3757538e2c.03ddb.webp", "assets/billiards/native/9c/9cf6697d-4581-4dc5-a475-aafb652a8945.112ff.webp", "assets/billiards/native/a4/a46905fb-3f18-47ea-aaa9-c1afe57b058f.4b867.webp"),
             audioAssets = listOf("assets/billiards/native/31/31385f09-1d2c-4d14-8a24-fccdb00645b1.e9192.mp3", "assets/billiards/native/b2/b29ba676-eeeb-4bf4-b704-b01eafe5b0ed.b1616.mp3", "assets/billiards/native/b8/b87966eb-2610-49f8-a852-fd9cd6993ebd.3aade.mp3", "assets/billiards/native/db/db8b8478-1501-4f27-955d-bbf2f0f5d706.787b8.mp3"),
             bundleTotalFiles = 25
         ),
@@ -1080,7 +1080,7 @@ object AntistressCatalog {
             descriptionEn = "25 demolition levels where you hurl a heavy iron spike-ball through towers of brittle orbs.",
             descriptionVi = "25 màn chơi phóng quả cầu gai sắt khổng lồ nghiền nát các tháp bóng thủy tinh.",
             descriptionCn = "25关粉碎球球破坏王，发射重型狼牙球撞碎成片彩球塔。",
-            textureAssets = listOf("assets/crushBall/native/13/133b2cf05.afc24.webp"),
+            textureAssets = listOf("ui2_extracted/ui2/gameIcon/粉碎球球.png", "assets/crushBall/native/13/133b2cf05.afc24.webp"),
             audioAssets = listOf("assets/crushBall/native/0d/0d0d2522-4dff-4abf-9b4a-30009965df09.766ca.wav", "assets/crushBall/native/27/274f3c90-3c6f-4929-9139-557edd4dba5a.3d0f3.wav", "assets/crushBall/native/35/35f0f8b9-4012-417b-94a4-808dcd885063.6fc8e.mp3", "assets/crushBall/native/37/370e0397-8393-4682-9502-ee9cd509a538.9e9dd.mp3", "assets/crushBall/native/69/69874157-4a2e-4319-810b-266aa885dc78.f9edb.wav", "assets/crushBall/native/c4/c4ea438b-b730-4551-b8ba-2be60aa2a556.a75b5.wav"),
             bundleTotalFiles = 46
         ),
@@ -1103,7 +1103,7 @@ object AntistressCatalog {
             descriptionEn = "Trim, buzz, regrow, and spray-dye customizable hair strands in your own relaxing barber studio.",
             descriptionVi = "Tự do cắt tỉa, cạo tông đơ, xịt mọc tóc và nhuộm màu cầu vồng tại salon tóc.",
             descriptionCn = "创意理发沙龙工作室，自由剪发、推头、生发并喷涂炫彩染发剂。",
-            textureAssets = listOf("assets/haircut/native/00/00a3b086-b1f0-42d1-8f19-e840351db6af.939ac.webp", "assets/haircut/native/07/07b1a134-18ee-43c1-8457-fa9301a2a636.8439d.webp", "assets/haircut/native/08/084bf205-e895-41bc-b23b-e1ae70aa4bdb.afb54.webp", "assets/haircut/native/08/084c0dfd-1192-49bc-af1c-0d1e784b2681.03062.webp", "assets/haircut/native/0d/0d0fb9d2-5d1f-41ae-895d-237784a38676.b5f12.webp", "assets/haircut/native/0d/0dce7227-5058-4226-9fad-c34481b4d7ea.0aa5a.webp"),
+            textureAssets = listOf("ui2_extracted/ui2/gameIcon/icon_haircut.png", "assets/haircut/native/00/00a3b086-b1f0-42d1-8f19-e840351db6af.939ac.webp", "assets/haircut/native/07/07b1a134-18ee-43c1-8457-fa9301a2a636.8439d.webp", "assets/haircut/native/08/084bf205-e895-41bc-b23b-e1ae70aa4bdb.afb54.webp", "assets/haircut/native/08/084c0dfd-1192-49bc-af1c-0d1e784b2681.03062.webp", "assets/haircut/native/0d/0d0fb9d2-5d1f-41ae-895d-237784a38676.b5f12.webp", "assets/haircut/native/0d/0dce7227-5058-4226-9fad-c34481b4d7ea.0aa5a.webp"),
             audioAssets = listOf("assets/haircut/native/3f/3f248822-4746-4ea4-a037-88f7edb0d8d7.7bad9.mp3", "assets/haircut/native/5e/5e86f2d3-cb59-491a-935a-6ea35bea5273.2c9f1.mp3", "assets/haircut/native/60/60bc8a87-76a9-439a-b53c-b80ac25c5cec.842ac.mp3", "assets/haircut/native/80/80a79565-736e-4353-91d8-4b52a891b739.7e8fa.mp3", "assets/haircut/native/83/8373b5d7-63dd-43ae-a6b6-e6edcf92edc7.cb5d6.mp3"),
             bundleTotalFiles = 305
         ),
@@ -1126,7 +1126,7 @@ object AntistressCatalog {
             descriptionEn = "Design glamorous manicures with glossy nail polish shades, glitter coats, and sparkling gems.",
             descriptionVi = "Sơn móng tay nghệ thuật với bộ sưu tập màu sơn bóng và đính đá lấp lánh.",
             descriptionCn = "精致美甲沙龙，涂抹亮泽甲油并点缀闪耀水钻贴纸。",
-            textureAssets = listOf("assets/UI_2/native/03/03088621-abce-4df5-8169-159d0e3abd3a.598c7.webp", "assets/UI_2/native/03/03b33d70-4f55-41f3-858e-a55006e5b286.6983c.webp", "assets/UI_2/native/05/05d16576-9e88-4ee4-832b-248ddf3cd661.e228a.webp", "assets/UI_2/native/09/09494a46-8d1b-49b9-ad1d-94decfb5ae57.ac6f6.webp", "assets/UI_2/native/0a/0adf20e8-5992-4bf9-a56f-d7d0d00acef9.c151d.webp", "assets/UI_2/native/0d/0da38c3e-78ae-446f-bdc3-b1047f8cb4aa.1a771.webp"),
+            textureAssets = listOf("ui2_extracted/ui2/gameIcon/icon_makeup.png", "assets/UI_2/native/03/03088621-abce-4df5-8169-159d0e3abd3a.598c7.webp", "assets/UI_2/native/03/03b33d70-4f55-41f3-858e-a55006e5b286.6983c.webp", "assets/UI_2/native/05/05d16576-9e88-4ee4-832b-248ddf3cd661.e228a.webp", "assets/UI_2/native/09/09494a46-8d1b-49b9-ad1d-94decfb5ae57.ac6f6.webp", "assets/UI_2/native/0a/0adf20e8-5992-4bf9-a56f-d7d0d00acef9.c151d.webp", "assets/UI_2/native/0d/0da38c3e-78ae-446f-bdc3-b1047f8cb4aa.1a771.webp"),
             audioAssets = listOf("assets/audio/native/06/060b50f3-a24e-46f0-944f-5e9ec8d70475.93b45.wav", "assets/audio/native/09/0907ccca-363f-4959-8ceb-b7c6a39f70e8.ada42.wav", "assets/audio/native/2e/2ea443d5-ad23-43e6-aa80-9dd9f2b30b55.ab05b.mp3", "assets/audio/native/33/33ac4150-8345-461e-b811-f0df056ef2db.5afeb.wav", "assets/audio/native/46/468d1e58-8c84-42c5-b338-3f59af5b3493.a6d09.mp3", "assets/audio/native/68/68facbe8-8788-4591-9375-ec923d49b46d.65fea.mp3"),
             bundleTotalFiles = 2
         ),
@@ -1149,7 +1149,7 @@ object AntistressCatalog {
             descriptionEn = "Drive iron nails flush into moving oak planks with rhythmic hammer strikes and spark combos!",
             descriptionVi = "Canh chuẩn nhịp gõ búa đóng ngập từng chiếc đinh sắt vào thanh gỗ đang di chuyển.",
             descriptionCn = "节奏钉钉子挑战，看准时机挥动铁锤将木板上的铁钉一击砸平。",
-            textureAssets = listOf("assets/hammerTheNails/native/10/106817b1-8474-4e36-818a-61ef4c27f8c8.02fd1.webp", "assets/hammerTheNails/native/15/15ad2bfc-4fc9-487e-9c0b-3b30d579f9e0.9f76c.webp", "assets/hammerTheNails/native/1f/1f2e78f2-e58a-4b6e-bc09-008eb9313f5b.d2b8e.webp", "assets/hammerTheNails/native/2d/2d5c8ff1-0ad3-4fad-a166-955ad89d4a85.d7849.webp", "assets/hammerTheNails/native/86/868b4c8e-8bbc-4c0a-8f48-2c9a1d1631f8.522e3.webp", "assets/hammerTheNails/native/88/8859b016-5e95-4c57-bad8-9cf273d01254.a2e8f.webp"),
+            textureAssets = listOf("ui2_extracted/ui2/gameIcon/icon_hammerTheNails.png", "assets/hammerTheNails/native/10/106817b1-8474-4e36-818a-61ef4c27f8c8.02fd1.webp", "assets/hammerTheNails/native/15/15ad2bfc-4fc9-487e-9c0b-3b30d579f9e0.9f76c.webp", "assets/hammerTheNails/native/1f/1f2e78f2-e58a-4b6e-bc09-008eb9313f5b.d2b8e.webp", "assets/hammerTheNails/native/2d/2d5c8ff1-0ad3-4fad-a166-955ad89d4a85.d7849.webp", "assets/hammerTheNails/native/86/868b4c8e-8bbc-4c0a-8f48-2c9a1d1631f8.522e3.webp", "assets/hammerTheNails/native/88/8859b016-5e95-4c57-bad8-9cf273d01254.a2e8f.webp"),
             audioAssets = listOf("assets/hammerTheNails/native/3e/3eb1bce0-fa48-4c1e-bf95-c4655b0e9300.d27b6.mp3", "assets/hammerTheNails/native/6a/6a58fde4-5938-4cee-8b47-33131e0e9ac9.a618b.mp3", "assets/hammerTheNails/native/6e/6e3ef140-5c14-4140-87c8-7a1f4d98b7ef.520c2.mp3", "assets/hammerTheNails/native/e0/e0a97234-d7ee-40de-82bc-bd0f356fa290.81e5d.mp3"),
             bundleTotalFiles = 36
         ),
@@ -1172,7 +1172,7 @@ object AntistressCatalog {
             descriptionEn = "163 iconic Save The Doge levels — draw a protective physics shield to hold back the angry bee swarm for 10s!",
             descriptionVi = "163 cấp độ kinh điển — vẽ một nét mực tạo lá chắn vật lý bảo vệ chú chó Doge khỏi đàn ong trong 10 giây!",
             descriptionCn = "163关拯救神烦狗，一笔画出物理防护罩抵挡狂暴蜂群攻击坚持10秒！",
-            textureAssets = listOf("assets/saveDoge/native/02/022db324-5190-4e1f-8488-1cfb3fbb6bf0.b3b6a.webp", "assets/saveDoge/native/02/02a1fffb-4298-456c-9727-36111b2e1a8f.c6e71.webp", "assets/saveDoge/native/02/02bd8498-71eb-4098-a254-eaf23e933c38.93772.webp", "assets/saveDoge/native/04/04a2cae5-a61d-49ff-a3bd-f065515711f5.c1104.webp", "assets/saveDoge/native/0d/0d056bd9-774a-41d0-aa64-7aa3ee77efea.70361.webp", "assets/saveDoge/native/0d/0db133a1-0b48-46e0-8cb0-fd54972beaa3.2bd20.webp"),
+            textureAssets = listOf("ui2_extracted/ui2/gameIcon/saveDoge.png", "assets/saveDoge/native/02/022db324-5190-4e1f-8488-1cfb3fbb6bf0.b3b6a.webp", "assets/saveDoge/native/02/02a1fffb-4298-456c-9727-36111b2e1a8f.c6e71.webp", "assets/saveDoge/native/02/02bd8498-71eb-4098-a254-eaf23e933c38.93772.webp", "assets/saveDoge/native/04/04a2cae5-a61d-49ff-a3bd-f065515711f5.c1104.webp", "assets/saveDoge/native/0d/0d056bd9-774a-41d0-aa64-7aa3ee77efea.70361.webp", "assets/saveDoge/native/0d/0db133a1-0b48-46e0-8cb0-fd54972beaa3.2bd20.webp"),
             audioAssets = listOf("assets/saveDoge/native/12/1281b2e8-d908-4845-9912-c0bcb2275bfa.76ff0.mp3", "assets/saveDoge/native/46/46a100b9-e25e-4d56-9bb8-d729b9d6f96e.c555b.mp3", "assets/saveDoge/native/4b/4bc61c1b-4e19-46cf-99b9-ed8b0911edde.c1916.mp3", "assets/saveDoge/native/69/69548077-1e84-4e8e-9ec4-7d78b01c432f.046f8.mp3", "assets/saveDoge/native/90/9063c30c-a8d9-495a-bb59-488a60d4e378.2527d.mp3", "assets/saveDoge/native/a7/a7dbfd3b-2078-4470-a282-98863ce9c7e9.8f892.mp3"),
             bundleTotalFiles = 247
         ),
@@ -1195,7 +1195,7 @@ object AntistressCatalog {
             descriptionEn = "Compete in 301 & Bullseye dart challenges with wind drift, triple-ring multipliers, and thud acoustics.",
             descriptionVi = "Tranh tài ném phi tiêu hồng tâm với tâm ngắm dao động theo gió và tính điểm chuẩn quốc tế.",
             descriptionCn = "飞镖靶心挑战赛，克服风向晃动瞄准红心与三倍区投出制胜一镖。",
-            textureAssets = listOf("assets/dart/native/11/11235a5f7.0d8ce.webp", "assets/dart/native/13/13105d004.ffc21.webp", "assets/dart/native/13/135db7928.261c6.webp", "assets/dart/native/14/143d85de1.c3707.webp", "assets/dart/native/15/15c5fd595.42ed8.webp", "assets/dart/native/17/178b37175.3d17d.webp"),
+            textureAssets = listOf("ui2_extracted/ui2/gameIcon/icon_dart.png", "assets/dart/native/11/11235a5f7.0d8ce.webp", "assets/dart/native/13/13105d004.ffc21.webp", "assets/dart/native/13/135db7928.261c6.webp", "assets/dart/native/14/143d85de1.c3707.webp", "assets/dart/native/15/15c5fd595.42ed8.webp", "assets/dart/native/17/178b37175.3d17d.webp"),
             audioAssets = listOf("assets/dart/native/45/45a311bb-f779-4346-a058-784d397ab3cf.3b670.mp3", "assets/dart/native/4c/4cf03b34-1ac6-4ade-bf53-839457eb086f.b03b5.mp3", "assets/dart/native/dd/dd8d9c99-9cb9-4b10-b101-ca8dc3bc38bd.2fcf9.mp3", "assets/dart/native/e5/e5e70c54-c9ee-431a-9d1d-e4daf17c744f.99898.mp3", "assets/dart/native/ea/eaab3e5c-3ef7-41ad-9f0c-eae90739e34b.892f7.mp3"),
             bundleTotalFiles = 48
         ),
@@ -1218,7 +1218,7 @@ object AntistressCatalog {
             descriptionEn = "20 vibrant illustrated habitats packed with camouflaged creatures waiting to be spotted.",
             descriptionVi = "20 bức tranh thiên nhiên sinh động ẩn giấu những loài động vật ngụy trang tài tình.",
             descriptionCn = "20关眼力大考验，在生动的森林与海洋场景中找出所有隐藏的小动物。",
-            textureAssets = listOf("assets/findAnimals/native/02/026d5b2a-d8c0-42b9-8de8-aef3ef7c3bb1.32aae.webp", "assets/findAnimals/native/03/039216f2-33c7-4294-882b-02c995cec95d.295ba.webp", "assets/findAnimals/native/07/07e67536-3a27-4012-ad50-45d2d90b3359.4b8ea.webp", "assets/findAnimals/native/10/10720273-c79e-4edc-8e33-fbbfd1d3f420.4119f.webp", "assets/findAnimals/native/13/135a9ad6c.30b48.webp", "assets/findAnimals/native/14/1473ac758.fc225.webp"),
+            textureAssets = listOf("ui2_extracted/ui2/gameIcon/icon_findanimals.png", "assets/findAnimals/native/02/026d5b2a-d8c0-42b9-8de8-aef3ef7c3bb1.32aae.webp", "assets/findAnimals/native/03/039216f2-33c7-4294-882b-02c995cec95d.295ba.webp", "assets/findAnimals/native/07/07e67536-3a27-4012-ad50-45d2d90b3359.4b8ea.webp", "assets/findAnimals/native/10/10720273-c79e-4edc-8e33-fbbfd1d3f420.4119f.webp", "assets/findAnimals/native/13/135a9ad6c.30b48.webp", "assets/findAnimals/native/14/1473ac758.fc225.webp"),
             audioAssets = listOf("assets/findAnimals/native/29/29373c32-943e-450d-91c1-8e53f2328c6c.1fba3.mp3", "assets/findAnimals/native/35/354f4b94-2775-46b1-acfc-eafb33e97905.3498d.mp3", "assets/findAnimals/native/89/89b319b8-66c3-41af-899a-86e529c21452.ab86e.mp3", "assets/findAnimals/native/8f/8f48d678-69d9-4659-9e27-74cb9ec77651.3db04.mp3", "assets/findAnimals/native/9e/9ea0ecd5-536e-406b-b689-171ca3d18ab8.70c75.mp3", "assets/findAnimals/native/a5/a5799b04-62e1-4d29-9f75-c24e62858515.21b48.mp3"),
             bundleTotalFiles = 194
         ),
@@ -1241,7 +1241,7 @@ object AntistressCatalog {
             descriptionEn = "30 urgent path-drawing puzzles — guide both characters to their matching restrooms without colliding!",
             descriptionVi = "30 màn chơi vẽ đường dẫn chàng trai và cô gái tới đúng nhà vệ sinh mà không va vào nhau!",
             descriptionCn = "30关画线找厕所，为男孩与女孩分别规划互不碰撞的路线火速冲向洗手间！",
-            textureAssets = listOf("assets/drawLineToilet/native/00/00717d11-f2ed-4979-b6de-eacacc94a681.9c5cb.webp", "assets/drawLineToilet/native/01/01a2b883-660d-41e1-9505-667bc16518dc.e9536.webp", "assets/drawLineToilet/native/02/0246d8d6-010a-4194-b9cf-a615026cff59.76f2b.webp", "assets/drawLineToilet/native/02/02e27474-8f73-4de7-b4ea-2fbfba569e26.63e55.webp", "assets/drawLineToilet/native/04/04dd8a40-dd6e-4c79-8bf2-8c17c29ca515.9d650.webp", "assets/drawLineToilet/native/07/07cc7736-6484-451a-87a6-10e8f6360e8e.d18a9.webp"),
+            textureAssets = listOf("ui2_extracted/ui2/gameIcon/icon_drawToToilet.png", "assets/drawLineToilet/native/00/00717d11-f2ed-4979-b6de-eacacc94a681.9c5cb.webp", "assets/drawLineToilet/native/01/01a2b883-660d-41e1-9505-667bc16518dc.e9536.webp", "assets/drawLineToilet/native/02/0246d8d6-010a-4194-b9cf-a615026cff59.76f2b.webp", "assets/drawLineToilet/native/02/02e27474-8f73-4de7-b4ea-2fbfba569e26.63e55.webp", "assets/drawLineToilet/native/04/04dd8a40-dd6e-4c79-8bf2-8c17c29ca515.9d650.webp", "assets/drawLineToilet/native/07/07cc7736-6484-451a-87a6-10e8f6360e8e.d18a9.webp"),
             audioAssets = listOf("assets/drawLineToilet/native/08/08ab58a9-9f36-4fb6-9791-50556dfc2e17.e5a96.mp3", "assets/drawLineToilet/native/10/109689ef-2327-474d-bff8-a26047f6bc36.7b2a3.mp3", "assets/drawLineToilet/native/16/162a26d0-f71a-4c69-9b0b-b1bf9b05056d.bcf62.mp3", "assets/drawLineToilet/native/76/7697d8ae-344d-4188-babc-eb98122efde3.61a4e.mp3", "assets/drawLineToilet/native/90/9090ba2e-8f71-4693-836a-a95ba3dc3082.55f0f.mp3", "assets/drawLineToilet/native/b5/b58dbbb6-aa74-4c16-b5db-ac5f24fbdb5b.f506a.mp3"),
             bundleTotalFiles = 163
         ),
@@ -1264,7 +1264,7 @@ object AntistressCatalog {
             descriptionEn = "Slice away wooden crates, ropes, and barriers so the desperate runner slides safely to the restroom!",
             descriptionVi = "Vuốt kiếm chém đứt các thùng gỗ và tảng đá chắn đường giúp nhân vật trượt tới nhà vệ sinh.",
             descriptionCn = "挥刀切除斜坡上的木箱与巨石障碍，开辟通路助角色顺利滑入厕所。",
-            textureAssets = listOf("assets/UI_2/native/03/03088621-abce-4df5-8169-159d0e3abd3a.598c7.webp", "assets/UI_2/native/03/03b33d70-4f55-41f3-858e-a55006e5b286.6983c.webp", "assets/UI_2/native/05/05d16576-9e88-4ee4-832b-248ddf3cd661.e228a.webp", "assets/UI_2/native/09/09494a46-8d1b-49b9-ad1d-94decfb5ae57.ac6f6.webp", "assets/UI_2/native/0a/0adf20e8-5992-4bf9-a56f-d7d0d00acef9.c151d.webp", "assets/UI_2/native/0d/0da38c3e-78ae-446f-bdc3-b1047f8cb4aa.1a771.webp"),
+            textureAssets = listOf("ui2_extracted/ui2/gameIcon/icon_drawToToilet.png", "assets/UI_2/native/03/03088621-abce-4df5-8169-159d0e3abd3a.598c7.webp", "assets/UI_2/native/03/03b33d70-4f55-41f3-858e-a55006e5b286.6983c.webp", "assets/UI_2/native/05/05d16576-9e88-4ee4-832b-248ddf3cd661.e228a.webp", "assets/UI_2/native/09/09494a46-8d1b-49b9-ad1d-94decfb5ae57.ac6f6.webp", "assets/UI_2/native/0a/0adf20e8-5992-4bf9-a56f-d7d0d00acef9.c151d.webp", "assets/UI_2/native/0d/0da38c3e-78ae-446f-bdc3-b1047f8cb4aa.1a771.webp"),
             audioAssets = listOf("assets/UI_2/native/05/05c82bc7-cfae-4fcd-b663-5f3cac95d8df.e1a44.mp3", "assets/UI_2/native/14/14384c7f-1cf0-40c5-9d20-8630bd8e3a63.0d683.mp3", "assets/UI_2/native/29/291efd53-64c7-4355-88b1-cb07da0ba9ba.b4fc0.mp3", "assets/UI_2/native/2a/2ae67c42-37cb-49e8-972a-f479a3839af8.451f3.mp3", "assets/UI_2/native/36/36f7dac5-f428-4de0-9004-654030527f89.b397f.mp3", "assets/UI_2/native/6f/6ffb1630-a383-4bfb-9161-af2ab5803780.4ba19.mp3"),
             bundleTotalFiles = 391
         ),
@@ -1287,7 +1287,7 @@ object AntistressCatalog {
             descriptionEn = "36 detective mystery cases — sweep your magnifying lens across the room to expose hidden evidence!",
             descriptionVi = "36 vụ án bí ẩn — di chuyển kính lúp soi khắp hiện trường để vạch trần 3 bằng chứng quyết định.",
             descriptionCn = "36关名侦探推理，移动放大镜搜寻案发现场找出3处关键破案线索。",
-            textureAssets = listOf("assets/detectivePuzzle/native/07/07ae4bd4-0aa9-441e-b564-c6b639015606.95a15.webp", "assets/detectivePuzzle/native/12/1216dd923.ea2fb.webp", "assets/detectivePuzzle/native/14/14488d724.58ab4.webp", "assets/detectivePuzzle/native/19/19359771-c099-425e-9e9b-9b9ec364a746.986f7.webp", "assets/detectivePuzzle/native/1a/1a1f577ae.fd34e.webp", "assets/detectivePuzzle/native/22/22219caa-a840-44f9-bb4f-a7e39e5705a7.530f0.webp"),
+            textureAssets = listOf("ui2_extracted/ui2/gameIcon/icon_detectivePuzzle.png", "assets/detectivePuzzle/native/07/07ae4bd4-0aa9-441e-b564-c6b639015606.95a15.webp", "assets/detectivePuzzle/native/12/1216dd923.ea2fb.webp", "assets/detectivePuzzle/native/14/14488d724.58ab4.webp", "assets/detectivePuzzle/native/19/19359771-c099-425e-9e9b-9b9ec364a746.986f7.webp", "assets/detectivePuzzle/native/1a/1a1f577ae.fd34e.webp", "assets/detectivePuzzle/native/22/22219caa-a840-44f9-bb4f-a7e39e5705a7.530f0.webp"),
             audioAssets = listOf("assets/detectivePuzzle/native/00/003e92a0-c208-4858-ba4a-b751ecd9af2a.a618b.mp3", "assets/detectivePuzzle/native/1e/1e5099dc-bf42-4acf-8e37-502ff6204921.347d3.mp3", "assets/detectivePuzzle/native/24/249cb02c-323b-42b0-95ed-0e085fdda26c.7449b.mp3", "assets/detectivePuzzle/native/52/52b00414-36a5-464d-a5a6-6759156f0e4f.0d026.mp3", "assets/detectivePuzzle/native/96/96172acb-cbb4-4cfd-bc75-5bd2c7b7465a.f339e.mp3", "assets/detectivePuzzle/native/b1/b1026fed-2991-4dc0-8fa4-b61d9d57e442.cae09.mp3"),
             bundleTotalFiles = 57
         ),
@@ -1310,7 +1310,7 @@ object AntistressCatalog {
             descriptionEn = "Interactive firearm range featuring 6 tactical weapons with recoil physics, muzzle flash, brass ejection, and moving targets.",
             descriptionVi = "Trường bắn mô phỏng 6 loại vũ khí chiến thuật với hiệu ứng giật nòng, tia lửa, vỏ đạn văng và bia di động.",
             descriptionCn = "战术枪支靶场模拟，收录6款经典枪械，还原后坐力、枪口焰、抛壳与移动靶射击。",
-            textureAssets = listOf("assets/gunSimulator/native/00/00389833-281f-44d7-9fb5-27bf30dc4b1c.8da1d.webp", "assets/gunSimulator/native/04/04ee1e39-02bf-462a-a83b-542a7b92b130.ebacd.webp", "assets/gunSimulator/native/11/1178e797-2a49-431e-99cb-b21f759f5ba4.037c7.webp", "assets/gunSimulator/native/12/12a86580d.cdf66.webp", "assets/gunSimulator/native/1c/1c20c95f2.de683.webp", "assets/gunSimulator/native/1e/1eef7c025.171e6.webp"),
+            textureAssets = listOf("ui2_extracted/ui2/gameIcon/icon_gunSimulator.png", "assets/gunSimulator/native/00/00389833-281f-44d7-9fb5-27bf30dc4b1c.8da1d.webp", "assets/gunSimulator/native/04/04ee1e39-02bf-462a-a83b-542a7b92b130.ebacd.webp", "assets/gunSimulator/native/11/1178e797-2a49-431e-99cb-b21f759f5ba4.037c7.webp", "assets/gunSimulator/native/12/12a86580d.cdf66.webp", "assets/gunSimulator/native/1c/1c20c95f2.de683.webp", "assets/gunSimulator/native/1e/1eef7c025.171e6.webp"),
             audioAssets = listOf("assets/gunSimulator/native/03/03ef8a09-2598-488a-ac5c-47fb835206c6.6d2d2.mp3", "assets/gunSimulator/native/04/0471d0b0-f56a-437e-9e0c-72fd8ea2ef8d.36782.mp3", "assets/gunSimulator/native/1a/1a7f22a0-2e5d-4b7c-bee8-2f196585c9f0.0a66b.mp3", "assets/gunSimulator/native/30/30054703-3898-4a45-baf7-b943d468f122.701bc.mp3", "assets/gunSimulator/native/32/3286cd93-cd7d-43a2-913c-f245ca1c8091.e9271.mp3", "assets/gunSimulator/native/4b/4b59d44d-9e46-4ab9-a1e2-500cc7abec51.a8e95.mp3"),
             bundleTotalFiles = 97
         )

@@ -5,7 +5,7 @@
   "iconUrl": "/assets/assets/UI_2/native/d7/d7d94f66-1481-42d4-bdfd-17c724e81486.3871e.webp",
   "textureCount": 18,
   "audioCount": 6,
-  "spriteFrameCount": 140,
+  "spriteFrameCount": 205,
   "textureAssets": [
     "/assets/assets/UI_2/native/d7/d7d94f66-1481-42d4-bdfd-17c724e81486.3871e.webp",
     "/assets/assets/rockSugarGourd/native/11/110510c44.90d7e.webp",
@@ -966,6 +966,36 @@
       "textureUrl": "/assets/assets/rockSugarGourd/native/1a/1a1cbfd9c.3f6c5.webp"
     },
     {
+      "name": "umbrellas_shards_8",
+      "rect": {
+        "x": 204,
+        "y": 3,
+        "width": 121,
+        "height": 107
+      },
+      "originalSize": {
+        "width": 121,
+        "height": 107
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/rockSugarGourd/native/1a/1a1cbfd9c.3f6c5.webp"
+    },
+    {
+      "name": "umbrellas_shards_4",
+      "rect": {
+        "x": 3,
+        "y": 3,
+        "width": 150,
+        "height": 195
+      },
+      "originalSize": {
+        "width": 150,
+        "height": 195
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/rockSugarGourd/native/1a/1a1cbfd9c.3f6c5.webp"
+    },
+    {
       "name": "umbrellas_2",
       "rect": {
         "x": 163,
@@ -993,6 +1023,21 @@
         "height": 120
       },
       "rotated": false,
+      "textureUrl": "/assets/assets/rockSugarGourd/native/1a/1a1cbfd9c.3f6c5.webp"
+    },
+    {
+      "name": "umbrellas_shards_7",
+      "rect": {
+        "x": 204,
+        "y": 130,
+        "width": 189,
+        "height": 98
+      },
+      "originalSize": {
+        "width": 189,
+        "height": 98
+      },
+      "rotated": true,
       "textureUrl": "/assets/assets/rockSugarGourd/native/1a/1a1cbfd9c.3f6c5.webp"
     },
     {
@@ -1491,6 +1536,171 @@
       "textureUrl": "/assets/assets/rockSugarGourd/native/1c/1c295f1ef.6fcd3.webp"
     },
     {
+      "name": "ensign_shards_9",
+      "rect": {
+        "x": 3,
+        "y": 765,
+        "width": 121,
+        "height": 106
+      },
+      "originalSize": {
+        "width": 121,
+        "height": 106
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/rockSugarGourd/native/1c/1c295f1ef.6fcd3.webp"
+    },
+    {
+      "name": "ensign_shards_2",
+      "rect": {
+        "x": 141,
+        "y": 892,
+        "width": 135,
+        "height": 93
+      },
+      "originalSize": {
+        "width": 135,
+        "height": 93
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/rockSugarGourd/native/1c/1c295f1ef.6fcd3.webp"
+    },
+    {
+      "name": "ensign_shards_3",
+      "rect": {
+        "x": 115,
+        "y": 800,
+        "width": 106,
+        "height": 86
+      },
+      "originalSize": {
+        "width": 106,
+        "height": 86
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/rockSugarGourd/native/1c/1c295f1ef.6fcd3.webp"
+    },
+    {
+      "name": "ensign_shards_5",
+      "rect": {
+        "x": 3,
+        "y": 3,
+        "width": 143,
+        "height": 180
+      },
+      "originalSize": {
+        "width": 143,
+        "height": 180
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/rockSugarGourd/native/1c/1c295f1ef.6fcd3.webp"
+    },
+    {
+      "name": "ensign_shards_1",
+      "rect": {
+        "x": 3,
+        "y": 892,
+        "width": 132,
+        "height": 124
+      },
+      "originalSize": {
+        "width": 132,
+        "height": 124
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/rockSugarGourd/native/1c/1c295f1ef.6fcd3.webp"
+    },
+    {
+      "name": "ensign_shards_11",
+      "rect": {
+        "x": 3,
+        "y": 638,
+        "width": 121,
+        "height": 112
+      },
+      "originalSize": {
+        "width": 121,
+        "height": 112
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/rockSugarGourd/native/1c/1c295f1ef.6fcd3.webp"
+    },
+    {
+      "name": "ensign_3",
+      "rect": {
+        "x": 189,
+        "y": 3,
+        "width": 66,
+        "height": 155
+      },
+      "originalSize": {
+        "width": 66,
+        "height": 155
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/rockSugarGourd/native/1c/1c295f1ef.6fcd3.webp"
+    },
+    {
+      "name": "ensign_shards_4",
+      "rect": {
+        "x": 3,
+        "y": 494,
+        "width": 100,
+        "height": 138
+      },
+      "originalSize": {
+        "width": 100,
+        "height": 138
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/rockSugarGourd/native/1c/1c295f1ef.6fcd3.webp"
+    },
+    {
+      "name": "ensign_shards_7",
+      "rect": {
+        "x": 127,
+        "y": 486,
+        "width": 119,
+        "height": 176
+      },
+      "originalSize": {
+        "width": 119,
+        "height": 176
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/rockSugarGourd/native/1c/1c295f1ef.6fcd3.webp"
+    },
+    {
+      "name": "ensign_shards_8",
+      "rect": {
+        "x": 127,
+        "y": 319,
+        "width": 131,
+        "height": 161
+      },
+      "originalSize": {
+        "width": 131,
+        "height": 161
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/rockSugarGourd/native/1c/1c295f1ef.6fcd3.webp"
+    },
+    {
+      "name": "ensign_shards_10",
+      "rect": {
+        "x": 121,
+        "y": 668,
+        "width": 126,
+        "height": 149
+      },
+      "originalSize": {
+        "width": 126,
+        "height": 149
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/rockSugarGourd/native/1c/1c295f1ef.6fcd3.webp"
+    },
+    {
       "name": "ensign_2",
       "rect": {
         "x": 161,
@@ -1501,6 +1711,21 @@
       "originalSize": {
         "width": 115,
         "height": 149
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/rockSugarGourd/native/1c/1c295f1ef.6fcd3.webp"
+    },
+    {
+      "name": "ensign_shards_6",
+      "rect": {
+        "x": 3,
+        "y": 309,
+        "width": 118,
+        "height": 179
+      },
+      "originalSize": {
+        "width": 118,
+        "height": 179
       },
       "rotated": false,
       "textureUrl": "/assets/assets/rockSugarGourd/native/1c/1c295f1ef.6fcd3.webp"
@@ -1578,6 +1803,21 @@
         "height": 132
       },
       "rotated": false,
+      "textureUrl": "/assets/assets/rockSugarGourd/native/1d/1d5054faa.43e87.webp"
+    },
+    {
+      "name": "star_3",
+      "rect": {
+        "x": 301,
+        "y": 428,
+        "width": 147,
+        "height": 113
+      },
+      "originalSize": {
+        "width": 147,
+        "height": 113
+      },
+      "rotated": true,
       "textureUrl": "/assets/assets/rockSugarGourd/native/1d/1d5054faa.43e87.webp"
     },
     {
@@ -1833,6 +2073,21 @@
         "height": 105
       },
       "rotated": true,
+      "textureUrl": "/assets/assets/rockSugarGourd/native/1d/1de7ee6d2.98474.webp"
+    },
+    {
+      "name": "moon_1",
+      "rect": {
+        "x": 167,
+        "y": 666,
+        "width": 144,
+        "height": 100
+      },
+      "originalSize": {
+        "width": 144,
+        "height": 100
+      },
+      "rotated": false,
       "textureUrl": "/assets/assets/rockSugarGourd/native/1d/1de7ee6d2.98474.webp"
     },
     {
@@ -2134,6 +2389,726 @@
       },
       "rotated": false,
       "textureUrl": "/assets/assets/rockSugarGourd/native/1e/1ede1ff9a.f8293.webp"
+    },
+    {
+      "name": "orbicular_3",
+      "rect": {
+        "x": 349,
+        "y": 308,
+        "width": 140,
+        "height": 144
+      },
+      "originalSize": {
+        "width": 140,
+        "height": 144
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/rockSugarGourd/native/1e/1ede1ff9a.f8293.webp"
+    },
+    {
+      "name": "orbicular_1",
+      "rect": {
+        "x": 3,
+        "y": 295,
+        "width": 144,
+        "height": 178
+      },
+      "originalSize": {
+        "width": 144,
+        "height": 178
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/rockSugarGourd/native/1e/1ede1ff9a.f8293.webp"
+    },
+    {
+      "name": "orbicular_shards_3",
+      "rect": {
+        "x": 187,
+        "y": 308,
+        "width": 131,
+        "height": 156
+      },
+      "originalSize": {
+        "width": 131,
+        "height": 156
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/rockSugarGourd/native/1e/1ede1ff9a.f8293.webp"
+    },
+    {
+      "name": "orbicular_shards_4",
+      "rect": {
+        "x": 166,
+        "y": 445,
+        "width": 159,
+        "height": 138
+      },
+      "originalSize": {
+        "width": 159,
+        "height": 138
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/rockSugarGourd/native/1e/1ede1ff9a.f8293.webp"
+    },
+    {
+      "name": "orbicular_shards_5",
+      "rect": {
+        "x": 213,
+        "y": 3,
+        "width": 188,
+        "height": 141
+      },
+      "originalSize": {
+        "width": 188,
+        "height": 141
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/rockSugarGourd/native/1e/1ede1ff9a.f8293.webp"
+    },
+    {
+      "name": "orbicular_shards_1",
+      "rect": {
+        "x": 3,
+        "y": 3,
+        "width": 204,
+        "height": 140
+      },
+      "originalSize": {
+        "width": 204,
+        "height": 140
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/rockSugarGourd/native/1e/1ede1ff9a.f8293.webp"
+    },
+    {
+      "name": "orbicular_2",
+      "rect": {
+        "x": 3,
+        "y": 445,
+        "width": 159,
+        "height": 157
+      },
+      "originalSize": {
+        "width": 159,
+        "height": 157
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/rockSugarGourd/native/1e/1ede1ff9a.f8293.webp"
+    },
+    {
+      "name": "triangle 1",
+      "rect": {
+        "x": 190,
+        "y": 127,
+        "width": 160,
+        "height": 113
+      },
+      "originalSize": {
+        "width": 160,
+        "height": 113
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/rockSugarGourd/native/1e/1eec01c8b.effaa.webp"
+    },
+    {
+      "name": "triangle_shards_8",
+      "rect": {
+        "x": 3,
+        "y": 436,
+        "width": 156,
+        "height": 124
+      },
+      "originalSize": {
+        "width": 156,
+        "height": 124
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/rockSugarGourd/native/1e/1eec01c8b.effaa.webp"
+    },
+    {
+      "name": "triangle 3",
+      "rect": {
+        "x": 3,
+        "y": 3,
+        "width": 118,
+        "height": 206
+      },
+      "originalSize": {
+        "width": 118,
+        "height": 206
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/rockSugarGourd/native/1e/1eec01c8b.effaa.webp"
+    },
+    {
+      "name": "triangle_shards_3",
+      "rect": {
+        "x": 159,
+        "y": 745,
+        "width": 145,
+        "height": 128
+      },
+      "originalSize": {
+        "width": 145,
+        "height": 128
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/rockSugarGourd/native/1e/1eec01c8b.effaa.webp"
+    },
+    {
+      "name": "triangle_shards_1",
+      "rect": {
+        "x": 165,
+        "y": 446,
+        "width": 142,
+        "height": 137
+      },
+      "originalSize": {
+        "width": 142,
+        "height": 137
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/rockSugarGourd/native/1e/1eec01c8b.effaa.webp"
+    },
+    {
+      "name": "triangle_shards_4",
+      "rect": {
+        "x": 161,
+        "y": 594,
+        "width": 143,
+        "height": 145
+      },
+      "originalSize": {
+        "width": 143,
+        "height": 145
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/rockSugarGourd/native/1e/1eec01c8b.effaa.webp"
+    },
+    {
+      "name": "triangle_shards_5",
+      "rect": {
+        "x": 3,
+        "y": 714,
+        "width": 150,
+        "height": 125
+      },
+      "originalSize": {
+        "width": 150,
+        "height": 125
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/rockSugarGourd/native/1e/1eec01c8b.effaa.webp"
+    },
+    {
+      "name": "triangle_shards_6",
+      "rect": {
+        "x": 190,
+        "y": 293,
+        "width": 147,
+        "height": 111
+      },
+      "originalSize": {
+        "width": 147,
+        "height": 111
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/rockSugarGourd/native/1e/1eec01c8b.effaa.webp"
+    },
+    {
+      "name": "triangle_shards_2",
+      "rect": {
+        "x": 3,
+        "y": 127,
+        "width": 181,
+        "height": 168
+      },
+      "originalSize": {
+        "width": 181,
+        "height": 168
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/rockSugarGourd/native/1e/1eec01c8b.effaa.webp"
+    },
+    {
+      "name": "triangle 2",
+      "rect": {
+        "x": 3,
+        "y": 879,
+        "width": 97,
+        "height": 140
+      },
+      "originalSize": {
+        "width": 97,
+        "height": 140
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/rockSugarGourd/native/1e/1eec01c8b.effaa.webp"
+    },
+    {
+      "name": "triangle_shards_9",
+      "rect": {
+        "x": 3,
+        "y": 301,
+        "width": 163,
+        "height": 129
+      },
+      "originalSize": {
+        "width": 163,
+        "height": 130
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/rockSugarGourd/native/1e/1eec01c8b.effaa.webp"
+    },
+    {
+      "name": "triangle_shards_10",
+      "rect": {
+        "x": 3,
+        "y": 566,
+        "width": 152,
+        "height": 142
+      },
+      "originalSize": {
+        "width": 152,
+        "height": 143
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/rockSugarGourd/native/1e/1eec01c8b.effaa.webp"
+    },
+    {
+      "name": "triangle_shards_7",
+      "rect": {
+        "x": 106,
+        "y": 879,
+        "width": 123,
+        "height": 143
+      },
+      "originalSize": {
+        "width": 123,
+        "height": 143
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/rockSugarGourd/native/1e/1eec01c8b.effaa.webp"
+    },
+    {
+      "name": "cordate_shards_4",
+      "rect": {
+        "x": 3,
+        "y": 628,
+        "width": 138,
+        "height": 145
+      },
+      "originalSize": {
+        "width": 138,
+        "height": 145
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/rockSugarGourd/native/1e/1eec23a20.eae2e.webp"
+    },
+    {
+      "name": "cordate_shards_2",
+      "rect": {
+        "x": 163,
+        "y": 569,
+        "width": 121,
+        "height": 139
+      },
+      "originalSize": {
+        "width": 121,
+        "height": 139
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/rockSugarGourd/native/1e/1eec23a20.eae2e.webp"
+    },
+    {
+      "name": "cordate_shards_5",
+      "rect": {
+        "x": 3,
+        "y": 323,
+        "width": 154,
+        "height": 151
+      },
+      "originalSize": {
+        "width": 154,
+        "height": 151
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/rockSugarGourd/native/1e/1eec23a20.eae2e.webp"
+    },
+    {
+      "name": "cordate_1",
+      "rect": {
+        "x": 3,
+        "y": 772,
+        "width": 118,
+        "height": 138
+      },
+      "originalSize": {
+        "width": 118,
+        "height": 138
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/rockSugarGourd/native/1e/1eec23a20.eae2e.webp"
+    },
+    {
+      "name": "cordate_shards_8",
+      "rect": {
+        "x": 154,
+        "y": 714,
+        "width": 143,
+        "height": 137
+      },
+      "originalSize": {
+        "width": 143,
+        "height": 137
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/rockSugarGourd/native/1e/1eec23a20.eae2e.webp"
+    },
+    {
+      "name": "cordate_2",
+      "rect": {
+        "x": 163,
+        "y": 444,
+        "width": 127,
+        "height": 119
+      },
+      "originalSize": {
+        "width": 127,
+        "height": 119
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/rockSugarGourd/native/1e/1eec23a20.eae2e.webp"
+    },
+    {
+      "name": "cordate_shards_9",
+      "rect": {
+        "x": 3,
+        "y": 3,
+        "width": 175,
+        "height": 162
+      },
+      "originalSize": {
+        "width": 175,
+        "height": 164
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/rockSugarGourd/native/1e/1eec23a20.eae2e.webp"
+    },
+    {
+      "name": "cordate_shards_3",
+      "rect": {
+        "x": 147,
+        "y": 857,
+        "width": 137,
+        "height": 137
+      },
+      "originalSize": {
+        "width": 137,
+        "height": 137
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/rockSugarGourd/native/1e/1eec23a20.eae2e.webp"
+    },
+    {
+      "name": "cordate_shards_7",
+      "rect": {
+        "x": 184,
+        "y": 160,
+        "width": 108,
+        "height": 135
+      },
+      "originalSize": {
+        "width": 108,
+        "height": 135
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/rockSugarGourd/native/1e/1eec23a20.eae2e.webp"
+    },
+    {
+      "name": "cordate_shards_10",
+      "rect": {
+        "x": 3,
+        "y": 480,
+        "width": 142,
+        "height": 154
+      },
+      "originalSize": {
+        "width": 142,
+        "height": 154
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/rockSugarGourd/native/1e/1eec23a20.eae2e.webp"
+    },
+    {
+      "name": "cordate_shards_1",
+      "rect": {
+        "x": 3,
+        "y": 171,
+        "width": 146,
+        "height": 158
+      },
+      "originalSize": {
+        "width": 146,
+        "height": 158
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/rockSugarGourd/native/1e/1eec23a20.eae2e.webp"
+    },
+    {
+      "name": "cordate_3",
+      "rect": {
+        "x": 184,
+        "y": 3,
+        "width": 151,
+        "height": 108
+      },
+      "originalSize": {
+        "width": 151,
+        "height": 108
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/rockSugarGourd/native/1e/1eec23a20.eae2e.webp"
+    },
+    {
+      "name": "cordate_shards_6",
+      "rect": {
+        "x": 167,
+        "y": 301,
+        "width": 137,
+        "height": 131
+      },
+      "originalSize": {
+        "width": 138,
+        "height": 131
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/rockSugarGourd/native/1e/1eec23a20.eae2e.webp"
+    },
+    {
+      "name": "icon_4",
+      "rect": {
+        "x": 3,
+        "y": 3,
+        "width": 160,
+        "height": 160
+      },
+      "originalSize": {
+        "width": 160,
+        "height": 160
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/rockSugarGourd/native/1f/1fced2ec0.9723a.webp"
+    },
+    {
+      "name": "icon_12",
+      "rect": {
+        "x": 169,
+        "y": 3,
+        "width": 160,
+        "height": 160
+      },
+      "originalSize": {
+        "width": 160,
+        "height": 160
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/rockSugarGourd/native/1f/1fced2ec0.9723a.webp"
+    },
+    {
+      "name": "icon_11",
+      "rect": {
+        "x": 335,
+        "y": 3,
+        "width": 160,
+        "height": 160
+      },
+      "originalSize": {
+        "width": 160,
+        "height": 160
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/rockSugarGourd/native/1f/1fced2ec0.9723a.webp"
+    },
+    {
+      "name": "icon_14",
+      "rect": {
+        "x": 3,
+        "y": 169,
+        "width": 160,
+        "height": 160
+      },
+      "originalSize": {
+        "width": 160,
+        "height": 160
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/rockSugarGourd/native/1f/1fced2ec0.9723a.webp"
+    },
+    {
+      "name": "icon_9",
+      "rect": {
+        "x": 169,
+        "y": 169,
+        "width": 160,
+        "height": 160
+      },
+      "originalSize": {
+        "width": 160,
+        "height": 160
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/rockSugarGourd/native/1f/1fced2ec0.9723a.webp"
+    },
+    {
+      "name": "icon_6",
+      "rect": {
+        "x": 335,
+        "y": 169,
+        "width": 160,
+        "height": 160
+      },
+      "originalSize": {
+        "width": 160,
+        "height": 160
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/rockSugarGourd/native/1f/1fced2ec0.9723a.webp"
+    },
+    {
+      "name": "icon_8",
+      "rect": {
+        "x": 3,
+        "y": 335,
+        "width": 160,
+        "height": 160
+      },
+      "originalSize": {
+        "width": 160,
+        "height": 160
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/rockSugarGourd/native/1f/1fced2ec0.9723a.webp"
+    },
+    {
+      "name": "icon_10",
+      "rect": {
+        "x": 169,
+        "y": 335,
+        "width": 160,
+        "height": 160
+      },
+      "originalSize": {
+        "width": 160,
+        "height": 160
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/rockSugarGourd/native/1f/1fced2ec0.9723a.webp"
+    },
+    {
+      "name": "icon_5",
+      "rect": {
+        "x": 335,
+        "y": 335,
+        "width": 160,
+        "height": 160
+      },
+      "originalSize": {
+        "width": 160,
+        "height": 160
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/rockSugarGourd/native/1f/1fced2ec0.9723a.webp"
+    },
+    {
+      "name": "icon_13",
+      "rect": {
+        "x": 3,
+        "y": 501,
+        "width": 160,
+        "height": 160
+      },
+      "originalSize": {
+        "width": 160,
+        "height": 160
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/rockSugarGourd/native/1f/1fced2ec0.9723a.webp"
+    },
+    {
+      "name": "icon_7",
+      "rect": {
+        "x": 3,
+        "y": 667,
+        "width": 160,
+        "height": 160
+      },
+      "originalSize": {
+        "width": 160,
+        "height": 160
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/rockSugarGourd/native/1f/1fced2ec0.9723a.webp"
+    },
+    {
+      "name": "icon_3",
+      "rect": {
+        "x": 169,
+        "y": 501,
+        "width": 160,
+        "height": 160
+      },
+      "originalSize": {
+        "width": 160,
+        "height": 160
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/rockSugarGourd/native/1f/1fced2ec0.9723a.webp"
+    },
+    {
+      "name": "icon_2",
+      "rect": {
+        "x": 335,
+        "y": 501,
+        "width": 160,
+        "height": 160
+      },
+      "originalSize": {
+        "width": 160,
+        "height": 160
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/rockSugarGourd/native/1f/1fced2ec0.9723a.webp"
+    },
+    {
+      "name": "icon_1",
+      "rect": {
+        "x": 169,
+        "y": 667,
+        "width": 160,
+        "height": 160
+      },
+      "originalSize": {
+        "width": 160,
+        "height": 160
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/rockSugarGourd/native/1f/1fced2ec0.9723a.webp"
+    },
+    {
+      "name": "beijing",
+      "rect": {
+        "x": 3,
+        "y": 3,
+        "width": 540,
+        "height": 851
+      },
+      "originalSize": {
+        "width": 540,
+        "height": 851
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/resources/native/16/164db102b.460f7.webp"
     }
   ]
 }

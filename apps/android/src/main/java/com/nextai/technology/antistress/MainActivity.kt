@@ -15,6 +15,7 @@ import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.LinearProgressIndicator
@@ -35,6 +36,7 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
@@ -42,6 +44,8 @@ import com.nextai.technology.antistress.data.local.NextAiReactiveStore
 import com.nextai.technology.antistress.data.local.NextAiUserState
 import com.nextai.technology.antistress.data.model.AntistressCatalog
 import com.nextai.technology.antistress.data.remote.NextAiBackendClient
+import com.nextai.technology.antistress.engine.NextAiFullCocosUi2PortalWebView
+import com.nextai.technology.antistress.media.NextAiAssetImage
 import com.nextai.technology.antistress.media.NextAiSoundAndHaptics
 import com.nextai.technology.antistress.sdk.ads.NextAiAdEngine
 import com.nextai.technology.antistress.sdk.billing.NextAiBillingManager
@@ -93,7 +97,7 @@ fun NextAiMainRoot(
     val coroutineScope = rememberCoroutineScope()
     val snackbarHostState = remember { SnackbarHostState() }
 
-    var showSplash by remember { mutableStateOf(true) }
+    var showSplash by remember { mutableStateOf(false) }
     var showNativeAdCard by remember { mutableStateOf(true) }
     var showDrawMasterModal by remember { mutableStateOf(false) }
 
@@ -107,6 +111,11 @@ fun NextAiMainRoot(
 
     if (showSplash) {
         SplashScreen(onFinished = { showSplash = false })
+        return
+    }
+
+    if (userState.activeGameCode == null) {
+        NextAiFullCocosUi2PortalWebView(modifier = Modifier.fillMaxSize())
         return
     }
 
@@ -286,98 +295,119 @@ private fun NextAiTopHudBar(
     onCycleLanguage: () -> Unit,
     onOpenShop: () -> Unit
 ) {
-    val levelSpec = AntistressCatalog.levelCurve.getOrElse(userState.playerLevel - 1) {
-        AntistressCatalog.levelCurve.last()
-    }
-    val expFraction = (userState.currentExp.toFloat() / levelSpec.expNeeded.toFloat()).coerceIn(0f, 1f)
-
     Row(
         modifier = Modifier
             .fillMaxWidth()
-            .background(NextAiPalette.HeaderBar)
-            .border(1.dp, Color(0xFFE2E8F0))
-            .padding(horizontal = 12.dp, vertical = 8.dp),
+            .background(NextAiPalette.TopBarBg)
+            .padding(horizontal = 12.dp, vertical = 10.dp),
         horizontalArrangement = Arrangement.SpaceBetween,
         verticalAlignment = Alignment.CenterVertically
     ) {
-        // EXP Level Progress Pill
-        Column(modifier = Modifier.width(120.dp)) {
-            Row(
-                modifier = Modifier.fillMaxWidth(),
-                horizontalArrangement = Arrangement.SpaceBetween
-            ) {
-                Text(
-                    text = "⭐ Lv.${userState.playerLevel}",
-                    fontSize = 12.sp,
-                    fontWeight = FontWeight.Black,
-                    color = NextAiPalette.TextPrimary
+        // EXP Level Progress Pill (#280B82)
+        Row(
+            modifier = Modifier
+                .clip(RoundedCornerShape(24.dp))
+                .background(NextAiPalette.TopResourcePillBg)
+                .padding(horizontal = 10.dp, vertical = 4.dp),
+            verticalAlignment = Alignment.CenterVertically
+        ) {
+            Box(contentAlignment = Alignment.Center) {
+                NextAiAssetImage(
+                    assetPath = "ui2_extracted/ui2/res/texture/head/icon_lv.png",
+                    contentDescription = "Level Star",
+                    modifier = Modifier.size(30.dp),
+                    contentScale = ContentScale.Fit
                 )
                 Text(
-                    text = "${userState.currentExp}/${levelSpec.expNeeded}",
-                    fontSize = 10.sp,
-                    fontWeight = FontWeight.Bold,
-                    color = NextAiPalette.TextSecondary
+                    text = "${userState.playerLevel}",
+                    fontSize = 11.sp,
+                    fontWeight = FontWeight.Black,
+                    color = Color.White
                 )
             }
-            Spacer(modifier = Modifier.height(3.dp))
-            LinearProgressIndicator(
-                progress = { expFraction },
-                modifier = Modifier
-                    .fillMaxWidth()
-                    .height(6.dp)
-                    .clip(RoundedCornerShape(3.dp)),
-                color = NextAiPalette.SuccessGreen,
-                trackColor = Color(0xFFE2E8F0)
+            Spacer(modifier = Modifier.width(6.dp))
+            Text(
+                text = "LV.${userState.playerLevel}",
+                fontSize = 13.sp,
+                fontWeight = FontWeight.Black,
+                color = Color.White
             )
         }
 
-        // Coin & Key Resource Balances
+        // Coin & Key Resource Balances (#280B82 pills + extracted icons)
         Row(horizontalArrangement = Arrangement.spacedBy(8.dp), verticalAlignment = Alignment.CenterVertically) {
-            Box(
+            Row(
                 modifier = Modifier
-                    .clip(RoundedCornerShape(14.dp))
-                    .background(Color(0xFFFFF8DB))
-                    .border(1.dp, NextAiPalette.CoinGold, RoundedCornerShape(14.dp))
+                    .clip(RoundedCornerShape(24.dp))
+                    .background(NextAiPalette.TopResourcePillBg)
                     .clickable { onOpenShop() }
-                    .padding(horizontal = 10.dp, vertical = 5.dp)
+                    .padding(horizontal = 8.dp, vertical = 4.dp),
+                verticalAlignment = Alignment.CenterVertically
             ) {
+                NextAiAssetImage(
+                    assetPath = "ui2_extracted/ui2/res/texture/head/icon_coin.png",
+                    contentDescription = "Coin",
+                    modifier = Modifier.size(24.dp),
+                    contentScale = ContentScale.Fit
+                )
+                Spacer(modifier = Modifier.width(6.dp))
                 Text(
-                    text = "🪙 ${userState.coins} +",
-                    fontSize = 12.sp,
+                    text = "${userState.coins}",
+                    fontSize = 13.sp,
                     fontWeight = FontWeight.Black,
-                    color = NextAiPalette.TextPrimary
+                    color = Color.White
+                )
+                Spacer(modifier = Modifier.width(6.dp))
+                NextAiAssetImage(
+                    assetPath = "ui2_extracted/ui2/res/texture/head/btn_+.png",
+                    contentDescription = "Add Coin",
+                    modifier = Modifier.size(20.dp),
+                    contentScale = ContentScale.Fit
                 )
             }
 
-            Box(
+            Row(
                 modifier = Modifier
-                    .clip(RoundedCornerShape(14.dp))
-                    .background(Color(0xFFE0F7FA))
-                    .border(1.dp, NextAiPalette.KeyCyan, RoundedCornerShape(14.dp))
+                    .clip(RoundedCornerShape(24.dp))
+                    .background(NextAiPalette.TopResourcePillBg)
                     .clickable { onOpenShop() }
-                    .padding(horizontal = 10.dp, vertical = 5.dp)
+                    .padding(horizontal = 8.dp, vertical = 4.dp),
+                verticalAlignment = Alignment.CenterVertically
             ) {
+                NextAiAssetImage(
+                    assetPath = "ui2_extracted/ui2/res/texture/head/icon_key.png",
+                    contentDescription = "Key",
+                    modifier = Modifier.size(24.dp),
+                    contentScale = ContentScale.Fit
+                )
+                Spacer(modifier = Modifier.width(6.dp))
                 Text(
-                    text = "🔑 ${userState.keys} +",
-                    fontSize = 12.sp,
+                    text = "${userState.keys}",
+                    fontSize = 13.sp,
                     fontWeight = FontWeight.Black,
-                    color = NextAiPalette.TextPrimary
+                    color = Color.White
+                )
+                Spacer(modifier = Modifier.width(6.dp))
+                NextAiAssetImage(
+                    assetPath = "ui2_extracted/ui2/res/texture/head/btn_+.png",
+                    contentDescription = "Add Key",
+                    modifier = Modifier.size(20.dp),
+                    contentScale = ContentScale.Fit
                 )
             }
 
-            // Language Switcher (EN / VI / CN)
+            // Settings / Language Button
             Box(
                 modifier = Modifier
-                    .clip(RoundedCornerShape(12.dp))
-                    .background(NextAiPalette.ShelfBgBottom)
-                    .clickable { onCycleLanguage() }
-                    .padding(horizontal = 8.dp, vertical = 5.dp)
+                    .size(32.dp)
+                    .clickable { onCycleLanguage() },
+                contentAlignment = Alignment.Center
             ) {
-                Text(
-                    text = userState.lang.uppercase(),
-                    fontSize = 11.sp,
-                    fontWeight = FontWeight.Black,
-                    color = NextAiPalette.TextPrimary
+                NextAiAssetImage(
+                    assetPath = "ui2_extracted/ui2/res/texture/head/btn_setting.png",
+                    contentDescription = "Settings",
+                    modifier = Modifier.size(28.dp),
+                    contentScale = ContentScale.Fit
                 )
             }
         }
@@ -391,38 +421,44 @@ private fun NextAiBottomNavigationBar(
     onSelectTab: (String) -> Unit
 ) {
     val tabs = listOf(
-        Triple("shop", "🛍️", "SHOP"),
-        Triple("home", "🧸", "TOYS (48)"),
-        Triple("cards", "🃏", "CARDS ($ownedCardsCount/90)"),
-        Triple("tasks", "📋", "TASKS")
+        Triple("shop", "ui2_extracted/ui2/res/texture/bottom/btn_shop.png", "Shop"),
+        Triple("home", "ui2_extracted/ui2/res/texture/bottom/btn_home.png", "Home"),
+        Triple("cards", "ui2_extracted/ui2/res/texture/bottom/btn_collection.png", "Cards ($ownedCardsCount/90)"),
+        Triple("tasks", "ui2_extracted/ui2/res/texture/bottom/btn_tasks.png", "Tasks")
     )
 
     Row(
         modifier = Modifier
             .fillMaxWidth()
             .background(NextAiPalette.BottomNavBg)
-            .border(1.dp, Color(0xFFE2E8F0))
             .padding(horizontal = 8.dp, vertical = 6.dp),
         horizontalArrangement = Arrangement.SpaceEvenly
     ) {
-        for ((tabId, icon, label) in tabs) {
+        for ((tabId, iconAsset, label) in tabs) {
             val active = selectedTab == tabId
             Column(
                 modifier = Modifier
                     .weight(1f)
-                    .clip(RoundedCornerShape(12.dp))
-                    .background(if (active) NextAiPalette.PrimaryAccent.copy(alpha = 0.14f) else Color.Transparent)
+                    .clip(RoundedCornerShape(16.dp))
+                    .background(if (active) NextAiPalette.BottomNavActiveTabBg else Color.Transparent)
                     .clickable { onSelectTab(tabId) }
                     .padding(vertical = 6.dp),
                 horizontalAlignment = Alignment.CenterHorizontally
             ) {
-                Text(icon, fontSize = 18.sp)
-                Text(
-                    text = label,
-                    fontSize = 10.sp,
-                    fontWeight = FontWeight.Black,
-                    color = if (active) NextAiPalette.PrimaryAccent else NextAiPalette.TextSecondary
+                NextAiAssetImage(
+                    assetPath = iconAsset,
+                    contentDescription = label,
+                    modifier = Modifier.size(if (active) 38.dp else 32.dp),
+                    contentScale = ContentScale.Fit
                 )
+                if (active) {
+                    Text(
+                        text = label,
+                        fontSize = 11.sp,
+                        fontWeight = FontWeight.Black,
+                        color = Color.White
+                    )
+                }
             }
         }
     }

@@ -2,14 +2,32 @@
   "schema_version": "2.1.2",
   "project": "com.nextai.technology.antistress",
   "phase": "COMPLETED_VERIFIED",
-  "updated_at": "2026-10-16T17:30:00+07:00",
+  "updated_at": "2026-11-04T17:55:00+07:00",
+  "privacy_policy_url": "https://sites.google.com/view/stikmangameoff/",
   "design_gate": {
-    "active_design_id": "DESIGN-0001",
-    "status": "APPROVED"
+    "active_design_id": "DESIGN-0002",
+    "status": "APPROVED",
+    "extracted_ui2_sprites_count": 768,
+    "playwright_verified_images": 334,
+    "playwright_broken_images": 0,
+    "redesign_kit_paths": [
+      "SOURCE/Redesign/index.html",
+      "CONVERT/design/index.html"
+    ],
+    "xml_standardized": [
+      "CONVERT/apps/android/src/main/res/values/colors.xml",
+      "CONVERT/apps/android/src/main/res/values/dimens.xml",
+      "CONVERT/apps/android/src/main/res/layout/layout_ui2_main.xml",
+      "CONVERT/apps/android/src/main/res/layout/layout_ui2_item_game_card.xml",
+      "CONVERT/apps/android/src/main/res/layout/layout_ui2_shop.xml",
+      "CONVERT/apps/android/src/main/res/layout/layout_ui2_collection.xml",
+      "CONVERT/apps/android/src/main/res/layout/layout_ui2_tasks.xml",
+      "CONVERT/apps/android/src/main/res/layout/layout_ui2_profile.xml"
+    ]
   },
   "tasks_summary": {
-    "total": 14,
-    "done": 14,
+    "total": 17,
+    "done": 17,
     "in_progress": 0,
     "blocked": 0
   },

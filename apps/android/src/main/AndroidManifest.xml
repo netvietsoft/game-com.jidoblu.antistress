@@ -29,6 +29,10 @@
             android:name="com.nextai.solution.sdk.CHANNEL_ID"
             android:value="@string/nextai_channel_id" />
 
+        <meta-data
+            android:name="com.nextai.solution.sdk.PRIVACY_POLICY_URL"
+            android:value="@string/privacy_policy_url" />
+
         <activity
             android:name=".MainActivity"
             android:exported="true"

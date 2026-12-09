@@ -4,6 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>NextAI Antistress — Thư Mục 48 Game Độc Lập (/games)</title>
+  <link rel="icon" href="/assets/assets/UI_2/native/f6/f68bbe15-5335-4998-a5bc-fc1ed97791da.25959.webp" />
   <style>
     :root {
       --bg: #0f172a;
@@ -39,7 +40,7 @@
       display: inline-block;
       padding: 9px 15px;
       border-radius: 8px;
-      font-weight: 600;
+      font-weight: 700;
       text-decoration: none;
       font-size: 0.85rem;
       background: var(--accent);
@@ -47,30 +48,62 @@
     }
     .grid {
       display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
       gap: 16px;
     }
     .card {
       background: var(--card);
       border: 1px solid var(--border);
-      border-radius: 12px;
+      border-radius: 14px;
       padding: 16px;
       display: flex;
       flex-direction: column;
       justify-content: space-between;
+      gap: 14px;
+      transition: transform 0.15s ease, border-color 0.15s ease;
+    }
+    .card:hover {
+      transform: translateY(-2px);
+      border-color: var(--accent);
+    }
+    .card-head {
+      display: flex;
+      align-items: center;
       gap: 12px;
+    }
+    .game-thumb {
+      width: 140px;
+      height: 112px;
+      border-radius: 16px;
+      object-fit: contain;
+      filter: drop-shadow(0 6px 12px rgba(0, 0, 0, 0.45));
+      flex-shrink: 0;
     }
     .card h3 { font-size: 1.02rem; color: var(--text); }
     .card code { color: var(--accent); font-size: 0.8rem; }
+    .asset-badges {
+      display: flex;
+      gap: 6px;
+      flex-wrap: wrap;
+      margin-top: 6px;
+    }
+    .badge {
+      font-size: 0.72rem;
+      padding: 2px 7px;
+      border-radius: 6px;
+      background: rgba(56, 189, 248, 0.12);
+      color: #bae6fd;
+      border: 1px solid rgba(56, 189, 248, 0.25);
+    }
     .links { display: flex; gap: 8px; flex-wrap: wrap; }
     .links a {
       flex: 1;
       text-align: center;
-      padding: 7px 10px;
-      border-radius: 6px;
+      padding: 8px 10px;
+      border-radius: 8px;
       text-decoration: none;
       font-size: 0.8rem;
-      font-weight: 600;
+      font-weight: 700;
     }
     .play-link { background: var(--emerald); color: #052e16; }
     .json-link { border: 1px solid var(--border); color: var(--muted); }
@@ -80,32 +113,44 @@
   <header>
     <div>
       <h1>📁 NextAI Antistress — 48 Thư Mục Game Độc Lập (CONVERT/games/)</h1>
-      <p>Mỗi thư mục con chứa <code>index.html</code> (chơi trực tiếp), <code>manifest.json</code> và <code>bundle/bundle-config.json</code>.</p>
+      <p>Mỗi thư mục con chứa đầy đủ Thumbnail gốc (<code>UI_2/gameIcon</code>), <code>index.html</code> (chơi trực tiếp), <code>manifest.json</code> và <code>bundle/bundle-config.json</code>.</p>
     </div>
     <div style="display:flex;gap:10px">
       <a class="btn" href="/cms">⬅ Quay lại CMS (/cms)</a>
-      <a class="btn" style="background:var(--emerald);color:#052e16" href="/web-games">🎮 Cổng Web Tổng Hợp (/web-games)</a>
+      <a class="btn" style="background:var(--emerald);color:#052e16" href="/web-games/">🎮 Cổng Web Tổng Hợp (/web-games/)</a>
     </div>
   </header>
   <div id="grid" class="grid">Đang tải danh sách 48 game...</div>
   <script>
-    fetch('./catalog.json')
+    fetch('/games/catalog.json')
       .then(r => r.json())
       .then(cat => {
         const list = cat.games || [];
         document.getElementById('grid').innerHTML = list.map(g => `
           <div class="card">
             <div>
-              <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px">
-                <code>#${g.playId} • ${g.code}</code>
-                <span style="font-size:0.75rem;color:#94a3b8">${g.maxLevels} Lv</span>
+              <div class="card-head">
+                <img class="game-thumb" src="${g.iconUrl || '/assets/assets/UI_2/native/f6/f68bbe15-5335-4998-a5bc-fc1ed97791da.25959.webp'}" alt="${g.titleEn}" />
+                <div style="flex:1;min-width:0;">
+                  <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:3px">
+                    <code>#${g.playId} • ${g.code}</code>
+                    <span style="font-size:0.75rem;color:#94a3b8;font-weight:700">${g.maxLevels} Lv</span>
+                  </div>
+                  <h3>${g.titleEn}</h3>
+                  <p style="font-size:0.78rem;margin-top:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">${g.titleVi || ''}</p>
+                </div>
               </div>
-              <h3>${g.titleEn}</h3>
-              <p style="font-size:0.8rem;margin-top:4px">${g.titleVi || ''} • Bundle: <code>${g.bundle}</code></p>
+              <div class="asset-badges">
+                <span class="badge">📦 Bundle: ${g.bundle}</span>
+                <span class="badge">🧩 ${g.spriteFrameCount || 0} Sprites</span>
+                <span class="badge">🖼️ ${g.textureCount || 0} Tex</span>
+                <span class="badge">🔊 ${g.audioCount || 0} SFX</span>
+              </div>
             </div>
             <div class="links">
-              <a class="play-link" href="./${g.code}/index.html">▶ Chơi Game</a>
-              <a class="json-link" href="./${g.code}/manifest.json" target="_blank">Manifest</a>
+              <a class="play-link" href="/games/${g.code}/index.html">▶ Chơi Ngay</a>
+              <a class="json-link" href="/games/${g.code}/manifest.json" target="_blank">Manifest</a>
+              <a class="json-link" href="/games/${g.code}/bundle/bundle-config.json" target="_blank">Assets</a>
             </div>
           </div>
         `).join('');

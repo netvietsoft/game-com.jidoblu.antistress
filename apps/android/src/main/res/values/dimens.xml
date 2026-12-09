@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- ============================================================================ -->
+    <!-- 100% EXACT COCOS CREATOR 3.6.3 UI_2 & UI2_COLLECTION DIMENSIONS              -->
+    <!-- Reference Canvas: 1080 x 1920 px (1dp = 3px on xxhdpi / 360x640dp viewport)  -->
+    <!-- ============================================================================ -->
+
+    <!-- Top Resource HUD Bar (180px = 60dp) -->
+    <dimen name="ui2_top_bar_height">60dp</dimen>
+    <dimen name="ui2_top_bar_padding_horizontal">12dp</dimen>
+    <dimen name="ui2_res_pill_height">32dp</dimen>
+    <dimen name="ui2_res_pill_min_width">92dp</dimen>
+    <dimen name="ui2_res_pill_radius">16dp</dimen>
+    <dimen name="ui2_res_icon_size">28dp</dimen>
+    <dimen name="ui2_res_plus_btn_size">22dp</dimen>
+    <dimen name="ui2_setting_btn_size">40dp</dimen>
+
+    <!-- Home Top Banner Carousel (pageViewNode) -->
+    <dimen name="ui2_banner_height">148dp</dimen>
+    <dimen name="ui2_banner_margin_horizontal">12dp</dimen>
+    <dimen name="ui2_banner_margin_top">10dp</dimen>
+    <dimen name="ui2_banner_corner_radius">18dp</dimen>
+
+    <!-- Category Filter Tabs (ALL / LEVEL / RELAX / CHALLENGE) -->
+    <dimen name="ui2_classify_bar_height">42dp</dimen>
+    <dimen name="ui2_classify_tab_height">36dp</dimen>
+    <dimen name="ui2_classify_tab_top_radius">12dp</dimen>
+    <dimen name="ui2_classify_line_height">3dp</dimen>
+
+    <!-- 2-Column Home Game Card Grid (_gameItemHeight = 450px = 150dp + 12dp gap) -->
+    <dimen name="ui2_game_grid_padding_horizontal">12dp</dimen>
+    <dimen name="ui2_game_grid_spacing">10dp</dimen>
+    <dimen name="ui2_game_card_height">172dp</dimen>
+    <dimen name="ui2_game_card_corner_radius">20dp</dimen>
+    <dimen name="ui2_game_card_icon_size">84dp</dimen>
+    <dimen name="ui2_game_card_info_pill_height">22dp</dimen>
+    <dimen name="ui2_game_card_ribbon_width">48dp</dimen>
+    <dimen name="ui2_game_card_ribbon_height">48dp</dimen>
+    <dimen name="ui2_game_card_collect_size">28dp</dimen>
+
+    <!-- Floating Side Action Buttons on Home (Check-In, Ad Reward, Random Play) -->
+    <dimen name="ui2_floating_btn_size">56dp</dimen>
+    <dimen name="ui2_random_play_btn_width">156dp</dimen>
+    <dimen name="ui2_random_play_btn_height">52dp</dimen>
+
+    <!-- Bottom Navigation Bar (4 Tabs: Shop / Cards / Home / Tasks) -->
+    <dimen name="ui2_bottom_nav_height">68dp</dimen>
+    <dimen name="ui2_bottom_nav_icon_size">34dp</dimen>
+    <dimen name="ui2_bottom_nav_active_icon_size">42dp</dimen>
+
+    <!-- Shop Panel (payShopPanel_UI2_new) -->
+    <dimen name="ui2_shop_ribbon_height">36dp</dimen>
+    <dimen name="ui2_shop_vip_card_height">164dp</dimen>
+    <dimen name="ui2_shop_offer_card_height">140dp</dimen>
+    <dimen name="ui2_shop_supply_card_height">156dp</dimen>
+    <dimen name="ui2_shop_pay_btn_height">38dp</dimen>
+    <dimen name="ui2_shop_pay_btn_radius">19dp</dimen>
+
+    <!-- Collection Card Packs & 90 Cards (UI2_collection) -->
+    <dimen name="ui2_pack_card_height">168dp</dimen>
+    <dimen name="ui2_pack_card_radius">18dp</dimen>
+    <dimen name="ui2_collectible_card_width">104dp</dimen>
+    <dimen name="ui2_collectible_card_height">146dp</dimen>
+
+    <!-- Daily Tasks & Progress Chests -->
+    <dimen name="ui2_task_chest_header_height">120dp</dimen>
+    <dimen name="ui2_task_row_height">84dp</dimen>
+    <dimen name="ui2_task_row_radius">16dp</dimen>
+</resources>

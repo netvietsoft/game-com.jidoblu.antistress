@@ -613,6 +613,21 @@
       "textureUrl": "/assets/assets/cutRadish/native/17/173dabf21.a4577.webp"
     },
     {
+      "name": "1",
+      "rect": {
+        "x": 3,
+        "y": 3,
+        "width": 512,
+        "height": 192
+      },
+      "originalSize": {
+        "width": 512,
+        "height": 192
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/cutRadish/native/17/173dabf21.a4577.webp"
+    },
+    {
       "name": "10",
       "rect": {
         "x": 622,
@@ -1438,6 +1453,21 @@
       "textureUrl": "/assets/assets/cutRadish/native/19/193a3d113.479d3.webp"
     },
     {
+      "name": "1",
+      "rect": {
+        "x": 3,
+        "y": 3,
+        "width": 264,
+        "height": 129
+      },
+      "originalSize": {
+        "width": 265,
+        "height": 129
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/cutRadish/native/19/193a3d113.479d3.webp"
+    },
+    {
       "name": "2",
       "rect": {
         "x": 3,
@@ -1615,6 +1645,21 @@
         "height": 132
       },
       "rotated": true,
+      "textureUrl": "/assets/assets/cutRadish/native/1b/1b314521b.0733f.webp"
+    },
+    {
+      "name": "8",
+      "rect": {
+        "x": 3,
+        "y": 3,
+        "width": 269,
+        "height": 131
+      },
+      "originalSize": {
+        "width": 269,
+        "height": 131
+      },
+      "rotated": false,
       "textureUrl": "/assets/assets/cutRadish/native/1b/1b314521b.0733f.webp"
     },
     {
@@ -1808,6 +1853,21 @@
       "originalSize": {
         "width": 224,
         "height": 131
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/cutRadish/native/1b/1b9f7a9fd.8c8e5.webp"
+    },
+    {
+      "name": "9",
+      "rect": {
+        "x": 3,
+        "y": 3,
+        "width": 245,
+        "height": 132
+      },
+      "originalSize": {
+        "width": 247,
+        "height": 132
       },
       "rotated": false,
       "textureUrl": "/assets/assets/cutRadish/native/1b/1b9f7a9fd.8c8e5.webp"
@@ -2156,6 +2216,411 @@
       },
       "rotated": false,
       "textureUrl": "/assets/assets/cutRadish/native/1d/1d7f8fac6.43ba8.webp"
+    },
+    {
+      "name": "13",
+      "rect": {
+        "x": 3,
+        "y": 100,
+        "width": 243,
+        "height": 94
+      },
+      "originalSize": {
+        "width": 243,
+        "height": 94
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/cutRadish/native/1d/1d7f8fac6.43ba8.webp"
+    },
+    {
+      "name": "10",
+      "rect": {
+        "x": 258,
+        "y": 87,
+        "width": 248,
+        "height": 108
+      },
+      "originalSize": {
+        "width": 248,
+        "height": 108
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/cutRadish/native/1d/1d7f8fac6.43ba8.webp"
+    },
+    {
+      "name": "17",
+      "rect": {
+        "x": 389,
+        "y": 528,
+        "width": 119,
+        "height": 62
+      },
+      "originalSize": {
+        "width": 119,
+        "height": 62
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/cutRadish/native/1d/1d7f8fac6.43ba8.webp"
+    },
+    {
+      "name": "8",
+      "rect": {
+        "x": 251,
+        "y": 201,
+        "width": 237,
+        "height": 105
+      },
+      "originalSize": {
+        "width": 237,
+        "height": 105
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/cutRadish/native/1d/1d7f8fac6.43ba8.webp"
+    },
+    {
+      "name": "7",
+      "rect": {
+        "x": 242,
+        "y": 312,
+        "width": 232,
+        "height": 108
+      },
+      "originalSize": {
+        "width": 232,
+        "height": 108
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/cutRadish/native/1d/1d7f8fac6.43ba8.webp"
+    },
+    {
+      "name": "6",
+      "rect": {
+        "x": 3,
+        "y": 601,
+        "width": 225,
+        "height": 123
+      },
+      "originalSize": {
+        "width": 226,
+        "height": 123
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/cutRadish/native/1d/1de404921.7b38b.webp"
+    },
+    {
+      "name": "3",
+      "rect": {
+        "x": 287,
+        "y": 3,
+        "width": 247,
+        "height": 124
+      },
+      "originalSize": {
+        "width": 247,
+        "height": 124
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/cutRadish/native/1d/1de404921.7b38b.webp"
+    },
+    {
+      "name": "8",
+      "rect": {
+        "x": 234,
+        "y": 624,
+        "width": 185,
+        "height": 122
+      },
+      "originalSize": {
+        "width": 185,
+        "height": 122
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/cutRadish/native/1d/1de404921.7b38b.webp"
+    },
+    {
+      "name": "11",
+      "rect": {
+        "x": 246,
+        "y": 502,
+        "width": 143,
+        "height": 116
+      },
+      "originalSize": {
+        "width": 143,
+        "height": 116
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/cutRadish/native/1d/1de404921.7b38b.webp"
+    },
+    {
+      "name": "5",
+      "rect": {
+        "x": 3,
+        "y": 471,
+        "width": 237,
+        "height": 124
+      },
+      "originalSize": {
+        "width": 237,
+        "height": 124
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/cutRadish/native/1d/1de404921.7b38b.webp"
+    },
+    {
+      "name": "4",
+      "rect": {
+        "x": 3,
+        "y": 211,
+        "width": 245,
+        "height": 124
+      },
+      "originalSize": {
+        "width": 245,
+        "height": 124
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/cutRadish/native/1d/1de404921.7b38b.webp"
+    },
+    {
+      "name": "7",
+      "rect": {
+        "x": 3,
+        "y": 730,
+        "width": 212,
+        "height": 123
+      },
+      "originalSize": {
+        "width": 212,
+        "height": 123
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/cutRadish/native/1d/1de404921.7b38b.webp"
+    },
+    {
+      "name": "8-2",
+      "rect": {
+        "x": 221,
+        "y": 752,
+        "width": 200,
+        "height": 122
+      },
+      "originalSize": {
+        "width": 200,
+        "height": 122
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/cutRadish/native/1d/1de404921.7b38b.webp"
+    },
+    {
+      "name": "13",
+      "rect": {
+        "x": 120,
+        "y": 859,
+        "width": 92,
+        "height": 101
+      },
+      "originalSize": {
+        "width": 92,
+        "height": 101
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/cutRadish/native/1d/1de404921.7b38b.webp"
+    },
+    {
+      "name": "10",
+      "rect": {
+        "x": 254,
+        "y": 256,
+        "width": 157,
+        "height": 115
+      },
+      "originalSize": {
+        "width": 157,
+        "height": 115
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/cutRadish/native/1d/1de404921.7b38b.webp"
+    },
+    {
+      "name": "1",
+      "rect": {
+        "x": 3,
+        "y": 3,
+        "width": 202,
+        "height": 278
+      },
+      "originalSize": {
+        "width": 202,
+        "height": 278
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/cutRadish/native/1d/1de404921.7b38b.webp"
+    },
+    {
+      "name": "2",
+      "rect": {
+        "x": 3,
+        "y": 341,
+        "width": 241,
+        "height": 124
+      },
+      "originalSize": {
+        "width": 242,
+        "height": 124
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/cutRadish/native/1d/1de404921.7b38b.webp"
+    },
+    {
+      "name": "9",
+      "rect": {
+        "x": 250,
+        "y": 377,
+        "width": 172,
+        "height": 119
+      },
+      "originalSize": {
+        "width": 172,
+        "height": 119
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/cutRadish/native/1d/1de404921.7b38b.webp"
+    },
+    {
+      "name": "12",
+      "rect": {
+        "x": 3,
+        "y": 880,
+        "width": 122,
+        "height": 111
+      },
+      "originalSize": {
+        "width": 122,
+        "height": 111
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/cutRadish/native/1d/1de404921.7b38b.webp"
+    },
+    {
+      "name": "atom",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 31,
+        "height": 31
+      },
+      "originalSize": {
+        "width": 31,
+        "height": 31
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/cutRadish/native/24/24c419ea-63a8-4ea1-a9d0-7fc469489bbc.841f5.png"
+    },
+    {
+      "name": "1",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 857,
+        "height": 382
+      },
+      "originalSize": {
+        "width": 857,
+        "height": 382
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/cutRadish/native/50/50cc41cc-1900-4243-8106-888ff8b4f598.33e39.webp"
+    },
+    {
+      "name": "12",
+      "rect": {
+        "x": 3,
+        "y": 3,
+        "width": 438,
+        "height": 103
+      },
+      "originalSize": {
+        "width": 438,
+        "height": 103
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/cutRadish/native/19/19216a18d.54a78.webp"
+    },
+    {
+      "name": "bg-001",
+      "rect": {
+        "x": 3,
+        "y": 194,
+        "width": 324,
+        "height": 648
+      },
+      "originalSize": {
+        "width": 324,
+        "height": 648
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/resources/native/12/1214195b8.094c9.webp"
+    },
+    {
+      "name": "3",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 857,
+        "height": 382
+      },
+      "originalSize": {
+        "width": 857,
+        "height": 382
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/cutRadish/native/66/668a2880-37cb-48d1-bdc5-4f55d35deda5.a442a.webp"
+    },
+    {
+      "name": "4",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 857,
+        "height": 382
+      },
+      "originalSize": {
+        "width": 857,
+        "height": 382
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/cutRadish/native/96/9687085b-94f7-4d62-af97-94a7ca13d6bc.20d55.webp"
+    },
+    {
+      "name": "2",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 857,
+        "height": 382
+      },
+      "originalSize": {
+        "width": 857,
+        "height": 382
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/cutRadish/native/b5/b5827d79-43f1-4f2c-8386-3141b7b47fa3.9341c.webp"
+    },
+    {
+      "name": "5",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 857,
+        "height": 382
+      },
+      "originalSize": {
+        "width": 857,
+        "height": 382
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/cutRadish/native/d5/d5836b08-75ba-4f3f-b938-26197774a53f.2a06a.webp"
     }
   ]
 }

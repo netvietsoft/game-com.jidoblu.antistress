@@ -1,10 +1,6 @@
 /**
- * NextAI Antistress 48 Toys & Mini-Games Hub — Reactive MVVM Lobby Controller
- * Package: com.nextai.technology.antistress
- * Implements VueObserver/modelUnit Proxy persistence ('nextai_ee/*'),
- * PlayListViewModel recommendation weight math, CardModel_UI2 [6,6,4] pity gacha,
- * TaskModel_UI2 progression formulas, DrawMaster 10-Player AI Tournament,
- * and full 48-Game embedded + standalone directory launching.
+ * Antistress 48 Toys & Mini-Games Hub — Exact Original Cocos Creator 3.6.3 UI_2 Controller
+ * Implements exact home_UI2, homeGameIcon_UI2, bottomUI_UI2, game_UI2, SubGameVIewModel & playListData specs.
  */
 (function (root) {
   'use strict';
@@ -12,6 +8,78 @@
   const CATALOG = root.NEXTAI_CATALOG;
   const Engine = root.NextAIEngine48;
   const STATE_KEY = 'nextai_ee/user_model_v1';
+
+  // Exact 8 card background sprites & 3D title shadow colors from home_UI2.ts:
+  // Se.nameShadowColor = ["#31A4D9","#22B262","#4C9F16","#D78900","#CE6508","#E84E68","#F656AD","#BF50DE"]
+  // Se.bgSort = [4, 2, 0, 7, 5, 3, 1, 6]
+  const UI2_CARD_BGS = [
+    { sf: 'home_gameItem_bg_cyan', shadow: '#31A4D9' },      // 0
+    { sf: 'home_gameItem_bg_turquoise', shadow: '#22B262' }, // 1
+    { sf: 'home_gameItem_bg_green', shadow: '#4C9F16' },     // 2
+    { sf: 'home_gameItem_bg_yellow', shadow: '#D78900' },    // 3
+    { sf: 'home_gameItem_bg_orange', shadow: '#CE6508' },    // 4
+    { sf: 'home_gameItem_bg_red', shadow: '#E84E68' },       // 5
+    { sf: 'home_gameItem_bg_pink', shadow: '#F656AD' },      // 6
+    { sf: 'home_gameItem_bg_purple', shadow: '#BF50DE' }     // 7
+  ];
+  const BG_SORT = [4, 2, 0, 7, 5, 3, 1, 6];
+
+  // Exact recordIconUrl and exUIs per game extracted from decompiled playListData.ts
+  const PLAYLIST_EXUIS = {
+    thinkingChess: { recordIconUrl: 'gameItem_infoIcon_press', exUIs: ['REPLAY_BTN', 'RECORD_PROGRESS', 'RECOMMEND_ICON', 'EXP'] },
+    tictactoe: { recordIconUrl: 'gameItem_infoIcon_level', exUIs: ['RECOMMEND_ICON', 'FAIL_RECOMMEND', 'EXP'] },
+    drawMatchMan: { recordIconUrl: 'gameItem_infoIcon_level', exUIs: ['REPLAY_BTN', 'PASS_BTN', 'TIP_BTN', 'FAIL_RECOMMEND', 'LEVEL_LABEL', 'EXP'] },
+    musicLaunchpad: { recordIconUrl: 'gameItem_infoIcon_time', exUIs: ['RECORD_PROGRESS', 'RECOMMEND_ICON'] },
+    colorDrawLink: { recordIconUrl: 'gameItem_infoIcon_level', exUIs: ['REPLAY_BTN', 'PASS_BTN', 'TIP_BTN', 'LEVEL_LABEL', 'RECOMMEND_ICON', 'REPLAY_RECOMMEND', 'EXP'] },
+    carDrawLine: { recordIconUrl: 'gameItem_infoIcon_level', exUIs: ['REPLAY_BTN', 'PASS_BTN', 'TIP_BTN', 'FAIL_RECOMMEND', 'LEVEL_LABEL', 'EXP'] },
+    slideBall: { recordIconUrl: 'gameItem_infoIcon_level', exUIs: ['REPLAY_BTN', 'PASS_BTN', 'TIP_BTN', 'LEVEL_LABEL', 'RECOMMEND_ICON', 'REPLAY_RECOMMEND', 'EXP'] },
+    suspectPortrait: { recordIconUrl: 'gameItem_infoIcon_badge', exUIs: ['REPLAY_BTN', 'RECOMMEND_ICON', 'REPLAY_RECOMMEND'] },
+    pilePancakes: { recordIconUrl: 'gameItem_infoIcon_hamburger', exUIs: ['REPLAY_BTN', 'FAIL_RECOMMEND', 'RECOMMEND_ICON', 'REPLAY_RECOMMEND', 'EXP'] },
+    bubblePlastic: { recordIconUrl: 'gameItem_infoIcon_press', exUIs: ['RECORD_PROGRESS', 'RECOMMEND_ICON', 'EXP'] },
+    friedEggs: { recordIconUrl: 'gameItem_infoIcon_egg', exUIs: ['FAIL_RECOMMEND', 'REPLAY_BTN', 'RECORD_PROGRESS', 'RECOMMEND_ICON', 'REPLAY_RECOMMEND'] },
+    hexaSort: { recordIconUrl: 'gameItem_infoIcon_level', exUIs: ['FAIL_RECOMMEND', 'EXP', 'RECORD_PROGRESS', 'RECOMMEND_ICON'] },
+    blockBlast: { recordIconUrl: 'gameItem_infoIcon_crown', exUIs: ['EXP'] },
+    matching3D: { recordIconUrl: 'gameItem_infoIcon_level', exUIs: ['LEVEL_LABEL', 'FAIL_RECOMMEND', 'EXP'] },
+    cutRadish: { recordIconUrl: 'gameItem_infoIcon_press', exUIs: ['REPLAY_BTN'] },
+    rockSugarGourd: { recordIconUrl: 'gameItem_infoIcon_win', exUIs: ['REPLAY_BTN'] },
+    azBallRun: { recordIconUrl: 'gameItem_infoIcon_level', exUIs: ['EXP'] },
+    bulbBreak: { recordIconUrl: 'gameItem_infoIcon_broken', exUIs: ['RECORD_PROGRESS', 'RECOMMEND_ICON', 'EXP'] },
+    pocketWatch: { recordIconUrl: 'gameItem_infoIcon_time', exUIs: ['REPLAY_BTN', 'RECOMMEND_ICON', 'REPLAY_RECOMMEND'] },
+    ironBlock: { recordIconUrl: 'gameItem_infoIcon_time', exUIs: ['RECOMMEND_ICON'] },
+    razor: { recordIconUrl: 'gameItem_infoIcon_time', exUIs: ['RECOMMEND_ICON'] },
+    fingerSpinner: { recordIconUrl: 'gameItem_infoIcon_time', exUIs: ['RECOMMEND_ICON'] },
+    switchLamp: { recordIconUrl: 'gameItem_infoIcon_press', exUIs: ['RECOMMEND_ICON'] },
+    bubbleGun: { recordIconUrl: 'gameItem_infoIcon_time', exUIs: ['RECOMMEND_ICON'] },
+    pickPetals: { recordIconUrl: 'gameItem_infoIcon_flower', exUIs: ['REPLAY_BTN', 'RECORD_PROGRESS', 'RECOMMEND_ICON', 'REPLAY_RECOMMEND'] },
+    pingpongToCup: { recordIconUrl: 'gameItem_infoIcon_level', exUIs: ['PASS_BTN', 'REPLAY_BTN', 'LEVEL_LABEL', 'RECOMMEND_ICON', 'REPLAY_RECOMMEND', 'EXP'] },
+    appleSnake: { recordIconUrl: 'gameItem_infoIcon_level', exUIs: ['REPLAY_BTN', 'SKIN_BTN', 'TIP_BTN', 'PASS_BTN', 'FAIL_RECOMMEND', 'REPLAY_RECOMMEND', 'EXP'] },
+    policeGame: { recordIconUrl: 'gameItem_infoIcon_badge', exUIs: ['REPLAY_BTN', 'TIP_BTN', 'LEVEL_LABEL', 'PASS_BTN', 'RECOMMEND_ICON', 'REPLAY_RECOMMEND', 'EXP'] },
+    hydraulicPress: { recordIconUrl: 'gameItem_infoIcon_broken', exUIs: [] },
+    tooth: { recordIconUrl: 'gameItem_infoIcon_press', exUIs: [] },
+    electricSaw: { recordIconUrl: 'gameItem_infoIcon_broken', exUIs: [] },
+    reverse: { recordIconUrl: 'gameItem_infoIcon_time', exUIs: ['REPLAY_BTN', 'RECOMMEND_ICON', 'REPLAY_RECOMMEND'] },
+    mazeRuler: { recordIconUrl: 'gameItem_infoIcon_level', exUIs: ['PASS_BTN', 'REPLAY_BTN', 'FAIL_RECOMMEND', 'EXP', 'LEVEL_LABEL', 'RECOMMEND_ICON', 'REPLAY_RECOMMEND'] },
+    piano: { recordIconUrl: 'gameItem_infoIcon_time', exUIs: ['RECOMMEND_ICON'] },
+    crossRiver: { recordIconUrl: 'gameItem_infoIcon_level', exUIs: ['REPLAY_BTN', 'LEVEL_LABEL', 'FAIL_RECOMMEND', 'EXP', 'REPLAY_RECOMMEND'] },
+    phoneGlass: { recordIconUrl: 'gameItem_infoIcon_broken', exUIs: ['RECORD_PROGRESS', 'RECOMMEND_ICON'] },
+    billiards: { recordIconUrl: 'gameItem_infoIcon_level', exUIs: ['PASS_BTN', 'REPLAY_BTN', 'LEVEL_LABEL', 'EXP', 'RECOMMEND_ICON', 'REPLAY_RECOMMEND'] },
+    crushBall: { recordIconUrl: 'gameItem_infoIcon_level', exUIs: ['FAIL_RECOMMEND', 'PASS_BTN', 'EXP', 'LEVEL_LABEL', 'RECOMMEND_ICON'] },
+    haircut: { recordIconUrl: 'gameItem_infoIcon_win', exUIs: ['REPLAY_BTN'] },
+    manicure: { recordIconUrl: 'gameItem_infoIcon_win', exUIs: ['REPLAY_BTN'] },
+    hammerTheNails: { recordIconUrl: 'gameItem_infoIcon_press', exUIs: [] },
+    saveDoge: { recordIconUrl: 'gameItem_infoIcon_level', exUIs: ['REPLAY_BTN', 'LEVEL_LABEL', 'EXP', 'FAIL_RECOMMEND', 'SKIN_BTN', 'TIP_BTN', 'PASS_BTN', 'RECOMMEND_ICON'] },
+    dart: { recordIconUrl: 'gameItem_infoIcon_win', exUIs: [] },
+    findAnimals: { recordIconUrl: 'gameItem_infoIcon_level', exUIs: ['REPLAY_BTN', 'TIP_BTN', 'LEVEL_LABEL', 'PASS_BTN', 'RECOMMEND_ICON', 'REPLAY_RECOMMEND', 'EXP'] },
+    drawLineToilet: { recordIconUrl: 'gameItem_infoIcon_level', exUIs: ['TIP_BTN', 'LEVEL_LABEL', 'PASS_BTN', 'RECOMMEND_ICON', 'REPLAY_RECOMMEND', 'EXP'] },
+    cutRoadToilet: { recordIconUrl: 'gameItem_infoIcon_level', exUIs: ['TIP_BTN', 'LEVEL_LABEL', 'PASS_BTN', 'RECOMMEND_ICON', 'REPLAY_RECOMMEND', 'EXP'] },
+    detectivePuzzle: { recordIconUrl: 'gameItem_infoIcon_level', exUIs: ['EXP'] },
+    gunSimulator: { recordIconUrl: 'gameItem_infoIcon_win', exUIs: [] }
+  };
+  root.NEXTAI_PLAYLIST_EXUIS = PLAYLIST_EXUIS;
+
+  const LANG_CYCLE = ['en', 'vi', 'cn'];
+  let currentBannerSlide = 0;
+  let bannerTimer = null;
 
   function createDefaultUserModel() {
     const defaultUnlocked = {};
@@ -25,6 +93,7 @@
       tab: 'home',
       category: 'ALL',
       searchQuery: '',
+      lastPlayedGame: '',
       lv: 1,
       curExp: 3,
       coins: 1600,
@@ -60,7 +129,6 @@
       const raw = localStorage.getItem(STATE_KEY);
       if (raw) {
         const parsed = JSON.parse(raw);
-        // Ensure all 48 games are unlocked so every game is immediately playable
         const mergedUnlocked = Object.assign({}, parsed.unlockedGames || {}, base.unlockedGames);
         return Object.assign(base, parsed, {
           unlockedGames: mergedUnlocked,
@@ -79,7 +147,7 @@
     clearTimeout(saveTimer);
     saveTimer = setTimeout(() => {
       try {
-        localStorage.setItem(STATE_KEY, JSON.stringify( rawModel ));
+        localStorage.setItem(STATE_KEY, JSON.stringify(rawModel));
       } catch (e) {}
     }, 80);
   }
@@ -104,12 +172,6 @@
     return g.titleEn;
   }
 
-  function gameDesc(g) {
-    if (state.lang === 'vi') return g.descriptionVi || g.descriptionEn;
-    if (state.lang === 'cn') return g.descriptionCn || g.descriptionEn;
-    return g.descriptionEn;
-  }
-
   function cardName(c) {
     if (state.lang === 'vi') return c.nameVi || c.nameEn;
     if (state.lang === 'cn') return c.nameCn || c.nameEn;
@@ -119,16 +181,18 @@
   function packName(p) {
     if (state.lang === 'vi') return `${p.nameVi} (${p.nameEn})`;
     if (state.lang === 'cn') return `${p.nameCn} (${p.nameEn})`;
-    return `${p.nameEn} (${p.nameCn})`;
+    return p.nameEn;
   }
 
   function showToast(msg) {
     const node = document.getElementById('toast');
     if (!node) return;
     node.textContent = msg;
-    node.classList.add('show');
+    node.style.display = 'block';
     clearTimeout(root._toastTimer);
-    root._toastTimer = setTimeout(() => node.classList.remove('show'), 2300);
+    root._toastTimer = setTimeout(() => {
+      node.style.display = 'none';
+    }, 2300);
   }
 
   function getLevelConfig(lv) {
@@ -136,8 +200,6 @@
     return CATALOG.levelCurve[idx];
   }
 
-  // PlayListViewModel.ts Dynamic Recommendation Weight Formula:
-  // delta_W = round_0.1(W_action / k) across all games sharing those categories
   function adjustCategoryWeights(game, actionWeight, clickSelfBonus = 0) {
     const cats = game.categories || ['Lv'];
     const k = Math.max(1, cats.length);
@@ -165,85 +227,87 @@
       state.lv++;
       cfg = getLevelConfig(state.lv);
       Engine.playSynth(680, 0.16, 'triangle', 980);
-      showToast(`🎉 EXP Level Up -> Lv.${state.lv}! +${cfg.coinReward}🪙 +${cfg.keyReward}🔑`);
     }
     updateHUD();
   }
 
-  function updateHUD() {
-    const cfg = getLevelConfig(state.lv);
-    const pct = Math.min(100, Math.round((state.curExp / cfg.expNeeded) * 100));
-    const elLv = document.getElementById('lvBadge');
-    const elBar = document.getElementById('expBarFill');
-    const elExp = document.getElementById('expText');
-    if (elLv) elLv.textContent = `Lv.${state.lv}`;
-    if (elBar) elBar.style.width = `${pct}%`;
-    if (elExp) elExp.textContent = `${state.curExp}/${cfg.expNeeded}`;
+  function cycleLanguage() {
+    const curIdx = LANG_CYCLE.indexOf(state.lang);
+    state.lang = LANG_CYCLE[(curIdx + 1) % LANG_CYCLE.length];
+    Engine.playSynth(520, 0.06);
+    updateHUD();
+    renderViewport();
+  }
 
+  function setBannerSlide(idx) {
+    currentBannerSlide = ((idx % 5) + 5) % 5;
+    const track = document.getElementById('bannerTrack');
+    if (track) {
+      track.style.transform = `translateX(-${currentBannerSlide * 20}%)`;
+    }
+    const dots = document.querySelectorAll('#bannerDots .b-dot');
+    dots.forEach((d, i) => d.classList.toggle('active', i === currentBannerSlide));
+  }
+
+  function updateHUD() {
     const elCoin = document.getElementById('coinVal');
     const elKey = document.getElementById('keyVal');
     if (elCoin) elCoin.textContent = state.coins;
     if (elKey) elKey.textContent = state.keys;
 
-    const elCheck = document.getElementById('checkInLabel');
-    if (elCheck) elCheck.textContent = `📅 ${t('checkInBtn')} (D${state.checkInDay})`;
-
-    const elDm = document.getElementById('drawMasterLabel');
-    if (elDm) elDm.textContent = `🏆 ${t('drawMasterBtn')}${state.drawMasterRank}`;
-
-    const elVid = document.getElementById('vidChestLabel');
-    if (elVid) elVid.textContent = `🎬 +300🪙 (${state.adChestProgress}/3)`;
-
-    const searchInput = document.getElementById('gameSearchInput');
-    if (searchInput) searchInput.placeholder = t('searchPlaceholder');
-
-    // Category tabs localized labels
-    const catMap = { ALL: t('catAll'), Lv: t('catLevel'), Antistress: t('catRelax'), Challenge: t('catChallenge') };
-    document.querySelectorAll('.cat-tab').forEach(tab => {
-      const cat = tab.getAttribute('data-cat');
-      if (cat && catMap[cat]) tab.textContent = catMap[cat];
-      tab.classList.toggle('active', cat === state.category);
-    });
-
-    // Bottom nav localized labels
-    const navLabels = { shop: t('tabShop'), home: t('tabHome'), collection: t('tabCards'), tasks: t('tabTasks') };
-    ['shop', 'home', 'collection', 'tasks'].forEach(id => {
+    // Bottom nav 5 tabs (SHOP, COLLECTON, PLAY, TASK, PROFILE) matching bottomUI_UI2.ts
+    ['shop', 'collection', 'home', 'tasks'].forEach(id => {
       const node = document.getElementById(`nav-${id}`);
       if (node) {
         node.classList.toggle('active', state.tab === id);
-        const span = node.querySelector('.nav-text');
-        if (span) span.textContent = navLabels[id];
       }
     });
 
-    const fab = document.getElementById('fabRandom');
-    if (fab) {
-      fab.textContent = t('randomGameBtn');
-      fab.style.display = state.tab === 'home' ? 'flex' : 'none';
-    }
+    const heroPlay = document.getElementById('navPlayHeroImg');
+    const smallPlay = document.getElementById('navPlaySmallImg');
+    const textPlay = document.getElementById('navPlayText');
+    const onHome = state.tab === 'home';
+    if (heroPlay) heroPlay.style.display = onHome ? 'block' : 'none';
+    if (smallPlay) smallPlay.style.display = onHome ? 'none' : 'block';
+    if (textPlay) textPlay.style.display = onHome ? 'none' : 'block';
 
-    const cardDot = document.getElementById('cardDot');
-    if (cardDot) {
-      cardDot.textContent = state.wildCards;
-      cardDot.style.display = state.wildCards > 0 ? 'flex' : 'none';
+    if (Engine && Engine.hydrateUi2Sprites) {
+      Engine.hydrateUi2Sprites(document.querySelector('.top-hud'));
+      Engine.hydrateUi2Sprites(document.querySelector('.bottom-nav'));
     }
   }
 
+  function getRecordInfoIconSf(g) {
+    const spec = PLAYLIST_EXUIS[g.code];
+    if (spec && spec.recordIconUrl) return spec.recordIconUrl;
+    if (g.maxLevels > 1) return 'gameItem_infoIcon_level';
+    if (g.recordType === 'high_score') return 'gameItem_infoIcon_win';
+    return 'gameItem_infoIcon_press';
+  }
+
+  // Exact SubGameVIewModel.getGameInfoUI() formatting from assets/UI_2/index.96799.js:
+  // - gameItem_infoIcon_level -> "${playedLevel}/${maxLevels}" (NO "Lv." prefix!)
+  // - gameItem_infoIcon_time  -> "00:00:00"
+  // - all other icons         -> "${record}" (NO "Best:" prefix!)
   function formatRecordText(g) {
     const rec = Engine.loadSavedRecord(g.code, 1);
-    if (g.maxLevels > 1) return `Lv.${rec.level || 1}/${g.maxLevels}`;
-    if (g.recordType === 'high_score') return `Best: ${rec.highScore || 0}`;
-    return `Count: ${rec.count || 0}`;
+    const iconSf = getRecordInfoIconSf(g);
+    if (iconSf === 'gameItem_infoIcon_level') {
+      return `${rec.level || 1}/${g.maxLevels}`;
+    }
+    if (iconSf === 'gameItem_infoIcon_time') {
+      const sec = Math.max(0, Math.floor(rec.count || 0));
+      const hh = String(Math.floor(sec / 3600)).padStart(2, '0');
+      const mm = String(Math.floor((sec % 3600) / 60)).padStart(2, '0');
+      const ss = String(sec % 60).padStart(2, '0');
+      return `${hh}:${mm}:${ss}`;
+    }
+    return `${rec.count || rec.highScore || 0}`;
   }
 
   function renderViewport() {
     const vp = document.getElementById('mainViewport');
     if (!vp) return;
-
-    const searchRow = document.getElementById('searchRowBar');
-    const catTabs = document.getElementById('catTabsBar');
-    if (searchRow) searchRow.style.display = state.tab === 'home' ? 'flex' : 'none';
-    if (catTabs) catTabs.style.display = state.tab === 'home' ? 'flex' : 'none';
 
     if (state.tab === 'home') {
       renderHomeShelf(vp);
@@ -254,162 +318,189 @@
     } else if (state.tab === 'shop') {
       renderShopTab(vp);
     }
-    renderCompanionDirectory();
+
+    if (Engine && Engine.hydrateUi2Sprites) {
+      Engine.hydrateUi2Sprites(vp);
+    }
   }
 
+  /**
+   * Renders the Exact Original Cocos home_UI2 ScrollView (#3 view -> #16 content):
+   * 1. #4 PageView (5-slide 540x216 banner carousel + #11 indicator)
+   * 2. #5 ToggleGroup (4 text-only tabs: TOP CHARTS, CASUAL, ANTISTRESS, CHALLENGE + #15 home_classify_line)
+   * 3. #2 gameItem stack (1000x372 cards with Se.bgSort, 1.2x 330x263 3D icon, uppercase title, white info capsule)
+   */
   function renderHomeShelf(vp) {
-    const q = (state.searchQuery || '').trim().toLowerCase();
     let list = CATALOG.games.filter(g => {
       if (state.category !== 'ALL' && !g.categories.includes(state.category)) return false;
-      if (q) {
-        const hay = `${g.code} ${g.titleEn} ${g.titleVi} ${g.titleCn} ${g.categories.join(' ')}`.toLowerCase();
-        if (!hay.includes(q)) return false;
-      }
       return true;
     });
 
-    // Sort by Favorite (+1000), Unlocked (+100), Recommendation Weight, then defaultSort
     list = [...list].sort((a, b) => {
       const favA = state.favGames[a.code] ? 1000 : 0;
       const favB = state.favGames[b.code] ? 1000 : 0;
-      const unlA = (state.unlockedGames[a.code] || state.vipWeekly) ? 100 : 0;
-      const unlB = (state.unlockedGames[b.code] || state.vipWeekly) ? 100 : 0;
       const wA = state.gameWeights[a.code] || 1.0;
       const wB = state.gameWeights[b.code] || 1.0;
-      const scoreA = favA + unlA + wA - a.defaultSort * 0.01;
-      const scoreB = favB + unlB + wB - b.defaultSort * 0.01;
+      const scoreA = favA + wA - a.defaultSort * 0.01;
+      const scoreB = favB + wB - b.defaultSort * 0.01;
       return scoreB - scoreA;
     });
 
-    let html = `<div class="game-grid">`;
-    list.forEach((g, idx) => {
-      const isFav = !!state.favGames[g.code];
-      const weight = (state.gameWeights[g.code] || 1.0).toFixed(1);
-      const delay = Math.min(idx * 0.03, 0.45).toFixed(2);
-      const sfCount = (g.spriteFrames || []).length;
-      const audCount = (g.audioAssets || []).length;
-      html += `
-        <div class="game-card palette-${g.paletteIndex}" style="animation-delay:${delay}s" onclick="NextAIApp.unlockOrOpenGame('${g.code}')">
-          <div class="card-top">
-            ${g.iconUrl
-              ? `<img src="${g.iconUrl}" alt="${gameTitle(g)}" style="width:52px;height:52px;border-radius:12px;object-fit:cover;box-shadow:0 4px 10px rgba(0,0,0,0.28);border:2px solid rgba(255,255,255,0.75);" />`
-              : `<span class="game-emoji">${g.emoji}</span>`
-            }
-            <div class="card-actions">
-              <a class="standalone-mini-btn" href="${g.standaloneUrl}" onclick="event.stopPropagation()" title="Open Standalone Game Folder">↗</a>
-              <button class="fav-btn" onclick="NextAIApp.toggleFav(event, '${g.code}')" title="Favorite">${isFav ? '❤️' : '🤍'}</button>
+    const catTabs = [
+      { cat: 'ALL', label: 'TOP CHARTS' },
+      { cat: 'Lv', label: 'CASUAL' },
+      { cat: 'Antistress', label: 'ANTISTRESS' },
+      { cat: 'Challenge', label: 'CHALLENGE' }
+    ];
+
+    let html = `
+      <div class="banner-section">
+        <div class="banner-carousel" id="bannerCarousel">
+          <div class="banner-track" id="bannerTrack" style="transform: translateX(-${currentBannerSlide * 20}%);">
+            <div class="banner-slide" onclick="NextAIApp.launchGame('saveDoge')">
+              <img data-ui-sf="home_slideshow_img_savedoge" class="banner-img" alt="Save Doge" />
+            </div>
+            <div class="banner-slide" onclick="NextAIApp.switchTab('shop')">
+              <img data-ui-sf="home_slideshow_img_VIP" class="banner-img" alt="VIP" />
+            </div>
+            <div class="banner-slide" onclick="NextAIApp.launchGame('thinkingChess')">
+              <img data-ui-sf="home_slideshow_img_thinkingChess" class="banner-img" alt="Push Pop Toys" />
+            </div>
+            <div class="banner-slide" onclick="NextAIApp.launchGame('drawMatchMan')">
+              <img data-ui-sf="home_slideshow_img_matchman" class="banner-img" alt="Stickman" />
+            </div>
+            <div class="banner-slide" onclick="NextAIApp.launchGame('carDrawLine')">
+              <img data-ui-sf="home_slideshow_img_racingtrip" class="banner-img" alt="Racing Trip" />
             </div>
           </div>
-          <div>
-            <div class="game-title">${gameTitle(g)}</div>
-            <div class="game-sub-code">#${g.playId} • ${g.code} • 🧩${sfCount} 🔊${audCount}</div>
-            <div class="game-meta">
-              <span>${formatRecordText(g)}</span>
-              <span>W:${weight}</span>
+        </div>
+        <div class="banner-dots" id="bannerDots">
+          ${[0, 1, 2, 3, 4].map(i => `<span class="b-dot ${i === currentBannerSlide ? 'active' : ''}" onclick="NextAIApp.setBannerSlide(${i})"></span>`).join('')}
+        </div>
+      </div>
+
+      <div class="category-tabs" id="catTabsBar">
+        ${catTabs.map(t => `
+          <button class="cat-tab ${state.category === t.cat ? 'active' : ''}" data-cat="${t.cat}" onclick="NextAIApp.filterCategory('${t.cat}')">
+            <span>${t.label}</span>
+          </button>
+        `).join('')}
+      </div>
+      <div class="classify-line"></div>
+
+      <div class="shelf-stack">
+    `;
+
+    list.forEach((g, idx) => {
+      const isFav = !!state.favGames[g.code];
+      const bgSpec = UI2_CARD_BGS[BG_SORT[idx % BG_SORT.length]];
+      const infoIconSf = getRecordInfoIconSf(g);
+      const favIconSf = isFav ? 'gameItem_icon_collect' : 'gameItem_icon_uncollect';
+
+      // Exact homeGameIcon_UI2 ribbon rule: LAST if last played, else HOT for top 2
+      let ribbonSf = '';
+      let ribbonLabel = '';
+      if (state.lastPlayedGame === g.code) {
+        ribbonSf = 'home_gameItem_tab_last';
+        ribbonLabel = 'LAST';
+      } else if (idx < 2) {
+        ribbonSf = 'home_gameItem_tab_hot';
+        ribbonLabel = 'HOT';
+      }
+
+      html += `
+        <div class="ui2-game-card" data-ui-bg="${bgSpec.sf}" onclick="NextAIApp.unlockOrOpenGame('${g.code}')">
+          ${ribbonSf ? `<div class="ui2-ribbon-wrap"><img data-ui-sf="${ribbonSf}" class="ui2-corner-ribbon" alt="${ribbonLabel}" /><span class="ui2-ribbon-text">${ribbonLabel}</span></div>` : ''}
+          <div class="ui2-thumb-wrap">
+            <img src="${g.iconUrl}" class="ui2-game-thumb" alt="${gameTitle(g)}" loading="eager" />
+          </div>
+          <div class="ui2-card-right">
+            <div class="ui2-game-title" style="text-shadow: 0 3px 0 ${bgSpec.shadow};">
+              ${gameTitle(g)}
+            </div>
+            <div class="ui2-info-pill">
+              <img data-ui-sf="${infoIconSf}" class="ui2-info-icon" alt="Info" />
+              <span class="ui2-info-label">${formatRecordText(g)}</span>
+              <img data-ui-sf="home_gameItem_info_line" class="ui2-info-divider" alt="|" />
+              <button class="ui2-fav-btn" onclick="NextAIApp.toggleFav(event, '${g.code}')" title="Favorite">
+                <img data-ui-sf="${favIconSf}" class="ui2-fav-icon" alt="Fav" />
+              </button>
             </div>
           </div>
         </div>
       `;
-
-      // Native Test Ad Card after 4th item if No-Ads / VIP not active
-      if (idx === 3 && !state.noAds && !state.vipWeekly) {
-        const promo = CATALOG.crossPromoApps[0];
-        html += `
-          <div class="native-ad-card">
-            <div class="ad-row">
-              <div class="ad-icon">${promo.emoji}</div>
-              <div class="ad-info">
-                <div class="ad-headline">${gameTitle(promo)}</div>
-                <div class="ad-sub">
-                  <span class="ad-badge">Test Ad</span>
-                  <span>⭐⭐⭐⭐⭐</span>
-                  <span>AdMob Test ID: ${CATALOG.meta.adConfig.nativeAdvancedUnitId.slice(-10)}</span>
-                </div>
-              </div>
-            </div>
-            <button class="ad-cta" onclick="NextAIApp.triggerCrossPromo('${promo.code}')">
-              Install • ${promo.packageName}
-            </button>
-          </div>
-        `;
-      }
     });
+
     html += `</div>`;
     vp.innerHTML = html;
   }
 
   function renderCollectionTab(vp) {
-    const unlockedCount = CATALOG.games.length;
     const ownedSet = new Set(state.ownedCards);
     let html = `
-      <div class="panel-card">
-        <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;">
-          <div>
-            <div style="font-weight:800;font-size:13.5px;">🃏 Wild Card Token Bar (Pity [6, 6, 4])</div>
-            <div style="font-size:11px;color:var(--text-secondary);">Duplicates -> +10 (Normal) / +25 (Gold ⭐) Tokens</div>
+      <div class="subtab-pad">
+        <div style="background:#4114C5;border-radius:20px;padding:12px;margin-bottom:12px;color:#FFF;">
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;">
+            <div style="display:flex;align-items:center;gap:8px;">
+              <img data-ui-sf="WildCard" style="width:44px;height:56px;object-fit:contain;" alt="WildCard" />
+              <div>
+                <div style="font-weight:900;font-size:14px;color:#FDE047;">CARD COLLECTION</div>
+                <div style="font-size:11px;color:#E2E8F0;">Album: <b>${ownedSet.size} / 90</b> • Tokens: <b>${state.wildCardTokens}/100</b></div>
+              </div>
+            </div>
+            <button class="btn-primary" onclick="NextAIApp.useWildCard()">Wild (${state.wildCards})</button>
           </div>
-          <button class="btn-primary" onclick="NextAIApp.useWildCard()">✨ MCard: ${state.wildCards}</button>
+          <div style="display:flex;gap:8px;margin-top:10px;">
+            <button class="btn-green" style="flex:1;display:flex;align-items:center;justify-content:center;gap:6px;" onclick="NextAIApp.drawGachaCard(false)">
+              <img data-ui-sf="icon_home_adaward" style="width:20px;height:20px;object-fit:contain;" alt="Ad" /> Free Draw
+            </button>
+            <button class="btn-primary" style="flex:1;display:flex;align-items:center;justify-content:center;gap:6px;" onclick="NextAIApp.drawGachaCard(true)">
+              <img data-ui-sf="coin" style="width:20px;height:20px;object-fit:contain;" alt="Coin" /> 400 Draw
+            </button>
+          </div>
         </div>
-        <div class="exp-bar-wrap" style="margin-top:8px;height:13px;">
-          <div class="exp-bar-fill" style="width:${Math.min(100, state.wildCardTokens)}%;background:linear-gradient(90deg,#FF6B4A,#FFB800);"></div>
-        </div>
-        <div style="display:flex;justify-content:space-between;font-size:11px;font-weight:800;margin-top:5px;">
-          <span>Wild Tokens: ${state.wildCardTokens} / 100</span>
-          <span>Pity [New:${state.pityNew}/6 | Gold:${state.pityGold}/6]</span>
-          <span>Album: ${ownedSet.size} / 90</span>
-        </div>
-        <div style="display:flex;gap:8px;margin-top:10px;">
-          <button class="btn-green" style="flex:1;" onclick="NextAIApp.drawGachaCard(false)">🎬 Test Ad Draw (+1 🃏)</button>
-          <button class="btn-primary" style="flex:1;" onclick="NextAIApp.drawGachaCard(true)">🪙 400 Coins Draw (+1 🃏)</button>
-        </div>
-      </div>
-      <div class="section-title">
-        <span>10 Collectible Card Packs (90 Cards • UI2_collection)</span>
-        <span>Unlocked Games: ${unlockedCount}/48</span>
-      </div>
-      <div class="pack-grid">
+        <div class="pack-grid-2col">
     `;
 
     CATALOG.cardPacks.forEach(p => {
-      const packOpen = unlockedCount >= p.unlockGamesNeeded;
       const packCards = CATALOG.cards.filter(c => c.packId === p.packId);
       const ownedInPack = packCards.filter(c => ownedSet.has(c.cardId)).length;
+      const packSfName = (p.spriteFrame && p.spriteFrame.name) || p.nameEn;
       html += `
-        <div class="pack-card" style="border-left-color:${p.shadowColor};opacity:${packOpen ? 1 : 0.68};" onclick="NextAIApp.openPackModal(${p.packId})">
-          <div style="display:flex;justify-content:space-between;align-items:center;gap:6px;">
-            <span style="font-weight:800;font-size:12.5px;">${packName(p)}</span>
-            ${p.textureUrl
-              ? `<img src="${p.textureUrl}" style="width:34px;height:34px;border-radius:6px;object-fit:cover;border:1px solid ${p.shadowColor};" />`
-              : `<span style="font-size:14px;">${packCards[0] ? packCards[0].emoji : '🃏'}</span>`
-            }
-          </div>
-          <div style="font-size:10.5px;color:var(--text-secondary);margin:4px 0;">
-            🔓 Pack Active (Tap to inspect 9 real UI2_collection cards)
-          </div>
-          <div style="font-size:11.5px;font-weight:800;color:${p.shadowColor};">
-            Collected: ${ownedInPack} / 9 Cards
+        <div class="ui2-pack-card" onclick="NextAIApp.openPackModal(${p.packId})">
+          <img data-ui-sf="${packSfName}" class="ui2-pack-cover" alt="${packName(p)}" />
+          <div style="font-weight:900;font-size:13.5px;margin-top:6px;color:#1E293B;">${packName(p)}</div>
+          <div style="font-size:11.5px;font-weight:900;color:#7334DF;margin-top:2px;">
+            ${ownedInPack} / 9
           </div>
         </div>
       `;
     });
 
-    html += `</div>`;
+    html += `</div></div>`;
     vp.innerHTML = html;
   }
 
   function renderTasksTab(vp) {
     let html = `
-      <div class="panel-card">
-        <div style="font-weight:800;font-size:13.5px;">🎁 ${t('dailyTasksHeader')}</div>
-        <div style="font-size:11px;color:var(--text-secondary);margin-top:2px;">
-          Completed Today: <b>${state.dailyTasksClaimed}</b> • Claim milestone key chests:
+      <div class="subtab-pad">
+        <div style="background:#4114C5;border-radius:20px;padding:12px;margin-bottom:12px;color:#FFF;">
+          <div style="font-weight:900;font-size:14px;color:#FDE047;">${t('dailyTasksHeader')} (${state.dailyTasksClaimed})</div>
+          <div style="display:flex;justify-content:space-between;margin-top:10px;gap:8px;">
+            <button class="btn-green" style="flex:1;display:flex;flex-direction:column;align-items:center;gap:4px;padding:8px 4px;" onclick="NextAIApp.claimTaskBox(2, 6)">
+              <img data-ui-sf="box1" style="width:42px;height:42px;object-fit:contain;" alt="Box 1" />
+              <span>2 Tasks</span>
+            </button>
+            <button class="btn-green" style="flex:1;display:flex;flex-direction:column;align-items:center;gap:4px;padding:8px 4px;" onclick="NextAIApp.claimTaskBox(6, 12)">
+              <img data-ui-sf="box2" style="width:42px;height:42px;object-fit:contain;" alt="Box 2" />
+              <span>6 Tasks</span>
+            </button>
+            <button class="btn-green" style="flex:1;display:flex;flex-direction:column;align-items:center;gap:4px;padding:8px 4px;" onclick="NextAIApp.claimTaskBox(10, 21)">
+              <img data-ui-sf="box4" style="width:42px;height:42px;object-fit:contain;" alt="Box 3" />
+              <span>10 Tasks</span>
+            </button>
+          </div>
         </div>
-        <div style="display:flex;justify-content:space-between;margin-top:8px;gap:6px;">
-          <button class="btn-green" style="flex:1;" onclick="NextAIApp.claimTaskBox(2, 6)">2 Tasks: +6 🔑</button>
-          <button class="btn-green" style="flex:1;" onclick="NextAIApp.claimTaskBox(6, 12)">6 Tasks: +12 🔑</button>
-          <button class="btn-green" style="flex:1;" onclick="NextAIApp.claimTaskBox(10, 21)">10 Tasks: +21 🔑</button>
-        </div>
-      </div>
     `;
 
     CATALOG.dailyTaskChains.forEach(chain => {
@@ -419,70 +510,15 @@
       const rawTitle = state.lang === 'vi' ? chain.titleVi : state.lang === 'cn' ? chain.titleCn : chain.titleEn;
       const title = rawTitle.replace('{0}', target);
       html += `
-        <div class="panel-card" style="display:flex;justify-content:space-between;align-items:center;gap:8px;">
-          <div>
-            <div style="font-weight:800;font-size:13px;">${title} <span style="color:#8338EC;">(Tier ${tier})</span></div>
-            <div style="font-size:11px;color:var(--text-secondary);">Reward: +${rewardCoins} 🪙 + 65% Card Draw</div>
-          </div>
-          <button class="btn-primary" onclick="NextAIApp.claimDailyTask('${chain.id}', ${rewardCoins})">Claim +${rewardCoins}🪙</button>
-        </div>
-      `;
-    });
-
-    html += `<div class="section-title"><span>🏆 ${t('achievementsHeader')}</span><span>Total: 29</span></div>`;
-    CATALOG.achievements.forEach(ach => {
-      const curTierIdx = state.achievementTiers[ach.code] || 0;
-      const finished = curTierIdx >= ach.tiers.length;
-      const targetVal = ach.tiers[Math.min(curTierIdx, ach.tiers.length - 1)];
-      const cardReward = ach.cardsReward[Math.min(curTierIdx, ach.cardsReward.length - 1)];
-      const rawTitle = state.lang === 'vi' ? ach.titleVi : state.lang === 'cn' ? ach.titleCn : ach.titleEn;
-      const title = rawTitle.replace('{0}', targetVal);
-      html += `
-        <div class="panel-card" style="display:flex;justify-content:space-between;align-items:center;gap:8px;">
-          <div>
-            <div style="font-weight:800;font-size:12.5px;">#${ach.id} ${title}</div>
-            <div style="font-size:10.5px;color:var(--text-secondary);">
-              Tier ${Math.min(5, curTierIdx + 1)}/5 • Tiers: [${ach.tiers.join(', ')}]
+        <div style="background:#FFFFFF;border-radius:16px;padding:10px 12px;margin-bottom:8px;display:flex;justify-content:space-between;align-items:center;gap:8px;color:#1E293B;box-shadow:0 2px 6px rgba(0,0,0,0.06);">
+          <div style="display:flex;align-items:center;gap:10px;">
+            <img data-ui-sf="progeress_reward_box" style="width:38px;height:38px;object-fit:contain;" alt="Task" />
+            <div>
+              <div style="font-weight:900;font-size:13px;">${title}</div>
+              <div style="font-size:11px;color:#64748B;">+${rewardCoins} Coins</div>
             </div>
           </div>
-          <button class="btn-green" ${finished ? 'disabled style="opacity:0.5"' : ''} onclick="NextAIApp.claimAchievement('${ach.code}', ${cardReward})">
-            ${finished ? 'MAXED ✅' : `Claim +${cardReward} 🃏`}
-          </button>
-        </div>
-      `;
-    });
-
-    vp.innerHTML = html;
-  }
-
-  function renderShopTab(vp) {
-    let html = `
-      <div class="panel-card" style="background:linear-gradient(135deg,#2B2D42,#141726);color:#fff;">
-        <div style="color:#FFB800;font-weight:900;font-size:14.5px;">👑 WEEKLY PREMIUM VIP (ias.weekly_vip)</div>
-        <div style="font-size:11px;color:#CBD5E1;margin-top:4px;line-height:1.4;">
-          • Unlock All 48 Toys & Mini-Games Immediately<br/>
-          • Remove All Interstitial, Banner & Native Ads<br/>
-          • 3-Day Free Trial (NextAI Sandbox Billing)
-        </div>
-        <button class="btn-primary" style="width:100%;margin-top:10px;background:linear-gradient(135deg,#FFB800,#FF6B4A);color:#141726;font-size:12.5px;" onclick="NextAIApp.buySku('ias.weekly_vip')">
-          ${state.vipWeekly ? '✅ WEEKLY VIP ACTIVE (All 48 Unlocked)' : 'TRY 3 DAYS FREE • $2.99/wk'}
-        </button>
-      </div>
-      <div class="section-title"><span>All 20 NextAI Sandbox IAP & Ad SKUs</span><span>Test Mode</span></div>
-      <div class="pack-grid">
-    `;
-
-    CATALOG.iapProducts.forEach(sku => {
-      if (sku.productId === 'ias.weekly_vip') return;
-      html += `
-        <div class="panel-card" style="margin:0;display:flex;flex-direction:column;justify-content:space-between;gap:6px;">
-          <div>
-            <div style="font-weight:800;font-size:12px;">${sku.productId}</div>
-            <div style="font-size:10.5px;color:var(--text-secondary);margin-top:2px;">${sku.rewardSummary}</div>
-          </div>
-          <button class="${sku.billingType === 'rewarded_ad' ? 'btn-green' : 'btn-primary'}" style="width:100%;" onclick="NextAIApp.buySku('${sku.productId}')">
-            ${sku.priceUsd}
-          </button>
+          <button class="btn-primary" onclick="NextAIApp.claimDailyTask('${chain.id}', ${rewardCoins})">+${rewardCoins}</button>
         </div>
       `;
     });
@@ -491,55 +527,65 @@
     vp.innerHTML = html;
   }
 
-  function renderCompanionDirectory() {
-    const grid = document.getElementById('companionGameGrid');
-    if (!grid) return;
-    grid.innerHTML = CATALOG.games.map(g => {
-      const sfCount = (g.spriteFrames || []).length;
-      const audCount = (g.audioAssets || []).length;
-      return `
-        <div style="background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.1);border-radius:10px;padding:7px 9px;display:flex;align-items:center;justify-content:space-between;gap:6px;">
-          <div style="display:flex;align-items:center;gap:8px;cursor:pointer;overflow:hidden;" onclick="NextAIApp.openGameOverlay('${g.code}')">
-            ${g.iconUrl
-              ? `<img src="${g.iconUrl}" style="width:32px;height:32px;border-radius:8px;object-fit:cover;flex-shrink:0;border:1px solid rgba(255,255,255,0.4);" />`
-              : `<span style="font-size:18px;">${g.emoji}</span>`
-            }
-            <div style="overflow:hidden;">
-              <div style="font-size:11.5px;font-weight:800;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">
-                #${g.playId} ${gameTitle(g)}
+  function renderShopTab(vp) {
+    const coinSprites = ['shop_coin_01', 'shop_coin_02', 'shop_coin_03', 'shop_coin_04', 'icon_GamePackages_01', 'icon_GamePackages_02'];
+    let html = `
+      <div class="subtab-pad">
+        <div style="background:#4114C5;border-radius:22px;padding:14px;margin-bottom:12px;color:#FFF;">
+          <div style="display:flex;align-items:center;gap:12px;">
+            <img data-ui-sf="icon_vip" style="width:68px;height:68px;object-fit:contain;" alt="VIP" />
+            <div>
+              <div style="color:#FDE047;font-weight:900;font-size:15px;">WEEKLY VIP PASS</div>
+              <div style="font-size:11px;color:#E2E8F0;margin-top:3px;line-height:1.35;">
+                • Unlock All 48 Toys & Mini-Games<br/>
+                • Remove All Ads
               </div>
-              <div style="font-size:9.5px;color:#94a3b8;">${g.code} • 🧩${sfCount} • 🔊${audCount}</div>
             </div>
           </div>
-          <a href="${g.standaloneUrl}" style="background:#3A86FF;color:#fff;text-decoration:none;font-size:10px;font-weight:800;padding:4px 7px;border-radius:6px;white-space:nowrap;">Folder ↗</a>
+          <button class="btn-primary" style="width:100%;margin-top:10px;font-size:13px;" onclick="NextAIApp.buySku('ias.weekly_vip')">
+            ${state.vipWeekly ? 'VIP ACTIVE' : 'ACTIVATE VIP • $2.99'}
+          </button>
+        </div>
+        <div class="pack-grid-2col">
+    `;
+
+    CATALOG.iapProducts.forEach((sku, idx) => {
+      if (sku.productId === 'ias.weekly_vip') return;
+      const sf = sku.productId.includes('ad') ? 'ADS' : coinSprites[idx % coinSprites.length];
+      html += `
+        <div class="ui2-pack-card" onclick="NextAIApp.buySku('${sku.productId}')">
+          <img data-ui-sf="${sf}" style="width:72px;height:72px;object-fit:contain;" alt="${sku.productId}" />
+          <div style="font-weight:900;font-size:12px;margin-top:6px;text-align:center;">${sku.rewardSummary}</div>
+          <button class="${sku.billingType === 'rewarded_ad' ? 'btn-green' : 'btn-primary'}" style="width:100%;margin-top:8px;">
+            ${sku.priceUsd}
+          </button>
         </div>
       `;
-    }).join('');
+    });
+
+    html += `</div></div>`;
+    vp.innerHTML = html;
   }
 
-  // =========================================================================
-  // INTERACTIVE ACTIONS & MODALS
-  // =========================================================================
   function openGameOverlay(codeOrId) {
     const g = CATALOG.findGame(codeOrId);
     if (!g) return;
     if (CATALOG.globalAudio && CATALOG.globalAudio.gameClick && Engine.playRealAudioUrl) {
       Engine.playRealAudioUrl(CATALOG.globalAudio.gameClick, 0.7);
     }
-    // PlayListViewModel.setGameRecommendWeight(CLICK_GAME = +2, clickSelf = +1)
+    state.lastPlayedGame = g.code;
     adjustCategoryWeights(g, 2, 1);
 
     const overlay = document.getElementById('gameOverlay');
-    document.getElementById('activeGameTitle').innerHTML = `${g.iconUrl ? `<img src="${g.iconUrl}" style="width:20px;height:20px;border-radius:5px;vertical-align:middle;margin-right:4px;" />` : g.emoji} #${g.playId} ${gameTitle(g)}`;
-    document.getElementById('activeGameSub').textContent = `${g.namespace} • Bundle: ${g.bundle} (${(g.textureAssets||[]).length} Tex, ${(g.spriteFrames||[]).length} Sprites, ${(g.audioAssets||[]).length} SFX)`;
-    const folderLink = document.getElementById('activeGameStandaloneLink');
-    if (folderLink) folderLink.href = g.standaloneUrl;
-
     overlay.classList.add('open');
+
     const stage = document.getElementById('gameStage');
     Engine.mountGame(stage, g, {
+      onHome() {
+        closeGameOverlay();
+      },
       onLevelWin() {
-        state.coins += 10; // LEVEL_WIN_POW = 0.1 * 100
+        state.coins += 10;
         addExp(2);
         adjustCategoryWeights(g, 1, 0);
         advanceDrawMasterTournament(true);
@@ -552,7 +598,8 @@
 
   function closeGameOverlay() {
     Engine.stopActiveSession();
-    document.getElementById('gameOverlay').classList.remove('open');
+    const overlay = document.getElementById('gameOverlay');
+    if (overlay) overlay.classList.remove('open');
     renderViewport();
   }
 
@@ -570,18 +617,15 @@
     if (!g) return;
     const nextFav = !state.favGames[code];
     state.favGames[code] = nextFav;
-    // PlayListViewModel: COLLECT = +5, UNCOLLECT = -5
     adjustCategoryWeights(g, nextFav ? 5 : -5, 0);
     Engine.playSynth(nextFav ? 660 : 320, 0.08);
-    showToast(`${gameTitle(g)}: ${nextFav ? '❤️ Added to Favorites' : 'Removed'} (W: ${state.gameWeights[code]})`);
     renderViewport();
   }
 
-  // CardModel_UI2 Multi-Layer Pity [6, 6, 4] Gacha System
   function drawGachaCard(costCoins = false, count = 1) {
     if (costCoins) {
       if (state.coins < 400) {
-        showToast('⚠️ Need 400 Coins to draw a card!');
+        showToast('Need 400 Coins!');
         return;
       }
       state.coins -= 400;
@@ -609,16 +653,12 @@
         if (state.wildCardTokens >= 100) {
           state.wildCardTokens -= 100;
           state.wildCards++;
-          showToast(`🃏 Duplicate ${cardName(picked)} -> +${tok} Tokens -> Minted 1 ✨ Wild Card!`);
-        } else {
-          showToast(`🃏 Duplicate ${cardName(picked)} -> +${tok} Wild Card Tokens (${state.wildCardTokens}/100)`);
         }
       } else {
         ownedSet.add(picked.cardId);
         state.ownedCards = Array.from(ownedSet);
         state.pityNew = 0;
         state.pityGold = picked.quality === 2 ? 0 : state.pityGold + 1;
-        showToast(`🎉 NEW ${picked.quality === 2 ? '⭐ GOLD' : 'Normal'} Card: ${picked.emoji} ${cardName(picked)}!`);
       }
     }
     Engine.playSynth(720, 0.12, 'triangle');
@@ -628,21 +668,14 @@
   }
 
   function useWildCard() {
-    if (state.wildCards <= 0) {
-      showToast('Collect 100 Duplicate Tokens to mint a Wild Card (MCard)!');
-      return;
-    }
+    if (state.wildCards <= 0) return;
     const ownedSet = new Set(state.ownedCards);
     const missing = CATALOG.cards.find(c => !ownedSet.has(c.cardId));
-    if (!missing) {
-      showToast('🏆 You already own all 90 Collectible Cards!');
-      return;
-    }
+    if (!missing) return;
     ownedSet.add(missing.cardId);
     state.ownedCards = Array.from(ownedSet);
     state.wildCards--;
     Engine.playSynth(820, 0.14, 'triangle');
-    showToast(`✨ Used Wild Card -> Unlocked ${missing.emoji} ${cardName(missing)} (#${missing.cardId})!`);
     schedulePersist();
     updateHUD();
     renderViewport();
@@ -658,7 +691,6 @@
     else if (day === 7) { state.coins += 3000; state.keys += 200; drawGachaCard(false, 3); }
     state.checkInDay = (state.checkInDay % 7) + 1;
     Engine.playSynth(660, 0.12, 'triangle');
-    showToast(`📅 Day ${day} Check-In Reward Claimed!`);
     updateHUD();
     renderViewport();
   }
@@ -667,14 +699,11 @@
     state.coins += 300;
     state.videoAdCount++;
     state.adChestProgress++;
-    let msg = `🎬 Test Ad (${CATALOG.meta.adConfig.rewardedUnitId.slice(-10)}): +300 Coins!`;
     if (state.adChestProgress >= 3) {
       state.adChestProgress = 0;
       state.keys += 10;
-      msg = '🎁 3/3 Video Milestone Chest Opened: +300 Coins & +10 Keys 🔑!';
     }
     Engine.playSynth(700, 0.12, 'triangle');
-    showToast(msg);
     updateHUD();
   }
 
@@ -682,11 +711,8 @@
     state.coins += rewardCoins;
     state.dailyTasksClaimed++;
     state.dailyTaskTiers[chainId] = (state.dailyTaskTiers[chainId] || 1) + 1;
-    // 65% TASK_CARD_RATE bonus card draw
     if (Math.random() < 0.65) {
       drawGachaCard(false, 1);
-    } else {
-      showToast(`✅ Task Tier Claimed: +${rewardCoins} Coins!`);
     }
     addExp(3);
     schedulePersist();
@@ -695,18 +721,10 @@
   }
 
   function claimTaskBox(needTasks, keyReward) {
-    if (state.dailyTasksClaimed < needTasks) {
-      showToast(`Complete ${needTasks} Daily Tasks first (Current: ${state.dailyTasksClaimed})!`);
-      return;
-    }
-    if (state.claimedTaskBoxes[needTasks]) {
-      showToast(`Milestone Box (${needTasks} Tasks) already claimed today!`);
-      return;
-    }
+    if (state.dailyTasksClaimed < needTasks || state.claimedTaskBoxes[needTasks]) return;
     state.claimedTaskBoxes[needTasks] = true;
     state.keys += keyReward;
     Engine.playSynth(760, 0.14, 'triangle');
-    showToast(`🎁 Milestone Box Claimed: +${keyReward} Keys 🔑!`);
     updateHUD();
   }
 
@@ -720,18 +738,9 @@
   function buySku(productId) {
     const sku = CATALOG.iapProducts.find(s => s.productId === productId);
     if (!sku) return;
-    if (productId === 'coin.card') {
-      drawGachaCard(true, 1);
-      return;
-    }
-    if (productId === 'video.coin') {
-      watchVideoReward();
-      return;
-    }
-    if (productId === 'video.card') {
-      drawGachaCard(false, 1);
-      return;
-    }
+    if (productId === 'coin.card') { drawGachaCard(true, 1); return; }
+    if (productId === 'video.coin') { watchVideoReward(); return; }
+    if (productId === 'video.card') { drawGachaCard(false, 1); return; }
     if (productId === 'ias.weekly_vip' || productId === 'ias.monthly_vip' || productId === 'iap.all_game') {
       state.vipWeekly = true;
       state.noAds = true;
@@ -743,17 +752,7 @@
     if (sku.coinAmount > 0) state.coins += sku.coinAmount;
     if (sku.keyAmount > 0) state.keys += sku.keyAmount;
     if (sku.cardAmount > 0) drawGachaCard(false, sku.cardAmount);
-    if (sku.gameUnlockAmount > 0 && sku.gameUnlockAmount < 48) {
-      let left = sku.gameUnlockAmount;
-      for (const g of CATALOG.games) {
-        if (!state.unlockedGames[g.code] && left > 0) {
-          state.unlockedGames[g.code] = true;
-          left--;
-        }
-      }
-    }
     Engine.playSynth(780, 0.14, 'triangle');
-    showToast(`✅ NextAI Sandbox Purchase: ${sku.productId} Activated!`);
     schedulePersist();
     updateHUD();
     renderViewport();
@@ -766,19 +765,20 @@
       if (state.drawMasterRank === 1) {
         state.coins += 200;
         state.keys += 20;
-        showToast('🏆 DrawMaster Rank #1 Champion! +200🪙 +20🔑 Chest!');
       }
     }
     updateHUD();
   }
 
-  // Modals: Pack Inspector, DrawMaster Tournament, Settings & API Sync
   function openModal(html) {
     const bd = document.getElementById('modalBackdrop');
     const box = document.getElementById('modalBox');
     if (!bd || !box) return;
     box.innerHTML = html;
     bd.classList.add('open');
+    if (Engine && Engine.hydrateUi2Sprites) {
+      Engine.hydrateUi2Sprites(box);
+    }
   }
 
   function closeModal() {
@@ -794,76 +794,45 @@
     if (CATALOG.ui2Audio && CATALOG.ui2Audio.Achi_crad_open_04 && Engine.playRealAudioUrl) {
       Engine.playRealAudioUrl(CATALOG.ui2Audio.Achi_crad_open_04, 0.7);
     }
+    const packSfName = (pack.spriteFrame && pack.spriteFrame.name) || pack.nameEn;
     openModal(`
-      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;">
-        <div style="font-weight:900;font-size:16px;color:${pack.shadowColor};">🃏 ${packName(pack)}</div>
-        <button class="btn-primary" onclick="NextAIApp.closeModal()">✖ Close</button>
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;">
+        <div style="display:flex;align-items:center;gap:8px;">
+          <img data-ui-sf="${packSfName}" style="width:42px;height:42px;object-fit:contain;" alt="${packName(pack)}" />
+          <div style="font-weight:900;font-size:16px;color:#FDE047;">${packName(pack)}</div>
+        </div>
+        <button class="btn-primary" onclick="NextAIApp.closeModal()">Close</button>
       </div>
-      <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:8px;">
+      <div class="ui2-card-grid-3col">
         ${cards.map(c => {
           const owned = ownedSet.has(c.cardId);
+          const cardSfName = (c.spriteFrame && c.spriteFrame.name) || c.nameEn;
           return `
-            <div style="background:${owned ? '#FFF8EB' : '#F1F5F9'};border:2px solid ${owned ? (c.quality === 2 ? '#FFB800' : pack.shadowColor) : '#CBD5E1'};border-radius:12px;padding:8px;text-align:center;opacity:${owned ? 1 : 0.72};">
-              <canvas id="card-canvas-${c.cardId}" width="72" height="96" style="width:60px;height:80px;border-radius:8px;background:#1e293b;margin:0 auto;display:block;"></canvas>
-              <div style="font-size:11px;font-weight:800;margin-top:4px;">${cardName(c)}</div>
-              <div style="font-size:9.5px;color:#64748B;">#${c.cardId} • ${c.quality === 2 ? '⭐ GOLD' : 'Normal'}</div>
-              <div style="font-size:10px;font-weight:800;margin-top:3px;color:${owned ? '#09C64C' : '#EF4444'};">
-                ${owned ? '✔ Owned' : 'Missing'}
-              </div>
+            <div class="ui2-collect-card ${owned ? 'owned' : ''}" style="opacity:${owned ? 1 : 0.65};">
+              <img data-ui-sf="${cardSfName}" class="ui2-collect-img" alt="${cardName(c)}" />
+              <div style="font-size:11px;font-weight:900;margin-top:4px;color:#FFF;">${cardName(c)}</div>
             </div>
           `;
         }).join('')}
       </div>
     `);
-
-    // Draw real UI2_collection SpriteFrames onto each card canvas
-    cards.forEach(c => {
-      if (!c.spriteFrame || !c.spriteFrame.textureUrl) return;
-      const img = new Image();
-      img.crossOrigin = 'anonymous';
-      img.onload = () => {
-        const cvs = document.getElementById(`card-canvas-${c.cardId}`);
-        if (!cvs) return;
-        const ctx = cvs.getContext('2d');
-        ctx.clearRect(0, 0, cvs.width, cvs.height);
-        const sf = c.spriteFrame;
-        const rx = sf.rect.x || 0, ry = sf.rect.y || 0, rw = sf.rect.width || 64, rh = sf.rect.height || 64;
-        if (sf.rotated) {
-          ctx.save();
-          ctx.translate(cvs.width / 2, cvs.height / 2);
-          ctx.rotate(-Math.PI / 2);
-          ctx.drawImage(img, rx, ry, rh, rw, -cvs.height / 2, -cvs.width / 2, cvs.height, cvs.width);
-          ctx.restore();
-        } else {
-          ctx.drawImage(img, rx, ry, rw, rh, 0, 0, cvs.width, cvs.height);
-        }
-      };
-      img.src = c.spriteFrame.textureUrl;
-    });
   }
 
   function openDrawMasterModal() {
     const list = [
       ...CATALOG.drawMasterOpponents,
-      { id: 'player', name: 'YOU (NextAI Player)', emoji: '👑', rank: state.drawMasterRank, score: state.drawMasterScore, isPlayer: true }
+      { id: 'player', name: 'YOU', rank: state.drawMasterRank, score: state.drawMasterScore, isPlayer: true }
     ].sort((a, b) => a.rank - b.rank);
 
     openModal(`
       <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;">
-        <div>
-          <div style="font-weight:900;font-size:16px;">🏆 DrawMaster 10-Player AI Tournament</div>
-          <div style="font-size:11px;color:var(--text-secondary);">Win any game level to climb ranks & claim the #1 Champion Chest!</div>
-        </div>
-        <button class="btn-primary" onclick="NextAIApp.closeModal()">✖</button>
+        <div style="font-weight:900;font-size:15px;color:#FDE047;">RANKING</div>
+        <button class="btn-primary" onclick="NextAIApp.closeModal()">Close</button>
       </div>
       ${list.map(row => `
-        <div style="display:flex;justify-content:space-between;align-items:center;padding:8px 10px;margin-bottom:6px;border-radius:10px;background:${row.isPlayer ? '#FFF0EC' : '#F8FAFC'};border:1px solid ${row.isPlayer ? '#FF6B4A' : '#E2E8F0'};">
-          <div style="display:flex;align-items:center;gap:8px;">
-            <span style="font-weight:900;font-size:13px;width:28px;">#${row.rank}</span>
-            <span style="font-size:20px;">${row.emoji}</span>
-            <span style="font-weight:800;font-size:12.5px;">${row.name}</span>
-          </div>
-          <span style="font-weight:800;font-size:12px;color:#8338EC;">${row.score} pts</span>
+        <div style="display:flex;justify-content:space-between;align-items:center;padding:8px 10px;margin-bottom:6px;border-radius:12px;background:${row.isPlayer ? 'rgba(250,204,21,0.25)' : 'rgba(15,23,42,0.65)'};">
+          <span style="font-weight:900;font-size:13px;color:#FFF;">#${row.rank} ${row.name}</span>
+          <span style="font-weight:900;font-size:12px;color:#38BDF8;">${row.score}</span>
         </div>
       `).join('')}
     `);
@@ -872,20 +841,16 @@
   function openSettingsModal() {
     openModal(`
       <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;">
-        <div style="font-weight:900;font-size:16px;">⚙️ NextAI System & Backend Sync</div>
-        <button class="btn-primary" onclick="NextAIApp.closeModal()">✖</button>
-      </div>
-      <div style="font-size:12px;line-height:1.6;margin-bottom:12px;">
-        <div><b>Brand Package:</b> <code>${CATALOG.meta.packageName}</code></div>
-        <div><b>Version:</b> <code>${CATALOG.meta.versionName} (${CATALOG.meta.versionCode})</code></div>
-        <div><b>AdMob Test App ID:</b> <code>${CATALOG.meta.adConfig.appId}</code></div>
-        <div><b>Rewarded Test Unit:</b> <code>${CATALOG.meta.adConfig.rewardedUnitId}</code></div>
-        <div><b>Modular Games Folder:</b> <a href="../../games/catalog.json" target="_blank"><code>CONVERT/games/catalog.json</code></a></div>
+        <div style="display:flex;align-items:center;gap:8px;">
+          <img data-ui-sf="icon_profile" style="width:34px;height:34px;object-fit:contain;" alt="Profile" />
+          <div style="font-weight:900;font-size:16px;color:#FDE047;">SETTINGS</div>
+        </div>
+        <button class="btn-primary" onclick="NextAIApp.closeModal()">Close</button>
       </div>
       <div style="display:flex;gap:8px;flex-wrap:wrap;">
-        <button class="btn-green" onclick="NextAIApp.unlockAllDebug()">🔓 Unlock All 48 Games</button>
-        <button class="btn-blue" onclick="NextAIApp.syncBackendNow()">☁️ Sync NextAI Backend API</button>
-        <button class="btn-primary" onclick="NextAIApp.resetProfile()">🗑️ Reset Local Save</button>
+        <button class="btn-blue" onclick="NextAIApp.cycleLanguage();NextAIApp.closeModal();">Language (${state.lang.toUpperCase()})</button>
+        <button class="btn-green" onclick="NextAIApp.unlockAllDebug()">+5000 Coins</button>
+        <button class="btn-primary" onclick="NextAIApp.resetProfile()">Reset</button>
       </div>
     `);
   }
@@ -898,20 +863,12 @@
     closeModal();
     updateHUD();
     renderViewport();
-    showToast('🔓 All 48 Playable Toys & Mini-Games Unlocked!');
   }
 
   async function syncBackendNow() {
     try {
-      const res = await fetch(`${state.backendUrl}/api/v1/health`, { method: 'GET' });
-      if (res.ok) {
-        showToast('☁️ Synced with NextAI Local Backend Server!');
-      } else {
-        showToast('ℹ️ Local Offline Persistence Active (nextai_ee/*)');
-      }
-    } catch (e) {
-      showToast('ℹ️ Local Offline Persistence Active (nextai_ee/*)');
-    }
+      await fetch(`${state.backendUrl}/api/v1/health`, { method: 'GET' });
+    } catch (e) {}
   }
 
   function resetProfile() {
@@ -925,33 +882,30 @@
     openGameOverlay(pick.code);
   }
 
-  function triggerCrossPromo(code) {
-    const app = CATALOG.crossPromoApps.find(a => a.code === code) || CATALOG.crossPromoApps[0];
-    showToast(`🚀 NextAI Cross-Promo: ${app.packageName}`);
+  function onCenterPlayClick() {
+    if (state.tab === 'home') {
+      launchRandomGame();
+    } else {
+      state.tab = 'home';
+      Engine.playSynth(400, 0.05);
+      updateHUD();
+      renderViewport();
+    }
   }
 
-  function init() {
-    const langSel = document.getElementById('langSelect');
-    if (langSel) {
-      langSel.value = state.lang;
-      langSel.onchange = (e) => {
-        state.lang = e.target.value;
-        updateHUD();
-        renderViewport();
-      };
-    }
-    const searchInput = document.getElementById('gameSearchInput');
-    if (searchInput) {
-      searchInput.oninput = (e) => {
-        state.searchQuery = e.target.value;
-        renderViewport();
-      };
-    }
+  function triggerCrossPromo() {}
 
+  function init() {
     updateHUD();
     renderViewport();
 
-    // Check URL hash `#game=<code >` for direct deep-link launch
+    clearInterval(bannerTimer);
+    bannerTimer = setInterval(() => {
+      if (state.tab === 'home') {
+        setBannerSlide(currentBannerSlide + 1);
+      }
+    }, 4200);
+
     if (location.hash && location.hash.startsWith('#game=')) {
       const code = location.hash.replace('#game=', '').trim();
       if (code) openGameOverlay(code);
@@ -961,7 +915,11 @@
   root.NextAIApp = {
     init,
     switchTab(tab) { state.tab = tab; Engine.playSynth(400, 0.05); updateHUD(); renderViewport(); },
+    onCenterPlayClick,
     filterCategory(cat) { state.category = cat; Engine.playSynth(440, 0.05); updateHUD(); renderViewport(); },
+    cycleLanguage,
+    setBannerSlide,
+    launchGame: openGameOverlay,
     unlockOrOpenGame,
     openGameOverlay,
     closeGameOverlay,

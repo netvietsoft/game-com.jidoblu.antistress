@@ -7,6 +7,7 @@ export const NEXTAI_BRAND = {
   domains: ['next', 'nextai', 'next.ai', 'nextai.solution', 'nextai.technology', 'nextai.global'],
   packageId: 'com.nextai.technology.antistress',
   version: '5.4.0-nextai',
+  privacyPolicyUrl: 'https://sites.google.com/view/stikmangameoff/',
 };
 
 export const ADMOB_TEST_IDS = {

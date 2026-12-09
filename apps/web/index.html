@@ -2,140 +2,181 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
-  <title>NextAI Antistress 48 Toys & Mini-Games Hub (v5.3.93-nextai)</title>
-  <link rel="stylesheet" href="./styles.css" />
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="full-screen" content="yes" />
+  <meta name="screen-orientation" content="portrait" />
+  <meta name="x5-fullscreen" content="true" />
+  <meta name="360-fullscreen" content="true" />
+  <title>Antistress Relaxing Toy Game</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      -webkit-tap-highlight-color: transparent;
+      user-select: none;
+      -webkit-user-select: none;
+    }
+    html, body {
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      background: #141923;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    }
+    #GameDiv {
+      position: relative;
+      width: min(100vw, calc(100vh * 750 / 1334));
+      height: 100vh;
+      margin: 0 auto;
+      overflow: hidden;
+      background: #232b38;
+      box-shadow: 0 0 40px rgba(0, 0, 0, 0.65);
+    }
+    @media (max-width: 600px) {
+      #GameDiv {
+        width: 100vw;
+        height: 100vh;
+        box-shadow: none;
+      }
+    }
+    #Cocos3dGameContainer {
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+    }
+    #GameCanvas {
+      width: 100%;
+      height: 100%;
+      display: block;
+      outline: none;
+      touch-action: none;
+    }
+  </style>
 </head>
 <body>
-
-<div class="hub-layout">
-  <!-- Main Mobile/Portrait Game Shell (1080x1920 UI_2 Spec) -->
-  <div class="phone-shell">
-    <!-- Toast Notification -->
-    <div id="toast" class="toast">NextAI Hub Ready</div>
-
-    <!-- Top HUD Bar (_topContentHeight = 180px scaled) -->
-    <div class="top-hud">
-      <div class="hud-row-1">
-        <div class="exp-pill" onclick="NextAIApp.addExp(4)" title="Click to gain EXP & test Level-Up Curve (1..60)">
-          <span class="lv-badge" id="lvBadge">Lv.1</span>
-          <div class="exp-bar-wrap">
-            <div class="exp-bar-fill" id="expBarFill" style="width: 30%;"></div>
-          </div>
-          <span class="exp-text" id="expText">3/10</span>
-        </div>
-
-        <div class="res-pill" onclick="NextAIApp.switchTab('shop')" title="Coins Balance">
-          🪙 <span id="coinVal">160</span> <span class="res-add">+</span>
-        </div>
-
-        <div class="res-pill key-pill" onclick="NextAIApp.switchTab('tasks')" title="Keys Balance">
-          🔑 <span id="keyVal">12</span> <span class="res-add">+</span>
-        </div>
-
-        <select id="langSelect" class="lang-select" title="Language Switcher (EN / VI / CN)">
-          <option value="en">🇺🇸 EN</option>
-          <option value="vi">🇻🇳 VI</option>
-          <option value="cn">🇨🇳 CN</option>
-        </select>
-
-        <button class="icon-btn" onclick="NextAIApp.openSettingsModal()" title="NextAI Settings & Backend Sync">⚙️</button>
-      </div>
-
-      <div class="hud-row-2">
-        <button class="quick-chip chip-checkin" id="checkInLabel" onclick="NextAIApp.claimDailyCheckIn()">📅 Check-In (D1)</button>
-        <button class="quick-chip chip-drawmaster" id="drawMasterLabel" onclick="NextAIApp.openDrawMasterModal()">🏆 DrawMaster #11</button>
-        <button class="quick-chip chip-videobox" id="vidChestLabel" onclick="NextAIApp.watchVideoReward()">🎬 +300🪙 (0/3)</button>
-        <button class="quick-chip chip-vip" onclick="NextAIApp.switchTab('shop')">👑 VIP</button>
-      </div>
-    </div>
-
-    <!-- Search Bar -->
-    <div class="search-row" id="searchRowBar">
-      <input type="text" id="gameSearchInput" class="search-input" placeholder="Search 48 toys & mini-games..." />
-    </div>
-
-    <!-- 4 Category Filter Tabs (togoleGroupNode) -->
-    <div class="category-tabs" id="catTabsBar">
-      <div class="cat-tab active" data-cat="ALL" onclick="NextAIApp.filterCategory('ALL')">ALL (48)</div>
-      <div class="cat-tab" data-cat="Lv" onclick="NextAIApp.filterCategory('Lv')">LEVEL</div>
-      <div class="cat-tab" data-cat="Antistress" onclick="NextAIApp.filterCategory('Antistress')">RELAX</div>
-      <div class="cat-tab" data-cat="Challenge" onclick="NextAIApp.filterCategory('Challenge')">CHALLENGE</div>
-    </div>
-
-    <!-- Main Scrollable Viewport -->
-    <div class="view-container" id="mainViewport"></div>
-
-    <!-- Random Game Floating Dice Button -->
-    <button class="fab-random" id="fabRandom" onclick="NextAIApp.launchRandomGame()">🎲 Random Toy</button>
-
-    <!-- 4-Tab Bottom Navigation Bar (bottomUI_UI2.ts) -->
-    <div class="bottom-nav">
-      <div class="nav-item" id="nav-shop" onclick="NextAIApp.switchTab('shop')">
-        <span class="nav-icon">🛒</span>
-        <span class="nav-text">SHOP</span>
-      </div>
-      <div class="nav-item active" id="nav-home" onclick="NextAIApp.switchTab('home')">
-        <span class="nav-icon">🧸</span>
-        <span class="nav-text">TOYS (48)</span>
-      </div>
-      <div class="nav-item" id="nav-collection" onclick="NextAIApp.switchTab('collection')">
-        <span class="nav-icon">🃏</span>
-        <span class="nav-text">CARDS (90)</span>
-        <span class="red-dot" id="cardDot">1</span>
-      </div>
-      <div class="nav-item" id="nav-tasks" onclick="NextAIApp.switchTab('tasks')">
-        <span class="nav-icon">📋</span>
-        <span class="nav-text">TASKS</span>
-        <span class="red-dot" id="taskDot">5</span>
-      </div>
-    </div>
-
-    <!-- In-Game Interactive Toy & Mini-Game Overlay (game_UI2.ts + engine48.js) -->
-    <div class="game-overlay" id="gameOverlay">
-      <div class="game-top-bar">
-        <button class="btn-primary" onclick="NextAIApp.closeGameOverlay()">⬅ Hub</button>
-        <div style="text-align:center;flex:1;overflow:hidden;">
-          <div id="activeGameTitle" style="font-weight:900;font-size:14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">Push Pop Toys</div>
-          <div id="activeGameSub" style="font-size:10px;color:#94A3B8;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">com.nextai.technology.antistress</div>
-        </div>
-        <a id="activeGameStandaloneLink" href="/games/thinkingChess/index.html" class="btn-green" style="text-decoration:none;">Folder ↗</a>
-      </div>
-      <div class="game-stage" id="gameStage"></div>
-    </div>
-
-    <!-- Modal Dialog (Card Pack Inspector, DrawMaster 10-AI Tournament, Settings) -->
-    <div class="modal-backdrop" id="modalBackdrop" onclick="if(event.target===this)NextAIApp.closeModal()">
-      <div class="modal-box" id="modalBox"></div>
+  <div id="GameDiv">
+    <div id="Cocos3dGameContainer">
+      <canvas id="GameCanvas" oncontextmenu="event.preventDefault()" tabindex="0"></canvas>
     </div>
   </div>
 
-  <!-- Right-Side Desktop Companion Directory & Modular Games Inspector -->
-  <aside class="companion-panel">
-    <div style="display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid rgba(255,255,255,0.1);padding-bottom:10px;flex-wrap:wrap;gap:8px;">
-      <div>
-        <div style="font-size:17px;font-weight:900;color:#FF6B4A;">NextAI Modular 48-Game Directory</div>
-        <div style="font-size:11.5px;color:#94A3B8;">
-          Package: <code>com.nextai.technology.antistress</code> • 70 Bundles • 1,575 Textures • 3,808 Sprites • 342 Audio
-        </div>
-      </div>
-      <div style="display:flex;gap:8px;flex-wrap:wrap;">
-        <a href="/cms" class="btn-primary" style="text-decoration:none;">📊 Admin CMS</a>
-        <a href="/games/" class="btn-green" style="text-decoration:none;">📁 48 Folders</a>
-        <a href="/games/catalog.json" target="_blank" class="btn-blue" style="text-decoration:none;">📄 catalog.json</a>
-      </div>
-    </div>
+  <script>
+    window.PRIVACY_POLICY_URL = 'https://sites.google.com/view/stikmangameoff/';
+    (function () {
+      var origOpen = window.open ? window.open.bind(window) : null;
+      window.open = function (url, target, features) {
+        var finalUrl = (!url || String(url).indexOf('izokostudio') !== -1) ? window.PRIVACY_POLICY_URL : String(url);
+        window.__lastOpenedUrl = finalUrl;
+        if (window.AndroidBridge && typeof window.AndroidBridge.openExternalUrl === 'function') {
+          window.AndroidBridge.openExternalUrl(finalUrl);
+          return null;
+        }
+        return origOpen ? origOpen(finalUrl, target || '_blank', features) : null;
+      };
+    })();
+    window.jsb = {
+      reflection: {
+        callStaticMethod: function (cls, method, sig) {
+          if (method === 'showPrivacyOptions' || method === 'openProtocol' || method === 'openServiceAgreement') {
+            window.open(window.PRIVACY_POLICY_URL, '_blank');
+            return '';
+          }
+          if (method === 'isPrivacyOptionsRequired' || method === 'isEURegion') {
+            return true;
+          }
+          if (method === 'getNetworkStatus' || method === 'hasInterstitialAd' || method === 'hasBannerAd' || method === 'hasNativeAd') {
+            return false;
+          }
+          if (method === 'hasRewardedAd') {
+            return true;
+          }
+          if (method === 'getLanguage') {
+            return 'en';
+          }
+          if (method === 'getDeviceInfo') {
+            return JSON.stringify({ androidVersion: '13.0', systemRuntimeMemory: 8192, gameCode: 100 });
+          }
+          return '';
+        }
+      },
+      fileUtils: {
+        isFileExist: function () { return true; },
+        isDirectoryExist: function () { return true; },
+        getWritablePath: function () { return '/'; }
+      }
+    };
+  </script>
+  <script src="./src/cocos-js/cannon.js" charset="utf-8"></script>
+  <script src="./src/system.bundle.9b386.js" charset="utf-8"></script>
+  <script>
+    (function () {
+      function loadScript(url) {
+        return new Promise(function (resolve, reject) {
+          var s = document.createElement('script');
+          s.async = true;
+          s.src = url.startsWith('/') ? '.' + url : url;
+          s.onload = function () {
+            resolve();
+          };
+          s.onerror = function (err) {
+            console.error('Failed to load script:', s.src, err);
+            reject(err);
+          };
+          document.body.appendChild(s);
+        });
+      }
 
-    <div style="font-size:12px;color:#CBD5E1;line-height:1.45;">
-      Click any game below (or on the mobile shelf) to play immediately with real bundle textures, Cocos SpriteFrames & audio, or click <b>Folder ↗</b> to open its standalone module at <code>/games/&lt;game_code&gt;/index.html</code>.
-    </div>
+      System.warmup({
+        importMap: {
+          imports: {
+            "cc": "./cocos-js/cc.web.js"
+          }
+        },
+        importMapUrl: 'src/import-map.4bb33.json',
+        defaultHandler: function (urlNoSchema) {
+          return loadScript(urlNoSchema.startsWith('/') ? '.' + urlNoSchema : urlNoSchema);
+        },
+        handlers: {
+          'plugin:': function (urlNoSchema) {
+            return loadScript(urlNoSchema);
+          }
+        }
+      });
 
-    <div id="companionGameGrid" style="display:grid;grid-template-columns:repeat(2,1fr);gap:8px;overflow-y:auto;padding-right:4px;"></div>
-  </aside>
-</div>
-
-<script src="./catalog48.js"></script>
-<script src="./engine48.js"></script>
-<script src="./app.js"></script>
+      System.import('./src/application.081b8.js')
+        .then(function (module) {
+          return new module.Application();
+        })
+        .then(function (application) {
+          return System.import('cc').then(function (cc) {
+            return loadScript('./src/chunks/bundle.6d8ac.js').then(function () {
+              application.init(cc);
+              return cc.game.init({
+                debugMode: cc.DebugMode.ERROR,
+                settingsPath: application.settingsPath,
+                overrideSettings: {
+                  profiling: {
+                    showFPS: false
+                  },
+                  screen: {
+                    exactFitScreen: false
+                  }
+                }
+              }).then(function () {
+                return cc.game.run();
+              });
+            });
+          });
+        })
+        .catch(function (err) {
+          console.error('Cocos 3.6.3 boot error:', err);
+        });
+    })();
+  </script>
 </body>
 </html>

@@ -95,10 +95,147 @@ fun NextAiToyGameSurface(
     }
 }
 
+private const val PRIVACY_POLICY_URL = "https://sites.google.com/view/stikmangameoff/"
+
+private fun createCocosAssetWebViewClient(ctx: android.content.Context): WebViewClient {
+    return object : WebViewClient() {
+        override fun shouldOverrideUrlLoading(
+            view: WebView?,
+            request: WebResourceRequest?
+        ): Boolean {
+            val uri = request?.url ?: return false
+            if (uri.host != "appassets.androidplatform.net") {
+                val targetUri = if (uri.toString().contains("izokostudio") || uri.toString().contains("privacy", ignoreCase = true) || uri.toString().contains("stikmangameoff")) {
+                    android.net.Uri.parse(PRIVACY_POLICY_URL)
+                } else {
+                    uri
+                }
+                return try {
+                    val intent = android.content.Intent(android.content.Intent.ACTION_VIEW, targetUri).apply {
+                        addFlags(android.content.Intent.FLAG_ACTIVITY_NEW_TASK)
+                    }
+                    ctx.startActivity(intent)
+                    true
+                } catch (_: Exception) {
+                    true
+                }
+            }
+            return false
+        }
+
+        override fun shouldInterceptRequest(
+            view: WebView?,
+            request: WebResourceRequest?
+        ): WebResourceResponse? {
+            val uri = request?.url ?: return null
+            val uriStr = uri.toString()
+            val path = uri.path ?: ""
+            val assetRelPath = when {
+                uri.host == "appassets.androidplatform.net" && path.startsWith("/web/src/") ->
+                    "src/" + path.removePrefix("/web/src/")
+                uri.host == "appassets.androidplatform.net" && path.startsWith("/src/") ->
+                    "src/" + path.removePrefix("/src/")
+                uri.host == "appassets.androidplatform.net" && path.startsWith("/web/assets/") ->
+                    "assets/" + path.removePrefix("/web/assets/")
+                uri.host == "appassets.androidplatform.net" && path.startsWith("/assets/assets/") ->
+                    "assets/" + path.removePrefix("/assets/assets/")
+                uri.host == "appassets.androidplatform.net" && path.startsWith("/assets/") ->
+                    "assets/" + path.removePrefix("/assets/")
+                uri.host == "appassets.androidplatform.net" && path.startsWith("/web/") ->
+                    "web/" + path.removePrefix("/web/")
+                uriStr.contains("/assets/assets/") ->
+                    "assets/" + uriStr.substringAfter("/assets/")
+                else -> null
+            }
+            if (assetRelPath != null) {
+                return try {
+                    val stream = ctx.assets.open(assetRelPath)
+                    val mime = when {
+                        assetRelPath.endsWith(".html") -> "text/html"
+                        assetRelPath.endsWith(".css") -> "text/css"
+                        assetRelPath.endsWith(".js") -> "application/javascript"
+                        assetRelPath.endsWith(".json") -> "application/json"
+                        assetRelPath.endsWith(".webp") -> "image/webp"
+                        assetRelPath.endsWith(".png") -> "image/png"
+                        assetRelPath.endsWith(".jpg") || assetRelPath.endsWith(".jpeg") -> "image/jpeg"
+                        assetRelPath.endsWith(".mp3") -> "audio/mpeg"
+                        assetRelPath.endsWith(".wav") -> "audio/wav"
+                        assetRelPath.endsWith(".ogg") -> "audio/ogg"
+                        assetRelPath.endsWith(".ttf") -> "font/ttf"
+                        assetRelPath.endsWith(".bin") -> "application/octet-stream"
+                        else -> "application/octet-stream"
+                    }
+                    WebResourceResponse(
+                        mime,
+                        "UTF-8",
+                        200,
+                        "OK",
+                        mapOf(
+                            "Access-Control-Allow-Origin" to "*",
+                            "Cache-Control" to "public, max-age=3600"
+                        ),
+                        stream
+                    )
+                } catch (_: Exception) {
+                    null
+                }
+            }
+            return super.shouldInterceptRequest(view, request)
+        }
+    }
+}
+
+private class CocosAndroidBridge(private val ctx: android.content.Context) {
+    @android.webkit.JavascriptInterface
+    fun openExternalUrl(url: String?) {
+        val target = if (url.isNullOrBlank() || url.contains("izokostudio") || url.contains("privacy", ignoreCase = true)) {
+            PRIVACY_POLICY_URL
+        } else {
+            url
+        }
+        try {
+            val intent = android.content.Intent(android.content.Intent.ACTION_VIEW, android.net.Uri.parse(target)).apply {
+                addFlags(android.content.Intent.FLAG_ACTIVITY_NEW_TASK)
+            }
+            ctx.startActivity(intent)
+        } catch (_: Exception) {
+        }
+    }
+}
+
+@SuppressLint("SetJavaScriptEnabled", "JavascriptInterface")
+@Composable
+fun NextAiFullCocosUi2PortalWebView(modifier: Modifier = Modifier) {
+    val targetUrl = "https://appassets.androidplatform.net/web/index.html"
+    AndroidView(
+        modifier = modifier.fillMaxSize(),
+        factory = { ctx ->
+            WebView(ctx).apply {
+                layoutParams = ViewGroup.LayoutParams(
+                    ViewGroup.LayoutParams.MATCH_PARENT,
+                    ViewGroup.LayoutParams.MATCH_PARENT
+                )
+                settings.apply {
+                    javaScriptEnabled = true
+                    domStorageEnabled = true
+                    allowFileAccess = true
+                    allowContentAccess = true
+                    mediaPlaybackRequiresUserGesture = false
+                    cacheMode = WebSettings.LOAD_NO_CACHE
+                }
+                addJavascriptInterface(CocosAndroidBridge(ctx), "AndroidBridge")
+                webChromeClient = WebChromeClient()
+                webViewClient = createCocosAssetWebViewClient(ctx)
+                loadUrl(targetUrl)
+            }
+        }
+    )
+}
+
 @SuppressLint("SetJavaScriptEnabled")
 @Composable
 fun NextAiEmbeddedHtml5WebView(game: ToyGameDefinition) {
-    val targetUrl = "file:///android_asset/web/index.html#game=${game.code}"
+    val targetUrl = "https://appassets.androidplatform.net/web/index.html#game=${game.code}"
     AndroidView(
         modifier = Modifier
             .fillMaxSize()
@@ -118,31 +255,7 @@ fun NextAiEmbeddedHtml5WebView(game: ToyGameDefinition) {
                     cacheMode = WebSettings.LOAD_NO_CACHE
                 }
                 webChromeClient = WebChromeClient()
-                webViewClient = object : WebViewClient() {
-                    override fun shouldInterceptRequest(
-                        view: WebView?,
-                        request: WebResourceRequest?
-                    ): WebResourceResponse? {
-                        val uriStr = request?.url?.toString() ?: return null
-                        if (uriStr.contains("/assets/assets/")) {
-                            val rel = "assets/" + uriStr.substringAfter("/assets/")
-                            return try {
-                                val stream = ctx.assets.open(rel)
-                                val mime = when {
-                                    rel.endsWith(".webp") -> "image/webp"
-                                    rel.endsWith(".png") -> "image/png"
-                                    rel.endsWith(".mp3") -> "audio/mpeg"
-                                    rel.endsWith(".wav") -> "audio/wav"
-                                    else -> "application/octet-stream"
-                                }
-                                WebResourceResponse(mime, "UTF-8", stream)
-                            } catch (_: Exception) {
-                                null
-                            }
-                        }
-                        return super.shouldInterceptRequest(view, request)
-                    }
-                }
+                webViewClient = createCocosAssetWebViewClient(ctx)
                 loadUrl(targetUrl)
             }
         },

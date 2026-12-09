@@ -5,7 +5,7 @@
   "iconUrl": "/assets/assets/UI_2/native/8d/8d7f6327-8ecb-42ad-ba1d-88a474655509.c7bb1.webp",
   "textureCount": 68,
   "audioCount": 24,
-  "spriteFrameCount": 63,
+  "spriteFrameCount": 65,
   "textureAssets": [
     "/assets/assets/UI_2/native/8d/8d7f6327-8ecb-42ad-ba1d-88a474655509.c7bb1.webp",
     "/assets/assets/blockBlast/native/04/04b5ec9f-ae79-4d0c-aec3-dc1b4faad6cf.23898.png",
@@ -116,7 +116,7 @@
         "height": 256
       },
       "rotated": false,
-      "textureUrl": "/assets/assets/blockBlast/native/41/4193b1d6-cb87-41a6-91ac-ad8bef95a497.26eaa.webp"
+      "textureUrl": "/assets/assets/blockBlast/native/20/207bc7fc-b71d-4459-a887-7266a47311e6.f8634.webp"
     },
     {
       "name": "white",
@@ -131,7 +131,7 @@
         "height": 191
       },
       "rotated": false,
-      "textureUrl": "/assets/assets/blockBlast/native/41/4193b1d6-cb87-41a6-91ac-ad8bef95a497.26eaa.webp"
+      "textureUrl": "/assets/assets/blockBlast/native/28/28085851-4bc9-40ee-9c62-bad038e07da8.ff169.webp"
     },
     {
       "name": "light",
@@ -146,7 +146,7 @@
         "height": 3
       },
       "rotated": false,
-      "textureUrl": "/assets/assets/blockBlast/native/41/4193b1d6-cb87-41a6-91ac-ad8bef95a497.26eaa.webp"
+      "textureUrl": "/assets/assets/blockBlast/native/2b/2b945028-1024-4745-866c-abe646fb0af2.8bc1b.webp"
     },
     {
       "name": "xingxing_blue",
@@ -161,7 +161,7 @@
         "height": 62
       },
       "rotated": false,
-      "textureUrl": "/assets/assets/blockBlast/native/41/4193b1d6-cb87-41a6-91ac-ad8bef95a497.26eaa.webp"
+      "textureUrl": "/assets/assets/blockBlast/native/2b/2bccfa60-f834-4958-af08-5c447cbf3e67.17606.webp"
     },
     {
       "name": "duan3",
@@ -176,7 +176,7 @@
         "height": 42
       },
       "rotated": false,
-      "textureUrl": "/assets/assets/blockBlast/native/41/4193b1d6-cb87-41a6-91ac-ad8bef95a497.26eaa.webp"
+      "textureUrl": "/assets/assets/blockBlast/native/3b/3baa81ef-887f-404d-85c3-9285f1b0ab7c.198c4.webp"
     },
     {
       "name": "kuai",
@@ -206,7 +206,7 @@
         "height": 1280
       },
       "rotated": false,
-      "textureUrl": "/assets/assets/blockBlast/native/41/4193b1d6-cb87-41a6-91ac-ad8bef95a497.26eaa.webp"
+      "textureUrl": "/assets/assets/blockBlast/native/48/485fe6c5-68e1-4b5c-9950-1140241cfe50.0102c.webp"
     },
     {
       "name": "red",
@@ -221,7 +221,7 @@
         "height": 173
       },
       "rotated": false,
-      "textureUrl": "/assets/assets/blockBlast/native/41/4193b1d6-cb87-41a6-91ac-ad8bef95a497.26eaa.webp"
+      "textureUrl": "/assets/assets/blockBlast/native/4a/4a5da08f-3bc1-495c-af9c-4edb77900984.be740.webp"
     },
     {
       "name": "light02",
@@ -236,7 +236,7 @@
         "height": 44
       },
       "rotated": false,
-      "textureUrl": "/assets/assets/blockBlast/native/41/4193b1d6-cb87-41a6-91ac-ad8bef95a497.26eaa.webp"
+      "textureUrl": "/assets/assets/blockBlast/native/4b/4bace7ab-f032-4e21-970a-463adfc6ab7b.c3593.webp"
     },
     {
       "name": "duan1",
@@ -251,7 +251,7 @@
         "height": 6
       },
       "rotated": false,
-      "textureUrl": "/assets/assets/blockBlast/native/41/4193b1d6-cb87-41a6-91ac-ad8bef95a497.26eaa.webp"
+      "textureUrl": "/assets/assets/blockBlast/native/56/566acf61-3f36-46ea-8bdd-2f7a7c5b1468.7c784.webp"
     },
     {
       "name": "number02",
@@ -266,7 +266,7 @@
         "height": 256
       },
       "rotated": false,
-      "textureUrl": "/assets/assets/blockBlast/native/41/4193b1d6-cb87-41a6-91ac-ad8bef95a497.26eaa.webp"
+      "textureUrl": "/assets/assets/blockBlast/native/5b/5b91f404-3209-48c1-9750-326273ec3fcd.bf875.webp"
     },
     {
       "name": "light03",
@@ -281,7 +281,7 @@
         "height": 44
       },
       "rotated": false,
-      "textureUrl": "/assets/assets/blockBlast/native/41/4193b1d6-cb87-41a6-91ac-ad8bef95a497.26eaa.webp"
+      "textureUrl": "/assets/assets/blockBlast/native/60/608ae969-ca22-4236-92a2-0f6b9952c4b6.06e48.webp"
     },
     {
       "name": "number04",
@@ -296,7 +296,7 @@
         "height": 256
       },
       "rotated": false,
-      "textureUrl": "/assets/assets/blockBlast/native/41/4193b1d6-cb87-41a6-91ac-ad8bef95a497.26eaa.webp"
+      "textureUrl": "/assets/assets/blockBlast/native/65/652793fb-5566-462c-9a92-054789a49935.f4d96.webp"
     },
     {
       "name": "guang",
@@ -311,7 +311,7 @@
         "height": 234
       },
       "rotated": false,
-      "textureUrl": "/assets/assets/blockBlast/native/41/4193b1d6-cb87-41a6-91ac-ad8bef95a497.26eaa.webp"
+      "textureUrl": "/assets/assets/blockBlast/native/67/677a62b9-b8ff-4434-8018-e91f6bb947d1.ccb67.webp"
     },
     {
       "name": "bg04",
@@ -326,7 +326,7 @@
         "height": 1280
       },
       "rotated": false,
-      "textureUrl": "/assets/assets/blockBlast/native/41/4193b1d6-cb87-41a6-91ac-ad8bef95a497.26eaa.webp"
+      "textureUrl": "/assets/assets/blockBlast/native/76/76d5e2b0-f79d-49e3-8996-1b38122e0b25.6dba5.webp"
     },
     {
       "name": "03",
@@ -341,7 +341,7 @@
         "height": 58
       },
       "rotated": false,
-      "textureUrl": "/assets/assets/blockBlast/native/41/4193b1d6-cb87-41a6-91ac-ad8bef95a497.26eaa.webp"
+      "textureUrl": "/assets/assets/blockBlast/native/82/8293f850-4e99-40c2-b75c-b71d9594c516.8a044.webp"
     },
     {
       "name": "duan2",
@@ -356,7 +356,7 @@
         "height": 6
       },
       "rotated": false,
-      "textureUrl": "/assets/assets/blockBlast/native/41/4193b1d6-cb87-41a6-91ac-ad8bef95a497.26eaa.webp"
+      "textureUrl": "/assets/assets/blockBlast/native/99/99273656-b121-42c6-8156-20426a18a7f0.3ce41.webp"
     },
     {
       "name": "number05",
@@ -371,7 +371,7 @@
         "height": 512
       },
       "rotated": false,
-      "textureUrl": "/assets/assets/blockBlast/native/41/4193b1d6-cb87-41a6-91ac-ad8bef95a497.26eaa.webp"
+      "textureUrl": "/assets/assets/blockBlast/native/9c/9c11a9c5-4ddd-4738-9221-be392d8974db.5d07f.webp"
     },
     {
       "name": "Excellect",
@@ -386,7 +386,7 @@
         "height": 60
       },
       "rotated": false,
-      "textureUrl": "/assets/assets/blockBlast/native/41/4193b1d6-cb87-41a6-91ac-ad8bef95a497.26eaa.webp"
+      "textureUrl": "/assets/assets/blockBlast/native/a0/a0f8e19c-7748-4a62-8408-fd2a5ea9ade0.e4366.webp"
     },
     {
       "name": "light01",
@@ -401,7 +401,7 @@
         "height": 36
       },
       "rotated": false,
-      "textureUrl": "/assets/assets/blockBlast/native/41/4193b1d6-cb87-41a6-91ac-ad8bef95a497.26eaa.webp"
+      "textureUrl": "/assets/assets/blockBlast/native/a3/a301755b-0898-43bf-b023-53372de2a36d.d539b.webp"
     },
     {
       "name": "Amazing",
@@ -416,7 +416,7 @@
         "height": 62
       },
       "rotated": false,
-      "textureUrl": "/assets/assets/blockBlast/native/41/4193b1d6-cb87-41a6-91ac-ad8bef95a497.26eaa.webp"
+      "textureUrl": "/assets/assets/blockBlast/native/b4/b476367e-5025-4c1f-b658-cbea3b9f2460.9d141.webp"
     },
     {
       "name": "hert01",
@@ -431,7 +431,7 @@
         "height": 127
       },
       "rotated": false,
-      "textureUrl": "/assets/assets/blockBlast/native/41/4193b1d6-cb87-41a6-91ac-ad8bef95a497.26eaa.webp"
+      "textureUrl": "/assets/assets/blockBlast/native/bb/bbb6b02f-b465-4bf5-86ca-740aba12746a.47072.webp"
     },
     {
       "name": "Great_red",
@@ -446,7 +446,7 @@
         "height": 57
       },
       "rotated": false,
-      "textureUrl": "/assets/assets/blockBlast/native/41/4193b1d6-cb87-41a6-91ac-ad8bef95a497.26eaa.webp"
+      "textureUrl": "/assets/assets/blockBlast/native/c1/c1559a8d-af47-43b5-87e4-2ffae8bcd391.31d01.webp"
     },
     {
       "name": "01",
@@ -461,7 +461,7 @@
         "height": 252
       },
       "rotated": false,
-      "textureUrl": "/assets/assets/blockBlast/native/41/4193b1d6-cb87-41a6-91ac-ad8bef95a497.26eaa.webp"
+      "textureUrl": "/assets/assets/blockBlast/native/c4/c49eb137-1f14-43ac-b125-74179ee40481.4851d.webp"
     },
     {
       "name": "Good_blue",
@@ -476,7 +476,7 @@
         "height": 60
       },
       "rotated": false,
-      "textureUrl": "/assets/assets/blockBlast/native/41/4193b1d6-cb87-41a6-91ac-ad8bef95a497.26eaa.webp"
+      "textureUrl": "/assets/assets/blockBlast/native/cf/cf5d47f5-c2f8-4b42-a752-663e232104ed.cc659.webp"
     },
     {
       "name": "kaung",
@@ -491,7 +491,7 @@
         "height": 120
       },
       "rotated": false,
-      "textureUrl": "/assets/assets/blockBlast/native/41/4193b1d6-cb87-41a6-91ac-ad8bef95a497.26eaa.webp"
+      "textureUrl": "/assets/assets/blockBlast/native/df/dfb0c59f-cbad-4410-a0c1-d06abab5435e.4c075.webp"
     },
     {
       "name": "Combo",
@@ -506,7 +506,7 @@
         "height": 99
       },
       "rotated": false,
-      "textureUrl": "/assets/assets/blockBlast/native/41/4193b1d6-cb87-41a6-91ac-ad8bef95a497.26eaa.webp"
+      "textureUrl": "/assets/assets/blockBlast/native/e6/e6548a34-6e90-4338-8e6b-aaa605f04ed5.0a6a8.webp"
     },
     {
       "name": "Unbelievable_blue",
@@ -521,7 +521,7 @@
         "height": 62
       },
       "rotated": false,
-      "textureUrl": "/assets/assets/blockBlast/native/41/4193b1d6-cb87-41a6-91ac-ad8bef95a497.26eaa.webp"
+      "textureUrl": "/assets/assets/blockBlast/native/f2/f248ead6-a597-4dd8-9bb5-2f81b607145e.f0145.webp"
     },
     {
       "name": "duan5",
@@ -536,7 +536,7 @@
         "height": 42
       },
       "rotated": false,
-      "textureUrl": "/assets/assets/blockBlast/native/41/4193b1d6-cb87-41a6-91ac-ad8bef95a497.26eaa.webp"
+      "textureUrl": "/assets/assets/blockBlast/native/f4/f46ba9ac-1d98-48b5-ab37-159f1e96942f.31b04.webp"
     },
     {
       "name": "02",
@@ -551,7 +551,7 @@
         "height": 186
       },
       "rotated": false,
-      "textureUrl": "/assets/assets/blockBlast/native/41/4193b1d6-cb87-41a6-91ac-ad8bef95a497.26eaa.webp"
+      "textureUrl": "/assets/assets/blockBlast/native/fe/fe48a069-adc9-4912-b4ca-03d6ecbeaea8.a8c49.webp"
     },
     {
       "name": "duan4",
@@ -566,7 +566,7 @@
         "height": 6
       },
       "rotated": false,
-      "textureUrl": "/assets/assets/blockBlast/native/41/4193b1d6-cb87-41a6-91ac-ad8bef95a497.26eaa.webp"
+      "textureUrl": "/assets/assets/blockBlast/native/fe/fe934f73-513e-447a-8c0f-4ebccc8d93bc.8a53f.webp"
     },
     {
       "name": "bg02",
@@ -1004,6 +1004,36 @@
       "textureUrl": "/assets/assets/blockBlast/native/16/164b89190.30070.webp"
     },
     {
+      "name": "light01",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 22,
+        "height": 22
+      },
+      "originalSize": {
+        "width": 22,
+        "height": 22
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/blockBlast/native/71/715b3d0c-ce01-4796-8bfe-0c15c9440d8a.06f3b.webp"
+    },
+    {
+      "name": "light02",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 191,
+        "height": 196
+      },
+      "originalSize": {
+        "width": 191,
+        "height": 196
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/blockBlast/native/8c/8ce2842f-cdc2-44df-9909-d9693982edf4.b5d6d.webp"
+    },
+    {
       "name": "hert03",
       "rect": {
         "x": 1,
@@ -1031,7 +1061,7 @@
         "height": 206
       },
       "rotated": false,
-      "textureUrl": "/assets/assets/blockBlast/native/70/70a72b1e-931e-4e57-bf2a-2851580f17f2.b6949.webp"
+      "textureUrl": "/assets/assets/blockBlast/native/c0/c08ee913-e43a-48bc-8fcc-6299d62d702d.e1a01.webp"
     },
     {
       "name": "number03",

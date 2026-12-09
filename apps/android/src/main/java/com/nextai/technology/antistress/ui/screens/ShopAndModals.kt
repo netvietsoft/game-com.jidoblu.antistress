@@ -12,6 +12,8 @@ import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
 import androidx.compose.foundation.shape.RoundedCornerShape
@@ -26,12 +28,14 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.nextai.technology.antistress.data.local.DrawMasterStanding
 import com.nextai.technology.antistress.data.local.NextAiUserState
 import com.nextai.technology.antistress.data.model.AntistressCatalog
+import com.nextai.technology.antistress.media.NextAiAssetImage
 import com.nextai.technology.antistress.sdk.ads.ActiveAdPresentation
 import com.nextai.technology.antistress.ui.theme.NextAiPalette
 
@@ -49,43 +53,70 @@ fun ShopScreen(
     LazyColumn(
         modifier = Modifier
             .fillMaxSize()
+            .background(NextAiPalette.MainPurpleBg)
             .padding(12.dp),
         verticalArrangement = Arrangement.spacedBy(10.dp)
     ) {
+        // SPECIAL OFFER Yellow Section Header Ribbon
+        item {
+            Box(
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .height(34.dp)
+                    .clip(RoundedCornerShape(10.dp))
+                    .background(NextAiPalette.ShopHeaderRibbon),
+                contentAlignment = Alignment.Center
+            ) {
+                Text(
+                    text = "SPECIAL OFFER",
+                    color = NextAiPalette.TextPrimary,
+                    fontSize = 15.sp,
+                    fontWeight = FontWeight.Black
+                )
+            }
+        }
+
         // Weekly VIP Featured Banner (ias.weekly_vip)
         item {
             Column(
                 modifier = Modifier
                     .fillMaxWidth()
                     .clip(RoundedCornerShape(18.dp))
-                    .background(
-                        Brush.horizontalGradient(
-                            listOf(Color(0xFFFF9F1C), Color(0xFFFF6B4A))
-                        )
-                    )
+                    .background(Color.White)
                     .padding(14.dp)
             ) {
-                Text(
-                    text = "👑 NEXTAI WEEKLY VIP PASS (3-DAY FREE TRIAL)",
-                    color = Color.White,
-                    fontSize = 15.sp,
-                    fontWeight = FontWeight.Black
-                )
-                Spacer(modifier = Modifier.height(4.dp))
-                Text(
-                    text = "• Unlock All 48 Toys & Mini-Games Immediately\n• Remove All Interstitial, Banner & Native Ads",
-                    color = Color.White,
-                    fontSize = 12.sp,
-                    fontWeight = FontWeight.SemiBold
-                )
+                Row(verticalAlignment = Alignment.CenterVertically) {
+                    NextAiAssetImage(
+                        assetPath = "ui2_extracted/ui2/res/texture/payShopPanel_new/icon_bundle.png",
+                        contentDescription = "Special Bundle",
+                        modifier = Modifier.size(64.dp),
+                        contentScale = ContentScale.Fit
+                    )
+                    Spacer(modifier = Modifier.width(10.dp))
+                    Column(modifier = Modifier.weight(1f)) {
+                        Text(
+                            text = "WEEKLY VIP & SPECIAL BUNDLE",
+                            color = NextAiPalette.TextPrimary,
+                            fontSize = 14.sp,
+                            fontWeight = FontWeight.Black
+                        )
+                        Spacer(modifier = Modifier.height(2.dp))
+                        Text(
+                            text = "Unlock All 48 Games + Remove Ads + Bonus Keys & Cards",
+                            color = NextAiPalette.TextSecondary,
+                            fontSize = 11.sp,
+                            fontWeight = FontWeight.SemiBold
+                        )
+                    }
+                }
                 Spacer(modifier = Modifier.height(8.dp))
                 Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                     Button(
                         onClick = { onPurchaseSku("ias.weekly_vip") },
-                        colors = ButtonDefaults.buttonColors(containerColor = Color.White, contentColor = NextAiPalette.PrimaryAccent)
+                        colors = ButtonDefaults.buttonColors(containerColor = NextAiPalette.SecondaryAccent, contentColor = NextAiPalette.TextPrimary)
                     ) {
                         Text(
-                            text = if (userState.vipWeeklyActive) "✔ VIP ACTIVE" else "Start Weekly VIP ($2.99/wk)",
+                            text = if (userState.vipWeeklyActive) "VIP ACTIVE" else "VIP ($2.99/wk)",
                             fontSize = 11.sp,
                             fontWeight = FontWeight.Black
                         )
@@ -94,48 +125,66 @@ fun ShopScreen(
                         onClick = onUnlockAllDebug,
                         colors = ButtonDefaults.buttonColors(containerColor = NextAiPalette.SuccessGreen)
                     ) {
-                        Text("🔓 Sandbox Unlock All", fontSize = 11.sp, fontWeight = FontWeight.Bold)
+                        Text("Unlock All 48", fontSize = 11.sp, fontWeight = FontWeight.Black)
+                    }
+                    Button(
+                        onClick = onSyncBackend,
+                        colors = ButtonDefaults.buttonColors(containerColor = NextAiPalette.CasualBlue)
+                    ) {
+                        Text("Sync", fontSize = 11.sp, fontWeight = FontWeight.Bold)
                     }
                 }
             }
         }
 
+        // GAMES / SUPPLY / CARDS Section Header Ribbon
         item {
-            Row(
-                modifier = Modifier.fillMaxWidth(),
-                horizontalArrangement = Arrangement.SpaceBetween,
-                verticalAlignment = Alignment.CenterVertically
+            Box(
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .height(34.dp)
+                    .clip(RoundedCornerShape(10.dp))
+                    .background(NextAiPalette.ShopHeaderRibbon),
+                contentAlignment = Alignment.Center
             ) {
                 Text(
-                    text = "🛍️ All 20 Sandbox Store SKUs (Zero Real Charges)",
-                    fontSize = 13.sp,
-                    fontWeight = FontWeight.Black,
-                    color = NextAiPalette.TextPrimary
+                    text = "GAMES • SUPPLY • CARDS",
+                    color = NextAiPalette.TextPrimary,
+                    fontSize = 15.sp,
+                    fontWeight = FontWeight.Black
                 )
-                Button(
-                    onClick = onSyncBackend,
-                    contentPadding = PaddingValues(horizontal = 10.dp, vertical = 4.dp),
-                    colors = ButtonDefaults.buttonColors(containerColor = NextAiPalette.CasualBlue)
-                ) {
-                    Text("☁️ Sync API", fontSize = 11.sp, fontWeight = FontWeight.Bold)
-                }
             }
         }
 
         items(AntistressCatalog.iapProducts, key = { it.productId }) { sku ->
+            val iconAsset = when {
+                sku.productId.contains("bundle") -> "ui2_extracted/ui2/res/texture/payShopPanel_new/icon_bundle.png"
+                sku.productId.contains("no_ads") -> "ui2_extracted/ui2/res/texture/payShopPanel_new/icon_noads.png"
+                sku.productId.contains("game") -> "ui2_extracted/ui2/res/texture/payShopPanel_new/icon_game_all.png"
+                sku.productId.contains("key") -> "ui2_extracted/ui2/res/texture/payShopPanel_new/icon_key_a.png"
+                sku.productId.contains("card") -> "ui2_extracted/ui2/res/texture/payShopPanel_new/icon_card_a.png"
+                sku.productId.contains("coin") -> "ui2_extracted/ui2/res/texture/payShopPanel_new/icon_coins_a.png"
+                else -> "ui2_extracted/ui2/res/texture/payShopPanel_new/icon_bundle.png"
+            }
             Row(
                 modifier = Modifier
                     .fillMaxWidth()
-                    .clip(RoundedCornerShape(14.dp))
+                    .clip(RoundedCornerShape(16.dp))
                     .background(Color.White)
-                    .border(1.dp, Color(0xFFE2E8F0), RoundedCornerShape(14.dp))
                     .padding(12.dp),
                 horizontalArrangement = Arrangement.SpaceBetween,
                 verticalAlignment = Alignment.CenterVertically
             ) {
+                NextAiAssetImage(
+                    assetPath = iconAsset,
+                    contentDescription = sku.productId,
+                    modifier = Modifier.size(48.dp),
+                    contentScale = ContentScale.Fit
+                )
+                Spacer(modifier = Modifier.width(10.dp))
                 Column(modifier = Modifier.weight(1f)) {
                     Text(
-                        text = "${sku.productId} (${sku.billingType.uppercase()})",
+                        text = sku.productId.uppercase(),
                         fontSize = 13.sp,
                         fontWeight = FontWeight.Black,
                         color = NextAiPalette.TextPrimary
@@ -150,13 +199,18 @@ fun ShopScreen(
                     onClick = { onPurchaseSku(sku.productId) },
                     colors = ButtonDefaults.buttonColors(
                         containerColor = when (sku.billingType) {
-                            "subscription" -> NextAiPalette.VipCrown
-                            "rewarded_ad" -> NextAiPalette.RelaxTeal
-                            else -> NextAiPalette.PrimaryAccent
+                            "subscription" -> NextAiPalette.SecondaryAccent
+                            "rewarded_ad" -> NextAiPalette.SuccessGreen
+                            else -> NextAiPalette.SecondaryAccent
                         }
                     )
                 ) {
-                    Text(sku.priceUsd, fontSize = 11.sp, fontWeight = FontWeight.Bold)
+                    Text(
+                        sku.priceUsd,
+                        fontSize = 11.sp,
+                        fontWeight = FontWeight.Black,
+                        color = if (sku.billingType == "rewarded_ad") Color.White else NextAiPalette.TextPrimary
+                    )
                 }
             }
         }

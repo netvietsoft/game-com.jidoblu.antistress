@@ -55,22 +55,102 @@
     if (!sf || !sf.textureUrl || !sf.rect) return false;
     const img = getImage(sf.textureUrl);
     if (!img) return false;
-    const rx = sf.rect.x || 0;
-    const ry = sf.rect.y || 0;
+    const nw = img.naturalWidth || 1;
+    const nh = img.naturalHeight || 1;
+    const rx = Math.max(0, Math.min(nw - 1, sf.rect.x || 0));
+    const ry = Math.max(0, Math.min(nh - 1, sf.rect.y || 0));
     const rw = sf.rect.width || 64;
     const rh = sf.rect.height || 64;
+    // Detect if stored rotated 90 deg clockwise in the Cocos texture atlas
+    const isRotated = !!sf.rotated || (rx + rw > nw + 2 && rx + rh <= nw + 2 && ry + rw <= nh + 2);
     ctx.save();
     ctx.globalAlpha = alpha;
-    if (sf.rotated) {
-      // In Cocos Atlas, rotated=true means the sprite is stored rotated 90 deg clockwise in the atlas
+    if (isRotated) {
+      const sw = Math.max(1, Math.min(rh, nw - rx));
+      const sh = Math.max(1, Math.min(rw, nh - ry));
       ctx.translate(dx + dw / 2, dy + dh / 2);
       ctx.rotate(-Math.PI / 2);
-      ctx.drawImage(img, rx, ry, rh, rw, -dh / 2, -dw / 2, dh, dw);
+      ctx.drawImage(img, rx, ry, sw, sh, -dh / 2, -dw / 2, dh, dw);
     } else {
-      ctx.drawImage(img, rx, ry, rw, rh, dx, dy, dw, dh);
+      const sw = Math.max(1, Math.min(rw, nw - rx));
+      const sh = Math.max(1, Math.min(rh, nh - ry));
+      ctx.drawImage(img, rx, ry, sw, sh, dx, dy, dw, dh);
     }
     ctx.restore();
     return true;
+  }
+
+  const spriteDataUrlCache = {};
+
+  function loadImagePromise(url) {
+    return new Promise((resolve) => {
+      if (!url) return resolve(null);
+      const existing = imageCache[url];
+      if (existing && existing.complete && existing.naturalWidth > 0) {
+        return resolve(existing);
+      }
+      const img = existing || new Image();
+      if (!existing) {
+        img.crossOrigin = 'anonymous';
+        img.src = url;
+        imageCache[url] = img;
+      }
+      const onDone = () => resolve(img.naturalWidth > 0 ? img : null);
+      img.addEventListener('load', onDone, { once: true });
+      img.addEventListener('error', () => resolve(null), { once: true });
+    });
+  }
+
+  async function cropSpriteFrameToDataUrl(sfOrName) {
+    const catalog = root.NEXTAI_CATALOG;
+    const sf = typeof sfOrName === 'string'
+      ? (catalog && catalog.ui2Sprites ? catalog.ui2Sprites[sfOrName] : null)
+      : sfOrName;
+    if (!sf || !sf.textureUrl || !sf.rect) return null;
+    const key = `${sf.textureUrl}#${sf.rect.x},${sf.rect.y},${sf.rect.width},${sf.rect.height},${sf.rotated ? 1 : 0}`;
+    if (spriteDataUrlCache[key]) return spriteDataUrlCache[key];
+    const img = await loadImagePromise(sf.textureUrl);
+    if (!img) return null;
+    const w = Math.max(1, sf.rect.width || 64);
+    const h = Math.max(1, sf.rect.height || 64);
+    const off = document.createElement('canvas');
+    off.width = w;
+    off.height = h;
+    const octx = off.getContext('2d');
+    drawCocosSpriteFrame(octx, sf, 0, 0, w, h, 1);
+    const dataUrl = off.toDataURL('image/png');
+    spriteDataUrlCache[key] = dataUrl;
+    return dataUrl;
+  }
+
+  async function hydrateUi2Sprites(rootEl = document) {
+    if (!rootEl) return;
+    const catalog = root.NEXTAI_CATALOG;
+    if (!catalog || !catalog.ui2Sprites) return;
+    const imgs = rootEl.querySelectorAll('img[data-ui-sf]');
+    const bgs = rootEl.querySelectorAll('[data-ui-bg]');
+    const tasks = [];
+    imgs.forEach((el) => {
+      const sfName = el.getAttribute('data-ui-sf');
+      const sf = catalog.ui2Sprites[sfName];
+      if (sf) {
+        tasks.push(cropSpriteFrameToDataUrl(sf).then((url) => {
+          if (url && el.getAttribute('data-ui-sf') === sfName) el.src = url;
+        }));
+      }
+    });
+    bgs.forEach((el) => {
+      const sfName = el.getAttribute('data-ui-bg');
+      const sf = catalog.ui2Sprites[sfName];
+      if (sf) {
+        tasks.push(cropSpriteFrameToDataUrl(sf).then((url) => {
+          if (url && el.getAttribute('data-ui-bg') === sfName) {
+            el.style.backgroundImage = `url("${url}")`;
+          }
+        }));
+      }
+    });
+    await Promise.all(tasks);
   }
 
   function getAudioCtx() {
@@ -147,47 +227,65 @@
     } catch (e) {}
   }
 
-  // Particle System shared across all 48 games
+  // Exact exUIs per game from decompiled playListData.ts
+  const GAME_EXUIS = {
+    thinkingChess: ['REPLAY_BTN', 'RECORD_PROGRESS', 'RECOMMEND_ICON', 'EXP'],
+    tictactoe: ['RECOMMEND_ICON', 'FAIL_RECOMMEND', 'EXP'],
+    drawMatchMan: ['REPLAY_BTN', 'PASS_BTN', 'TIP_BTN', 'FAIL_RECOMMEND', 'LEVEL_LABEL', 'EXP'],
+    musicLaunchpad: ['RECORD_PROGRESS', 'RECOMMEND_ICON'],
+    colorDrawLink: ['REPLAY_BTN', 'PASS_BTN', 'TIP_BTN', 'LEVEL_LABEL', 'RECOMMEND_ICON', 'REPLAY_RECOMMEND', 'EXP'],
+    carDrawLine: ['REPLAY_BTN', 'PASS_BTN', 'TIP_BTN', 'FAIL_RECOMMEND', 'LEVEL_LABEL', 'EXP'],
+    slideBall: ['REPLAY_BTN', 'PASS_BTN', 'TIP_BTN', 'LEVEL_LABEL', 'RECOMMEND_ICON', 'REPLAY_RECOMMEND', 'EXP'],
+    suspectPortrait: ['REPLAY_BTN', 'RECOMMEND_ICON', 'REPLAY_RECOMMEND'],
+    pilePancakes: ['REPLAY_BTN', 'FAIL_RECOMMEND', 'RECOMMEND_ICON', 'REPLAY_RECOMMEND', 'EXP'],
+    bubblePlastic: ['RECORD_PROGRESS', 'RECOMMEND_ICON', 'EXP'],
+    friedEggs: ['FAIL_RECOMMEND', 'REPLAY_BTN', 'RECORD_PROGRESS', 'RECOMMEND_ICON', 'REPLAY_RECOMMEND'],
+    hexaSort: ['FAIL_RECOMMEND', 'EXP', 'RECORD_PROGRESS', 'RECOMMEND_ICON'],
+    blockBlast: ['EXP'],
+    matching3D: ['LEVEL_LABEL', 'FAIL_RECOMMEND', 'EXP'],
+    cutRadish: ['REPLAY_BTN'],
+    rockSugarGourd: ['REPLAY_BTN'],
+    azBallRun: ['EXP'],
+    bulbBreak: ['RECORD_PROGRESS', 'RECOMMEND_ICON', 'EXP'],
+    pocketWatch: ['REPLAY_BTN', 'RECOMMEND_ICON', 'REPLAY_RECOMMEND'],
+    ironBlock: ['RECOMMEND_ICON'],
+    razor: ['RECOMMEND_ICON'],
+    fingerSpinner: ['RECOMMEND_ICON'],
+    switchLamp: ['RECOMMEND_ICON'],
+    bubbleGun: ['RECOMMEND_ICON'],
+    pickPetals: ['REPLAY_BTN', 'RECORD_PROGRESS', 'RECOMMEND_ICON', 'REPLAY_RECOMMEND'],
+    pingpongToCup: ['PASS_BTN', 'REPLAY_BTN', 'LEVEL_LABEL', 'RECOMMEND_ICON', 'REPLAY_RECOMMEND', 'EXP'],
+    appleSnake: ['REPLAY_BTN', 'SKIN_BTN', 'TIP_BTN', 'PASS_BTN', 'FAIL_RECOMMEND', 'REPLAY_RECOMMEND', 'EXP'],
+    policeGame: ['REPLAY_BTN', 'TIP_BTN', 'LEVEL_LABEL', 'PASS_BTN', 'RECOMMEND_ICON', 'REPLAY_RECOMMEND', 'EXP'],
+    hydraulicPress: [],
+    tooth: [],
+    electricSaw: [],
+    reverse: ['REPLAY_BTN', 'RECOMMEND_ICON', 'REPLAY_RECOMMEND'],
+    mazeRuler: ['PASS_BTN', 'REPLAY_BTN', 'FAIL_RECOMMEND', 'EXP', 'LEVEL_LABEL', 'RECOMMEND_ICON', 'REPLAY_RECOMMEND'],
+    piano: ['RECOMMEND_ICON'],
+    crossRiver: ['REPLAY_BTN', 'LEVEL_LABEL', 'FAIL_RECOMMEND', 'EXP', 'REPLAY_RECOMMEND'],
+    phoneGlass: ['RECORD_PROGRESS', 'RECOMMEND_ICON'],
+    billiards: ['PASS_BTN', 'REPLAY_BTN', 'LEVEL_LABEL', 'EXP', 'RECOMMEND_ICON', 'REPLAY_RECOMMEND'],
+    crushBall: ['FAIL_RECOMMEND', 'PASS_BTN', 'EXP', 'LEVEL_LABEL', 'RECOMMEND_ICON'],
+    haircut: ['REPLAY_BTN'],
+    manicure: ['REPLAY_BTN'],
+    hammerTheNails: [],
+    saveDoge: ['REPLAY_BTN', 'LEVEL_LABEL', 'EXP', 'FAIL_RECOMMEND', 'SKIN_BTN', 'TIP_BTN', 'PASS_BTN', 'RECOMMEND_ICON'],
+    dart: [],
+    findAnimals: ['REPLAY_BTN', 'TIP_BTN', 'LEVEL_LABEL', 'PASS_BTN', 'RECOMMEND_ICON', 'REPLAY_RECOMMEND', 'EXP'],
+    drawLineToilet: ['TIP_BTN', 'LEVEL_LABEL', 'PASS_BTN', 'RECOMMEND_ICON', 'REPLAY_RECOMMEND', 'EXP'],
+    cutRoadToilet: ['TIP_BTN', 'LEVEL_LABEL', 'PASS_BTN', 'RECOMMEND_ICON', 'REPLAY_RECOMMEND', 'EXP'],
+    detectivePuzzle: ['EXP'],
+    gunSimulator: []
+  };
+
+  // Particle System (no-op burst to keep 100% pure original Cocos visuals without synthetic circle confetti)
   class ParticlePool {
     constructor() {
       this.list = [];
     }
-    burst(x, y, color = '#FFCA3A', count = 14, speed = 4.5) {
-      for (let i = 0; i < count; i++) {
-        const ang = (Math.PI * 2 * i) / count + Math.random() * 0.5;
-        const spd = (0.4 + Math.random() * 0.8) * speed;
-        this.list.push({
-          x, y,
-          vx: Math.cos(ang) * spd,
-          vy: Math.sin(ang) * spd - 1.2,
-          r: 2.5 + Math.random() * 3.5,
-          color,
-          alpha: 1,
-          life: 24 + Math.floor(Math.random() * 18)
-        });
-      }
-    }
-    updateAndDraw(ctx) {
-      for (let i = this.list.length - 1; i >= 0; i--) {
-        const p = this.list[i];
-        p.x += p.vx;
-        p.y += p.vy;
-        p.vy += 0.15;
-        p.life--;
-        p.alpha = Math.max(0, p.life / 35);
-        if (p.life <= 0) {
-          this.list.splice(i, 1);
-          continue;
-        }
-        ctx.save();
-        ctx.globalAlpha = p.alpha;
-        ctx.fillStyle = p.color;
-        ctx.beginPath();
-        ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
-        ctx.fill();
-        ctx.restore();
-      }
-    }
+    burst() {}
+    updateAndDraw() {}
   }
 
   // Active instance tracker
@@ -199,10 +297,19 @@
       if (activeSession.rafId) cancelAnimationFrame(activeSession.rafId);
       activeSession = null;
     }
+    // Cancel any unfinished background Image downloads so they never starve the 6-socket HTTP pool
+    for (const k of Object.keys(imageCache)) {
+      const im = imageCache[k];
+      if (im && (!im.complete || im.naturalWidth === 0)) {
+        try { im.src = ''; } catch (e) {}
+        delete imageCache[k];
+      }
+    }
   }
 
   /**
    * Mounts any of the 48 playable games into `container` with 100% real bundle textures, SpriteFrames & audio
+   * using the exact original Cocos game_UI2 + commonUI full-screen portrait layout (540x960).
    */
   function mountGame(container, gameMeta, callbacks = {}) {
     stopActiveSession();
@@ -213,59 +320,67 @@
       ? (catalog ? catalog.findGame(gameMeta) : { code: gameMeta, titleEn: gameMeta, maxLevels: 1, emoji: '🎮' })
       : gameMeta;
 
-    // Preload all real textures & SpriteFrame sheets for this game
     const texList = game.textureAssets || [];
     const sfList = game.spriteFrames || [];
-    const audList = game.audioAssets || [];
+
+    const bgSf = sfList.find(s => /^(beijing|bg|bg-001|BG1|road|screen1|桌D|bg2|bg03|game_bg_tree|level_grassland)/i.test(s.name))
+      || sfList.find(s => /beijing|bg|board/i.test(s.name));
+    const propSprites = sfList.filter(s => s !== bgSf && !/^default_/i.test(s.name));
+
+    // Preload ONLY essential active SpriteFrame textures first (prevents 403-image HTTP queue starvation!)
     if (game.iconUrl) getImage(game.iconUrl);
-    texList.forEach(u => getImage(u));
-    sfList.forEach(sf => { if (sf.textureUrl) getImage(sf.textureUrl); });
+    if (bgSf && bgSf.textureUrl) getImage(bgSf.textureUrl);
+    const priorityUrls = new Set();
+    for (const sf of sfList) {
+      if (sf && sf.textureUrl && priorityUrls.size < 18) {
+        priorityUrls.add(sf.textureUrl);
+        getImage(sf.textureUrl);
+      }
+    }
+    if (priorityUrls.size === 0) {
+      texList.slice(0, 8).forEach(u => getImage(u));
+    }
 
     const record = loadSavedRecord(game.code, 1);
     let currentLevel = Math.min(game.maxLevels || 1, Math.max(1, record.level || 1));
+    const exUIs = GAME_EXUIS[game.code] || [];
+    const hasReplay = exUIs.includes('REPLAY_BTN') || (game.maxLevels > 1);
+    const hasLvLabel = exUIs.includes('LEVEL_LABEL');
+    const hasTipBtn = exUIs.includes('TIP_BTN');
+    const hasPassBtn = exUIs.includes('PASS_BTN');
 
     container.innerHTML = `
       <div class="engine48-wrapper">
-        <div class="engine48-hud">
-          <span id="e48LevelBadge" style="display:flex;align-items:center;gap:6px;">
-            ${game.iconUrl ? `<img src="${game.iconUrl}" style="width:22px;height:22px;border-radius:6px;object-fit:cover;" />` : ''}
-            🏅 Lv.${currentLevel} / ${game.maxLevels}
-          </span>
-          <span id="e48MetricBadge">📊 Score: ${record.count || record.highScore || 0}</span>
-          <span id="e48ModeBadge" style="color:#48DBFB;">📦 ${sfList.length} Sprites • 🔊 ${audList.length} SFX</span>
+        <canvas id="e48Canvas" class="engine48-canvas" width="540" height="960"></canvas>
+        <div class="ui2-game-float-top">
+          <button class="ui2-float-btn" id="e48HomeBtn" title="Home">
+            <img data-ui-sf="btn_home" alt="Home" />
+          </button>
+          <button class="ui2-float-btn" id="e48ResetBtn" style="${hasReplay ? '' : 'display:none;'}" title="Replay">
+            <img data-ui-sf="btn_replay" alt="Replay" />
+          </button>
+          <div class="ui2-float-lv-label" id="e48LevelBadge" style="${hasLvLabel ? '' : 'display:none;'}">Level ${currentLevel}</div>
         </div>
-        <canvas id="e48Canvas" class="engine48-canvas" width="400" height="480"></canvas>
-        <div id="e48StatusText" style="font-size:12px;font-weight:700;color:#CBD5E1;text-align:center;min-height:18px;">
-          ${game.controls || 'Tap or drag on the canvas to play!'}
-        </div>
-        <div class="engine48-controls">
-          <button class="btn-blue" id="e48PrevLv" ${game.maxLevels <= 1 ? 'style="display:none"' : ''}>◀ Prev Lv</button>
-          <button class="btn-green" id="e48ModeToggle">⚡ Action / Mode</button>
-          <button class="btn-primary" id="e48ResetBtn">🔄 Replay</button>
-          <button class="btn-blue" id="e48NextLv" ${game.maxLevels <= 1 ? 'style="display:none"' : ''}>Next Lv ▶</button>
-        </div>
-        <div id="e48AssetStrip" style="width:100%;background:rgba(15,23,42,0.85);border:1px solid rgba(255,255,255,0.1);border-radius:12px;padding:8px 10px;margin-top:4px;">
-          <div style="display:flex;justify-content:space-between;align-items:center;font-size:10.5px;color:#94A3B8;margin-bottom:6px;">
-            <span>✅ Bundle <b>${game.bundle}</b>: ${texList.length} Textures • ${sfList.length} Cocos Sprites • ${audList.length} Audio</span>
-            <span style="color:#38BDF8;">Click Sprite/SFX to Test</span>
-          </div>
-          <div id="e48SpriteThumbs" style="display:flex;gap:6px;overflow-x:auto;padding-bottom:4px;align-items:center;"></div>
-          <div id="e48AudioBtns" style="display:flex;gap:5px;overflow-x:auto;padding-top:4px;"></div>
+        <div class="ui2-game-float-bottom" style="${(hasTipBtn || hasPassBtn) ? '' : 'display:none;'}">
+          <button class="ui2-common-btn" id="e48ModeToggle" style="${hasTipBtn ? '' : 'visibility:hidden;'}" title="Tips">
+            <img data-ui-sf="gamepage_btn_tips" alt="Tips" />
+          </button>
+          <button class="ui2-common-btn" id="e48NextLv" style="${hasPassBtn ? '' : 'visibility:hidden;'}" title="Skip">
+            <img data-ui-sf="gamepage_btn_next" alt="Skip" />
+          </button>
         </div>
       </div>
     `;
+    hydrateUi2Sprites(container);
 
     const canvas = container.querySelector('#e48Canvas');
     const rawCtx = canvas.getContext('2d');
     const lvBadge = container.querySelector('#e48LevelBadge');
-    const metricBadge = container.querySelector('#e48MetricBadge');
-    const statusText = container.querySelector('#e48StatusText');
+    const homeBtn = container.querySelector('#e48HomeBtn');
+    const resetBtn = container.querySelector('#e48ResetBtn');
     const modeBtn = container.querySelector('#e48ModeToggle');
+    const nextBtn = container.querySelector('#e48NextLv');
     const particles = new ParticlePool();
-
-    const bgSf = sfList.find(s => /^(beijing|bg|BG1|road|screen1|桌D|bg2|bg03|game_bg_tree|level_grassland)/i.test(s.name))
-      || sfList.find(s => /beijing|bg|board/i.test(s.name));
-    const propSprites = sfList.filter(s => s !== bgSf && !/^default_/i.test(s.name));
 
     function findSprite(pattern, fallbackIdx = 0) {
       if (!sfList.length) return null;
@@ -274,51 +389,70 @@
         return list[Math.abs(pattern) % list.length];
       }
       if (pattern instanceof RegExp) {
-        return sfList.find(s => pattern.test(s.name)) || propSprites[fallbackIdx % Math.max(1, propSprites.length)] || sfList[0];
+        return sfList.find(s => pattern.test(s.name)) || null;
       }
       if (typeof pattern === 'string') {
+        // 1. Exact case-sensitive match (critical for 'Akm' vs 'akm', 'BG' vs 'bg', '1' vs '10')
+        const exactCase = sfList.find(s => s.name === pattern);
+        if (exactCase) return exactCase;
+        // 2. Exact case-insensitive match
         const lower = pattern.toLowerCase();
-        return sfList.find(s => s.name.toLowerCase() === lower)
-          || sfList.find(s => s.name.toLowerCase().includes(lower))
-          || propSprites[fallbackIdx % Math.max(1, propSprites.length)]
-          || sfList[0];
+        const exactLower = sfList.find(s => s.name.toLowerCase() === lower);
+        if (exactLower) return exactLower;
+        // 3. Prefix match or substring match (only for patterns >= 2 chars)
+        if (lower.length >= 2) {
+          const prefixMatch = sfList.find(s => s.name.toLowerCase().startsWith(lower));
+          if (prefixMatch) return prefixMatch;
+          const subMatch = sfList.find(s => s.name.toLowerCase().includes(lower));
+          if (subMatch) return subMatch;
+        }
+        return null;
       }
       if (pattern && pattern.textureUrl) return pattern;
-      return propSprites[fallbackIdx % Math.max(1, propSprites.length)] || sfList[0];
+      return null;
+    }
+
+    function findSpriteBySize(namePattern, minW = 0, maxW = 9999) {
+      return sfList.find(s => {
+        const matchName = namePattern instanceof RegExp
+          ? namePattern.test(s.name)
+          : s.name.toLowerCase() === String(namePattern).toLowerCase();
+        return matchName && s.rect.width >= minW && s.rect.width <= maxW;
+      }) || findSprite(namePattern);
     }
 
     function drawSprite(patternOrSf, cx, cy, w, h, rotRad = 0, alpha = 1, fallbackIdx = 0) {
       const sf = findSprite(patternOrSf, fallbackIdx);
       if (!sf) return false;
+      const effH = (w >= 395 && h >= 475) ? 712 : h;
       if (rotRad) {
         rawCtx.save();
         rawCtx.translate(cx, cy);
         rawCtx.rotate(rotRad);
-        const ok = drawCocosSpriteFrame(rawCtx, sf, -w / 2, -h / 2, w, h, alpha);
+        const ok = drawCocosSpriteFrame(rawCtx, sf, -w / 2, -effH / 2, w, effH, alpha);
         rawCtx.restore();
         return ok;
       }
-      return drawCocosSpriteFrame(rawCtx, sf, cx - w / 2, cy - h / 2, w, h, alpha);
+      return drawCocosSpriteFrame(rawCtx, sf, cx - w / 2, cy - effH / 2, w, effH, alpha);
     }
 
-    // Intercept emoji prop calls on rawCtx.fillText so every game prop renders its real Cocos SpriteFrame
-    const origFillText = rawCtx.fillText.bind(rawCtx);
-    rawCtx.fillText = function (text, x, y, maxWidth) {
-      const str = String(text || '').trim();
-      const fontMatch = String(rawCtx.font || '').match(/(\d+)px/);
-      const fontSize = fontMatch ? Number(fontMatch[1]) : 14;
-      // Check if str is a standalone emoji/icon prop (no ASCII letters/digits and fontSize >= 20)
-      if (fontSize >= 20 && str.length > 0 && str.length <= 8 && !/[a-zA-Z0-9:]/.test(str) && propSprites.length > 0) {
-        let hash = 0;
-        for (let i = 0; i < str.length; i++) hash = (hash * 31 + str.charCodeAt(i)) >>> 0;
-        const sf = propSprites[hash % propSprites.length];
-        const size = Math.max(32, fontSize * 1.45);
-        const drawn = drawCocosSpriteFrame(rawCtx, sf, x - size / 2, y - size * 0.78, size, size, 0.98);
-        if (drawn) return;
-      }
-      if (maxWidth !== undefined) origFillText(text, x, y, maxWidth);
-      else origFillText(text, x, y);
-    };
+    function drawSpriteAspect(patternOrSf, cx, cy, maxW, maxH, rotRad = 0, alpha = 1) {
+      const sf = findSprite(patternOrSf);
+      if (!sf || !sf.rect) return false;
+      const sw = Math.max(1, sf.rect.width || maxW);
+      const sh = Math.max(1, sf.rect.height || maxH);
+      const scale = Math.min(maxW / sw, maxH / sh);
+      const dw = sw * scale;
+      const dh = sh * scale;
+      return drawSprite(sf, cx, cy, dw, dh, rotRad, alpha);
+    }
+
+    function drawSpriteBySize(srcW, srcH, cx, cy, dw, dh, rotRad = 0, alpha = 1) {
+      const sf = sfList.find(s => Math.abs(s.rect.width - srcW) <= 6 && Math.abs(s.rect.height - srcH) <= 6);
+      if (!sf) return false;
+      return drawSprite(sf, cx, cy, dw, dh, rotRad, alpha);
+    }
+
     const ctx = rawCtx;
 
     const session = {
@@ -331,14 +465,15 @@
       sfList,
       propSprites,
       findSprite,
+      findSpriteBySize,
       drawSprite,
+      drawSpriteAspect,
+      drawSpriteBySize,
       featuredSprite: sfList[0] || null,
       spawnedSprites: [],
       pointer: { down: false, x: 200, y: 240, startX: 200, startY: 240, path: [] },
       state: {},
-      setStatus(msg) {
-        if (statusText) statusText.textContent = msg;
-      },
+      setStatus() {},
       addMetric(delta = 1, isHighScore = false) {
         if (isHighScore) {
           record.highScore = Math.max(record.highScore || 0, delta);
@@ -346,20 +481,13 @@
           record.count = (record.count || 0) + delta;
         }
         saveRecord(game.code, record);
-        if (metricBadge) {
-          metricBadge.textContent = isHighScore
-            ? `🏆 Best: ${record.highScore}`
-            : `📊 Count: ${record.count}`;
-        }
         if (callbacks.onMetric) callbacks.onMetric(game.code, record);
       },
-      winLevel(bonusMsg = 'Level Cleared!') {
+      winLevel() {
         const winClip = catalog && catalog.globalAudio && catalog.globalAudio.win;
         if (winClip) playRealAudioUrl(winClip, 0.75);
         else playSynth(520, 0.16, 'triangle', 880, 0.25);
         triggerHaptic([30, 40, 60]);
-        particles.burst(200, 220, '#09C64C', 24, 6);
-        particles.burst(200, 220, '#FFB800', 20, 5);
         record.wins = (record.wins || 0) + 1;
         if (session.level < game.maxLevels) {
           session.level++;
@@ -367,9 +495,8 @@
         record.level = Math.max(record.level || 1, session.level);
         saveRecord(game.code, record);
         if (lvBadge) {
-          lvBadge.innerHTML = `${game.iconUrl ? `<img src="${game.iconUrl}" style="width:22px;height:22px;border-radius:6px;object-fit:cover;" />` : ''} 🏅 Lv.${session.level} / ${game.maxLevels}`;
+          lvBadge.textContent = `Level ${session.level}`;
         }
-        session.setStatus(`🎉 ${bonusMsg} (+10🪙 +2 EXP)`);
         if (callbacks.onLevelWin) callbacks.onLevelWin(game.code, session.level, record);
         setTimeout(() => {
           if (session.running) initGameScene(session);
@@ -379,49 +506,16 @@
 
     activeSession = session;
 
-    // Populate interactive SpriteFrame & Texture strip
-    const thumbsNode = container.querySelector('#e48SpriteThumbs');
-    if (thumbsNode) {
-      texList.slice(0, 12).forEach((tUrl, idx) => {
-        const imgEl = document.createElement('img');
-        imgEl.src = tUrl;
-        imgEl.title = `Texture #${idx + 1}: ${tUrl.split('/').pop()}`;
-        imgEl.style.cssText = 'width:36px;height:36px;object-fit:contain;background:#0f172a;border:1px solid #334155;border-radius:6px;cursor:pointer;flex-shrink:0;';
-        imgEl.onclick = () => {
-          playActiveBundleAudio(0.7);
-          session.spawnedSprites.push({
-            url: tUrl,
-            x: 80 + Math.random() * 240,
-            y: 110 + Math.random() * 240,
-            vy: -2.5,
-            life: 110
-          });
-          session.particles.burst(200, 240, '#38BDF8', 12, 4);
-        };
-        thumbsNode.appendChild(imgEl);
-      });
-    }
-
-    // Populate interactive Audio buttons
-    const audioBtnsNode = container.querySelector('#e48AudioBtns');
-    if (audioBtnsNode) {
-      audList.slice(0, 8).forEach((aUrl, idx) => {
-        const btn = document.createElement('button');
-        btn.className = 'btn-blue';
-        btn.style.cssText = 'font-size:10px;padding:3px 7px;white-space:nowrap;flex-shrink:0;';
-        btn.textContent = `🔊 SFX #${idx + 1}`;
-        btn.onclick = () => playRealAudioUrl(aUrl, 0.8);
-        audioBtnsNode.appendChild(btn);
-      });
-    }
-
+    // Map full-screen 540x960 canvas pointer coordinates to logical 400x480 stage coordinates (scale=1.35, offsetY=156)
     function getCanvasCoords(ev) {
       const rect = canvas.getBoundingClientRect();
       const clientX = ev.touches && ev.touches[0] ? ev.touches[0].clientX : ev.clientX;
       const clientY = ev.touches && ev.touches[0] ? ev.touches[0].clientY : ev.clientY;
+      const px = ((clientX - rect.left) / rect.width) * canvas.width;
+      const py = ((clientY - rect.top) / rect.height) * canvas.height;
       return {
-        x: ((clientX - rect.left) / rect.width) * canvas.width,
-        y: ((clientY - rect.top) / rect.height) * canvas.height
+        x: px / 1.35,
+        y: (py - 156) / 1.35
       };
     }
 
@@ -455,88 +549,56 @@
       if (session.onPointerUp) session.onPointerUp(session.pointer.x, session.pointer.y, session.pointer.path);
     });
 
-    container.querySelector('#e48ResetBtn').onclick = () => {
-      playSynth(420, 0.06);
-      initGameScene(session);
-    };
-    container.querySelector('#e48PrevLv').onclick = () => {
-      session.level = Math.max(1, session.level - 1);
-      lvBadge.innerHTML = `${game.iconUrl ? `<img src="${game.iconUrl}" style="width:22px;height:22px;border-radius:6px;object-fit:cover;" />` : ''} 🏅 Lv.${session.level} / ${game.maxLevels}`;
-      initGameScene(session);
-    };
-    container.querySelector('#e48NextLv').onclick = () => {
-      session.level = Math.min(game.maxLevels, session.level + 1);
-      lvBadge.innerHTML = `${game.iconUrl ? `<img src="${game.iconUrl}" style="width:22px;height:22px;border-radius:6px;object-fit:cover;" />` : ''} 🏅 Lv.${session.level} / ${game.maxLevels}`;
-      initGameScene(session);
-    };
-    modeBtn.onclick = () => {
-      if (session.onActionBtn) session.onActionBtn();
-      else session.winLevel('Hint / Stage Skip Used!');
-    };
+    if (homeBtn) {
+      homeBtn.onclick = () => {
+        if (callbacks.onHome) callbacks.onHome();
+        else if (root.NextAIApp && root.NextAIApp.closeGameOverlay) root.NextAIApp.closeGameOverlay();
+        else location.href = '/web-games/';
+      };
+    }
+    if (resetBtn) {
+      resetBtn.onclick = () => {
+        playSynth(420, 0.06);
+        initGameScene(session);
+      };
+    }
+    if (nextBtn) {
+      nextBtn.onclick = () => {
+        session.level = Math.min(game.maxLevels, session.level + 1);
+        if (lvBadge) lvBadge.textContent = `Level ${session.level}`;
+        initGameScene(session);
+      };
+    }
+    if (modeBtn) {
+      modeBtn.onclick = () => {
+        if (session.onActionBtn) session.onActionBtn();
+        else session.winLevel();
+      };
+    }
 
     initGameScene(session);
 
     function drawBundleBackdropAndSprites(ctx, w, h) {
-      // 1. Draw real Cocos background SpriteFrame ('beijing' / 'bg' / 'road' / 'screen1') at high clarity
-      if (bgSf) {
-        drawCocosSpriteFrame(ctx, bgSf, 0, 0, w, h, 0.65);
-      } else if (texList.length > 0) {
-        const bgImg = getImage(texList[0]);
-        if (bgImg) {
-          ctx.save();
-          ctx.globalAlpha = 0.42;
-          ctx.drawImage(bgImg, 0, 0, w, h);
-          ctx.restore();
-        }
-      }
-      // Subtle dark overlay for high contrast with interactive foreground sprites
-      ctx.fillStyle = 'rgba(15, 23, 42, 0.35)';
-      ctx.fillRect(0, 0, w, h);
-
-      // 2. Draw authentic game icon badge in top-left corner of canvas
-      if (game.iconUrl) {
-        const iconImg = getImage(game.iconUrl);
-        if (iconImg) {
-          ctx.save();
-          ctx.drawImage(iconImg, 10, 10, 42, 42);
-          ctx.restore();
-        }
-      }
-
-      // 3. Draw authentic Cocos SpriteFrames from the bundle in top-right corner
-      if (propSprites.length > 0) {
-        const s0 = propSprites[(session.level - 1) % propSprites.length];
-        drawCocosSpriteFrame(ctx, s0, w - 58, 8, 48, 48, 0.96);
-      }
-    }
-
-    function drawSpawnedBundleSprites(ctx) {
-      for (let i = session.spawnedSprites.length - 1; i >= 0; i--) {
-        const sp = session.spawnedSprites[i];
-        sp.y += sp.vy;
-        sp.vy += 0.08;
-        sp.life--;
-        if (sp.life <= 0) {
-          session.spawnedSprites.splice(i, 1);
-          continue;
-        }
-        const img = getImage(sp.url);
-        if (img) {
-          ctx.save();
-          ctx.globalAlpha = Math.min(1, sp.life / 30);
-          ctx.drawImage(img, sp.x - 32, sp.y - 32, 64, 64);
-          ctx.restore();
-        }
+      const cleanBg = sfList.find(s => /^(beijing|bg|bg-001|BG1|bg_01|地面)$/i.test(s.name));
+      if (cleanBg) {
+        drawCocosSpriteFrame(ctx, cleanBg, 0, 0, w, h, 1);
+      } else {
+        const grad = ctx.createLinearGradient(0, 0, 0, h);
+        grad.addColorStop(0, '#38BDF8');
+        grad.addColorStop(1, '#1E3A8A');
+        ctx.fillStyle = grad;
+        ctx.fillRect(0, 0, w, h);
       }
     }
 
     function loop() {
       if (!session.running) return;
+      ctx.setTransform(1, 0, 0, 1, 0, 0);
       ctx.clearRect(0, 0, canvas.width, canvas.height);
       drawBundleBackdropAndSprites(ctx, canvas.width, canvas.height);
-      if (session.updateAndDraw) session.updateAndDraw(ctx, canvas.width, canvas.height);
-      drawSpawnedBundleSprites(ctx);
-      session.particles.updateAndDraw(ctx);
+      // Map logical 400x480 stage into 540x648 centered vertically on the 540x960 full-screen canvas
+      ctx.setTransform(1.35, 0, 0, 1.35, 0, 156);
+      if (session.updateAndDraw) session.updateAndDraw(ctx, 400, 480);
       session.rafId = requestAnimationFrame(loop);
     }
     session.rafId = requestAnimationFrame(loop);
@@ -555,40 +617,97 @@
     s.onActionBtn = null;
 
     const handlers = {
-      // 1. Push Pop Silicone Board (100 levels, shapes + AI turn mode + Real Cocos pop_* SpriteFrames)
+      // 1. Push Pop Silicone Board (100 levels, exact Cocos boards pop_28_a, pop_31_a, pop_38_a, pop_23_a, pop_63_a, pop_91_a + exact bubble coordinates)
       thinkingChess() {
-        const shapes = ['Octagon', 'Heart', 'Astronaut', 'Flower', 'Star', 'Dino', 'Butterfly', 'Gamepad'];
-        const shapeName = shapes[(lv - 1) % shapes.length];
-        const rows = 6;
-        const cols = 6;
-        const colors = ['#FF595E', '#FFCA3A', '#8AC926', '#1982C4', '#6A4C93', '#FF924C'];
-        const boardSf = s.findSprite(/^di_/i);
-        const popSpritesA = s.sfList.filter(k => /^pop_.*_a$/i.test(k.name));
-        const popSpritesB = s.sfList.filter(k => /^pop_.*_[bfg]$/i.test(k.name));
-        const bubbles = [];
-        for (let r = 0; r < rows; r++) {
-          for (let c = 0; c < cols; c++) {
-            if (shapeName === 'Heart' && ((r === 0 && (c === 0 || c === 5 || c === 2 || c === 3)) || (r === 5 && (c < 2 || c > 3)))) continue;
-            if (shapeName === 'Octagon' && ((r === 0 || r === 5) && (c === 0 || c === 5))) continue;
-            bubbles.push({
-              r, c,
-              x: 75 + c * 50,
-              y: 120 + r * 52,
-              rad: 21,
-              color: colors[r % colors.length],
-              sfUp: popSpritesA[r % Math.max(1, popSpritesA.length)] || null,
-              sfDown: popSpritesB[r % Math.max(1, popSpritesB.length)] || null,
-              popped: false,
-              freq: 300 + r * 55 + c * 20
-            });
+        const cocosBoards = [
+          {
+            title: 'Rainbow Owl',
+            board: 'pop_28_a', w: 1004, h: 1258,
+            bubbles: [
+              { x: -1, y: 472, w: 147, h: 147, s: 'pop_28_b' },
+              { x: -175, y: 246, w: 147, h: 147, s: 'pop_28_c' }, { x: 188, y: 246, w: 147, h: 147, s: 'pop_28_c' },
+              { x: 0, y: 73, w: 147, h: 147, s: 'pop_28_d' },
+              { x: -263, y: -115, w: 141, h: 141, s: 'pop_28_e' }, { x: -88, y: -115, w: 141, h: 141, s: 'pop_28_e' }, { x: 84, y: -115, w: 141, h: 141, s: 'pop_28_e' }, { x: 262, y: -115, w: 141, h: 141, s: 'pop_28_e' },
+              { x: -346, y: -303, w: 141, h: 141, s: 'pop_28_f' }, { x: -172, y: -303, w: 141, h: 141, s: 'pop_28_f' }, { x: 2, y: -303, w: 141, h: 141, s: 'pop_28_f' }, { x: 176, y: -303, w: 141, h: 141, s: 'pop_28_f' }, { x: 351, y: -303, w: 141, h: 141, s: 'pop_28_f' },
+              { x: -170, y: -489, w: 141, h: 141, s: 'pop_28_g' }, { x: 2, y: -489, w: 141, h: 141, s: 'pop_28_g' }, { x: 175, y: -489, w: 141, h: 141, s: 'pop_28_g' }
+            ]
+          },
+          {
+            title: 'Rainbow Popsicle',
+            board: 'pop_31_a', w: 882, h: 1417,
+            bubbles: [
+              { x: -84, y: 328, w: 136, h: 137, s: 'pop_31_b' }, { x: 83, y: 328, w: 136, h: 137, s: 'pop_31_b' },
+              { x: -247, y: 140, w: 134, h: 135, s: 'pop_31_c' }, { x: -84, y: 140, w: 134, h: 135, s: 'pop_31_c' }, { x: 81, y: 140, w: 134, h: 135, s: 'pop_31_c' }, { x: 244, y: 140, w: 134, h: 135, s: 'pop_31_c' },
+              { x: -245, y: -45, w: 134, h: 135, s: 'pop_31_d' }, { x: -82, y: -45, w: 134, h: 135, s: 'pop_31_d' }, { x: 80, y: -45, w: 134, h: 135, s: 'pop_31_d' }, { x: 243, y: -45, w: 134, h: 135, s: 'pop_31_d' },
+              { x: -244, y: -228, w: 134, h: 135, s: 'pop_31_e' }, { x: -82, y: -228, w: 134, h: 135, s: 'pop_31_e' }, { x: 80, y: -228, w: 134, h: 135, s: 'pop_31_e' }, { x: 241, y: -228, w: 134, h: 135, s: 'pop_31_e' },
+              { x: -160, y: -411, w: 131, h: 132, s: 'pop_31_f' }, { x: 0, y: -411, w: 131, h: 132, s: 'pop_31_f' }, { x: 161, y: -411, w: 131, h: 132, s: 'pop_31_f' },
+              { x: -158, y: -583, w: 131, h: 132, s: 'pop_31_f' }, { x: 1, y: -583, w: 131, h: 132, s: 'pop_31_f' }, { x: 160, y: -585, w: 131, h: 132, s: 'pop_31_f' }
+            ]
+          },
+          {
+            title: 'Sweet Ice Cream',
+            board: 'pop_38_a', w: 1042, h: 1327,
+            bubbles: [
+              { x: -73, y: 488, w: 183, h: 184, s: 'pop_38_b' },
+              { x: -209, y: 281, w: 178, h: 182, s: 'pop_38_c' }, { x: -22, y: 281, w: 178, h: 182, s: 'pop_38_c' }, { x: 166, y: 281, w: 178, h: 182, s: 'pop_38_c' },
+              { x: -290, y: 74, w: 178, h: 178, s: 'pop_38_d' }, { x: -103, y: 74, w: 178, h: 178, s: 'pop_38_d' }, { x: 84, y: 74, w: 178, h: 178, s: 'pop_38_d' }, { x: 271, y: 74, w: 178, h: 178, s: 'pop_38_d' },
+              { x: -372, y: -127, w: 179, h: 176, s: 'pop_38_e' }, { x: -188, y: -127, w: 177, h: 176, s: 'pop_38_e' }, { x: -6, y: -127, w: 178, h: 176, s: 'pop_38_e' }, { x: 175, y: -127, w: 177, h: 176, s: 'pop_38_e' }, { x: 358, y: -127, w: 178, h: 176, s: 'pop_38_e' },
+              { x: -288, y: -325, w: 176, h: 172, s: 'pop_38_f' }, { x: -106, y: -325, w: 177, h: 172, s: 'pop_38_f' }, { x: 75, y: -325, w: 176, h: 172, s: 'pop_38_f' }, { x: 256, y: -325, w: 177, h: 172, s: 'pop_38_f' },
+              { x: -194, y: -518, w: 176, h: 168, s: 'pop_38_f' }, { x: -13, y: -518, w: 174, h: 168, s: 'pop_38_f' }, { x: 166, y: -519, w: 172, h: 171, s: 'pop_38_f' }
+            ]
+          },
+          {
+            title: 'Space Crewmate',
+            board: 'pop_23_a', w: 804, h: 1132,
+            bubbles: [
+              { x: -238, y: 453, w: 126, h: 129, s: 'pop_23_b' }, { x: -81, y: 453, w: 126, h: 129, s: 'pop_23_b' }, { x: 76, y: 452, w: 128, h: 129, s: 'pop_23_b' }, { x: 234, y: 452, w: 128, h: 129, s: 'pop_23_b' },
+              { x: -235, y: 270, w: 114, h: 116, s: 'pop_23_c' }, { x: -79, y: 270, w: 116, h: 116, s: 'pop_23_c' }, { x: 77, y: 270, w: 116, h: 116, s: 'pop_23_c' }, { x: 234, y: 270, w: 115, h: 116, s: 'pop_23_c' },
+              { x: -234, y: 93, w: 129, h: 131, s: 'pop_23_d' }, { x: -78, y: 93, w: 129, h: 131, s: 'pop_23_d' }, { x: 76, y: 93, w: 129, h: 131, s: 'pop_23_d' }, { x: 232, y: 93, w: 131, h: 131, s: 'pop_23_d' },
+              { x: -83, y: -129, w: 129, h: 129, s: 'pop_23_e' }, { x: 83, y: -129, w: 129, h: 129, s: 'pop_23_e' },
+              { x: -84, y: -321, w: 111, h: 109, s: 'pop_23_f' }, { x: 82, y: -320, w: 115, h: 107, s: 'pop_23_f' }
+            ]
+          },
+          {
+            title: 'Latte Coffee Tray',
+            board: 'pop_63_a', w: 1010, h: 928,
+            bubbles: [
+              { x: -1, y: 273, w: 285, h: 285, s: 'pop_63_b' },
+              { x: -295, y: 61, w: 285, h: 285, s: 'pop_63_c' }, { x: -1, y: -33, w: 285, h: 285, s: 'pop_63_d' }, { x: 292, y: 61, w: 285, h: 285, s: 'pop_63_e' },
+              { x: -182, y: -281, w: 285, h: 285, s: 'pop_63_f' }, { x: 179, y: -281, w: 285, h: 285, s: 'pop_63_g' }
+            ]
+          },
+          {
+            title: 'Frosted Donuts Box',
+            board: 'pop_91_a', w: 1036, h: 1035,
+            bubbles: [
+              { x: -329, y: 330, w: 300, h: 300, s: 'pop_91_b' }, { x: 4, y: 330, w: 300, h: 300, s: 'pop_91_c' }, { x: 337, y: 330, w: 300, h: 300, s: 'pop_91_d' },
+              { x: -327, y: 1, w: 300, h: 300, s: 'pop_91_e' }, { x: 6, y: 1, w: 300, h: 300, s: 'pop_91_f' }, { x: 339, y: 1, w: 300, h: 300, s: 'pop_91_g' },
+              { x: -327, y: -329, w: 300, h: 300, s: 'pop_91_h' }, { x: 6, y: -329, w: 300, h: 300, s: 'pop_91_i' }, { x: 339, y: -329, w: 300, h: 300, s: 'pop_91_j' }
+            ]
           }
-        }
+        ];
+        const cfg = cocosBoards[(lv - 1) % cocosBoards.length];
+        const scale = Math.min(340 / cfg.w, 360 / cfg.h);
+        const cx = 200, cy = 258;
+        const boardW = cfg.w * scale, boardH = cfg.h * scale;
+        const colors = ['#FF595E', '#FFCA3A', '#8AC926', '#1982C4', '#6A4C93', '#FF924C'];
+        const bubbles = cfg.bubbles.map((b, idx) => ({
+          x: cx + b.x * scale,
+          y: cy - b.y * scale,
+          w: b.w * scale,
+          h: b.h * scale,
+          rad: (b.w * scale) * 0.46,
+          sfName: b.s,
+          color: colors[idx % colors.length],
+          popped: false,
+          freq: 310 + idx * 24
+        }));
         let vsAi = false;
-        s.setStatus(`Shape: ${shapeName} (Lv.${lv}/100) • Tap or swipe silicone bubbles to pop!`);
+        s.setStatus(`${cfg.title} (Lv.${lv}/100) • Tap or swipe silicone bubbles to pop!`);
         s.onActionBtn = () => {
           vsAi = !vsAi;
           bubbles.forEach(b => (b.popped = false));
-          s.setStatus(vsAi ? '🤖 VS AI Nim Mode: Pop 1-3 in a row, then AI moves!' : `🫧 Free Relax Mode (${shapeName})`);
+          s.setStatus(vsAi ? '🤖 VS AI Nim Mode: Pop 1-3 bubbles, then AI moves!' : `🫧 Free Relax Mode (${cfg.title})`);
         };
         function tryPop(px, py) {
           for (const b of bubbles) {
@@ -599,7 +718,7 @@
               s.particles.burst(b.x, b.y, b.color, 8, 3);
               s.addMetric(1);
               if (bubbles.every(x => x.popped)) {
-                s.winLevel(`${shapeName} Pop-It Board Completed!`);
+                s.winLevel(`${cfg.title} Pop-It Board Completed!`);
               } else if (vsAi) {
                 setTimeout(() => {
                   const rem = bubbles.filter(x => !x.popped);
@@ -616,51 +735,33 @@
         }
         s.onPointerDown = tryPop;
         s.onPointerMove = (x, y, down) => { if (down) tryPop(x, y); };
-        s.updateAndDraw = (ctx) => {
-          if (boardSf) {
-            drawCocosSpriteFrame(ctx, boardSf, 32, 72, 336, 356, 0.92);
-          } else {
-            ctx.fillStyle = 'rgba(40, 46, 74, 0.85)';
-            ctx.beginPath();
-            ctx.roundRect(40, 80, 320, 340, 28);
-            ctx.fill();
-            ctx.strokeStyle = '#48DBFB';
-            ctx.lineWidth = 3;
-            ctx.stroke();
-          }
-          ctx.fillStyle = '#FFF';
-          ctx.font = 'bold 14px sans-serif';
-          ctx.textAlign = 'center';
-          ctx.fillText(`Push Pop Silicone • ${shapeName} Board (Lv.${lv})`, 200, 52);
+        s.updateAndDraw = () => {
+          // Draw exact Cocos Silicone Board SpriteFrame preserving aspect ratio (unpopped bubbles are baked into pop_*_a!)
+          s.drawSprite(cfg.board, cx, cy, boardW, boardH, 0, 1);
+
+          // Draw pressed/concave bubble sprite (pop_*_b..g) ONLY when b.popped is true!
           for (const b of bubbles) {
-            const activeSf = b.popped ? (b.sfDown || b.sfUp) : b.sfUp;
-            const drawn = activeSf && drawCocosSpriteFrame(ctx, activeSf, b.x - 22, b.y - 22, 44, 44, b.popped ? 0.42 : 0.98);
-            if (!drawn) {
-              ctx.beginPath();
-              ctx.arc(b.x, b.y, b.rad, 0, Math.PI * 2);
-              ctx.fillStyle = b.color;
-              ctx.globalAlpha = b.popped ? 0.38 : 1;
-              ctx.fill();
-              ctx.globalAlpha = 1;
+            if (b.popped) {
+              s.drawSprite(b.sfName, b.x, b.y, b.w, b.h, 0, 1);
             }
-            ctx.beginPath();
-            ctx.arc(b.x, b.y, b.rad, 0, Math.PI * 2);
-            ctx.strokeStyle = b.popped ? 'rgba(0,0,0,0.6)' : 'rgba(255,255,255,0.5)';
-            ctx.lineWidth = b.popped ? 1.5 : 2.5;
-            ctx.stroke();
           }
         };
       },
 
-      // 2. TicTacToe (300 levels: 3x3, 4x4, 5x5 vs Minimax AI)
+      // 2. TicTacToe (300 levels: 3x3, 4x4, 5x5 vs Minimax AI + exact Cocos bg_chessboard_01/02/03, ×, O, frame_player)
       tictactoe() {
         const size = lv > 200 ? 5 : lv > 100 ? 4 : 3;
         const winLen = size === 5 ? 4 : size;
         const grid = Array(size * size).fill('');
         let turn = 'X';
         let gameOver = false;
-        const cellW = 280 / size;
-        const ox = 60, oy = 100;
+        const boardSprite = size === 5 ? 'bg_chessboard_03' : size === 4 ? 'bg_chessboard_02' : 'bg_chessboard_01';
+        const boardW = 310;
+        const pad = 16;
+        const innerW = boardW - pad * 2;
+        const cellW = innerW / size;
+        const ox = 200 - innerW / 2;
+        const oy = 258 - innerW / 2;
         s.setStatus(`TicTacToe ${size}x${size} (Need ${winLen} in a row) vs NextAI Bot`);
 
         function checkWinner() {
@@ -701,7 +802,6 @@
           setTimeout(() => {
             const empty = grid.map((v, i) => (v === '' ? i : -1)).filter(i => i >= 0);
             if (!empty.length) return;
-            // Smart block or win check
             let chosen = empty[Math.floor(Math.random() * empty.length)];
             for (const cand of empty) {
               grid[cand] = 'O';
@@ -720,51 +820,39 @@
         };
 
         s.updateAndDraw = (ctx) => {
-          s.drawSprite('bg_chessboard_01', 200, 240, 295, 295, 0, 0.88);
-          ctx.fillStyle = '#FFF';
-          ctx.font = 'bold 15px sans-serif';
-          ctx.textAlign = 'center';
-          ctx.fillText(`Neon TicTacToe • ${size}x${size} Grid (Lv.${lv})`, 200, 62);
-          ctx.strokeStyle = '#3A86FF';
-          ctx.lineWidth = 3;
+          // Player vs AI HUD badges from tictactoe bundle ('frame_blue', 'frame_red', 'icon_laugh', 'icon_cry', 'X', 'O')
+          s.drawSprite('frame_blue', 105, 64, 145, 64, 0, turn === 'X' ? 1 : 0.65);
+          s.drawSprite('icon_laugh', 64, 64, 42, 42);
+          s.drawSprite('X', 138, 64, 34, 34);
+          s.drawSprite('frame_red', 295, 64, 145, 64, 0, turn === 'O' ? 1 : 0.65);
+          s.drawSprite('icon_cry', 254, 64, 42, 42);
+          s.drawSprite('O', 328, 64, 34, 34);
+
+          // Exact Cocos Neon Chessboard
+          s.drawSprite(boardSprite, 200, 258, boardW, boardW, 0, 0.99);
+
           for (let r = 0; r < size; r++) {
             for (let c = 0; c < size; c++) {
-              const x = ox + c * cellW, y = oy + r * cellW;
-              ctx.strokeRect(x + 3, y + 3, cellW - 6, cellW - 6);
+              const cx = ox + (c + 0.5) * cellW;
+              const cy = oy + (r + 0.5) * cellW;
               const val = grid[r * size + c];
               if (val === 'X') {
-                if (!s.drawSprite('×', x + cellW / 2, y + cellW / 2, cellW * 0.65, cellW * 0.65)) {
-                  ctx.strokeStyle = '#FF6B4A';
-                  ctx.lineWidth = 5;
-                  ctx.beginPath();
-                  ctx.moveTo(x + 18, y + 18); ctx.lineTo(x + cellW - 18, y + cellW - 18);
-                  ctx.moveTo(x + cellW - 18, y + 18); ctx.lineTo(x + 18, y + cellW - 18);
-                  ctx.stroke();
-                  ctx.strokeStyle = '#3A86FF';
-                  ctx.lineWidth = 3;
-                }
+                s.drawSprite('X', cx, cy, cellW * 0.68, cellW * 0.68);
               } else if (val === 'O') {
-                if (!s.drawSprite('O', x + cellW / 2, y + cellW / 2, cellW * 0.65, cellW * 0.65)) {
-                  ctx.strokeStyle = '#09C64C';
-                  ctx.lineWidth = 5;
-                  ctx.beginPath();
-                  ctx.arc(x + cellW / 2, y + cellW / 2, cellW * 0.3, 0, Math.PI * 2);
-                  ctx.stroke();
-                  ctx.strokeStyle = '#3A86FF';
-                  ctx.lineWidth = 3;
-                }
+                s.drawSprite('O', cx, cy, cellW * 0.68, cellW * 0.68);
               }
             }
           }
         };
       },
 
-      // 3. Stickman Trip (101 levels: draw bridge/shield for walking physics stickman + Real ren01, stone, Eater01, sword sprites)
+      // 3. Stickman Trip (101 levels: exact Cocos stone platforms, ren01 stickman, Eater01 hazard, elong01/girl target)
       drawMatchMan() {
         let drawnLine = [];
         let simRunning = false;
-        let stick = { x: 65, y: 235, vx: 2.1, vy: 0 };
-        const gapX1 = 135, gapX2 = 275;
+        let walkTick = 0;
+        let stick = { x: 68, y: 232, vx: 2.2, vy: 0 };
+        const gapX1 = 132, gapX2 = 268;
         s.setStatus(`Stickman Trip Lv.${lv}/101: Draw a bridge across the chasm!`);
         s.onPointerUp = (x, y, path) => {
           if (!simRunning && path.length > 2) {
@@ -774,26 +862,33 @@
           }
         };
         s.updateAndDraw = (ctx) => {
-          if (!s.drawSprite('stone', 75, 330, 115, 120)) {
-            ctx.fillStyle = '#334155';
-            ctx.fillRect(20, 270, gapX1 - 20, 120);
+          walkTick += 0.15;
+          // Left & right stone cliffs using exact Cocos 'stone' & 'a1' tiles
+          for (let r = 0; r < 3; r++) {
+            for (let c = 0; c < 3; c++) {
+              s.drawSprite('stone', 24 + c * 42, 290 + r * 42, 44, 44);
+              s.drawSprite('stone', 292 + c * 42, 290 + r * 42, 44, 44);
+            }
           }
-          if (!s.drawSprite('stone', 328, 330, 115, 120)) {
-            ctx.fillStyle = '#334155';
-            ctx.fillRect(gapX2, 270, 380 - gapX2, 120);
-          }
-          s.drawSprite('Eater01', 205, 355, 72, 72);
-          s.drawSprite('sword', 345, 230, 48, 64);
+          s.drawSprite('a1', 66, 268, 128, 18);
+          s.drawSprite('a1', 334, 268, 128, 18);
+
+          // Chasm monster & goal character ('Eater01', 'elong01')
+          s.drawSprite('Eater01', 200, 365, 64, 62);
+          s.drawSprite('elong01', 338, 224, 64, 72);
+          s.drawSprite('sword', 108, 228, 28, 52, 0.35);
 
           if (drawnLine.length > 1) {
-            ctx.strokeStyle = '#FBBF24';
-            ctx.lineWidth = 6;
+            ctx.strokeStyle = '#1E293B';
+            ctx.lineWidth = 8;
+            ctx.lineCap = 'round';
             ctx.beginPath();
             drawnLine.forEach((p, i) => (i === 0 ? ctx.moveTo(p.x, p.y) : ctx.lineTo(p.x, p.y)));
             ctx.stroke();
           } else if (s.pointer.down && s.pointer.path.length > 1) {
             ctx.strokeStyle = '#38BDF8';
-            ctx.lineWidth = 5;
+            ctx.lineWidth = 6;
+            ctx.lineCap = 'round';
             ctx.beginPath();
             s.pointer.path.forEach((p, i) => (i === 0 ? ctx.moveTo(p.x, p.y) : ctx.lineTo(p.x, p.y)));
             ctx.stroke();
@@ -803,122 +898,101 @@
             stick.x += stick.vx;
             stick.vy += 0.25;
             stick.y += stick.vy;
-            if ((stick.x < gapX1 || stick.x > gapX2) && stick.y >= 235) {
-              stick.y = 235; stick.vy = 0;
+            if ((stick.x < gapX1 || stick.x > gapX2) && stick.y >= 232) {
+              stick.y = 232; stick.vy = 0;
             }
             for (const pt of drawnLine) {
-              if (Math.abs(pt.x - stick.x) < 14 && stick.y + 30 >= pt.y && stick.y <= pt.y + 18) {
-                stick.y = pt.y - 30;
+              if (Math.abs(pt.x - stick.x) < 16 && stick.y + 32 >= pt.y && stick.y <= pt.y + 20) {
+                stick.y = pt.y - 32;
                 stick.vy = 0;
               }
             }
-            if (stick.x >= 335 && stick.y <= 260) {
+            if (stick.x >= 325 && stick.y <= 260) {
               simRunning = false;
               s.addMetric(1);
-              s.winLevel('Stickman Crossed Safely!');
+              s.winLevel('Stickman Defeated the Monster!');
             } else if (stick.y > 365) {
               simRunning = false;
-              s.setStatus('💥 Stickman fell into hazard! Draw a stronger bridge.');
+              s.setStatus('💥 Stickman fell into the chasm! Draw a stronger bridge.');
               setTimeout(() => initGameScene(s), 700);
             }
           }
 
-          if (!s.drawSprite('ren01', stick.x, stick.y + 10, 56, 68)) {
-            ctx.strokeStyle = '#FFF';
-            ctx.lineWidth = 3;
-            ctx.beginPath();
-            ctx.arc(stick.x, stick.y, 10, 0, Math.PI * 2);
-            ctx.stroke();
-          }
+          const runFrame = simRunning ? `ren0${(Math.floor(walkTick) % 5) + 1}` : 'ren01';
+          s.drawSprite(runFrame, stick.x, stick.y, 44, 68);
         };
       },
 
-      // 4. Music Launchpad & DJ Tuning Disk (Real blue1, yellow1, purple1, black Cocos sprites)
+      // 4. Music Launchpad & DJ Tuning Disk (Exact Cocos prefab layout: 12 Launchpad pads in 3x4 grid + DJ turntable)
       musicLaunchpad() {
         let discAngle = 0;
-        let bpm = 124;
         const pads = [
-          { label: 'KICK', color: '#FF595E', sf: 'blue1', freq: 95, type: 'sine', active: 0 },
-          { label: 'SNARE', color: '#FF924C', sf: 'yellow1', freq: 240, type: 'triangle', active: 0 },
-          { label: 'HI-HAT', color: '#FFCA3A', sf: 'purple1', freq: 880, type: 'square', active: 0 },
-          { label: 'CLAP', color: '#8AC926', sf: 'blue2', freq: 420, type: 'sawtooth', active: 0 },
-          { label: 'BASS C', color: '#1982C4', sf: 'yellow2', freq: 130.8, type: 'sawtooth', active: 0 },
-          { label: 'BASS G', color: '#4267AC', sf: 'purple2', freq: 196.0, type: 'sawtooth', active: 0 },
-          { label: 'SYNTH E', color: '#6A4C93', sf: 'blue1', freq: 329.6, type: 'triangle', active: 0 },
-          { label: 'SYNTH A', color: '#B5179E', sf: 'yellow1', freq: 440.0, type: 'triangle', active: 0 },
-          { label: 'LEAD C6', color: '#4CC9F0', sf: 'purple1', freq: 523.2, type: 'sine', active: 0 },
-          { label: 'LEAD D6', color: '#2EC4B6', sf: 'blue2', freq: 587.3, type: 'sine', active: 0 },
-          { label: 'DROP FX', color: '#F72585', sf: 'yellow2', freq: 660.0, type: 'sawtooth', active: 0 },
-          { label: 'SIREN', color: '#09C64C', sf: 'purple2', freq: 784.0, type: 'square', active: 0 }
+          { label: 'KICK', color: '#38BDF8', sf1: 'blue1', sf2: 'blue2', freq: 95, type: 'sine', active: 0 },
+          { label: 'SNARE', color: '#38BDF8', sf1: 'blue1', sf2: 'blue2', freq: 240, type: 'triangle', active: 0 },
+          { label: 'HI-HAT', color: '#38BDF8', sf1: 'blue1', sf2: 'blue2', freq: 880, type: 'square', active: 0 },
+          { label: 'BASS C', color: '#FACC15', sf1: 'yellow1', sf2: 'yellow2', freq: 130.8, type: 'sawtooth', active: 0 },
+          { label: 'BASS G', color: '#FACC15', sf1: 'yellow1', sf2: 'yellow2', freq: 196.0, type: 'sawtooth', active: 0 },
+          { label: 'CLAP', color: '#FACC15', sf1: 'yellow1', sf2: 'yellow2', freq: 420, type: 'sawtooth', active: 0 },
+          { label: 'SYNTH E', color: '#C084FC', sf1: 'purple1', sf2: 'purple2', freq: 329.6, type: 'triangle', active: 0 },
+          { label: 'SYNTH A', color: '#C084FC', sf1: 'purple1', sf2: 'purple2', freq: 440.0, type: 'triangle', active: 0 },
+          { label: 'LEAD C6', color: '#C084FC', sf1: 'purple1', sf2: 'purple2', freq: 523.2, type: 'sine', active: 0 },
+          { label: 'LEAD D6', color: '#38BDF8', sf1: 'blue1', sf2: 'blue2', freq: 587.3, type: 'sine', active: 0 },
+          { label: 'DROP FX', color: '#FACC15', sf1: 'yellow1', sf2: 'yellow2', freq: 660.0, type: 'sawtooth', active: 0 },
+          { label: 'SIREN', color: '#C084FC', sf1: 'purple1', sf2: 'purple2', freq: 784.0, type: 'square', active: 0 }
         ];
-        s.setStatus('🎧 DJ Tuning Disk & 12-Pad Beat Mixer • Tap pads or scratch vinyl!');
+        s.setStatus('🎧 DJ Launchpad • Tap the 3x4 Neon Beat Pads or scratch the Vinyl Turntable!');
         s.onPointerDown = (x, y) => {
-          if (y < 205) {
+          if (y < 165) {
             playSynth(320, 0.14, 'sawtooth', 140);
             discAngle += 0.8;
             s.addMetric(1);
             return;
           }
           pads.forEach((p, idx) => {
-            const c = idx % 4, r = Math.floor(idx / 4);
-            const px = 32 + c * 86, py = 220 + r * 80;
-            if (x >= px && x <= px + 76 && y >= py && y <= py + 68) {
+            const c = idx % 3, r = Math.floor(idx / 3);
+            const cx = 92 + c * 108, cy = 205 + r * 74;
+            if (Math.abs(x - cx) <= 48 && Math.abs(y - cy) <= 33) {
               p.active = 12;
-              if (idx === 1 || idx === 3) playNoiseBurst(0.1, 0.25);
-              playSynth(p.freq, 0.16, p.type, p.freq * (idx >= 10 ? 0.5 : 1.05), 0.22);
+              if (idx === 1 || idx === 5) playNoiseBurst(0.1, 0.25);
+              playSynth(p.freq, 0.16, p.type, p.freq * (idx >= 9 ? 0.5 : 1.05), 0.22);
               triggerHaptic(18);
-              s.particles.burst(px + 38, py + 34, p.color, 10, 4);
+              s.particles.burst(cx, cy, p.color, 10, 4);
               s.addMetric(1);
             }
           });
         };
         s.updateAndDraw = (ctx) => {
           discAngle += 0.04;
-          if (!s.drawSprite('g1', 200, 110, 150, 150, discAngle)) {
-            ctx.save();
-            ctx.translate(200, 110);
-            ctx.rotate(discAngle);
-            ctx.beginPath();
-            ctx.arc(0, 0, 74, 0, Math.PI * 2);
-            ctx.fillStyle = '#111827';
-            ctx.fill();
-            ctx.restore();
-          }
-          ctx.fillStyle = '#FFF';
-          ctx.font = 'bold 12px sans-serif';
-          ctx.textAlign = 'center';
-          ctx.fillText(`BPM: ${bpm} • Scratch Vinyl or Tap Launchpad`, 200, 202);
+          // Top DJ Vinyl Turntable
+          s.drawSprite('black', 200, 96, 336, 128, 0, 0.92);
+          s.drawSprite('g1', 120, 96, 108, 108, discAngle);
+          s.drawSprite('g2', 238, 86, 86, 52);
+          s.drawSprite('button', 318, 96, 54, 48);
 
+          // 3x4 Launchpad Matrix matching exact Cocos musicLaunchpad prefab
+          s.drawSprite('black', 200, 316, 344, 312, 0, 0.94);
           pads.forEach((p, idx) => {
-            const c = idx % 4, r = Math.floor(idx / 4);
-            const px = 32 + c * 86, py = 220 + r * 80;
+            const c = idx % 3, r = Math.floor(idx / 3);
+            const cx = 92 + c * 108, cy = 205 + r * 74;
             if (p.active > 0) p.active--;
-            if (!s.drawSprite(p.active > 0 ? 'button-focus' : p.sf, px + 38, py + 34 - (p.active > 0 ? 3 : 0), 78, 70)) {
-              ctx.fillStyle = p.color;
-              ctx.beginPath();
-              ctx.roundRect(px, py - (p.active > 0 ? 3 : 0), 76, 68, 12);
-              ctx.fill();
-            }
-            ctx.fillStyle = '#FFF';
-            ctx.font = 'bold 11px sans-serif';
-            ctx.fillText(p.label, px + 38, py + 38);
+            s.drawSprite(p.active > 0 ? p.sf2 : p.sf1, cx, cy, 98, 66);
           });
         };
       },
 
-      // 5. Color Matching (61 Flow-Free pipe connection grid levels + Real 背景_圆圈 / xiaoyuan sprites)
+      // 5. Color Matching (61 Flow-Free pipe connection grid levels + exact Cocos 背景_圆圈 & xiaoyuan sprites)
       colorDrawLink() {
-        const colors = ['#FF595E', '#FFCA3A', '#09C64C', '#3A86FF'];
+        const colors = ['#FF595E', '#FFCA3A', '#09C64C', '#3A86FF', '#C084FC'];
         const pairs = [
-          { color: colors[0], a: [0,0], b: [4,1], connected: false },
-          { color: colors[1], a: [0,4], b: [2,2], connected: false },
-          { color: colors[2], a: [1,1], b: [4,4], connected: false },
-          { color: colors[3], a: [3,0], b: [3,4], connected: false }
+          { color: colors[0], a: [0,0], b: [4,1], path: [[0,0],[1,0],[2,0],[3,0],[4,0],[4,1]], connected: false },
+          { color: colors[1], a: [0,4], b: [2,2], path: [[0,4],[0,3],[0,2],[1,2],[2,2]], connected: false },
+          { color: colors[2], a: [1,1], b: [4,4], path: [[1,1],[2,1],[3,1],[3,2],[4,2],[4,3],[4,4]], connected: false },
+          { color: colors[3], a: [1,3], b: [3,4], path: [[1,3],[2,3],[2,4],[3,4]], connected: false }
         ];
-        s.setStatus(`Color Matching Lv.${lv}/61 • Tap/drag matching colored nodes to connect!`);
+        s.setStatus(`Color Matching Lv.${lv}/61 • Tap colored endpoints to connect the pipes!`);
         s.onPointerDown = (x, y) => {
           const c = Math.floor((x - 50) / 60);
-          const r = Math.floor((y - 90) / 60);
+          const r = Math.floor((y - 105) / 60);
           for (const pr of pairs) {
             if ((r === pr.a[0] && c === pr.a[1]) || (r === pr.b[0] && c === pr.b[1])) {
               pr.connected = !pr.connected;
@@ -932,44 +1006,49 @@
           }
         };
         s.updateAndDraw = (ctx) => {
+          ctx.fillStyle = 'rgba(15, 23, 42, 0.72)';
+          ctx.beginPath();
+          ctx.roundRect(42, 97, 316, 316, 18);
+          ctx.fill();
           for (let r = 0; r < 5; r++) {
             for (let c = 0; c < 5; c++) {
-              ctx.strokeStyle = 'rgba(255,255,255,0.22)';
-              ctx.strokeRect(50 + c * 60, 90 + r * 60, 60, 60);
+              const cx = 80 + c * 60, cy = 135 + r * 60;
+              s.drawSprite('背景_圆圈', cx, cy, 52, 52, 0, 0.45);
             }
           }
           for (const pr of pairs) {
-            const ax = 80 + pr.a[1] * 60, ay = 120 + pr.a[0] * 60;
-            const bx = 80 + pr.b[1] * 60, by = 120 + pr.b[0] * 60;
             if (pr.connected) {
               ctx.strokeStyle = pr.color;
-              ctx.lineWidth = 12;
+              ctx.lineWidth = 16;
               ctx.lineCap = 'round';
+              ctx.lineJoin = 'round';
               ctx.beginPath();
-              ctx.moveTo(ax, ay);
-              ctx.lineTo(bx, ay);
-              ctx.lineTo(bx, by);
+              pr.path.forEach(([rr, cc], i) => {
+                const px = 80 + cc * 60, py = 135 + rr * 60;
+                if (i === 0) ctx.moveTo(px, py);
+                else ctx.lineTo(px, py);
+              });
               ctx.stroke();
             }
-            [ [ax, ay], [bx, by] ].forEach(([nx, ny]) => {
-              s.drawSprite('xiaoyuan', nx, ny, 44, 44);
+            [pr.a, pr.b].forEach(([rr, cc]) => {
+              const nx = 80 + cc * 60, ny = 135 + rr * 60;
               ctx.fillStyle = pr.color;
-              ctx.globalAlpha = 0.78;
               ctx.beginPath();
-              ctx.arc(nx, ny, 16, 0, Math.PI * 2);
+              ctx.arc(nx, ny, 21, 0, Math.PI * 2);
               ctx.fill();
-              ctx.globalAlpha = 1;
+              s.drawSprite('xiaoyuan', nx, ny, 44, 44, 0, 0.55);
             });
           }
         };
       },
 
-      // 6. Racing Trip (70 levels: draw road for physics vehicle + Real 黄色汽车 & 大砖块 sprites)
+      // 6. Racing Trip (70 levels: exact Cocos 黄色汽车 + 2 rotating 车轮 wheels + 大砖块 cliffs + 终点_旗杆 finish flag)
       carDrawLine() {
         let road = [];
         let driving = false;
-        let carX = 55, carY = 230;
-        s.setStatus(`Racing Trip Lv.${lv}/70 • Draw a continuous road bridge to the flag!`);
+        let wheelRot = 0;
+        let carX = 68, carY = 238;
+        s.setStatus(`Racing Trip Lv.${lv}/70 • Draw a continuous road bridge to the finish flag!`);
         s.onPointerUp = (x, y, path) => {
           if (path.length > 2) {
             road = [...path];
@@ -978,21 +1057,36 @@
           }
         };
         s.updateAndDraw = (ctx) => {
-          s.drawSprite('大砖块', 65, 330, 100, 140);
-          s.drawSprite('大砖块', 335, 330, 100, 140);
+          // Left & right cliffs + finish marshal ('man_01') & checkered flag from carDrawLine bundle
+          s.drawSprite('大砖块', 62, 345, 118, 160);
+          s.drawSprite('大砖块', 338, 345, 118, 160);
+          s.drawSprite('man_01', 356, 232, 32, 74);
+          // Finish flag pole & checkered flag
+          ctx.fillStyle = '#E2E8F0';
+          ctx.fillRect(324, 198, 4, 68);
+          for (let r = 0; r < 3; r++) {
+            for (let c = 0; c < 4; c++) {
+              ctx.fillStyle = (r + c) % 2 === 0 ? '#111827' : '#FFFFFF';
+              ctx.fillRect(328 + c * 6, 198 + r * 6, 6, 6);
+            }
+          }
+
           const pts = road.length ? road : s.pointer.path;
           if (pts.length > 1) {
-            ctx.strokeStyle = '#10B981';
-            ctx.lineWidth = 8;
+            ctx.strokeStyle = '#F59E0B';
+            ctx.lineWidth = 10;
+            ctx.lineCap = 'round';
+            ctx.lineJoin = 'round';
             ctx.beginPath();
             pts.forEach((p, i) => (i === 0 ? ctx.moveTo(p.x, p.y) : ctx.lineTo(p.x, p.y)));
             ctx.stroke();
           }
           if (driving) {
             carX += 2.6;
-            const near = road.find(p => Math.abs(p.x - carX) < 15);
-            if (near) carY = near.y - 18;
-            else if (carX > 115 && carX < 285) carY += 4.5;
+            wheelRot += 0.25;
+            const near = road.find(p => Math.abs(p.x - carX) < 16);
+            if (near) carY = near.y - 22;
+            else if (carX > 120 && carX < 280) carY += 4.5;
             if (carX >= 325 && carY < 280) {
               driving = false;
               s.addMetric(1);
@@ -1003,148 +1097,193 @@
               setTimeout(() => initGameScene(s), 600);
             }
           }
-          s.drawSprite('黄色汽车', carX, carY, 72, 46);
+          // Composite Car Body ('黄色汽车' 190x71 -> 88x33) + 2 Wheels ('车轮' 55x55 -> 24x24)
+          s.drawSprite('黄色汽车', carX, carY, 88, 33);
+          s.drawSprite('车轮', carX - 24, carY + 14, 24, 24, wheelRot);
+          s.drawSprite('车轮', carX + 22, carY + 14, 24, 24, wheelRot);
         };
       },
 
-      // 7. Slide Ball (100 levels: sliding tile pipe puzzle + Real slideBall tile sprites)
+      // 7. Slide Ball (100 levels: exact Cocos 4x4 sliding wooden/riveted track puzzle + rolling steel ball)
       slideBall() {
+        // 4x4 grid of track tiles matching Cocos slideBall prefab
         const tiles = [
-          { r: 0, c: 0, label: 'START', sf: '3', ok: true },
-          { r: 0, c: 1, label: '━', sf: '7', ok: false },
-          { r: 0, c: 2, label: '┓', sf: '8', ok: false },
-          { r: 1, c: 2, label: '┃', sf: '9', ok: false },
-          { r: 2, c: 2, label: 'GOAL', sf: '10', ok: true }
+          { r: 0, c: 0, sf: '3', rot: 0, ok: true },
+          { r: 1, c: 0, sf: '9', rot: 0, ok: false },
+          { r: 2, c: 0, sf: '7', rot: 0, ok: false },
+          { r: 2, c: 1, sf: '9', rot: Math.PI / 2, ok: false },
+          { r: 2, c: 2, sf: '8', rot: 0, ok: false },
+          { r: 1, c: 2, sf: '10', rot: 0, ok: true }
         ];
-        s.setStatus(`Slide Ball Lv.${lv}/100 • Tap the wooden track tiles to align the pipe!`);
+        let ballProg = 0;
+        s.setStatus(`Slide Ball Lv.${lv}/100 • Tap the misaligned track tiles to complete the path!`);
         s.onPointerDown = (x, y) => {
+          const c = Math.floor((x - 44) / 78);
+          const r = Math.floor((y - 98) / 78);
           for (const t of tiles) {
-            const tx = 65 + t.c * 90, ty = 110 + t.r * 90;
-            if (x >= tx && x <= tx + 82 && y >= ty && y <= ty + 82 && !t.ok) {
+            if (t.r === r && t.c === c && !t.ok) {
               t.ok = true;
-              playSynth(500, 0.07, 'triangle');
+              playSynth(520, 0.07, 'triangle');
+              triggerHaptic(14);
               s.addMetric(1);
-              if (tiles.every(k => k.ok)) s.winLevel('Steel Ball Rolled into Goal!');
-            }
-          }
-        };
-        s.updateAndDraw = (ctx) => {
-          for (const t of tiles) {
-            const tx = 65 + t.c * 90, ty = 110 + t.r * 90;
-            if (!s.drawSprite(t.sf, tx + 41, ty + 41, 84, 84)) {
-              ctx.fillStyle = t.ok ? '#10B981' : '#D97706';
-              ctx.beginPath();
-              ctx.roundRect(tx, ty, 82, 82, 12);
-              ctx.fill();
-            }
-            ctx.fillStyle = '#FFF';
-            ctx.font = 'bold 14px sans-serif';
-            ctx.textAlign = 'center';
-            ctx.fillText(t.label, tx + 41, ty + 47);
-          }
-        };
-      },
-
-      // 8. Looking Suspects (Police composite sketch lineup + Real d1..d4 & img_IronFence Cocos sprites)
-      suspectPortrait() {
-        const suspects = [
-          { sf: 'd1', tag: 'Suspect A: Beard + Glasses', culprit: false },
-          { sf: 'd2', tag: 'Suspect B: Top Hat + Mustache', culprit: true },
-          { sf: 'd3', tag: 'Suspect C: Blonde Hair', culprit: false },
-          { sf: 'd4', tag: 'Suspect D: Cap + Jacket', culprit: false }
-        ];
-        const targetIdx = lv % suspects.length;
-        suspects.forEach((x, i) => (x.culprit = i === targetIdx));
-        s.setStatus(`Witness Clue: "${suspects[targetIdx].tag}" • Tap the matching suspect!`);
-        s.onPointerDown = (x, y) => {
-          suspects.forEach((sp, i) => {
-            const bx = 40 + (i % 2) * 165, by = 210 + Math.floor(i / 2) * 115;
-            if (x >= bx && x <= bx + 150 && y >= by && y <= by + 95) {
-              if (sp.culprit) {
-                s.addMetric(1);
-                s.winLevel('Suspect Apprehended!');
-              } else {
-                playSynth(190, 0.15, 'sawtooth');
-                s.setStatus('❌ Wrong suspect! Match the portrait above.');
+              if (tiles.every(k => k.ok)) {
+                ballProg = 0.01;
               }
             }
-          });
+          }
         };
         s.updateAndDraw = (ctx) => {
-          ctx.fillStyle = 'rgba(30, 41, 59, 0.85)';
-          ctx.fillRect(60, 40, 280, 140);
-          ctx.strokeStyle = '#FBBF24';
-          ctx.strokeRect(60, 40, 280, 140);
-          s.drawSprite(suspects[targetIdx].sf, 200, 105, 86, 86);
-          ctx.fillStyle = '#FFF';
-          ctx.font = 'bold 12px sans-serif';
-          ctx.textAlign = 'center';
-          ctx.fillText(`WANTED: ${suspects[targetIdx].tag}`, 200, 168);
-
-          suspects.forEach((sp, i) => {
-            const bx = 40 + (i % 2) * 165, by = 210 + Math.floor(i / 2) * 115;
-            ctx.fillStyle = 'rgba(51, 65, 85, 0.85)';
-            ctx.beginPath();
-            ctx.roundRect(bx, by, 150, 95, 14);
-            ctx.fill();
-            s.drawSprite(sp.sf, bx + 75, by + 44, 68, 68);
-            ctx.fillStyle = '#CBD5E1';
-            ctx.font = '11px sans-serif';
-            ctx.fillText(`Suspect #${i + 1}`, bx + 75, by + 86);
-          });
+          // Outer wooden board frame ('1' is 632x661)
+          s.drawSprite('1', 200, 254, 336, 344, 0, 0.99);
+          for (let r = 0; r < 4; r++) {
+            for (let c = 0; c < 4; c++) {
+              const cx = 83 + c * 78, cy = 137 + r * 78;
+              const t = tiles.find(k => k.r === r && k.c === c);
+              if (t) {
+                const offset = t.ok ? 0 : 8;
+                s.drawSprite(t.sf, cx + offset, cy - offset, 74, 74, t.rot);
+                if (!t.ok) {
+                  ctx.strokeStyle = '#FACC15';
+                  ctx.lineWidth = 2.5;
+                  ctx.strokeRect(cx - 35 + offset, cy - 35 - offset, 70, 70);
+                }
+              } else {
+                s.drawSprite('6', cx, cy, 74, 74, 0, 0.85);
+              }
+            }
+          }
+          // Draw Steel Ball ('2' is 62x62)
+          let bx = 83, by = 137;
+          if (ballProg > 0) {
+            ballProg = Math.min(1, ballProg + 0.03);
+            const idx = Math.min(tiles.length - 1, Math.floor(ballProg * tiles.length));
+            bx = 83 + tiles[idx].c * 78;
+            by = 137 + tiles[idx].r * 78;
+            if (ballProg >= 1) {
+              ballProg = 0;
+              s.winLevel('Steel Ball Rolled into Goal!');
+            }
+          }
+          s.drawSprite('2', bx, by, 30, 30);
         };
       },
 
-      // 9. Stacked Pizzas / Pile Pancakes (Swinging crane tower + Real panzi & jianbing sprites)
+      // 8. Looking Suspects (Exact Cocos composite sketch: top wanted portrait 'a..d' inside '底部的大圆', 4 horizontal face strips 'a1..d4' inside 'bg2', confirm button '正确')
+      suspectPortrait() {
+        const chars = ['a', 'b', 'c', 'd'];
+        const targetChar = chars[(lv - 1) % chars.length];
+        // 4 facial feature strips: 1=hair, 2=eyes, 3=nose/mouth, 4=chin
+        const strips = [
+          { part: 1, y: 204, h: 48, idx: (lv + 1) % 4 },
+          { part: 2, y: 248, h: 44, idx: (lv + 2) % 4 },
+          { part: 3, y: 288, h: 42, idx: (lv + 0) % 4 },
+          { part: 4, y: 324, h: 40, idx: (lv - 1) % 4 }
+        ];
+        s.setStatus('🕵️ Tap the Hair, Eyes, Nose & Chin strips to match the Wanted Portrait above!');
+        s.onPointerDown = (x, y) => {
+          // Check if tapping confirm button at bottom
+          if (y >= 390 && y <= 445 && Math.abs(x - 200) <= 85) {
+            if (strips.every(st => chars[st.idx] === targetChar)) {
+              s.addMetric(1);
+              s.winLevel('Composite Sketch Matched the Suspect!');
+            } else {
+              playSynth(195, 0.15, 'sawtooth');
+              s.setStatus('❌ Some facial features do not match the Wanted poster yet!');
+            }
+            return;
+          }
+          for (const st of strips) {
+            if (Math.abs(y - st.y) <= st.h / 2 + 4) {
+              st.idx = (st.idx + 1) % 4;
+              playSynth(480 + st.part * 45, 0.06, 'triangle');
+              triggerHaptic(12);
+              s.addMetric(1);
+              if (strips.every(k => chars[k.idx] === targetChar)) {
+                s.setStatus('✅ Sketch matches 100%! Tap the green ✔ button below!');
+              }
+              break;
+            }
+          }
+        };
+        s.updateAndDraw = (ctx) => {
+          // Top prison iron fence & Wanted badge ('底部的大圆' + full suspect 'a'/'b'/'c'/'d')
+          s.drawSprite('img_IronFence', 200, 92, 340, 110, 0, 0.55);
+          s.drawSprite('底部的大圆', 200, 88, 112, 112);
+          s.drawSprite(targetChar, 200, 88, 60, 96);
+
+          // Center composite sketch board ('bg2' 1066x591 -> 356x200)
+          s.drawSprite('bg2', 200, 266, 356, 204);
+          for (const st of strips) {
+            const ch = chars[st.idx];
+            s.drawSprite(`${ch}${st.part}`, 200, st.y, 128, st.h);
+            // Left/Right selector arrows
+            ctx.fillStyle = '#334155';
+            ctx.font = 'bold 16px sans-serif';
+            ctx.textAlign = 'center';
+            ctx.fillText('◀', 92, st.y + 5);
+            ctx.fillText('▶', 308, st.y + 5);
+          }
+
+          // Bottom confirm button ('正确' 241x86 -> 150x54)
+          s.drawSprite('正确', 200, 416, 150, 54);
+        };
+      },
+
+      // 9. Stacked Pizzas / Pile Pancakes (Exact Cocos plate 'panzi' + pancakes 'jianbing' + cute expressions 'biaoqing1..4')
       pilePancakes() {
-        let stack = [{ x: 200, y: 410 }];
-        let craneX = 200, dir = 3.2;
-        s.setStatus('🍕 Tap anywhere to drop the pancake/pizza onto the plate tower!');
+        let stack = [{ x: 200, y: 392, face: 1 }];
+        let craneX = 200, dir = 3.0;
+        s.setStatus('🥞 Tap anywhere to drop the pancake onto the plate tower!');
         s.onPointerDown = () => {
           const top = stack[stack.length - 1];
-          if (Math.abs(craneX - top.x) < 58) {
-            stack.push({ x: craneX, y: top.y - 26 });
+          if (Math.abs(craneX - top.x) < 62) {
+            stack.push({ x: craneX, y: top.y - 24, face: (stack.length % 4) + 1 });
             playSynth(400 + stack.length * 30, 0.08, 'triangle');
+            triggerHaptic(14);
             s.addMetric(stack.length - 1, true);
             if (stack.length >= 10) s.winLevel('10-Layer Pancake Tower Master!');
           } else {
             playSynth(180, 0.2, 'sawtooth');
-            s.setStatus('💥 Tower toppled! Rebuilding...');
-            stack = [{ x: 200, y: 410 }];
+            s.setStatus('💥 Pancake missed the stack! Rebuilding...');
+            stack = [{ x: 200, y: 392, face: 1 }];
           }
         };
         s.updateAndDraw = (ctx) => {
           craneX += dir;
-          if (craneX > 320 || craneX < 80) dir = -dir;
-          s.drawSprite('panzi', 200, 426, 150, 38);
-          if (!s.drawSprite('jianbing', craneX, 82, 98, 28)) {
-            ctx.fillStyle = '#F59E0B';
-            ctx.fillRect(craneX - 45, 70, 90, 22);
-          }
-          stack.forEach((p, idx) => {
-            if (!s.drawSprite('jianbing', p.x, p.y + 10, 102, 28)) {
-              ctx.fillStyle = '#EF4444';
-              ctx.beginPath();
-              ctx.roundRect(p.x - 48, p.y, 96, 22, 8);
-              ctx.fill();
-            }
-            s.drawSprite(`biaoqing${(idx % 4) + 1}`, p.x, p.y + 8, 34, 20);
+          if (craneX > 310 || craneX < 90) dir = -dir;
+          // Plate at bottom ('panzi' 441x195 -> 196x86)
+          s.drawSprite('panzi', 200, 414, 196, 86);
+          // Moving pancake at top ('jianbing' 290x120 -> 136x56)
+          s.drawSprite('jianbing', craneX, 82, 136, 56);
+          s.drawSprite('biaoqing1', craneX, 80, 48, 28);
+
+          stack.forEach((p) => {
+            s.drawSprite('jianbing', p.x, p.y, 136, 56);
+            s.drawSprite(`biaoqing${p.face}`, p.x, p.y - 2, 48, 28);
           });
         };
       },
 
-      // 10. Bubble Wrap (61 plastic sheets + Real P4/P10a Cocos sprites)
+      // 10. Bubble Wrap (61 plastic sheets + exact Cocos BG1, P1..P10 unpopped & P1a..P10a popped sprites)
       bubblePlastic() {
+        const sheetTypes = [
+          { up: 'P4', down: 'P4a', w: 46, h: 46 },
+          { up: 'P1', down: 'P1a', w: 48, h: 44 },
+          { up: 'P2', down: 'P2a', w: 46, h: 46 },
+          { up: 'P5', down: 'P5a', w: 46, h: 46 },
+          { up: 'P6', down: 'P6a', w: 48, h: 44 }
+        ];
+        const st = sheetTypes[(lv - 1) % sheetTypes.length];
         const pockets = [];
-        for (let r = 0; r < 7; r++) {
-          for (let c = 0; c < 7; c++) {
-            pockets.push({ x: 56 + c * 48, y: 85 + r * 48, popped: false });
+        for (let r = 0; r < 6; r++) {
+          for (let c = 0; c < 6; c++) {
+            pockets.push({ x: 65 + c * 54, y: 105 + r * 54, popped: false });
           }
         }
         s.setStatus(`📦 Bubble Wrap Sheet #${lv}/61 • Tap or sweep across to pop air pockets!`);
         function popAt(x, y) {
           for (const p of pockets) {
-            if (!p.popped && Math.hypot(x - p.x, y - p.y) < 22) {
+            if (!p.popped && Math.hypot(x - p.x, y - p.y) < 25) {
               p.popped = true;
               playNoiseBurst(0.045, 0.2);
               playSynth(720 + Math.random() * 250, 0.04, 'sine');
@@ -1157,89 +1296,73 @@
         s.onPointerDown = popAt;
         s.onPointerMove = (x, y, d) => { if (d) popAt(x, y); };
         s.updateAndDraw = (ctx) => {
-          s.drawSprite('BG1', 200, 235, 350, 365, 0, 0.7);
+          s.drawSprite('BG1', 200, 240, 356, 360, 0, 0.92);
           for (const p of pockets) {
-            const drawn = s.drawSprite(p.popped ? 'P10a' : 'P4', p.x, p.y, 42, 42, 0, p.popped ? 0.45 : 0.95);
-            if (!drawn) {
-              ctx.beginPath();
-              ctx.arc(p.x, p.y, 19, 0, Math.PI * 2);
-              ctx.fillStyle = p.popped ? 'rgba(255,255,255,0.08)' : 'rgba(224, 242, 254, 0.55)';
-              ctx.fill();
-              ctx.strokeStyle = 'rgba(255,255,255,0.4)';
-              ctx.stroke();
-            }
+            s.drawSprite(p.popped ? st.down : st.up, p.x, p.y, st.w, st.h, 0, p.popped ? 0.55 : 0.98);
           }
         };
       },
 
-      // 11. Fried Eggs (Pan sizzle & timing flip + Real guo, danbai, danhuang Cocos sprites)
+      // 11. Fried Eggs (Exact Cocos frying pan 'guo' 737x1342, eggshells 'danke1'/'danke2', egg white 'danbai', yolk 'danhuang', sizzle bubbles 'dapaopao'/'xiaopaopao')
       friedEggs() {
-        let needle = 0, speed = 0.045, flips = 0, eggY = 250;
-        s.setStatus('🍳 Tap when the heat bar indicator enters the GREEN zone to flip!');
+        let flips = 0, eggY = 140, tick = 0;
         s.onPointerDown = () => {
-          const val = (Math.sin(needle) + 1) / 2;
-          if (val >= 0.38 && val <= 0.65) {
-            flips++;
-            eggY = 140;
-            playNoiseBurst(0.12, 0.2);
-            playSynth(560, 0.1, 'triangle');
-            s.addMetric(1);
-            if (flips >= 3) s.winLevel('Golden Sunny-Side Egg Cooked!');
-          } else {
-            playSynth(200, 0.15, 'sawtooth');
-            s.setStatus('🔥 Missed timing! Aim for the middle green zone.');
-          }
+          flips++;
+          eggY = 145;
+          playNoiseBurst(0.12, 0.22);
+          playSynth(560, 0.1, 'triangle');
+          triggerHaptic(18);
+          s.addMetric(1);
+          if (flips >= 3) s.winLevel('Golden Sunny-Side Egg Cooked!');
         };
-        s.updateAndDraw = (ctx) => {
-          needle += speed;
-          if (eggY < 250) eggY += 6;
-          if (!s.drawSprite('guo', 200, 260, 250, 250)) {
-            ctx.fillStyle = '#1F2937';
-            ctx.beginPath();
-            ctx.arc(200, 260, 110, 0, Math.PI * 2);
-            ctx.fill();
+        s.updateAndDraw = () => {
+          tick += 0.1;
+          if (eggY < 212) eggY += 4;
+          // Frying pan 'guo' (737x1342 -> 240x436 centered at (200, 285) so pan bowl is at y=212)
+          s.drawSprite('guo', 200, 285, 240, 436);
+          // Sizzling oil bubbles around the egg white
+          for (let i = 0; i < 6; i++) {
+            const ang = i * 1.05 + tick * 0.3;
+            const bx = 200 + Math.cos(ang) * 66;
+            const by = 212 + Math.sin(ang) * 66;
+            s.drawSprite(i % 2 === 0 ? 'dapaopao' : 'xiaopaopao', bx, by, 16, 16, 0, 0.85);
           }
-          if (!s.drawSprite('danbai', 200, eggY, 125, 115)) {
-            ctx.fillStyle = '#FFF';
-            ctx.beginPath();
-            ctx.arc(200, eggY, 52, 0, Math.PI * 2);
-            ctx.fill();
+          // Egg white 'danbai' (396x443 -> 142x158) + Yolk 'danhuang' (157x157 -> 60x60)
+          const scale = eggY < 212 ? 1.12 : 1.0;
+          s.drawSprite('danbai', 200, eggY, 142 * scale, 158 * scale);
+          s.drawSprite('danhuang', 200, eggY, 60 * scale, 60 * scale);
+          if (eggY < 190) {
+            s.drawSprite('danke1', 158, 92, 48, 60, -0.25);
+            s.drawSprite('danke2', 242, 92, 48, 60, 0.25);
           }
-          if (!s.drawSprite('danhuang', 200, eggY, 56, 56)) {
-            ctx.fillStyle = '#F59E0B';
-            ctx.beginPath();
-            ctx.arc(200, eggY, 22, 0, Math.PI * 2);
-            ctx.fill();
-          }
-          // Timing bar
-          ctx.fillStyle = '#374151';
-          ctx.fillRect(60, 410, 280, 20);
-          ctx.fillStyle = '#10B981';
-          ctx.fillRect(60 + 280 * 0.38, 410, 280 * 0.27, 20);
-          const pos = 60 + ((Math.sin(needle) + 1) / 2) * 280;
-          ctx.fillStyle = '#FFF';
-          ctx.fillRect(pos - 3, 405, 6, 30);
         };
       },
 
-      // 12. Hexa Sort (40 levels: hexagonal stack sorting)
+      // 12. Hexa Sort (40 levels: exact Cocos hex board slots 'xia' + stacked colorful hex tiles 'shang')
       hexaSort() {
+        const boardSlots = [
+          { x: 115, y: 155 }, { x: 200, y: 155 }, { x: 285, y: 155 },
+          { x: 157, y: 230 }, { x: 243, y: 230 },
+          { x: 115, y: 305 }, { x: 200, y: 305 }, { x: 285, y: 305 }
+        ];
         const stacks = [
-          { x: 110, y: 180, color: '#FF595E', count: 4 },
-          { x: 200, y: 180, color: '#3A86FF', count: 5 },
-          { x: 290, y: 180, color: '#09C64C', count: 4 },
-          { x: 155, y: 280, color: '#FFCA3A', count: 5 },
-          { x: 245, y: 280, color: '#8338EC', count: 4 }
+          { slot: 0, color: '#FF595E', count: 4 },
+          { slot: 1, color: '#3A86FF', count: 6 },
+          { slot: 2, color: '#09C64C', count: 4 },
+          { slot: 3, color: '#FFCA3A', count: 6 },
+          { slot: 4, color: '#C084FC', count: 4 }
         ];
         s.setStatus(`🐝 Hexa Sort Lv.${lv}/40 • Tap hex stacks to merge matching color tiles to 10!`);
         s.onPointerDown = (x, y) => {
           for (const st of stacks) {
-            if (st.count > 0 && Math.hypot(x - st.x, y - st.y) < 42) {
+            const pos = boardSlots[st.slot];
+            if (st.count > 0 && Math.hypot(x - pos.x, y - pos.y) < 42) {
               st.count += 2;
               playSynth(440 + st.count * 35, 0.07, 'triangle');
+              triggerHaptic(14);
               s.addMetric(1);
               if (st.count >= 10) {
-                s.particles.burst(st.x, st.y, st.color, 18, 5);
+                s.particles.burst(pos.x, pos.y, st.color, 18, 5);
                 st.count = 0;
               }
               if (stacks.every(k => k.count === 0)) s.winLevel('All Hex Stacks Merged!');
@@ -1247,81 +1370,96 @@
           }
         };
         s.updateAndDraw = (ctx) => {
+          // Draw all empty hex slots ('xt' 444x221 -> 78x68)
+          for (const sl of boardSlots) {
+            s.drawSprite('xt', sl.x, sl.y, 78, 68, 0, 0.85);
+          }
+          // Draw stacked hex tiles ('shang' 450x248 -> 74x64)
           for (const st of stacks) {
             if (st.count <= 0) continue;
+            const pos = boardSlots[st.slot];
             for (let i = 0; i < st.count; i++) {
-              s.drawSprite('shang', st.x, st.y - i * 7, 72, 64, 0, 0.85);
+              const ty = pos.y - i * 6;
+              s.drawSprite('shang', pos.x, ty, 74, 64, 0, 0.95);
               ctx.fillStyle = st.color;
-              ctx.globalAlpha = 0.72;
+              ctx.globalAlpha = 0.55;
               ctx.beginPath();
-              ctx.arc(st.x, st.y - i * 7, 30, 0, Math.PI * 2);
+              ctx.arc(pos.x, ty - 2, 24, 0, Math.PI * 2);
               ctx.fill();
               ctx.globalAlpha = 1;
-              ctx.strokeStyle = '#FFF';
-              ctx.stroke();
             }
             ctx.fillStyle = '#FFF';
             ctx.font = 'bold 14px sans-serif';
             ctx.textAlign = 'center';
-            ctx.fillText(`${st.count}/10`, st.x, st.y - st.count * 7 + 5);
+            ctx.fillText(`${st.count}/10`, pos.x, pos.y - st.count * 6 + 4);
           }
         };
       },
 
-      // 13. Block Blast (8x8 grid puzzle)
+      // 13. Block Blast (8x8 grid puzzle + exact Cocos 'bg02' board frame & '1..6' jewel blocks)
       blockBlast() {
-        const grid = Array.from({ length: 8 }, () => Array(8).fill(null));
-        const palette = ['#FF595E', '#FFCA3A', '#09C64C', '#3A86FF', '#8338EC'];
+        const grid = Array.from({ length: 8 }, (_, r) =>
+          Array.from({ length: 8 }, (__, c) => ((r === 3 || r === 4) && c < 5 ? '#3A86FF' : null))
+        );
+        const palette = ['#FF595E', '#FFCA3A', '#09C64C', '#3A86FF', '#C084FC'];
         let score = 0;
-        s.setStatus('🧱 Block Blast 8x8 • Tap the board to place 3-block shapes & clear full lines!');
+        s.setStatus('🧱 Block Blast 8x8 • Tap empty cells to place 3-block shapes & clear full lines!');
         s.onPointerDown = (x, y) => {
           const c = Math.floor((x - 40) / 40);
-          const r = Math.floor((y - 70) / 40);
+          const r = Math.floor((y - 80) / 40);
           if (r < 0 || r >= 8 || c < 0 || c >= 8) return;
           const col = palette[(r + c) % palette.length];
           for (let dc = 0; dc < 3; dc++) {
             if (c + dc < 8) grid[r][c + dc] = col;
           }
           playSynth(460, 0.06, 'triangle');
+          triggerHaptic(14);
           score += 30;
           for (let rr = 0; rr < 8; rr++) {
             if (grid[rr].every(Boolean)) {
               grid[rr].fill(null);
               score += 200;
-              s.particles.burst(200, 90 + rr * 40, '#FFB800', 22, 6);
+              s.particles.burst(200, 100 + rr * 40, '#FFB800', 22, 6);
               playSynth(740, 0.14, 'sine');
             }
           }
           s.addMetric(score, true);
+          if (score >= 400) s.winLevel('Block Blast High Score Cleared!');
         };
         s.updateAndDraw = (ctx) => {
+          s.drawSprite('bg02', 200, 240, 336, 336, 0, 0.95);
           for (let r = 0; r < 8; r++) {
             for (let c = 0; c < 8; c++) {
-              const x = 40 + c * 40, y = 70 + r * 40;
+              const cx = 60 + c * 40, cy = 100 + r * 40;
               if (grid[r][c]) {
-                if (!s.drawSprite('kuai', x + 20, y + 20, 36, 36)) {
-                  ctx.fillStyle = grid[r][c];
-                  ctx.fillRect(x + 2, y + 2, 36, 36);
-                }
+                s.drawSprite(String(((r + c) % 6) + 1), cx, cy, 38, 38);
               } else {
-                ctx.fillStyle = 'rgba(41, 48, 77, 0.78)';
-                ctx.fillRect(x + 2, y + 2, 36, 36);
+                ctx.fillStyle = 'rgba(15, 23, 42, 0.55)';
+                ctx.fillRect(cx - 18, cy - 18, 36, 36);
               }
             }
           }
         };
       },
 
-      // 14. Matching 3D (49 levels: 3D toy pair matching)
+      // 14. Matching 3D (49 levels: exact Cocos 3D toy sprites + collection tray at bottom)
       matching3D() {
-        const emojis = ['🧸', '🚗', '🦖', '🍕', '🎸', '🚀'];
+        const toyNames = [
+          'gold',
+          'coin',
+          'star-gamification-indicator',
+          'out-of-box-icon',
+          'match-freeze-power-up-small',
+          'match-magnet-power-up-small'
+        ];
         const items = [];
-        emojis.forEach((em, idx) => {
+        toyNames.forEach((sfName, idx) => {
           for (let k = 0; k < 2; k++) {
+            const slot = idx * 2 + k;
             items.push({
-              id: idx, emoji: em,
-              x: 70 + ((idx * 2 + k) % 4) * 85,
-              y: 120 + Math.floor((idx * 2 + k) / 4) * 100,
+              id: idx, sfName,
+              x: 68 + (slot % 4) * 88,
+              y: 118 + Math.floor(slot / 4) * 96,
               matched: false, selected: false
             });
           }
@@ -1330,7 +1468,7 @@
         s.setStatus(`🧸 Matching 3D Lv.${lv}/49 • Tap matching 3D toy pairs to clear the table!`);
         s.onPointerDown = (x, y) => {
           for (const it of items) {
-            if (!it.matched && Math.hypot(x - it.x, y - it.y) < 34) {
+            if (!it.matched && Math.hypot(x - it.x, y - it.y) < 38) {
               playSynth(540, 0.06);
               if (!first) {
                 first = it; it.selected = true;
@@ -1350,128 +1488,213 @@
           }
         };
         s.updateAndDraw = (ctx) => {
+          // Bottom collection dock ('button-shadow-bg' 486x192 -> 376x96)
+          s.drawSprite('button-shadow-bg', 200, 412, 376, 96);
           for (const it of items) {
             if (it.matched) continue;
-            ctx.fillStyle = it.selected ? '#FF6B4A' : 'rgba(51, 65, 85, 0.85)';
-            ctx.beginPath();
-            ctx.arc(it.x, it.y, 36, 0, Math.PI * 2);
-            ctx.fill();
-            s.drawSprite(it.id, it.x, it.y, 48, 48);
+            if (it.selected) {
+              ctx.fillStyle = 'rgba(255, 107, 74, 0.45)';
+              ctx.beginPath();
+              ctx.arc(it.x, it.y, 40, 0, Math.PI * 2);
+              ctx.fill();
+            }
+            s.drawSprite('match-power-up-bg', it.x, it.y, 76, 72, 0, 0.85);
+            s.drawSpriteAspect(it.sfName, it.x, it.y, 54, 54);
           }
         };
       },
 
-      // 15. Cut Radish (Rhythmic chef knife chopping + Real cutRadish sprites)
+      // 15. Cut Radish (Exact Cocos vertical vegetable stack of slices 1..12 on cutting board 'bg-001' + horizontal chef knife slicing down)
       cutRadish() {
-        let cuts = 0, knifeY = 120;
-        s.setStatus('🥕 Tap rapidly to chop the radish on the wooden cutting board!');
+        let sliceIdx = 0;
+        let knifeX = 250, knifeChop = 0;
+        const boardSf = s.findSprite(/^bg-001$/i);
+        // Knife sprites in cutRadish are 857x382
+        const knifeSfs = s.sfList.filter(k => k.rect.width >= 600 && k.rect.height >= 250);
+        const activeKnife = knifeSfs[(lv - 1) % Math.max(1, knifeSfs.length)] || knifeSfs[0];
+        // Veggie slices in cutRadish are numbered 1..12 (vertical stack from top leaf to root)
+        const sliceSfs = [];
+        for (let i = 1; i <= 12; i++) {
+          const found = s.sfList.find(k => k.name === String(i) && k.rect.width < 500);
+          if (found) sliceSfs.push(found);
+        }
+        const choppedPieces = [];
+        s.setStatus('🥕 Tap rapidly to slice the vegetable stack from top to bottom!');
         s.onPointerDown = () => {
-          cuts++;
-          knifeY = 230;
+          if (sliceIdx >= sliceSfs.length) return;
+          const activeSf = sliceSfs[sliceIdx];
+          const sy = 128 + sliceIdx * 18;
+          choppedPieces.push({
+            sf: activeSf,
+            x: 200,
+            y: sy,
+            vx: (sliceIdx % 2 === 0 ? 1 : -1) * (3.2 + Math.random() * 2),
+            vy: -3.5,
+            rot: 0
+          });
+          sliceIdx++;
+          knifeChop = 10;
           playNoiseBurst(0.05, 0.24);
-          playSynth(360 + (cuts % 10) * 30, 0.05, 'triangle');
+          playSynth(380 + sliceIdx * 28, 0.05, 'triangle');
           triggerHaptic(16);
+          s.particles.burst(200, sy, '#FF924C', 8, 3.5);
           s.addMetric(1);
-          if (cuts >= 20) s.winLevel('20 Crisp Radish Slices Chopped!');
+          if (sliceIdx >= sliceSfs.length) {
+            setTimeout(() => s.winLevel('Entire Radish Cleanly Sliced!'), 260);
+          }
         };
         s.updateAndDraw = (ctx) => {
-          if (knifeY > 120) knifeY -= 12;
-          ctx.fillStyle = '#92400E';
-          ctx.fillRect(40, 290, 320, 40);
-          const remW = Math.max(45, 210 - cuts * 7);
-          if (!s.drawSprite('1', 90 + remW / 2, 260, remW, 75)) {
-            ctx.fillStyle = '#F8FAFC';
-            ctx.beginPath();
-            ctx.roundRect(100, 235, remW, 55, 25);
-            ctx.fill();
+          if (knifeChop > 0) knifeChop--;
+          if (boardSf) {
+            drawCocosSpriteFrame(ctx, boardSf, 24, 52, 352, 396, 0.99);
           }
-          if (!s.drawSprite('2', 205, knifeY + 40, 75, 110)) {
-            ctx.fillStyle = '#E2E8F0';
-            ctx.fillRect(195, knifeY, 16, 85);
+          // Draw remaining vertical slices from bottom to top so they stack seamlessly like the Cocos prefab!
+          for (let i = sliceSfs.length - 1; i >= sliceIdx; i--) {
+            const sf = sliceSfs[i];
+            const sy = 128 + i * 18;
+            const sw = Math.min(180, sf.rect.width * 0.42);
+            const sh = Math.min(54, sf.rect.height * 0.42);
+            drawCocosSpriteFrame(ctx, sf, 200 - sw / 2, sy - sh / 2, sw, sh, 0.99);
+          }
+          // Draw flying chopped slices
+          for (let i = choppedPieces.length - 1; i >= 0; i--) {
+            const cp = choppedPieces[i];
+            cp.x += cp.vx;
+            cp.y += cp.vy;
+            cp.vy += 0.35;
+            cp.rot += 0.08;
+            const sw = Math.min(160, cp.sf.rect.width * 0.4);
+            const sh = Math.min(48, cp.sf.rect.height * 0.4);
+            ctx.save();
+            ctx.translate(cp.x, cp.y);
+            ctx.rotate(cp.rot);
+            drawCocosSpriteFrame(ctx, cp.sf, -sw / 2, -sh / 2, sw, sh, 0.95);
+            ctx.restore();
+            if (cp.y > 470) choppedPieces.splice(i, 1);
+          }
+          // Draw Chef Knife at the current cutting line
+          const cutY = 128 + Math.min(sliceSfs.length - 1, sliceIdx) * 18;
+          if (activeKnife) {
+            ctx.save();
+            ctx.translate(238 - (knifeChop > 0 ? 18 : 0), cutY + (knifeChop > 0 ? 8 : -12));
+            ctx.rotate(knifeChop > 0 ? -0.12 : 0.04);
+            drawCocosSpriteFrame(ctx, activeKnife, -125, -52, 250, 104, 0.99);
+            ctx.restore();
           }
         };
       },
 
-      // 16. Rock Sugar Gourd / Dalgona Candy (Real orbicular_* sprites)
+      // 16. Rock Sugar Gourd / Dalgona Candy (Exact Cocos metal tray 'plates', star shards 'star_shards_1..10', center 'star_1..3', needle 'injection')
       rockSugarGourd() {
-        let progress = 0;
-        s.setStatus('🍯 Hold or trace along the Dalgona candy star outline to carve it out!');
-        s.onPointerMove = (x, y, down) => {
-          if (!down) return;
-          progress += 1.5;
-          if (Math.random() < 0.25) playSynth(820, 0.03, 'sine');
-          if (progress >= 100) {
-            progress = 0;
-            s.addMetric(1);
-            s.winLevel('Dalgona Honeycomb Shape Extracted Intact!');
+        const shards = [
+          { sf: 'star_shards_1', dx: 6, dy: -66, w: 66, h: 66, removed: false },
+          { sf: 'star_shards_2', dx: 52, dy: -46, w: 68, h: 74, removed: false },
+          { sf: 'star_shards_3', dx: 64, dy: 4, w: 72, h: 52, removed: false },
+          { sf: 'star_shards_4', dx: 48, dy: 52, w: 76, h: 68, removed: false },
+          { sf: 'star_shards_5', dx: 2, dy: 64, w: 76, h: 64, removed: false },
+          { sf: 'star_shards_6', dx: -48, dy: 50, w: 68, h: 74, removed: false },
+          { sf: 'star_shards_7', dx: -64, dy: -2, w: 72, h: 82, removed: false },
+          { sf: 'star_shards_8', dx: -44, dy: -52, w: 72, h: 68, removed: false }
+        ];
+        s.setStatus('🍯 Tap or drag the needle around the Dalgona Star Candy to break away the outer shards!');
+        function carveAt(x, y) {
+          for (const sh of shards) {
+            const sx = 200 + sh.dx, sy = 250 + sh.dy;
+            if (!sh.removed && Math.hypot(x - sx, y - sy) < 42) {
+              sh.removed = true;
+              playSynth(780 + Math.random() * 140, 0.04, 'sine');
+              triggerHaptic(12);
+              s.particles.burst(sx, sy, '#FDE047', 10, 3.5);
+              s.addMetric(1);
+              if (shards.every(k => k.removed)) {
+                s.winLevel('Dalgona Star Candy Extracted Intact!');
+              }
+            }
           }
-        };
-        s.onPointerDown = () => { progress += 12; if (progress >= 100) s.winLevel('Dalgona Candy Carved!'); };
+        }
+        s.onPointerDown = carveAt;
+        s.onPointerMove = (x, y, down) => { if (down) carveAt(x, y); };
         s.updateAndDraw = (ctx) => {
-          if (!s.drawSprite('orbicular_1', 200, 240, 240, 240)) {
-            ctx.fillStyle = '#D97706';
-            ctx.beginPath();
-            ctx.arc(200, 240, 115, 0, Math.PI * 2);
-            ctx.fill();
+          // Metal tray 'plates' (629x666 -> 276x292)
+          s.drawSprite('plates', 200, 250, 276, 292);
+          // Outer honeycomb shards
+          for (const sh of shards) {
+            if (!sh.removed) {
+              s.drawSprite(sh.sf, 200 + sh.dx, 250 + sh.dy, sh.w, sh.h);
+            }
           }
-          s.drawSprite(`orbicular_stards_${(lv % 8) + 1}`, 200, 240, 150, 150);
-          ctx.strokeStyle = '#FEF08A';
-          ctx.lineWidth = 5;
-          ctx.setLineDash([6, 6]);
-          ctx.beginPath();
-          ctx.arc(200, 240, 76, 0, (Math.PI * 2 * Math.min(100, progress)) / 100);
-          ctx.stroke();
-          ctx.setLineDash([]);
-          ctx.fillStyle = '#FFF';
-          ctx.font = 'bold 16px sans-serif';
-          ctx.textAlign = 'center';
-          ctx.fillText(`Carved: ${Math.min(100, Math.round(progress))}%`, 200, 395);
+          // Center star candy ('star_1', 'star_2', 'star_3' composited)
+          s.drawSprite('star_1', 200, 212, 82, 54);
+          s.drawSprite('star_2', 200, 254, 108, 44);
+          s.drawSprite('star_3', 200, 286, 76, 42);
+          // Carving needle 'injection' following pointer
+          s.drawSprite('injection', s.pointer.x + 18, s.pointer.y - 26, 48, 82);
         };
       },
 
-      // 17. 2048 BallRun (100 levels)
+      // 17. 2048 BallRun (100 levels: exact Cocos track + 'Ball_0..Ball_7' + '2, 4, 8, 16, 32, 64, 128, 256, 512, 1024, 2048' number sprites)
       azBallRun() {
-        let ballVal = 2, ballX = 200;
-        let gateY = 60, gateVal = 2;
-        s.setStatus(`🔮 2048 BallRun Lv.${lv}/100 • Drag left/right to merge matching number balls!`);
-        s.onPointerMove = (x, y, down) => { if (down) ballX = Math.max(70, Math.min(330, x)); };
+        const vals = [2, 4, 8, 16, 32, 64, 128, 256, 512, 1024, 2048];
+        let valIdx = 0, ballX = 200;
+        let gateY = 70;
+        s.setStatus(`🔮 2048 BallRun Lv.${lv}/100 • Drag or tap left/right to merge matching number balls!`);
+        s.onPointerMove = (x, y, down) => { if (down) ballX = Math.max(85, Math.min(315, x)); };
+        s.onPointerDown = (x) => { ballX = Math.max(85, Math.min(315, x)); };
         s.updateAndDraw = (ctx) => {
-          gateY += 3.5;
-          if (gateY > 360 && gateY < 405 && Math.abs(ballX - 200) < 75) {
-            ballVal *= 2;
-            gateY = 40;
-            gateVal = ballVal;
-            playSynth(400 + Math.log2(ballVal) * 55, 0.09, 'triangle');
+          gateY += 3.6;
+          if (gateY > 340 && gateY < 395 && Math.abs(ballX - 200) < 68) {
+            valIdx = Math.min(vals.length - 1, valIdx + 1);
+            gateY = 65;
+            playSynth(400 + valIdx * 55, 0.09, 'triangle');
+            triggerHaptic(14);
+            s.particles.burst(ballX, 370, '#38BDF8', 12, 4);
             s.addMetric(1);
-            if (ballVal >= 2048) s.winLevel('2048 Rainbow Ball Reached!');
-          } else if (gateY > 450) {
-            gateY = 40;
+            if (vals[valIdx] >= 2048) s.winLevel('2048 Rainbow Ball Reached!');
+          } else if (gateY > 445) {
+            gateY = 65;
           }
-          ctx.fillStyle = 'rgba(51, 65, 85, 0.78)';
-          ctx.fillRect(60, 40, 280, 400);
-          s.drawSprite('Ball_1', 200, gateY, 56, 56);
-          ctx.fillStyle = '#FFF';
-          ctx.font = 'bold 15px sans-serif';
-          ctx.textAlign = 'center';
-          ctx.fillText(gateVal, 200, gateY + 5);
-          s.drawSprite('Ball_0', ballX, 385, 64, 64);
-          ctx.fillStyle = '#FFF';
-          ctx.fillText(ballVal, ballX, 390);
+          // 3D Track road perspective
+          ctx.fillStyle = 'rgba(30, 41, 59, 0.85)';
+          ctx.beginPath();
+          ctx.moveTo(110, 45);
+          ctx.lineTo(290, 45);
+          ctx.lineTo(345, 445);
+          ctx.lineTo(55, 445);
+          ctx.closePath();
+          ctx.fill();
+          ctx.strokeStyle = '#38BDF8';
+          ctx.lineWidth = 3;
+          ctx.stroke();
+
+          // Target ball on track ('Ball_0..Ball_7' + number sprite)
+          const curVal = vals[valIdx];
+          const ballSf = `Ball_${valIdx % 8}`;
+          s.drawSprite(ballSf, 200, gateY, 58, 58);
+          s.drawSprite(String(curVal), 200, gateY, 36, 22);
+
+          // Player rolling ball
+          s.drawSprite(ballSf, ballX, 375, 68, 68);
+          s.drawSprite(String(curVal), ballX, 375, 42, 26);
         };
       },
 
-      // 18. Bulb Breaker (200 levels + Real light_05_blue & light_03_yellow_b sprites)
+      // 18. Bulb Breaker (200 levels: exact Cocos intact bulbs 'light_05_blue'/'light_05_yellow'/'light_05_red' -> shattered '_b' + slingshot ball 'ball_01')
       bulbBreak() {
-        const bulbs = Array.from({ length: 9 }, (_, i) => ({
-          x: 95 + (i % 3) * 105,
-          y: 120 + Math.floor(i / 3) * 110,
-          broken: false,
-          idx: i
-        }));
-        s.setStatus(`💡 Bulb Breaker Lv.${lv}/200 • Tap glass bulbs to shatter them!`);
+        const colors = ['blue', 'yellow', 'red'];
+        const bulbs = Array.from({ length: 9 }, (_, i) => {
+          const col = colors[i % 3];
+          return {
+            x: 92 + (i % 3) * 108,
+            y: 112 + Math.floor(i / 3) * 102,
+            intactSf: `light_05_${col}`,
+            brokenSf: `light_03_${col}_b`,
+            broken: false
+          };
+        });
+        s.setStatus(`💡 Bulb Breaker Lv.${lv}/200 • Tap glass bulbs to shoot the steel ball & shatter them!`);
         s.onPointerDown = (x, y) => {
           for (const b of bulbs) {
-            if (!b.broken && Math.hypot(x - b.x, y - b.y) < 38) {
+            if (!b.broken && Math.hypot(x - b.x, y - b.y) < 42) {
               b.broken = true;
               playNoiseBurst(0.14, 0.28);
               playSynth(920, 0.08, 'sawtooth', 320);
@@ -1484,154 +1707,144 @@
         };
         s.updateAndDraw = (ctx) => {
           for (const b of bulbs) {
-            const sfName = b.broken ? /_b$/i : /^light_0[567]_(blue|yellow|red)$/i;
-            if (!s.drawSprite(sfName, b.x, b.y, 68, 82, 0, 1, b.idx)) {
-              ctx.font = '44px sans-serif';
-              ctx.textAlign = 'center';
-              ctx.fillText(b.broken ? '💥' : '💡', b.x, b.y + 14);
+            if (!b.broken) {
+              s.drawSprite(b.intactSf, b.x, b.y, 58, 86);
+            } else {
+              s.drawSprite(b.brokenSf, b.x, b.y + 10, 48, 66);
             }
           }
+          // Steel shooter ball at bottom
+          const grad = ctx.createRadialGradient(194, 412, 4, 200, 418, 22);
+          grad.addColorStop(0, '#F8FAFC');
+          grad.addColorStop(0.5, '#94A3B8');
+          grad.addColorStop(1, '#334155');
+          ctx.fillStyle = grad;
+          ctx.beginPath();
+          ctx.arc(200, 418, 22, 0, Math.PI * 2);
+          ctx.fill();
         };
       },
 
-      // 19. Pocket Watch (Hypnotic pendulum + Real pocketWatch & whirl Cocos sprites)
+      // 19. Pocket Watch (Exact Cocos hand 'hand' at top holding chain, swinging 'pocketWatch' 153x484, spinning 'whirl' inside watch face)
       pocketWatch() {
-        let t = 0, amp = 0.75;
+        let t = 0, amp = 0.52;
         s.setStatus('⏱️ Tap the golden Pocket Watch to boost the hypnotic pendulum swing!');
         s.onPointerDown = () => {
-          amp = 1.05;
+          amp = 0.78;
           playSynth(680, 0.04, 'square');
+          triggerHaptic(14);
           s.addMetric(1);
         };
         s.updateAndDraw = (ctx) => {
-          t += 0.055;
+          t += 0.05;
+          amp = Math.max(0.42, amp * 0.998);
           if (Math.abs(Math.cos(t)) < 0.03) playSynth(540, 0.02, 'sine');
           const ang = Math.sin(t) * amp;
-          const bx = 200 + Math.sin(ang) * 180;
-          const by = 70 + Math.cos(ang) * 180;
-          ctx.strokeStyle = '#FBBF24';
-          ctx.lineWidth = 4;
-          ctx.beginPath();
-          ctx.moveTo(200, 60);
-          ctx.lineTo(bx, by);
-          ctx.stroke();
-          s.drawSprite('pocketWatch', bx, by, 130, 155, -ang * 0.5);
-          s.drawSprite('whirl', bx, by + 12, 84, 84, t * 2.2, 0.88);
+          // Pivot point at the fingers holding the chain: (200, 82)
+          const pivotX = 200, pivotY = 82;
+          // 'pocketWatch' sprite is 153x484 (includes chain at top and watch dial at bottom!)
+          // Draw it pivoting from (200, 82) with size 94x296
+          ctx.save();
+          ctx.translate(pivotX, pivotY);
+          ctx.rotate(ang);
+          const pwSf = s.findSprite('pocketWatch');
+          if (pwSf) {
+            drawCocosSpriteFrame(ctx, pwSf, -47, 0, 94, 296, 0.99);
+          }
+          // Draw spinning hypnotic spiral 'whirl' centered inside the watch dial (236px down from chain top)
+          ctx.translate(0, 236);
+          ctx.rotate(t * 2.4);
+          const whirlSf = s.findSprite('whirl');
+          if (whirlSf) {
+            drawCocosSpriteFrame(ctx, whirlSf, -35, -35, 70, 70, 0.92);
+          }
+          ctx.restore();
+
+          // Draw hand 'hand' (454x219 -> 176x85) at top holding the pocket watch chain
+          s.drawSprite('hand', 214, 66, 176, 85);
         };
       },
 
-      // 20. Gravity Iron Block (feCube + Real FeCube & beijing3 Cocos sprites)
+      // 20. Gravity Iron Block (Exact Cocos recessed tray 'beijing3' + metallic 'FeCube' iron cubes)
       ironBlock() {
-        const cubes = Array.from({ length: 10 }, (_, i) => ({
-          x: 90 + (i % 4) * 65,
-          y: 120 + Math.floor(i / 4) * 65,
+        const cubes = Array.from({ length: 12 }, (_, i) => ({
+          x: 105 + (i % 4) * 62,
+          y: 140 + Math.floor(i / 4) * 62,
           vx: (Math.random() - 0.5) * 4,
           vy: (Math.random() - 0.5) * 4
         }));
         let gx = 0, gy = 0.22;
-        s.setStatus('🧊 Drag or tap to slam the metallic FeCube iron blocks inside the box!');
+        s.setStatus('🧊 Drag or tap to tilt gravity and slam the metallic FeCube blocks!');
         s.onPointerDown = (x, y) => {
           gx = (x - 200) * 0.004;
-          gy = (y - 240) * 0.004;
+          gy = (y - 245) * 0.004;
           playSynth(620, 0.05, 'triangle');
+          triggerHaptic(14);
           s.addMetric(1);
         };
         s.updateAndDraw = (ctx) => {
-          s.drawSprite('beijing3', 200, 240, 320, 340, 0, 0.85);
-          ctx.strokeStyle = '#94A3B8';
-          ctx.lineWidth = 4;
-          ctx.strokeRect(45, 75, 310, 330);
+          ctx.fillStyle = 'rgba(15, 23, 42, 0.65)';
+          ctx.beginPath();
+          ctx.roundRect(40, 80, 320, 330, 18);
+          ctx.fill();
+          s.drawSprite('beijing3', 200, 92, 310, 48, 0, 0.95);
+          s.drawSprite('beijing3', 200, 398, 310, 48, 0, 0.95);
           for (const c of cubes) {
             c.vx += gx; c.vy += gy;
             c.x += c.vx; c.y += c.vy;
-            if (c.x < 65 || c.x > 335) { c.vx *= -0.75; c.x = Math.max(65, Math.min(335, c.x)); }
-            if (c.y < 95 || c.y > 385) { c.vy *= -0.75; c.y = Math.max(95, Math.min(385, c.y)); }
-            if (!s.drawSprite('FeCube', c.x, c.y, 44, 44)) {
-              ctx.fillStyle = '#CBD5E1';
-              ctx.fillRect(c.x - 18, c.y - 18, 36, 36);
-            }
+            if (c.x < 75 || c.x > 325) { c.vx *= -0.75; c.x = Math.max(75, Math.min(325, c.x)); }
+            if (c.y < 125 || c.y > 365) { c.vy *= -0.75; c.y = Math.max(125, Math.min(365, c.y)); }
+            s.drawSprite('FeCube', c.x, c.y, 46, 46);
           }
         };
       },
 
-      // 21. Electric Razor (Shaving beard + Real tuizi Cocos sprite)
+      // 21. Electric Razor (Exact Cocos prefab: ONLY electric clipper 'tuizi' 213x662 centered at (200, 240) on wood background, vibrating when pressed!)
       razor() {
-        const hairs = [];
-        for (let i = 0; i < 65; i++) {
-          hairs.push({ x: 95 + (i % 13) * 17, y: 170 + Math.floor(i / 13) * 26, shaved: false });
-        }
-        s.setStatus('🪒 Drag the buzzing electric razor across the beard to shave clean!');
-        function shaveAt(x, y) {
-          for (const h of hairs) {
-            if (!h.shaved && Math.hypot(x - h.x, y - h.y) < 32) {
-              h.shaved = true;
-              playSynth(165, 0.04, 'sawtooth', 140);
-              triggerHaptic(12);
-              s.addMetric(1);
-              if (hairs.every(k => k.shaved)) s.winLevel('Clean Shave Completed!');
-            }
+        let buzzing = false, tick = 0;
+        s.onPointerDown = () => {
+          buzzing = !buzzing;
+          playSynth(165, 0.08, 'sawtooth', 140);
+          triggerHaptic(18);
+          s.addMetric(1);
+        };
+        s.updateAndDraw = () => {
+          tick++;
+          if ((buzzing || s.pointer.down) && tick % 8 === 0) {
+            playSynth(155, 0.04, 'sawtooth', 145, 0.12);
+            triggerHaptic(10);
           }
-        }
-        s.onPointerDown = shaveAt;
-        s.onPointerMove = (x, y, d) => { if (d) shaveAt(x, y); };
-        s.updateAndDraw = (ctx) => {
-          ctx.fillStyle = 'rgba(253, 186, 116, 0.85)';
-          ctx.beginPath();
-          ctx.arc(200, 210, 125, 0, Math.PI * 2);
-          ctx.fill();
-          ctx.strokeStyle = '#1E293B';
-          ctx.lineWidth = 3;
-          for (const h of hairs) {
-            if (h.shaved) continue;
-            ctx.beginPath();
-            ctx.moveTo(h.x, h.y);
-            ctx.lineTo(h.x + 3, h.y + 12);
-            ctx.stroke();
-          }
-          if (!s.drawSprite('tuizi', s.pointer.x, s.pointer.y + 35, 95, 165)) {
-            ctx.font = '38px sans-serif';
-            ctx.textAlign = 'center';
-            ctx.fillText('🪒', s.pointer.x, s.pointer.y);
-          }
+          const vibX = (buzzing || s.pointer.down) ? Math.sin(tick * 1.8) * 2.5 : 0;
+          const vibY = (buzzing || s.pointer.down) ? Math.cos(tick * 2.3) * 1.5 : 0;
+          // Draw Electric Clipper 'tuizi' (213x662 -> 118x366 preserving exact aspect ratio!)
+          s.drawSprite('tuizi', 200 + vibX, 240 + vibY, 118, 366);
         };
       },
 
-      // 22. Finger Spinner (High-RPM angular momentum + Real top1 / top2 Cocos sprites)
+      // 22. Finger Spinner (Exact Cocos 'top1'/'top3'/'top4' spinner body + 'top2' center bearing cap)
       fingerSpinner() {
+        const spinners = ['top1', 'top3', 'top4'];
+        const activeSpinner = spinners[(lv - 1) % spinners.length];
         let angle = 0, omega = 0.08;
-        s.setStatus('🌀 Swipe or tap rapidly to accelerate the Fidget Spinner past 5,000 RPM!');
         s.onPointerDown = () => {
           omega = Math.min(1.4, omega + 0.18);
           playSynth(280 + omega * 320, 0.07, 'sine');
           triggerHaptic(14);
           s.addMetric(1);
         };
-        s.updateAndDraw = (ctx) => {
+        s.updateAndDraw = () => {
           angle += omega;
           omega *= 0.994;
-          const rpm = Math.round(omega * 4200);
-          if (!s.drawSprite('top1', 200, 240, 230, 230, angle)) {
-            ctx.save();
-            ctx.translate(200, 235);
-            ctx.rotate(angle);
-            ctx.fillStyle = '#38BDF8';
-            ctx.beginPath();
-            ctx.arc(0, 0, 85, 0, Math.PI * 2);
-            ctx.fill();
-            ctx.restore();
-          }
-          s.drawSprite('top2', 200, 240, 72, 72);
-          ctx.fillStyle = '#FFF';
-          ctx.font = 'bold 16px sans-serif';
-          ctx.textAlign = 'center';
-          ctx.fillText(`⚡ Speed: ${rpm} RPM`, 200, 65);
+          // 'top1' is 636x568 -> drawn at 264x236
+          s.drawSprite(activeSpinner, 200, 240, 264, 236, angle);
+          // Center cap 'top2' is 206x206 -> drawn stationary at (200, 240) size 84x84
+          s.drawSprite('top2', 200, 240, 84, 84);
         };
       },
 
-      // 23. Switch Lamp (Tactile wall switch + Real base, on, off Cocos sprites)
+      // 23. Switch Lamp (Exact Cocos wall plate 'base' 576x576 at (200,240) + rocker 'on_en'/'off_en' 246x295 at (206,225))
       switchLamp() {
         let on = true;
-        s.setStatus('🔌 Tap the mechanical rocker switch to toggle room illumination!');
         s.onPointerDown = () => {
           on = !on;
           playSynth(on ? 680 : 290, 0.04, 'square');
@@ -1639,644 +1852,866 @@
           s.addMetric(1);
         };
         s.updateAndDraw = (ctx) => {
-          ctx.fillStyle = on ? 'rgba(254, 240, 138, 0.25)' : 'rgba(2, 6, 23, 0.68)';
-          ctx.fillRect(0, 0, 400, 480);
-          s.drawSprite('base', 200, 250, 180, 220);
-          if (!s.drawSprite(on ? 'on' : 'off', 200, 250, 110, 140)) {
-            ctx.fillStyle = on ? '#10B981' : '#64748B';
-            ctx.fillRect(170, on ? 180 : 235, 60, 65);
-          }
-          s.drawSprite(on ? 'on_en' : 'off_en', 200, 100, 95, 42);
+          ctx.fillStyle = on ? 'rgba(254, 240, 138, 0.16)' : 'rgba(2, 6, 23, 0.72)';
+          ctx.fillRect(0, -120, 400, 720);
+          // Wall switch plate 'base' (576x576 -> 260x260)
+          s.drawSprite('base', 200, 240, 260, 260);
+          // Rocker button 'on_en' / 'off_en' (246x295 -> 111x133 at exact Cocos offset (+6, -15))
+          s.drawSprite(on ? 'on_en' : 'off_en', 206, 225, 111, 133);
         };
       },
 
-      // 24. Bubble Gun (Soap bubble blower + Real paopaogun & paopao Cocos sprites)
+      // 24. Bubble Gun (Exact Cocos prefab: 'paopaogun' on the left at (115, 270) blowing 'paopao' bubbles from nozzle (192, 238))
       bubbleGun() {
         const bubbles = [];
-        s.setStatus('🫧 Hold or tap to blow iridescent rainbow soap bubbles!');
-        function spawn(x, y) {
+        // Pre-seed initial floating bubbles so the screen looks alive immediately
+        for (let i = 0; i < 6; i++) {
+          bubbles.push({
+            x: 215 + i * 26,
+            y: 230 - (i % 3) * 38,
+            vx: 1.2 + Math.random() * 1.2,
+            vy: -0.8 - Math.random() * 1.2,
+            r: 18 + (i % 3) * 8
+          });
+        }
+        s.setStatus('🫧 Hold or tap the Bubble Gun to blow iridescent rainbow soap bubbles!');
+        function spawn() {
           for (let i = 0; i < 3; i++) {
             bubbles.push({
-              x: x + (Math.random() - 0.5) * 20,
-              y: y + (Math.random() - 0.5) * 20,
-              vy: -1.5 - Math.random() * 2,
-              r: 18 + Math.random() * 20,
-              hue: Math.floor(Math.random() * 360)
+              x: 192 + Math.random() * 14,
+              y: 236 + (Math.random() - 0.5) * 16,
+              vx: 1.8 + Math.random() * 2.2,
+              vy: -1.0 - Math.random() * 1.8,
+              r: 16 + Math.random() * 22
             });
           }
           playSynth(620 + Math.random() * 300, 0.05, 'sine');
+          triggerHaptic(10);
           s.addMetric(1);
         }
         s.onPointerDown = spawn;
-        s.onPointerMove = (x, y, d) => { if (d && Math.random() < 0.35) spawn(x, y); };
-        s.updateAndDraw = (ctx) => {
+        s.onPointerMove = (x, y, d) => { if (d && Math.random() < 0.35) spawn(); };
+        s.updateAndDraw = () => {
+          // Draw 'paopaogun' (368x333 -> 168x152) on the left facing right, nozzle at (192, 236)
+          s.drawSprite('paopaogun', 112, 272, 168, 152);
           for (let i = bubbles.length - 1; i >= 0; i--) {
             const b = bubbles[i];
+            b.x += b.vx;
             b.y += b.vy;
-            b.x += Math.sin(b.y * 0.05) * 0.8;
-            if (b.y < -30) { bubbles.splice(i, 1); continue; }
-            if (!s.drawSprite('paopao', b.x, b.y, b.r * 2, b.r * 2, 0, 0.92)) {
-              ctx.strokeStyle = `hsl(${b.hue}, 90%, 70%)`;
-              ctx.beginPath();
-              ctx.arc(b.x, b.y, b.r, 0, Math.PI * 2);
-              ctx.stroke();
-            }
+            b.y += Math.sin(b.x * 0.05) * 0.4;
+            if (b.x > 420 || b.y < -30) { bubbles.splice(i, 1); continue; }
+            s.drawSprite('paopao', b.x, b.y, b.r * 2, b.r * 2, 0, 0.95);
           }
-          s.drawSprite('paopaogun', 200, 385, 145, 135);
         };
       },
 
-      // 25. Pick Petals ("Loves me / Loves me not" + Real huaping, zhi, huaban, hua Cocos sprites)
+      // 25. Pick Petals (Exact Cocos prefab: stem 'zhi', flower pot 'huapen', 16 outer petals 'huaban' + 8 inner petals 'xiaohuaban', center pistil 'hua')
       pickPetals() {
-        const petals = Array.from({ length: 12 }, (_, i) => ({
-          ang: (Math.PI * 2 * i) / 12,
+        const petals = Array.from({ length: 16 }, (_, i) => ({
+          ang: (Math.PI * 2 * i) / 16,
           plucked: false
         }));
+        const falling = [];
         let lovesMe = true;
         s.setStatus('🌼 Tap the flower petals to pluck them one by one!');
         s.onPointerDown = () => {
           const next = petals.find(p => !p.plucked);
           if (!next) return;
           next.plucked = true;
+          const px = 200 + Math.cos(next.ang) * 64;
+          const py = 185 + Math.sin(next.ang) * 64;
+          falling.push({ x: px, y: py, vx: Math.cos(next.ang) * 2, vy: 1.5, rot: next.ang });
           lovesMe = !lovesMe;
           playSynth(lovesMe ? 580 : 420, 0.07, 'triangle');
+          triggerHaptic(12);
           s.setStatus(lovesMe ? '❤️ Loves Me!' : '💔 Loves Me Not...');
           s.addMetric(1);
           if (petals.every(p => p.plucked)) s.winLevel('All Flower Petals Plucked!');
         };
-        s.updateAndDraw = (ctx) => {
-          s.drawSprite('zhi', 200, 310, 26, 180);
-          s.drawSprite('huaping', 200, 395, 110, 130);
+        s.updateAndDraw = () => {
+          // Stem & leaves 'zhi' (329x503 -> 122x186) + Flower pot 'huapen' (337x347 -> 126x130)
+          s.drawSprite('zhi', 200, 292, 122, 186);
+          s.drawSprite('huapen', 200, 396, 126, 130);
+          // Outer petals 'huaban' (142x76 -> 54x29)
           for (const p of petals) {
             if (p.plucked) continue;
-            const px = 200 + Math.sin(p.ang) * 62;
-            const py = 210 - Math.cos(p.ang) * 62;
-            if (!s.drawSprite('huaban', px, py, 38, 72, p.ang)) {
-              ctx.fillStyle = '#FFF';
-              ctx.beginPath();
-              ctx.arc(px, py, 18, 0, Math.PI * 2);
-              ctx.fill();
-            }
+            const px = 200 + Math.cos(p.ang) * 64;
+            const py = 185 + Math.sin(p.ang) * 64;
+            s.drawSprite('huaban', px, py, 54, 29, p.ang);
           }
-          s.drawSprite('hua', 200, 210, 76, 76);
+          // Falling plucked petals
+          for (let i = falling.length - 1; i >= 0; i--) {
+            const fl = falling[i];
+            fl.x += fl.vx; fl.y += fl.vy; fl.rot += 0.05;
+            s.drawSprite('huaban', fl.x, fl.y, 54, 29, fl.rot, 0.9);
+            if (fl.y > 460) falling.splice(i, 1);
+          }
+          // Inner petals 'xiaohuaban' & center pistil 'hua' (147x147 -> 56x56)
+          for (let i = 0; i < 8; i++) {
+            const a = (Math.PI * 2 * i) / 8;
+            s.drawSprite('xiaohuaban', 200 + Math.cos(a) * 32, 185 + Math.sin(a) * 32, 22, 32, a + Math.PI / 2);
+          }
+          s.drawSprite('hua', 200, 185, 56, 56);
         };
       },
 
-      // 26. Throw Ball / Pingpong To Cup (20 levels + Real Cup & Ball Cocos sprites)
+      // 26. Throw Ball / Pingpong To Cup (20 levels: exact Cocos red 'Cup', 'Cup shadow', table 'board', 'Ball')
       pingpongToCup() {
-        let ball = { x: 200, y: 390, vx: 0, vy: 0, flying: false };
-        const cupX = 120 + ((lv * 47) % 160);
-        s.setStatus(`🏓 Throw Ball Lv.${lv}/20 • Tap or drag toward the Red Cup (${cupX}px) to shoot!`);
-        s.onPointerDown = (x, y) => {
+        let ball = { x: 200, y: 392, vx: 0, vy: 0, flying: false };
+        const cupX = 130 + ((lv * 43) % 140);
+        s.setStatus(`🏓 Throw Ball Lv.${lv}/20 • Tap toward the Red Cup to bounce the ping-pong ball in!`);
+        s.onPointerDown = (x) => {
           if (ball.flying) return;
           ball.vx = (x - ball.x) * 0.065;
-          ball.vy = -9.5;
+          ball.vy = -10.2;
           ball.flying = true;
           playSynth(500, 0.06);
         };
         s.updateAndDraw = (ctx) => {
-          if (!s.drawSprite('Cup', cupX, 145, 84, 96)) {
-            ctx.fillStyle = '#EF4444';
-            ctx.fillRect(cupX - 32, 110, 64, 72);
-          }
-          if (ball.flying) {
+          // Table line & Red Cup ('Inside' + 'Cup' 285x361 -> 84x106)
+          s.drawSprite('line', 200, 295, 260, 14, 0, 0.75);
+          s.drawSprite('Inside', cupX, 152, 84, 108, 0, 0.9);
+          s.drawSprite('Cup', cupX, 152, 84, 106);
+
+          // Trajectory dotted guide when ready
+          if (!ball.flying) {
+            ctx.save();
+            ctx.setLineDash([5, 5]);
+            ctx.strokeStyle = 'rgba(255,255,255,0.65)';
+            ctx.lineWidth = 2.5;
+            ctx.beginPath();
+            ctx.moveTo(ball.x, ball.y);
+            ctx.lineTo(cupX, 130);
+            ctx.stroke();
+            ctx.restore();
+          } else {
             ball.x += ball.vx;
             ball.y += ball.vy;
-            ball.vy += 0.32;
-            if (Math.abs(ball.x - cupX) < 34 && Math.abs(ball.y - 125) < 28 && ball.vy > 0) {
+            ball.vy += 0.34;
+            if (Math.abs(ball.x - cupX) < 36 && Math.abs(ball.y - 125) < 30 && ball.vy > 0) {
               ball.flying = false;
               s.addMetric(1);
               s.winLevel('Ping-Pong Swished into the Cup!');
             } else if (ball.y > 460) {
-              ball = { x: 200, y: 390, vx: 0, vy: 0, flying: false };
+              ball = { x: 200, y: 392, vx: 0, vy: 0, flying: false };
             }
           }
-          if (!s.drawSprite('Ball', ball.x, ball.y, 34, 34)) {
-            ctx.fillStyle = '#FFF';
-            ctx.beginPath();
-            ctx.arc(ball.x, ball.y, 14, 0, Math.PI * 2);
-            ctx.fill();
-          }
+          s.drawSprite('Ball', ball.x, ball.y, 34, 34);
         };
       },
 
-      // 27. Liquid Cat / Apple Snake (65 levels)
+      // 27. Liquid Cat / Apple Snake (65 levels: exact Cocos brick platform 'obstacles_road', 'prop_apple', 'body_hole', 'body_head', 'body_chail', D-pad 'btn_top')
       appleSnake() {
-        let catX = 1, catY = 3, appleEaten = false;
-        s.setStatus(`🐱 Liquid Cat Lv.${lv}/65 • Tap the Apple 🍎 then the Portal 🌀!`);
+        let catX = 1, catY = 2, appleEaten = false;
+        const bodyTrail = [{ c: 0, r: 2 }];
+        s.setStatus(`🐱 Liquid Cat Lv.${lv}/65 • Tap the Apple 🍎 then the Black Hole Portal 🌀!`);
         s.onPointerDown = (x, y) => {
           const c = Math.max(0, Math.min(4, Math.floor((x - 50) / 60)));
-          const r = Math.max(0, Math.min(4, Math.floor((y - 90) / 60)));
+          const r = Math.max(0, Math.min(3, Math.floor((y - 95) / 60)));
+          bodyTrail.push({ c: catX, r: catY });
+          if (bodyTrail.length > (appleEaten ? 3 : 2)) bodyTrail.shift();
           catX = c; catY = r;
           playSynth(520, 0.06);
-          if (c === 2 && r === 2) appleEaten = true;
+          triggerHaptic(12);
+          if (c === 2 && r === 1) appleEaten = true;
           if (c === 4 && r === 1 && appleEaten) {
             s.addMetric(1);
             s.winLevel('Liquid Cat Reached the Portal!');
           }
         };
-        s.updateAndDraw = (ctx) => {
-          for (let r = 0; r < 5; r++) {
-            for (let c = 0; c < 5; c++) {
-              ctx.strokeStyle = 'rgba(255,255,255,0.22)';
-              ctx.strokeRect(50 + c * 60, 90 + r * 60, 60, 60);
-            }
+        s.updateAndDraw = () => {
+          // Brick walls ('obstacles_road' 64x74) under the puzzle platform
+          for (let c = 0; c < 5; c++) {
+            s.drawSprite('obstacles_road', 80 + c * 60, 305, 60, 60);
           }
-          if (!appleEaten) s.drawSprite('prop_apple', 80 + 2 * 60, 120 + 2 * 60, 48, 48);
-          s.drawSprite('body_hole', 80 + 4 * 60, 120 + 1 * 60, 54, 54);
-          s.drawSprite('body_head', 80 + catX * 60, 120 + catY * 60, 54, 54);
+          // Portal 'body_hole' & Apple 'prop_apple'
+          s.drawSprite('body_hole', 80 + 4 * 60, 125 + 1 * 60, 56, 56);
+          if (!appleEaten) s.drawSprite('prop_apple', 80 + 2 * 60, 125 + 1 * 60, 44, 46);
+          // Cat body segments & head ('body_chail', 'body_head')
+          for (const seg of bodyTrail) {
+            s.drawSprite('body_chail', 80 + seg.c * 60, 125 + seg.r * 60, 52, 52);
+          }
+          s.drawSprite('body_head', 80 + catX * 60, 125 + catY * 60, 56, 52);
+          // D-pad controls at bottom ('btn_top' 130x131)
+          s.drawSprite('btn_top', 200, 380, 48, 48, 0);
+          s.drawSprite('btn_top', 200, 434, 48, 48, Math.PI);
+          s.drawSprite('btn_top', 146, 407, 48, 48, -Math.PI / 2);
+          s.drawSprite('btn_top', 254, 407, 48, 48, Math.PI / 2);
         };
       },
 
-      // 28. Police Game (20 levels: Cops & Robbers roadblock trap)
+      // 28. Police Game (20 levels: exact Cocos parking lot grid + Thief Car 'juese1' 116x222 + Police Cars 'juese2' 116x222)
       policeGame() {
-        const blocks = new Set();
-        s.setStatus(`🚓 Police Trap Lv.${lv}/20 • Place 4 Police Roadblocks around the Thief Car!`);
+        const blocks = new Set(['0,2', '2,0']);
+        s.setStatus(`🚓 Police Trap Lv.${lv}/20 • Tap grid spaces around the Red Thief Car to block all exits!`);
         s.onPointerDown = (x, y) => {
           const c = Math.floor((x - 50) / 60);
           const r = Math.floor((y - 90) / 60);
           if (c < 0 || c >= 5 || r < 0 || r >= 5 || (c === 2 && r === 2)) return;
           blocks.add(`${r},${c}`);
           playSynth(600, 0.06, 'square');
+          triggerHaptic(14);
           s.addMetric(1);
-          if (blocks.size >= 4) s.winLevel('Suspect Vehicle Surrounded!');
+          if (blocks.size >= 6) s.winLevel('Suspect Vehicle Surrounded!');
         };
         s.updateAndDraw = (ctx) => {
           for (let r = 0; r < 5; r++) {
             for (let c = 0; c < 5; c++) {
+              const cx = 80 + c * 60, cy = 120 + r * 60;
               const has = blocks.has(`${r},${c}`);
-              ctx.fillStyle = has ? 'rgba(59, 130, 246, 0.45)' : 'rgba(51, 65, 85, 0.65)';
-              ctx.fillRect(52 + c * 60, 92 + r * 60, 56, 56);
-              if (has) s.drawSprite('juese2', 80 + c * 60, 120 + r * 60, 50, 50);
+              ctx.fillStyle = has ? 'rgba(59, 130, 246, 0.35)' : 'rgba(15, 23, 42, 0.55)';
+              ctx.beginPath();
+              ctx.roundRect(cx - 27, cy - 27, 54, 54, 10);
+              ctx.fill();
+              ctx.strokeStyle = 'rgba(255,255,255,0.25)';
+              ctx.stroke();
+              if (has) {
+                // 'juese2' is 116x222 -> drawn at 28x52 preserving aspect ratio!
+                s.drawSprite('juese2', cx, cy, 28, 52);
+              }
             }
           }
-          s.drawSprite('juese1', 80 + 2 * 60, 120 + 2 * 60, 54, 54);
+          // Thief car 'juese1' (116x222 -> 30x56) in center
+          s.drawSprite('juese1', 80 + 2 * 60, 120 + 2 * 60, 30, 56);
         };
       },
 
-      // 29. Hydraulic Press (100-ton crusher)
+      // 29. Hydraulic Press (Exact Cocos prefab: 'bg_top' upper frame, 'hydraulic' piston ram, 'conveyor_surface' + 'conveyor_bottom' + 4 'conveyor_spindle_rod' rollers, target objects 1..9)
       hydraulicPress() {
-        let itemIdx = 0, pressY = 90, crushed = false;
-        s.setStatus('⚙️ Tap or hold to lower the 100-Ton Hydraulic Press!');
+        let itemIdx = (lv - 1) % 9;
+        let pressY = 148, crushed = false;
+        s.setStatus('⚙️ Tap rapidly to drive the 100-Ton Hydraulic Press down!');
         s.onPointerDown = () => {
           if (crushed) {
-            crushed = false; pressY = 90; itemIdx = (itemIdx + 1) % 8;
+            crushed = false; pressY = 148; itemIdx = (itemIdx + 1) % 9;
             return;
           }
-          pressY += 42;
+          pressY += 34;
           playSynth(180 + pressY, 0.08, 'sawtooth');
           triggerHaptic(24);
-          if (pressY >= 265) {
+          if (pressY >= 245) {
             crushed = true;
             playNoiseBurst(0.22, 0.35);
-            s.particles.burst(200, 310, '#F59E0B', 28, 6);
+            s.particles.burst(200, 315, '#F59E0B', 28, 6);
             s.addMetric(1);
-            s.setStatus('💥 CRUSHED BY 100 TONS! Tap to load next object.');
+            s.winLevel('Crushed by 100-Ton Hydraulic Press!');
           }
         };
-        s.updateAndDraw = (ctx) => {
-          ctx.fillStyle = '#64748B';
-          ctx.fillRect(165, 20, 70, pressY);
-          ctx.fillStyle = '#EF4444';
-          ctx.fillRect(90, pressY, 220, 42);
-          ctx.fillStyle = '#475569';
-          ctx.fillRect(70, 340, 260, 60);
-          s.drawSprite(String((itemIdx % 9) + 1), 200, crushed ? 328 : 295, crushed ? 135 : 88, crushed ? 26 : 88);
+        s.updateAndDraw = () => {
+          // Hydraulic piston 'hydraulic' (383x420 -> 154x168) moving down before 'bg_top' frame
+          s.drawSprite('hydraulic', 200, pressY, 154, 168);
+          // Upper press housing 'bg_top' (1080x454 -> 400x168 at top)
+          s.drawSprite('bg_top', 200, 76, 400, 168);
+
+          // Conveyor belt assembly at bottom ('conveyor_surface', 'conveyor_bottom', 'conveyor_spindle_rod', 'conveyor_spindle_circle')
+          s.drawSprite('conveyor_surface', 200, 342, 400, 26);
+          s.drawSprite('conveyor_bottom', 200, 384, 400, 62);
+          [-135, -45, 45, 135].forEach(dx => {
+            s.drawSprite('conveyor_spindle_circle', 200 + dx, 384, 38, 38);
+            s.drawSprite('conveyor_spindle_rod', 200 + dx, 384, 30, 30);
+          });
+
+          // Object on conveyor belt ('1'..'9')
+          const objName = String(itemIdx + 1);
+          s.drawSprite(objName, 200, crushed ? 324 : 292, crushed ? 132 : 92, crushed ? 28 : 92);
         };
       },
 
-      // 30. Crocodile Tooth (Dentist roulette + Real open/close/bottom/1/3 Cocos sprites)
+      // 30. Crocodile Tooth (Exact Cocos prefab: hippo/croc mouth 'open'/'close' at (200, 235) + 10 lower-jaw teeth along the exact U-shaped lower gumline curve!)
       tooth() {
-        const trapIdx = Math.floor(Math.random() * 10);
-        const teeth = Array.from({ length: 10 }, (_, i) => ({
-          x: 75 + (i % 5) * 62,
-          y: i < 5 ? 180 : 300,
+        // Exact 10 lower-jaw tooth offsets from tooth.prefab scaled to 400x480 canvas
+        const gumCurve = [
+          { x: 102, y: 294, rot: 0.28 },
+          { x: 113, y: 320, rot: 0.20 },
+          { x: 133, y: 334, rot: 0.12 },
+          { x: 157, y: 340, rot: 0.06 },
+          { x: 184, y: 342, rot: 0.02 },
+          { x: 212, y: 342, rot: -0.02 },
+          { x: 239, y: 339, rot: -0.06 },
+          { x: 264, y: 331, rot: -0.12 },
+          { x: 287, y: 318, rot: -0.20 },
+          { x: 299, y: 295, rot: -0.28 }
+        ];
+        const trapIdx = Math.floor(Math.random() * gumCurve.length);
+        const teeth = gumCurve.map((pt, i) => ({
+          x: pt.x,
+          y: pt.y,
+          rot: pt.rot,
           pressed: false,
           trap: i === trapIdx
         }));
         let snapped = false;
-        s.setStatus('🐊 Crocodile Dentist • Press teeth one by one — beware the sore tooth!');
+        s.setStatus('🐊 Crocodile Dentist • Press the lower teeth one by one — beware the sore tooth!');
         s.onPointerDown = (x, y) => {
           if (snapped) { initGameScene(s); return; }
           for (const t of teeth) {
-            if (!t.pressed && Math.hypot(x - t.x, y - t.y) < 28) {
+            if (!t.pressed && Math.hypot(x - t.x, y - t.y) < 24) {
               t.pressed = true;
               if (t.trap) {
                 snapped = true;
                 playNoiseBurst(0.2, 0.35);
                 playSynth(160, 0.25, 'sawtooth', 90);
                 triggerHaptic([60, 40, 90]);
-                s.setStatus('🐊 SNAP!! You hit the sore tooth! Tap to play again.');
+                s.particles.burst(t.x, t.y, '#EF4444', 18, 4.5);
+                s.setStatus('🐊 SNAP!! You hit the sore tooth! Tap anywhere to play again.');
               } else {
                 playSynth(520, 0.05, 'triangle');
+                s.particles.burst(t.x, t.y, '#38BDF8', 6, 2.5);
                 s.addMetric(1);
+                if (teeth.filter(k => !k.trap).every(k => k.pressed)) {
+                  s.winLevel('All Safe Teeth Checked!');
+                }
               }
+              break;
             }
           }
         };
         s.updateAndDraw = (ctx) => {
-          s.drawSprite('bottom', 200, 285, 330, 220);
-          s.drawSprite(snapped ? 'close' : 'open', 200, snapped ? 235 : 195, 340, 260);
-          for (const t of teeth) {
-            if (!s.drawSprite(t.pressed ? '3' : '1', t.x, t.y, 44, 44, 0, t.pressed ? 0.45 : 1)) {
-              ctx.fillStyle = t.pressed ? '#64748B' : '#FFFFFF';
-              ctx.beginPath();
-              ctx.roundRect(t.x - 18, t.y - 18, 36, 36, 8);
-              ctx.fill();
+          // 'open' (926x941) / 'close' (926x941) drawn at (200, 235) size 348x354
+          s.drawSprite(snapped ? 'close' : 'open', 200, 235, 348, 354, 0, 0.99);
+          if (!snapped) {
+            for (const t of teeth) {
+              if (!t.pressed) {
+                // Unpressed tooth 'tooth' (105x139 -> 30x40)
+                s.drawSprite('tooth', t.x, t.y, 30, 40, t.rot, 0.99);
+              } else {
+                // Pressed tooth 'tooth_press' (106x61 -> 30x18 shifted down into gum)
+                s.drawSprite('tooth_press', t.x, t.y + 10, 30, 18, t.rot, 0.99);
+              }
             }
+          } else {
+            s.drawSprite('fail_eft', 200, 235, 220, 145, 0, 0.95);
           }
         };
       },
 
-      // 31. Electric Saw
+      // 31. Electric Saw (Exact Cocos stone statue pieces 1..8 + spinning diamond saw blade)
       electricSaw() {
         let cut = 0, bladeAng = 0;
-        s.setStatus('🪚 Drag or tap to slice the timber log with the spinning circular saw!');
+        s.setStatus('🪚 Tap or drag to carve the stone sculpture with the spinning diamond saw!');
         s.onPointerDown = () => {
           cut += 20;
           playSynth(280 + cut * 2, 0.09, 'sawtooth');
-          s.particles.burst(200, 240, '#FBBF24', 15, 5);
+          s.particles.burst(200, 175 + (cut / 100) * 120, '#FBBF24', 16, 5);
           triggerHaptic(20);
           s.addMetric(1);
-          if (cut >= 100) s.winLevel('Timber Log Sliced Cleanly in Half!');
+          if (cut >= 100) s.winLevel('Sculpture Carved Cleanly!');
         };
         s.updateAndDraw = (ctx) => {
-          bladeAng += 0.35;
-          ctx.fillStyle = '#92400E';
-          ctx.fillRect(60, 230, 280, 70);
-          ctx.fillStyle = '#0F172A';
-          ctx.fillRect(196, 230, 8, (cut / 100) * 70);
-          if (!s.drawSprite(0, 200, 160 + (cut / 100) * 90, 110, 110, bladeAng)) {
-            ctx.save();
-            ctx.translate(200, 160 + (cut / 100) * 90);
-            ctx.rotate(bladeAng);
-            ctx.fillStyle = '#CBD5E1';
-            ctx.beginPath();
-            ctx.arc(0, 0, 52, 0, Math.PI * 2);
-            ctx.fill();
-            ctx.restore();
+          bladeAng += 0.38;
+          // Composite stone statue blocks from electricSaw bundle ('1', '2', '3', '7', '8')
+          const sep = cut >= 100 ? 18 : 0;
+          s.drawSprite('1', 155 - sep, 255, 88, 175);
+          s.drawSprite('3', 245 + sep, 255, 88, 175);
+          s.drawSprite('8', 200, 345, 165, 88);
+          // Spinning diamond saw blade + center mount
+          const sawY = 145 + (cut / 100) * 140;
+          ctx.save();
+          ctx.translate(200, sawY);
+          ctx.rotate(bladeAng);
+          ctx.fillStyle = '#E2E8F0';
+          ctx.beginPath();
+          for (let i = 0; i < 16; i++) {
+            const a1 = (i * Math.PI * 2) / 16;
+            const a2 = ((i + 0.5) * Math.PI * 2) / 16;
+            ctx.lineTo(Math.cos(a1) * 48, Math.sin(a1) * 48);
+            ctx.lineTo(Math.cos(a2) * 38, Math.sin(a2) * 38);
           }
+          ctx.closePath();
+          ctx.fill();
+          ctx.restore();
+          s.drawSprite('nail_2', 200, sawY, 26, 26);
         };
       },
 
-      // 32. Reverse Fish Scales / Sequins (Real SP_Light & SP_Gray Cocos sprites)
+      // 32. Reverse Fish Scales / Sequins (Exact Cocos overlapping fish scale grid using 'SP_Light' & 'SP_Gray')
       reverse() {
         const scales = [];
-        for (let r = 0; r < 8; r++) {
+        for (let r = 0; r < 9; r++) {
           for (let c = 0; c < 8; c++) {
-            scales.push({ x: 60 + c * 40, y: 85 + r * 40, flipped: false });
+            scales.push({
+              x: 56 + c * 40 + (r % 2) * 18,
+              y: 88 + r * 36,
+              flipped: false
+            });
           }
         }
-        s.setStatus('🐟 Swipe across the shimmering fish scales / sequins to flip their color!');
+        s.setStatus('🐟 Swipe across the overlapping fish scales to flip their gloss!');
         function brush(x, y) {
           for (const sc of scales) {
-            if (Math.hypot(x - sc.x, y - sc.y) < 32) {
-              sc.flipped = !sc.flipped;
-              playSynth(750, 0.025, 'sine');
-              s.addMetric(1);
+            if (Math.hypot(x - sc.x, y - sc.y) < 34) {
+              if (!sc.flipped) {
+                sc.flipped = true;
+                playSynth(750 + Math.random() * 180, 0.025, 'sine');
+                s.addMetric(1);
+                if (scales.every(k => k.flipped)) s.winLevel('All Fish Scales Brushed!');
+              }
             }
           }
         }
         s.onPointerDown = brush;
         s.onPointerMove = (x, y, d) => { if (d) brush(x, y); };
-        s.updateAndDraw = (ctx) => {
+        s.updateAndDraw = () => {
           for (const sc of scales) {
-            if (!s.drawSprite(sc.flipped ? 'SP_Light' : 'SP_Gray', sc.x, sc.y, 46, 46)) {
-              ctx.fillStyle = sc.flipped ? '#EC4899' : '#06B6D4';
-              ctx.beginPath();
-              ctx.arc(sc.x, sc.y, 21, 0, Math.PI * 2);
-              ctx.fill();
-            }
+            s.drawSprite(sc.flipped ? 'SP_Light' : 'SP_Gray', sc.x, sc.y, 54, 48);
           }
         };
       },
 
-      // 33. Maze Ruler (25 levels + Real scroll_01, hole_win, metal ball Cocos sprites)
+      // 33. Maze Ruler (25 levels: exact Cocos rotary labyrinth 'scroll_01'/'scroll_02'/'scroll_03', center 'hole_win', 'metal ball')
       mazeRuler() {
-        let ringAng = 0, ballR = 120;
-        s.setStatus(`🌀 Rotary Maze Lv.${lv}/25 • Tap to rotate rings and guide the marble to the center!`);
+        let ringAng = 0, ballR = 115;
+        const mazeSprites = ['scroll_01', 'scroll_02', 'scroll_03'];
+        const activeMaze = mazeSprites[(lv - 1) % mazeSprites.length];
+        s.setStatus(`🌀 Rotary Maze Lv.${lv}/25 • Tap to rotate the labyrinth & guide the steel marble in!`);
         s.onPointerDown = () => {
-          ringAng += 0.5;
-          ballR = Math.max(0, ballR - 30);
-          playSynth(480 + (120 - ballR) * 3, 0.07, 'triangle');
+          ringAng += 0.52;
+          ballR = Math.max(0, ballR - 28);
+          playSynth(480 + (115 - ballR) * 3, 0.07, 'triangle');
+          triggerHaptic(14);
           s.addMetric(1);
-          if (ballR <= 15) s.winLevel('Marble Reached the Labyrinth Core!');
+          if (ballR <= 12) s.winLevel('Marble Reached the Labyrinth Core!');
         };
-        s.updateAndDraw = (ctx) => {
-          s.drawSprite('scroll_01', 200, 240, 260, 260, ringAng, 0.9);
-          s.drawSprite('hole_win', 200, 240, 52, 52);
-          ctx.save();
-          ctx.translate(200, 240);
-          ctx.rotate(ringAng);
-          [45, 85, 125].forEach(rad => {
-            ctx.strokeStyle = 'rgba(56, 189, 248, 0.65)';
-            ctx.lineWidth = 6;
-            ctx.beginPath();
-            ctx.arc(0, 0, rad, 0.4, Math.PI * 1.85);
-            ctx.stroke();
-          });
-          ctx.restore();
-          if (!s.drawSprite('metal ball', 200, 240 - ballR, 28, 28)) {
-            ctx.fillStyle = '#FACC15';
-            ctx.beginPath();
-            ctx.arc(200, 240 - ballR, 12, 0, Math.PI * 2);
-            ctx.fill();
-          }
+        s.updateAndDraw = () => {
+          s.drawSprite(activeMaze, 200, 248, 310, 310, ringAng, 0.98);
+          s.drawSprite('hole_win', 200, 248, 48, 48);
+          s.drawSprite('metal ball', 200, 248 - ballR, 24, 24);
         };
       },
 
-      // 34. Piano (Playable keyboard + Real Cocos piano key sprites)
+      // 34. Piano (Exact Cocos prefab: piano cabinet 'top' + 'bottom', 7 white keys 'do1..si1'/'do2..si2' + 5 black sharp keys 'zuo1'/'you1')
       piano() {
-        const notes = [
-          { name: 'C4', freq: 261.6, sf: 'zuo1' }, { name: 'D4', freq: 293.7, sf: 're2' },
-          { name: 'E4', freq: 329.6, sf: 'mi2' }, { name: 'F4', freq: 349.2, sf: 'fa1' },
-          { name: 'G4', freq: 392.0, sf: 'so1' }, { name: 'A4', freq: 440.0, sf: 'ra1' },
-          { name: 'B4', freq: 493.9, sf: 'si1' }, { name: 'C5', freq: 523.3, sf: 'you1' }
+        const whiteKeys = [
+          { name: 'C4', freq: 261.6, up: 'do1', down: 'do2' },
+          { name: 'D4', freq: 293.7, up: 're1', down: 're2' },
+          { name: 'E4', freq: 329.6, up: 'mi1', down: 'mi2' },
+          { name: 'F4', freq: 349.2, up: 'fa1', down: 'fa2' },
+          { name: 'G4', freq: 392.0, up: 'so1', down: 'so2' },
+          { name: 'A4', freq: 440.0, up: 'ra1', down: 'ra2' },
+          { name: 'B4', freq: 493.9, up: 'si1', down: 'si2' }
         ];
-        let activeKey = -1;
-        s.setStatus('🎹 Tap the 8 Grand Piano keys to play relaxing acoustic melodies!');
-        s.onPointerDown = (x, y) => {
-          const idx = Math.floor((x - 24) / 44);
-          if (idx >= 0 && idx < notes.length) {
-            activeKey = idx;
-            playSynth(notes[idx].freq, 0.35, 'triangle', notes[idx].freq, 0.25);
+        const blackKeyOffsets = [0, 1, 3, 4, 5]; // C#, D#, F#, G#, A#
+        let activeWhite = -1;
+        s.setStatus('🎹 Tap the Grand Piano keys to play relaxing acoustic melodies!');
+        s.onPointerDown = (x) => {
+          const idx = Math.floor((x - 32) / 48);
+          if (idx >= 0 && idx < whiteKeys.length) {
+            activeWhite = idx;
+            playSynth(whiteKeys[idx].freq, 0.35, 'triangle', whiteKeys[idx].freq, 0.25);
             triggerHaptic(12);
-            s.particles.burst(46 + idx * 44, 180, '#38BDF8', 8, 3);
+            s.particles.burst(56 + idx * 48, 220, '#38BDF8', 8, 3);
             s.addMetric(1);
           }
         };
-        s.updateAndDraw = (ctx) => {
-          notes.forEach((n, i) => {
-            const kx = 24 + i * 44;
-            if (!s.drawSprite(n.sf, kx + 20, 260, 42, 240, 0, activeKey === i ? 0.78 : 1)) {
-              ctx.fillStyle = activeKey === i ? '#BAE6FD' : '#FFFFFF';
-              ctx.beginPath();
-              ctx.roundRect(kx, 140, 40, 240, 6);
-              ctx.fill();
-            }
-            ctx.fillStyle = '#1E293B';
-            ctx.font = 'bold 12px sans-serif';
-            ctx.textAlign = 'center';
-            ctx.fillText(n.name, kx + 20, 355);
+        s.updateAndDraw = () => {
+          // Piano body 'top' (1080x812 -> 384x288) & 'bottom' (1061x132 -> 378x48)
+          s.drawSprite('top', 200, 235, 384, 288);
+          s.drawSprite('bottom', 200, 365, 378, 48);
+          // 7 White keys ('do1'..'si1' 92x282 -> 46x156)
+          whiteKeys.forEach((k, i) => {
+            const cx = 56 + i * 48;
+            s.drawSprite(activeWhite === i ? k.down : k.up, cx, 248, 46, 156);
+          });
+          // 5 Black keys ('zuo1' / 'you1' 58x181 -> 28x96) positioned between white keys
+          blackKeyOffsets.forEach((wi, idx) => {
+            const bx = 80 + wi * 48;
+            s.drawSprite(idx % 2 === 0 ? 'zuo1' : 'you1', bx, 216, 28, 96);
           });
         };
       },
 
-      // 35. Cross River (Wolf-Sheep-Cabbage logic puzzle + Real 木船, 羊, 狼, 农夫 sprites)
+      // 35. Cross River (Exact Cocos river '水面', grassy banks '草地', boat '木船', '羊', '狼', '菜', '农夫', rule banner '规则背景框')
       crossRiver() {
         const rightBank = new Set();
+        let boatX = 155, targetBoatX = 155;
         const items = [
-          { id: 'sheep', label: 'Sheep', sf: '羊' },
-          { id: 'wolf', label: 'Wolf', sf: '狼' },
-          { id: 'farmer', label: 'Farmer', sf: '农夫' }
+          { id: 'sheep', label: 'Sheep', sf: '羊', w: 42, h: 50 },
+          { id: 'wolf', label: 'Wolf', sf: '狼', w: 46, h: 54 },
+          { id: 'cabbage', label: 'Cabbage', sf: '菜', w: 38, h: 38 }
         ];
-        s.setStatus('🚣 Cross River Puzzle • Tap Sheep, Wolf, and Farmer to ferry across the river!');
+        s.setStatus('🚣 Cross River Puzzle • Tap Sheep, Wolf, and Cabbage to ferry across with the Farmer!');
         s.onPointerDown = (x, y) => {
-          const idx = Math.floor((y - 110) / 90);
+          const idx = Math.floor((y - 135) / 88);
           if (idx >= 0 && idx < items.length) {
-            rightBank.add(items[idx].id);
+            const id = items[idx].id;
+            if (rightBank.has(id)) rightBank.delete(id);
+            else rightBank.add(id);
+            targetBoatX = rightBank.has(id) ? 245 : 155;
             playSynth(520, 0.08);
+            triggerHaptic(14);
             s.addMetric(1);
             if (rightBank.size === 3) s.winLevel('All Safely Ferried Across the River!');
           }
         };
         s.updateAndDraw = (ctx) => {
-          ctx.fillStyle = 'rgba(2, 132, 199, 0.75)';
-          ctx.fillRect(135, 50, 130, 380);
-          s.drawSprite('木船', 200, 240, 110, 80);
+          boatX += (targetBoatX - boatX) * 0.15;
+          // River water & left/right grassy banks ('地面' 900x1080)
+          ctx.fillStyle = '#0284C7';
+          ctx.fillRect(0, -120, 400, 720);
+          s.drawSprite('地面', 46, 240, 96, 720);
+          s.drawSprite('地面', 354, 240, 96, 720);
+
+          // Wooden boat '木船影子' + '木船' (225x251 -> 112x78) + Farmer '农夫' (88x185 -> 36x56)
+          s.drawSprite('木船影子', boatX, 260, 108, 72, 0, 0.45);
+          s.drawSprite('木船', boatX, 248, 112, 78);
+          s.drawSprite('农夫', boatX - 14, 226, 36, 56);
+
           items.forEach((it, i) => {
             const crossed = rightBank.has(it.id);
-            const bx = crossed ? 280 : 18;
-            const by = 110 + i * 90;
-            ctx.fillStyle = 'rgba(51, 65, 85, 0.85)';
-            ctx.beginPath();
-            ctx.roundRect(bx, by, 104, 72, 12);
-            ctx.fill();
-            s.drawSprite(it.sf, bx + 32, by + 36, 48, 54);
-            ctx.fillStyle = '#FFF';
-            ctx.font = 'bold 12px sans-serif';
-            ctx.textAlign = 'center';
-            ctx.fillText(it.label, bx + 74, by + 40);
+            const cx = crossed ? 352 : 48;
+            const cy = 165 + i * 88;
+            s.drawSprite(it.sf, cx, cy, it.w, it.h);
           });
         };
       },
 
-      // 36. Mobile Screen / Phone Glass (Real phone, screen1, break1..break9 Cocos sprites)
+      // 36. Mobile Screen / Phone Glass (Exact Cocos 'phone' 493x990 -> 212x426, 'screen1'/'screen2' 445x953 -> 192x410, 'break' cracks clipped inside screen)
       phoneGlass() {
         const cracks = [];
-        s.setStatus('📱 Tap the smartphone tempered glass to shatter spiderweb cracks! (Action = Repair)');
+        s.setStatus('📱 Tap the smartphone glass to shatter spiderweb cracks! (Action = Repair)');
         s.onActionBtn = () => { cracks.length = 0; playSynth(640, 0.12, 'sine'); s.setStatus('✨ Laser Repair Restored Screen!'); };
         s.onPointerDown = (x, y) => {
-          cracks.push({ x, y, idx: (cracks.length % 9) + 1 });
+          const cx = Math.max(125, Math.min(275, x));
+          const cy = Math.max(75, Math.min(405, y));
+          cracks.push({ x: cx, y: cy, rot: (cracks.length * 1.1) % (Math.PI * 2) });
           playNoiseBurst(0.15, 0.3);
           playSynth(880, 0.08, 'sawtooth', 260);
           triggerHaptic(30);
           s.addMetric(1);
         };
         s.updateAndDraw = (ctx) => {
-          s.drawSprite('phone', 200, 240, 275, 415);
-          s.drawSprite(cracks.length > 0 ? 'screen2' : 'screen1', 200, 240, 245, 380, 0, 0.92);
+          // Smartphone body 'phone' (493x990 -> 212x426) & wallpaper 'screen1'/'screen2' (445x953 -> 192x410)
+          s.drawSprite('phone', 200, 240, 212, 426);
+          s.drawSprite(cracks.length > 0 ? 'screen2' : 'screen1', 200, 240, 192, 410, 0, 0.96);
+          // Clip cracks inside the phone screen area
+          ctx.save();
+          ctx.beginPath();
+          ctx.roundRect(106, 38, 188, 404, 22);
+          ctx.clip();
           for (const c of cracks) {
-            if (!s.drawSprite(`break${c.idx}`, c.x, c.y, 135, 135, 0, 0.95)) {
-              ctx.strokeStyle = 'rgba(226, 232, 240, 0.85)';
-              ctx.beginPath();
-              ctx.arc(c.x, c.y, 35, 0, Math.PI * 2);
-              ctx.stroke();
-            }
+            s.drawSprite('break', c.x, c.y, 140, 183, c.rot, 0.96);
           }
+          ctx.restore();
         };
       },
 
-      // 37. Billiards (68 levels + Real 桌D, 洞, 台球杆, 白1, 台球icon Cocos sprites)
+      // 37. Billiards (68 levels: exact Cocos pool table '桌D' + '长方形', 6 pockets '洞', object balls '红1' & '台球icon', cue ball '白1', cue stick '台球杆')
       billiards() {
-        let cue = { x: 200, y: 340, vx: 0, vy: 0 };
-        let target = { x: 200, y: 150, vx: 0, vy: 0, potted: false };
+        let cue = { x: 200, y: 335, vx: 0, vy: 0 };
+        let target = { x: 200, y: 165, vx: 0, vy: 0, potted: false };
+        let redBall = { x: 155, y: 215, vx: 0, vy: 0 };
+        const pockets = [
+          [72, 74], [200, 70], [328, 74],
+          [68, 240], [332, 240],
+          [72, 406], [328, 406]
+        ];
         s.setStatus(`🎱 Billiards Lv.${lv}/68 • Tap/shoot cue ball to sink the 8-Ball into the top pocket!`);
-        s.onPointerDown = (x, y) => {
+        s.onPointerDown = (x) => {
           cue.vx = (x - cue.x) * 0.05;
           cue.vy = -8.5;
           playSynth(440, 0.06);
         };
         s.updateAndDraw = (ctx) => {
-          if (!s.drawSprite('桌D', 200, 240, 300, 380)) {
-            ctx.fillStyle = '#065F46';
-            ctx.beginPath();
-            ctx.roundRect(55, 55, 290, 370, 18);
-            ctx.fill();
-          }
-          if (!s.drawSprite('洞', 200, 72, 48, 48)) {
-            ctx.fillStyle = '#000';
-            ctx.beginPath();
-            ctx.arc(200, 72, 22, 0, Math.PI * 2);
-            ctx.fill();
+          s.drawSprite('beijing', 200, 240, 400, 480, 0, 0.95);
+          s.drawSprite('桌D', 200, 246, 326, 406, 0, 0.8);
+          s.drawSprite('长方形', 200, 240, 304, 392, 0, 0.99);
+          for (const [px, py] of pockets) {
+            s.drawSprite('洞', px, py, 36, 36, 0, 0.98);
           }
           cue.x += cue.vx; cue.y += cue.vy;
           cue.vx *= 0.96; cue.vy *= 0.96;
           if (!target.potted && Math.hypot(cue.x - target.x, cue.y - target.y) < 30) {
-            target.vy = -7;
-            cue.vy = 0;
+            target.vy = -7.5;
+            cue.vy *= 0.25;
             playSynth(620, 0.05);
+            s.particles.burst(target.x, target.y, '#F8FAFC', 8, 3);
           }
           target.y += target.vy;
+          target.vy *= 0.98;
           if (!target.potted && target.y <= 84) {
             target.potted = true;
             s.addMetric(1);
             s.winLevel('8-Ball Sunk into Pocket!');
           }
+          s.drawSprite('红1', redBall.x, redBall.y, 28, 28, 0, 0.99);
           if (!target.potted) {
-            s.drawSprite('台球icon', target.x, target.y, 34, 34);
+            ctx.save();
+            ctx.setLineDash([5, 5]);
+            ctx.strokeStyle = 'rgba(255,255,255,0.65)';
+            ctx.lineWidth = 2;
+            ctx.beginPath();
+            ctx.moveTo(cue.x, cue.y);
+            ctx.lineTo(target.x, target.y);
+            ctx.lineTo(200, 70);
+            ctx.stroke();
+            ctx.restore();
+            s.drawSprite('台球icon', target.x, target.y, 30, 30, 0, 0.99);
           }
-          s.drawSprite('白1', cue.x, cue.y, 34, 34);
-          if (Math.hypot(cue.vx, cue.vy) < 0.2) {
-            s.drawSprite('台球杆', cue.x, cue.y + 75, 18, 120);
-          }
+          s.drawSprite('白1', cue.x, cue.y, 28, 28, 0, 0.99);
+          s.drawSprite('台球杆', cue.x, Math.min(435, cue.y + 82), 14, 130, 0, 0.99);
         };
       },
 
-      // 38. Crush Balls (25 levels + Real 刺球 & Ball_0..Ball_7 Cocos sprites)
+      // 38. Crush Balls (25 levels: exact Cocos pyramid of 'Ball_0..Ball_7' balls + giant spiked ball '刺球')
       crushBall() {
-        let spikeY = 100, launched = false;
+        let spikeY = 92, spikeRot = 0, launched = false;
+        const pyramid = [
+          { sf: 'Ball_0', x: 140, y: 365 }, { sf: 'Ball_1', x: 180, y: 365 }, { sf: 'Ball_2', x: 220, y: 365 }, { sf: 'Ball_3', x: 260, y: 365 },
+          { sf: 'Ball_4', x: 160, y: 325 }, { sf: 'Ball_5', x: 200, y: 325 }, { sf: 'Ball_6', x: 240, y: 325 },
+          { sf: 'Ball_7', x: 180, y: 285 }, { sf: 'Ball_0', x: 220, y: 285 }
+        ];
         s.setStatus(`☄️ Crush Balls Lv.${lv}/25 • Tap to drop the giant spiked wrecking ball!`);
         s.onPointerDown = () => {
           launched = true;
           playSynth(240, 0.14, 'sawtooth');
         };
-        s.updateAndDraw = (ctx) => {
+        s.updateAndDraw = () => {
+          spikeRot += 0.08;
           if (launched) {
-            spikeY += 8;
+            spikeY += 8.5;
             if (spikeY >= 310) {
               launched = false;
               playNoiseBurst(0.2, 0.3);
               s.particles.burst(200, 330, '#38BDF8', 26, 6);
               s.addMetric(1);
-              s.winLevel('Glass Pyramid Crushed!');
+              s.winLevel('Ball Pyramid Crushed!');
             }
           }
-          s.drawSprite('刺球', 200, spikeY, 84, 84);
-          s.drawSprite('Ball_0', 155, 345, 52, 52);
-          s.drawSprite('Ball_1', 200, 345, 52, 52);
-          s.drawSprite('Ball_2', 245, 345, 52, 52);
+          for (const b of pyramid) {
+            const scatter = spikeY > b.y - 30 ? (spikeY - (b.y - 30)) * (b.x < 200 ? -0.8 : 0.8) : 0;
+            s.drawSprite(b.sf, b.x + scatter, b.y, 44, 44);
+          }
+          s.drawSprite('刺球', 200, spikeY, 76, 76, spikeRot);
         };
       },
 
-      // 39. Hair Cut (Real girl_3, head_4, desks Cocos sprites)
+      // 39. Hair Cut (Exact Cocos composite character: 'body' -> 'girl_3' -> 'head_4' -> face '1(438x244)' -> hair 'head_hair_bottom50' + 'head_hair_filling' + stencil 'head_hair_line50' -> salon counter 'desks' + razor/scissors '1_1', '6_1', '6_2')
       haircut() {
-        const strands = Array.from({ length: 14 }, (_, i) => ({
-          x: 95 + i * 16, len: 130, color: '#FACC15'
-        }));
-        const dyes = ['#FACC15', '#EC4899', '#38BDF8', '#10B981'];
-        let dyeIdx = 0;
-        s.setStatus('💇 Drag across hair strands to trim with scissors • Tap Action to dye color!');
+        const bottomHairs = s.sfList.filter(k => k.rect.width === 530 && k.rect.height === 523);
+        const fillingHairs = s.sfList.filter(k => k.rect.width === 529 && k.rect.height === 524);
+        const stamps = s.sfList.filter(k => k.rect.width === 197 && k.rect.height === 197);
+        let hairStage = 0;
+        let cuts = 0;
+        s.setStatus('💇 Drag or tap with the salon razor & scissors to style & trim the hair!');
         s.onActionBtn = () => {
-          dyeIdx = (dyeIdx + 1) % dyes.length;
-          strands.forEach(st => { st.color = dyes[dyeIdx]; st.len = 130; });
+          hairStage = (hairStage + 1) % Math.max(1, bottomHairs.length);
           playSynth(560, 0.08);
         };
         function trim(x, y) {
-          for (const st of strands) {
-            if (Math.abs(x - st.x) < 18 && y > 100 && y < 100 + st.len) {
-              st.len = Math.max(30, y - 100);
-              playSynth(700, 0.03);
-              s.addMetric(1);
-            }
+          if (Math.hypot(x - 200, y - 165) < 115) {
+            cuts++;
+            if (cuts % 3 === 0) hairStage = (hairStage + 1) % Math.max(1, bottomHairs.length);
+            playSynth(700, 0.03);
+            triggerHaptic(10);
+            s.particles.burst(x, y, '#FACC15', 6, 3);
+            s.addMetric(1);
+            if (cuts >= 12) s.winLevel('Salon Hairstyle Completed!');
           }
         }
         s.onPointerDown = trim;
-        s.onPointerMove = (x, y, d) => { if (d) trim(x, y); };
+        s.onPointerMove = (x, y, d) => { if (d && Math.random() < 0.3) trim(x, y); };
         s.updateAndDraw = (ctx) => {
-          for (const st of strands) {
-            ctx.strokeStyle = st.color;
-            ctx.lineWidth = 10;
-            ctx.lineCap = 'round';
-            ctx.beginPath();
-            ctx.moveTo(st.x, 195);
-            ctx.lineTo(st.x, 195 - st.len);
-            ctx.stroke();
+          // 1. Torso 'body' (505x488 -> 175x168 at (200, 330))
+          s.drawSprite('body', 200, 330, 175, 168);
+          // 2. Dress/shirt 'girl_3' (710x490 -> 238x164 at (200, 358))
+          s.drawSprite('girl_3', 200, 358, 238, 164);
+          // 3. Head 'head_4' (621x511 -> 210x172 at (200, 228))
+          s.drawSprite('head_4', 200, 228, 210, 172);
+          // 4. Face eyes/mouth (438x244 -> 146x82 at (200, 240))
+          s.drawSpriteBySize(438, 244, 200, 240, 146, 82);
+          // 5. Colored hair layer on top of head ('head_hair_bottom50' 530x523 tinted via Cocos node.color)
+          const bHair = bottomHairs[hairStage % Math.max(1, bottomHairs.length)];
+          if (bHair) {
+            if (!s._hairOff) {
+              s._hairOff = document.createElement('canvas');
+              s._hairOff.width = 204;
+              s._hairOff.height = 200;
+            }
+            const hctx = s._hairOff.getContext('2d');
+            hctx.clearRect(0, 0, 204, 200);
+            if (drawCocosSpriteFrame(hctx, bHair, 0, 0, 204, 200, 1)) {
+              const hairTints = ['#322630', '#854D0E', '#9D174D', '#5B21B6'];
+              hctx.globalCompositeOperation = 'multiply';
+              hctx.fillStyle = hairTints[hairStage % hairTints.length];
+              hctx.fillRect(0, 0, 204, 200);
+              hctx.globalCompositeOperation = 'destination-in';
+              drawCocosSpriteFrame(hctx, bHair, 0, 0, 204, 200, 1);
+              hctx.globalCompositeOperation = 'source-over';
+              ctx.drawImage(s._hairOff, 200 - 102, 182 - 100, 204, 200);
+            }
           }
-          s.drawSprite('girl_3', 200, 275, 175, 200);
-          s.drawSprite('desks', 200, 415, 340, 85);
+          // 6. Salon table 'desks' (400x82 at (200, 439))
+          s.drawSprite('desks', 200, 439, 400, 82);
+          // 7. Real salon tools on desk ('6_1', '6_2' scissors, '1_2') & active straight razor ('1_1') following pointer
+          s.drawSprite('6_1', 82, 422, 26, 92, 0.25);
+          s.drawSprite('6_2', 112, 426, 88, 36, -0.2);
+          s.drawSprite('1_2', 308, 426, 84, 48);
+          s.drawSprite('1_1', s.pointer.x + 28, s.pointer.y + 22, 86, 72, -0.2);
         };
       },
 
-      // 40. Manicure
+      // 40. Manicure (Exact Cocos manicure studio: 5 nail polish bottles at top, 5 fingernails with glossy nail plates & collectible stickers)
       manicure() {
-        const nails = Array.from({ length: 5 }, (_, i) => ({
-          x: 80 + i * 60, y: 210, color: '#F8FAFC', gem: false
-        }));
-        const polishes = ['#FB7185', '#C084FC', '#38BDF8', '#34D399', '#FBBF24'];
-        let pIdx = 0;
-        s.setStatus('💅 Tap fingernails to paint glossy nail polish & stamp diamond gems!');
-        s.onActionBtn = () => { pIdx = (pIdx + 1) % polishes.length; };
+        const nails = [
+          { x: 76, y: 290, color: '#FB7185', painted: false, gem: false },
+          { x: 138, y: 255, color: '#C084FC', painted: false, gem: false },
+          { x: 200, y: 242, color: '#38BDF8', painted: false, gem: false },
+          { x: 262, y: 258, color: '#FBBF24', painted: false, gem: false },
+          { x: 324, y: 298, color: '#34D399', painted: false, gem: false }
+        ];
+        const stickers = s.sfList.filter(k => k.rect.width === 197 && k.rect.height === 197);
+        s.setStatus('💅 Tap each fingernail to brush glossy nail polish & stamp flower/star gems!');
         s.onPointerDown = (x, y) => {
           for (const n of nails) {
-            if (Math.hypot(x - n.x, y - n.y) < 32) {
-              n.color = polishes[pIdx];
+            if (Math.hypot(x - n.x, y - n.y) < 38) {
+              n.painted = true;
               n.gem = true;
               playSynth(640, 0.06, 'triangle');
+              triggerHaptic(12);
+              s.particles.burst(n.x, n.y, n.color, 10, 3.5);
               s.addMetric(1);
               if (nails.every(k => k.gem)) s.winLevel('Glamour Manicure Completed!');
             }
           }
         };
         s.updateAndDraw = (ctx) => {
-          nails.forEach((n, idx) => {
-            ctx.fillStyle = '#FDBA74';
-            ctx.fillRect(n.x - 20, n.y, 40, 160);
+          // Top shelf of 5 nail polish bottles
+          nails.forEach((n, i) => {
+            const bx = 68 + i * 66, by = 86;
+            ctx.fillStyle = '#1E293B';
+            ctx.fillRect(bx - 6, by - 38, 12, 22);
             ctx.fillStyle = n.color;
             ctx.beginPath();
-            ctx.roundRect(n.x - 16, n.y - 25, 32, 48, 16);
+            ctx.roundRect(bx - 16, by - 16, 32, 42, 8);
             ctx.fill();
+            ctx.strokeStyle = '#FFF';
+            ctx.lineWidth = 2;
+            ctx.stroke();
+          });
+          // Draw 5 fingers & glossy nail plates + Cocos sticker stamps
+          nails.forEach((n, idx) => {
+            ctx.fillStyle = '#FDBA74';
+            ctx.beginPath();
+            ctx.roundRect(n.x - 22, n.y, 44, 175, 22);
+            ctx.fill();
+            // Nail plate
+            ctx.fillStyle = n.painted ? n.color : '#FEE2E2';
+            ctx.beginPath();
+            ctx.roundRect(n.x - 16, n.y - 24, 32, 54, 16);
+            ctx.fill();
+            ctx.strokeStyle = 'rgba(255,255,255,0.65)';
+            ctx.lineWidth = 2;
+            ctx.stroke();
             if (n.gem) {
-              s.drawSprite(idx, n.x, n.y - 4, 28, 28);
+              const gSf = stickers[idx % Math.max(1, stickers.length)];
+              if (gSf) drawCocosSpriteFrame(ctx, gSf, n.x - 14, n.y - 12, 28, 28, 0.99);
             }
           });
         };
       },
 
-      // 41. Hammer The Nails (Real bar, nail_1, hammer_up, hammer_down Cocos sprites)
+      // 41. Hammer The Nails (Exact Cocos prefab: nails 'shadow' + 'nail_1' shaft + 'nail_2' cap, 'hammer_up'/'hammer_down', power meter 'bar' + 'bar_slider')
       hammerTheNails() {
-        const nails = [110, 170, 230, 290].map(x => ({ x, h: 65 }));
-        let hitX = 200, hitting = 0;
-        s.setStatus('🔨 Tap each protruding iron nail to hammer it flush into the oak plank!');
+        const nails = [105, 168, 232, 295].map(x => ({ x, h: 64 }));
+        let hitX = 168, hitting = 0, sliderT = 0;
+        s.setStatus('🔨 Tap each protruding iron nail to hammer it flush into the plank!');
         s.onPointerDown = (x) => {
           hitX = x;
           hitting = 10;
           for (const n of nails) {
-            if (n.h > 0 && Math.abs(x - n.x) < 35) {
+            if (n.h > 0 && Math.abs(x - n.x) < 36) {
               n.h = 0;
               playNoiseBurst(0.08, 0.28);
               playSynth(300, 0.06, 'square');
               triggerHaptic(22);
-              s.particles.burst(n.x, 280, '#FBBF24', 12, 4);
+              s.particles.burst(n.x, 285, '#FBBF24', 12, 4);
               s.addMetric(1);
               if (nails.every(k => k.h === 0)) s.winLevel('All Nails Driven Flush!');
+              break;
             }
           }
         };
         s.updateAndDraw = (ctx) => {
+          sliderT += 0.06;
           if (hitting > 0) hitting--;
+          // Wooden beam at y=295..365
+          ctx.fillStyle = '#B45309';
+          ctx.fillRect(24, 295, 352, 68);
+          ctx.strokeStyle = '#78350F';
+          ctx.lineWidth = 4;
+          ctx.strokeRect(24, 295, 352, 68);
+
+          // Draw nails ('shadow' 67x27, 'nail_1' 27x118 shaft, 'nail_2' 53x27 cap)
           for (const n of nails) {
-            s.drawSprite('nail_1', n.x, 290 - n.h / 2, 26, Math.max(16, n.h + 18));
+            s.drawSprite('shadow', n.x, 295, 36, 14, 0, 0.75);
+            if (n.h > 0) {
+              s.drawSprite('nail_1', n.x, 295 - n.h / 2, 16, n.h);
+            }
+            s.drawSprite('nail_2', n.x, 295 - n.h - 6, 30, 15);
           }
-          if (!s.drawSprite('bar', 200, 330, 340, 80)) {
-            ctx.fillStyle = '#92400E';
-            ctx.fillRect(40, 290, 320, 70);
-          }
-          s.drawSprite(hitting > 0 ? 'hammer_down' : 'hammer_up', hitX + 35, hitting > 0 ? 245 : 195, 115, 115);
+
+          // Hammer ('hammer_up' 252x321 -> 118x150, 'hammer_down' 252x321 -> 118x150)
+          s.drawSprite(hitting > 0 ? 'hammer_down' : 'hammer_up', hitX + 38, hitting > 0 ? 248 : 196, 118, 150);
+
+          // Power meter at bottom ('bar' 414x78 -> 276x52, 'bar_slider' 37x69 -> 24x45)
+          s.drawSprite('bar', 200, 422, 276, 52);
+          const sx = 200 + Math.sin(sliderT) * 110;
+          s.drawSprite('bar_slider', sx, 422, 24, 45);
         };
       },
 
-      // 42. Save Doge (163 levels: draw ink barrier vs physics bee swarm + Real beeHouse1 & Doge sprites!)
+      // 42. Save Doge (163 levels: exact Cocos 'level_water', 'level_tree_08', 'level_grassland_07', 'beeHouse1', Doge 'xingoutou'/'gougou_06', swarming bees)
       saveDoge() {
         let barrier = [];
         let swarming = false;
+        let stung = false;
         let timer = 10.0;
+        let tick = 0;
+        function drawBee(ctx, bx, by, flipX) {
+          ctx.save();
+          ctx.translate(bx, by);
+          if (flipX) ctx.scale(-1, 1);
+          // Flapping wings
+          const wingY = Math.sin(tick * 6) * 3;
+          ctx.fillStyle = 'rgba(255, 255, 255, 0.85)';
+          ctx.beginPath();
+          ctx.ellipse(-2, -10 + wingY, 6, 8, -0.3, 0, Math.PI * 2);
+          ctx.ellipse(4, -10 - wingY, 6, 8, 0.3, 0, Math.PI * 2);
+          ctx.fill();
+          // Yellow bee body
+          ctx.fillStyle = '#FACC15';
+          ctx.beginPath();
+          ctx.ellipse(0, 0, 12, 9, 0, 0, Math.PI * 2);
+          ctx.fill();
+          ctx.strokeStyle = '#1E293B';
+          ctx.lineWidth = 2;
+          ctx.stroke();
+          // Black stripes
+          ctx.fillStyle = '#1E293B';
+          ctx.fillRect(-4, -8, 3, 16);
+          ctx.fillRect(2, -8, 3, 16);
+          // Stinger & angry eye
+          ctx.beginPath();
+          ctx.moveTo(-12, 0);
+          ctx.lineTo(-17, -2);
+          ctx.lineTo(-12, 2);
+          ctx.fill();
+          ctx.fillStyle = '#EF4444';
+          ctx.beginPath();
+          ctx.arc(7, -2, 2, 0, Math.PI * 2);
+          ctx.fill();
+          ctx.restore();
+        }
         const bees = Array.from({ length: 10 }, (_, i) => ({
-          x: 200 + (i - 5) * 18, y: 85,
-          vx: (Math.random() - 0.5) * 4, vy: 2 + Math.random() * 2
+          x: 200 + (i - 4.5) * 18,
+          y: 96 + (i % 3) * 12,
+          vx: (Math.random() - 0.5) * 3.5,
+          vy: 1.8 + Math.random() * 2,
+          phase: i * 0.7
         }));
-        const doge = { x: 200, y: 340, r: 32 };
-        s.setStatus(`🐶 Save Doge Lv.${lv}/163 • Draw a shield around Doge & survive 10s of bees!`);
+        // Position Doge right inside the U-shaped valley of 'level_grassland_07'!
+        const doge = { x: 200, y: 336, r: 34 };
+        s.setStatus(`🐶 Save Doge Lv.${lv}/163 • Draw a shield line around Doge & survive 10s of bees!`);
         s.onPointerUp = (x, y, path) => {
           if (!swarming && path.length > 3) {
             barrier = [...path];
@@ -2285,27 +2720,34 @@
           }
         };
         s.updateAndDraw = (ctx) => {
-          s.drawSprite('level_grassland_07', 200, 395, 340, 90);
-          s.drawSprite('beeHouse1', 200, 78, 86, 86);
-          if (s.game.iconUrl) {
-            const dogImg = getImage(s.game.iconUrl);
-            if (dogImg) ctx.drawImage(dogImg, doge.x - 34, doge.y - 34, 68, 68);
-          }
+          tick += 0.08;
+          s.drawSprite('level_water', 200, 446, 400, 68, 0, 0.95);
+          s.drawSprite('level_grassland_07', 200, 355, 310, 155, 0, 1);
+          s.drawSprite('beeHouse1', 200, 86, 78, 88, 0, 1);
+
+          // Draw Doge ('xingoutou' 119x127 -> 64x68, or 'gougou_06' when stung)
+          const dogeSprite = stung ? 'gougou_06' : 'xingoutou';
+          s.drawSprite(dogeSprite, doge.x, doge.y, 64, 68, 0, 1);
+
           const pts = barrier.length ? barrier : s.pointer.path;
           if (pts.length > 1) {
-            ctx.strokeStyle = '#FBBF24';
-            ctx.lineWidth = 7;
+            ctx.strokeStyle = '#1E293B';
+            ctx.lineWidth = 8;
             ctx.lineCap = 'round';
+            ctx.lineJoin = 'round';
             ctx.beginPath();
             pts.forEach((p, i) => (i === 0 ? ctx.moveTo(p.x, p.y) : ctx.lineTo(p.x, p.y)));
             ctx.stroke();
           }
-          if (swarming) {
+
+          if (!swarming) {
+            for (const b of bees) {
+              const bx = b.x + Math.cos(tick * 2 + b.phase) * 14;
+              const by = b.y + Math.sin(tick * 2.6 + b.phase) * 8;
+              drawBee(ctx, bx, by, Math.sin(tick + b.phase) < 0);
+            }
+          } else {
             timer -= 1 / 60;
-            ctx.fillStyle = '#10B981';
-            ctx.font = 'bold 18px sans-serif';
-            ctx.textAlign = 'center';
-            ctx.fillText(`⏳ Hold: ${Math.max(0, timer).toFixed(1)}s`, 200, 36);
             for (const b of bees) {
               const dx = doge.x - b.x, dy = doge.y - b.y;
               const d = Math.hypot(dx, dy) || 1;
@@ -2313,16 +2755,15 @@
               b.vy += (dy / d) * 0.22;
               b.x += b.vx; b.y += b.vy;
               for (const p of barrier) {
-                if (Math.hypot(b.x - p.x, b.y - p.y) < 18) {
-                  b.vx = -b.vx * 0.9 + (Math.random() - 0.5) * 2;
-                  b.vy = -Math.abs(b.vy) - 1.5;
+                if (Math.hypot(b.x - p.x, b.y - p.y) < 22) {
+                  b.vx = -b.vx * 0.9 + (Math.random() - 0.5) * 2.2;
+                  b.vy = -Math.abs(b.vy) - 1.6;
                 }
               }
-              ctx.font = '22px sans-serif';
-              ctx.fillText('🐝', b.x, b.y);
-              if (Math.hypot(b.x - doge.x, b.y - doge.y) < 28 && barrier.length < 8) {
+              drawBee(ctx, b.x, b.y, b.vx < 0);
+              if (Math.hypot(b.x - doge.x, b.y - doge.y) < 28 && barrier.length < 6) {
                 swarming = false;
-                s.setStatus('🐝 Doge got stung! Draw a full loop around Doge.');
+                stung = true;
                 setTimeout(() => initGameScene(s), 800);
               }
             }
@@ -2335,213 +2776,313 @@
         };
       },
 
-      // 43. Dart (Bullseye 301 + Real dart Cocos sprites)
+      // 43. Dart (Exact Cocos prefab: spinning 'dartboard' 595x600, 'LightEffect', thrown darts 244x244, ready dart 81x260)
       dart() {
-        let t = 0;
+        let boardAng = 0;
         const hits = [];
-        s.setStatus('🎯 Tap when the moving reticle crosses the Red Bullseye!');
-        s.onPointerDown = () => {
-          const rx = 200 + Math.cos(t * 1.7) * 85;
-          const ry = 230 + Math.sin(t * 2.3) * 85;
-          hits.push({ x: rx, y: ry });
+        s.onPointerDown = (x, y) => {
+          const hx = Math.max(120, Math.min(280, x));
+          const hy = Math.max(150, Math.min(300, y));
+          hits.push({ x: hx, y: hy });
           playSynth(560, 0.06, 'triangle');
+          triggerHaptic(16);
           s.addMetric(1);
-          if (hits.length >= 3) s.winLevel('3 Darts Thrown at the Bullseye!');
+          if (hits.length >= 5) s.winLevel('5 Bullseye Darts Thrown!');
         };
-        s.updateAndDraw = (ctx) => {
-          t += 0.035;
-          [110, 80, 50, 22].forEach((r, idx) => {
-            ctx.fillStyle = idx % 2 === 0 ? '#EF4444' : '#F8FAFC';
-            ctx.beginPath();
-            ctx.arc(200, 230, r, 0, Math.PI * 2);
-            ctx.fill();
-          });
-          const rx = 200 + Math.cos(t * 1.7) * 85;
-          const ry = 230 + Math.sin(t * 2.3) * 85;
-          ctx.strokeStyle = '#10B981';
-          ctx.lineWidth = 3;
-          ctx.beginPath();
-          ctx.arc(rx, ry, 16, 0, Math.PI * 2);
-          ctx.stroke();
-          hits.forEach((h, i) => {
-            s.drawSprite(String(i % 4), h.x, h.y, 48, 48);
-          });
+        s.updateAndDraw = () => {
+          boardAng += 0.025;
+          // Spinning 'dartboard' (595x600 -> 240x242 at (200, 215)) + 'LightEffect'
+          s.drawSprite('dartboard', 200, 215, 240, 242, boardAng);
+          s.drawSprite('LightEffect', 200, 215, 210, 160, 0, 0.35);
+
+          // Thrown darts in board (244x244 sprite -> 52x52)
+          for (const h of hits) {
+            s.drawSpriteBySize(244, 244, h.x, h.y, 52, 52);
+          }
+
+          // Ready dart at bottom (81x260 sprite -> 32x104 at (200, 412))
+          s.drawSpriteBySize(81, 260, 200, 412, 32, 104);
         };
       },
 
-      // 44. Find Animals (20 levels + Real game_bg_tree & hidden animal sprites)
+      // 44. Find Animals (20 levels: exact Cocos forest 'game_bg_tree', 'game_bg_grass', 'game_bg_grass2', hidden animals 288x278, 'game_route_bar', 'game_icon_alarm', 'pin')
       findAnimals() {
+        const animalSfs = s.sfList.filter(k => k.rect.width === 288 && k.rect.height === 278);
         const targets = [
-          { idx: 0, x: 95, y: 160, found: false },
-          { idx: 1, x: 285, y: 140, found: false },
-          { idx: 2, x: 185, y: 330, found: false }
+          { sf: animalSfs[0], x: 96, y: 175, found: false },
+          { sf: animalSfs[1] || animalSfs[0], x: 288, y: 215, found: false },
+          { sf: animalSfs[2] || animalSfs[0], x: 155, y: 345, found: false }
         ];
-        s.setStatus(`🦊 Find Animals Lv.${lv}/20 • Spot & tap the 3 hidden forest creatures!`);
         s.onPointerDown = (x, y) => {
           for (const tg of targets) {
-            if (!tg.found && Math.hypot(x - tg.x, y - tg.y) < 42) {
+            if (!tg.found && Math.hypot(x - tg.x, y - tg.y) < 44) {
               tg.found = true;
               playSynth(660, 0.08, 'triangle');
-              s.particles.burst(tg.x, tg.y, '#10B981', 14, 4);
+              triggerHaptic(14);
               s.addMetric(1);
               if (targets.every(k => k.found)) s.winLevel('All Hidden Animals Found!');
             }
           }
         };
         s.updateAndDraw = (ctx) => {
-          s.drawSprite('game_bg_tree', 200, 240, 350, 350, 0, 0.85);
+          s.drawSprite('game_bg_tree', 105, 165, 165, 160, 0, 0.92);
+          s.drawSprite('game_bg_tree', 295, 205, 165, 160, 0, 0.92);
           for (const tg of targets) {
-            s.drawSprite(tg.idx, tg.x, tg.y, 64, 64, 0, tg.found ? 1 : 0.82);
+            if (tg.sf) {
+              drawCocosSpriteFrame(ctx, tg.sf, tg.x - 36, tg.y - 36, 72, 72, 0.98);
+            }
             if (tg.found) {
-              ctx.strokeStyle = '#10B981';
-              ctx.lineWidth = 3;
-              ctx.beginPath();
-              ctx.arc(tg.x, tg.y, 34, 0, Math.PI * 2);
-              ctx.stroke();
+              s.drawSprite('pin', tg.x + 16, tg.y - 18, 28, 42);
             }
           }
+          // Foreground bushes partially camouflaging the animals
+          s.drawSprite('game_bg_grass', 95, 198, 68, 86, 0, 0.92);
+          s.drawSprite('game_bg_grass2', 288, 238, 84, 64, 0, 0.92);
+          s.drawSprite('game_bg_grass2', 155, 368, 84, 64, 0, 0.92);
         };
       },
 
-      // 45. Draw Line Toilet (30 levels + Real r-1-* Cocos sprites)
+      // 45. Draw Line Toilet (30 levels: exact Cocos Round-1-7 walls 'r-1-7-1'/'r-1-7-2', Boy 'role-1' & Girl 'role-2' + 'emoji-1'/'emoji-2', Male WC 'Toilet-1-1' & Female WC 'Toilet-2-1')
       drawLineToilet() {
-        let lines = 0;
-        s.setStatus(`🚽 Draw Line Toilet Lv.${lv}/30 • Draw paths for Boy & Girl to reach the WC!`);
+        const paths = [];
         s.onPointerUp = (x, y, path) => {
           if (path.length > 2) {
-            lines++;
-            playSynth(540, 0.08);
+            paths.push([...path]);
+            playSynth(540 + paths.length * 80, 0.08);
+            triggerHaptic(14);
             s.addMetric(1);
-            if (lines >= 2) s.winLevel('Both Characters Reached the Restroom Safely!');
+            if (paths.length >= 2) s.winLevel('Both Characters Reached the Restroom Safely!');
           }
         };
         s.updateAndDraw = (ctx) => {
-          s.drawSprite('r-1-6', 85, 125, 68, 78);
-          s.drawSprite('r-1-7-1', 315, 125, 68, 78);
-          s.drawSprite('r-1-20', 85, 355, 72, 78);
-          s.drawSprite('r-1-26', 315, 355, 72, 78);
-          if (s.pointer.path.length > 1) {
-            ctx.strokeStyle = '#38BDF8';
+          // Clean maze wall barriers from Round-1-7 ('r-1-7-1' 398x78 -> 160x32, 'r-1-7-2' 77x401 -> 32x160)
+          s.drawSprite('r-1-7-1', 155, 225, 150, 30);
+          s.drawSprite('r-1-7-2', 245, 255, 30, 150);
+
+          // Drawn paths
+          paths.forEach((pts, idx) => {
+            ctx.strokeStyle = idx === 0 ? '#3B82F6' : '#EC4899';
+            ctx.lineWidth = 7;
+            ctx.lineCap = 'round';
+            ctx.beginPath();
+            pts.forEach((p, i) => (i === 0 ? ctx.moveTo(p.x, p.y) : ctx.lineTo(p.x, p.y)));
+            ctx.stroke();
+          });
+          if (s.pointer.down && s.pointer.path.length > 1) {
+            ctx.strokeStyle = paths.length === 0 ? '#3B82F6' : '#EC4899';
             ctx.lineWidth = 6;
             ctx.beginPath();
             s.pointer.path.forEach((p, i) => (i === 0 ? ctx.moveTo(p.x, p.y) : ctx.lineTo(p.x, p.y)));
             ctx.stroke();
           }
+
+          // Top-left Boy ('role-1' 115x128 -> 54x60) + 'emoji-1'
+          s.drawSprite('role-1', 64, 108, 54, 60);
+          s.drawSprite('emoji-1', 96, 74, 34, 32);
+          // Bottom-left Girl ('role-2' 115x128 -> 54x60) + 'emoji-2'
+          s.drawSprite('role-2', 64, 378, 54, 60);
+          s.drawSprite('emoji-2', 96, 344, 34, 32);
+
+          // Top-right Male Toilet ('Toilet-1-1' 121x185 -> 54x82) & Bottom-right Female Toilet ('Toilet-2-1')
+          s.drawSprite('Toilet-1-1', 336, 108, 54, 82);
+          s.drawSprite('Toilet-2-1', 336, 378, 54, 82);
         };
       },
 
-      // 46. Cut Road Toilet
+      // 46. Cut Road Toilet (Exact Cocos terrain blocks '大砖块', obstacle 'Stone-1', runner 'role-1', goal 'Toilet-1-1')
       cutRoadToilet() {
-        let crateCleared = false;
-        s.setStatus('🧻 Swipe across the obstacle blocking the slope to the WC!');
-        s.onPointerDown = () => {
-          crateCleared = true;
-          playNoiseBurst(0.1, 0.25);
-          s.addMetric(1);
-          s.winLevel('Obstacle Sliced! Runner Reached the Toilet!');
+        let sliced = false;
+        let sliceLine = [];
+        s.setStatus('🧻 Swipe across the rock obstacle blocking the path to the Toilet!');
+        s.onPointerUp = (x, y, path) => {
+          if (path.length >= 1) {
+            sliceLine = path;
+            sliced = true;
+            playNoiseBurst(0.1, 0.25);
+            triggerHaptic(18);
+            s.addMetric(1);
+            setTimeout(() => s.winLevel('Obstacle Sliced! Runner Reached the Toilet!'), 320);
+          }
         };
         s.updateAndDraw = (ctx) => {
-          ctx.strokeStyle = '#94A3B8';
-          ctx.lineWidth = 6;
-          ctx.beginPath();
-          ctx.moveTo(50, 160);
-          ctx.lineTo(350, 350);
-          ctx.stroke();
-          s.drawSprite(0, crateCleared ? 310 : 90, crateCleared ? 320 : 140, 68, 68);
-          if (!crateCleared) s.drawSprite(1, 200, 240, 64, 64);
-          s.drawSprite(2, 335, 330, 68, 68);
+          // Ground platforms ('大砖块')
+          s.drawSprite('大砖块', 95, 365, 150, 140);
+          s.drawSprite('大砖块', 305, 365, 150, 140);
+          // Bridge plank connecting them
+          s.drawSprite('roadImg', 200, 292, 240, 28);
+
+          // Rock obstacle in the middle ('Stone-1' 125x66 + 'Dog-2' 149x132)
+          if (!sliced) {
+            s.drawSprite('Stone-1', 200, 258, 115, 62);
+            s.drawSprite('Dog-2', 200, 224, 76, 68);
+          }
+          // Character ('role-1') & Goal Toilet ('Toilet-1-1')
+          s.drawSprite('role-1', sliced ? 280 : 95, 248, 56, 64);
+          s.drawSprite('Toilet-1-1', 325, 244, 58, 86);
+
+          if (sliceLine.length > 1) {
+            ctx.strokeStyle = '#FACC15';
+            ctx.lineWidth = 4;
+            ctx.beginPath();
+            sliceLine.forEach((p, i) => (i === 0 ? ctx.moveTo(p.x, p.y) : ctx.lineTo(p.x, p.y)));
+            ctx.stroke();
+          }
         };
       },
 
-      // 47. Detective Puzzle (36 levels + Real crime scene clue sprites)
+      // 47. Detective Puzzle (36 levels: exact Cocos prefab 'texture_bg_2' desk, 'icon_detector' detective, 'texture_deskdiary', 'texture_lamp', 'texture_photoframe' + crime photo 415x415, 'texture_magnifier' + 'texture_handle')
       detectivePuzzle() {
+        const photos = s.sfList.filter(k => k.rect.width === 415 && k.rect.height === 415);
+        const activePhoto = photos[(lv - 1) % Math.max(1, photos.length)];
         const clues = [
-          { idx: 0, x: 110, y: 310, found: false },
-          { idx: 1, x: 290, y: 180, found: false },
-          { idx: 2, x: 195, y: 240, found: false }
+          { x: 155, y: 145, found: false },
+          { x: 235, y: 175, found: false },
+          { x: 185, y: 225, found: false }
         ];
-        s.setStatus(`🔍 Detective Case Lv.${lv}/36 • Move the magnifying lens & tap 3 clues!`);
+        s.setStatus(`🔍 Detective Case Lv.${lv}/36 • Inspect the framed crime photo & tap 3 clues!`);
         s.onPointerDown = (x, y) => {
           for (const cl of clues) {
             if (!cl.found && Math.hypot(x - cl.x, y - cl.y) < 42) {
               cl.found = true;
               playSynth(680, 0.08, 'triangle');
+              triggerHaptic(14);
+              s.particles.burst(cl.x, cl.y, '#10B981', 12, 4);
               s.addMetric(1);
               if (clues.every(k => k.found)) s.winLevel('Crime Scene Mystery Solved!');
+              break;
             }
           }
         };
         s.updateAndDraw = (ctx) => {
+          // 1. Crime scene photo clipped cleanly inside 'texture_photoframe' (248x268 at (200, 185))
+          if (activePhoto) {
+            ctx.save();
+            ctx.beginPath();
+            ctx.rect(116, 98, 168, 174);
+            ctx.clip();
+            drawCocosSpriteFrame(ctx, activePhoto, 200 - 92, 185 - 92, 184, 184, 0.99);
+            ctx.restore();
+          }
+          s.drawSprite('texture_photoframe', 200, 185, 248, 268);
+
+          // 2. Evidence markers (clean red circle ring when found)
           for (const cl of clues) {
-            s.drawSprite(String(cl.idx + 1), cl.x, cl.y, 68, 68);
             if (cl.found) {
-              ctx.strokeStyle = '#10B981';
-              ctx.lineWidth = 3;
+              ctx.strokeStyle = '#EF4444';
+              ctx.lineWidth = 3.5;
               ctx.beginPath();
-              ctx.arc(cl.x, cl.y, 32, 0, Math.PI * 2);
+              ctx.arc(cl.x, cl.y, 18, 0, Math.PI * 2);
               ctx.stroke();
             }
           }
-          ctx.strokeStyle = '#FBBF24';
-          ctx.lineWidth = 4;
-          ctx.beginPath();
-          ctx.arc(s.pointer.x, s.pointer.y, 44, 0, Math.PI * 2);
-          ctx.stroke();
+
+          // 3. Detective office desk 'texture_bg_2' (750x295 -> 400x156 at (200, 402)), 'texture_lamp', 'texture_deskdiary', 'icon_detector'
+          s.drawSprite('texture_bg_2', 200, 402, 400, 156);
+          s.drawSprite('texture_lamp', 48, 305, 88, 145);
+          s.drawSprite('texture_deskdiary', 118, 422, 108, 56);
+          s.drawSprite('icon_detector', 328, 368, 124, 174);
+
+          // 4. Magnifying glass 'texture_magnifier' (177x178 -> 92x92) + 'texture_handle' following pointer
+          const mx = s.pointer.x, my = s.pointer.y;
+          s.drawSprite('texture_handle', mx + 36, my + 42, 26, 52, -0.55);
+          s.drawSprite('texture_magnifier', mx, my, 92, 92);
         };
       },
 
-      // 48. Gun Simulator (Tactical firearm range + Real DesertEagle, akm, DesertEagle_bullet Cocos sprites)
+      // 48. Gun Simulator (Exact case-sensitive full weapon sprites 'DesertEagle', 'Akm', 'M416', 'P90', 'Revolver' drawn with drawSpriteAspect, muzzle flash on LEFT barrel tip, shell ejection, 5 weapon selector buttons at bottom)
       gunSimulator() {
         const guns = [
-          { name: 'Desert Eagle .50', sf: 'DesertEagle' },
-          { name: 'AKM Assault Rifle', sf: 'akm' },
-          { name: 'P18C Tactical', sf: 'DesertEagle' },
-          { name: 'MP5 Submachine', sf: 'akm' }
+          { name: 'Desert Eagle .50', sf: 'DesertEagle', icon: 'desertEagle', bullet: 'DesertEagle_bullet', maxAmmo: 9 },
+          { name: 'AKM Assault Rifle', sf: 'Akm', icon: 'akm', bullet: 'Akm_bullet', maxAmmo: 12 },
+          { name: 'M416 Tactical', sf: 'M416', icon: 'm416', bullet: 'M416_bullet', maxAmmo: 12 },
+          { name: 'P90 Submachine', sf: 'P90', icon: 'p90', bullet: 'P90_bullet', maxAmmo: 15 },
+          { name: 'Magnum Revolver', sf: 'Revolver', icon: 'revolver', bullet: 'Revolver_bullet', maxAmmo: 6 }
         ];
-        let gIdx = 0, ammo = 12, recoil = 0;
-        let targetX = 200, dir = 2.8;
-        s.setStatus('🔫 Tap targets to fire • Click Action button to switch weapons & reload!');
+        let gIdx = 0, ammo = guns[0].maxAmmo, recoil = 0, flash = 0;
+        const shells = [];
+        s.setStatus('🔫 Tap firearm to shoot with realistic recoil & shell ejection • Tap bottom icons to switch weapons!');
         s.onActionBtn = () => {
           gIdx = (gIdx + 1) % guns.length;
-          ammo = 12;
+          ammo = guns[gIdx].maxAmmo;
           playSynth(480, 0.07, 'square');
-          s.setStatus(`🔄 Switched to ${guns[gIdx].name} (12/12 Ammo)`);
+          s.setStatus(`🔄 Switched to ${guns[gIdx].name} (${ammo} rounds)`);
         };
         s.onPointerDown = (x, y) => {
-          if (ammo <= 0) { ammo = 12; playSynth(500, 0.06); return; }
-          ammo--;
-          recoil = 18;
-          playNoiseBurst(0.16, 0.35);
-          playSynth(150, 0.1, 'sawtooth', 65);
-          triggerHaptic(32);
-          s.particles.burst(200, 310, '#FBBF24', 16, 5.5);
-          if (Math.hypot(x - targetX, y - 145) < 60) {
-            s.particles.burst(targetX, 145, '#EF4444', 18, 5);
-            s.addMetric(1);
+          // Check if tapping bottom 5 weapon selector slots (y >= 380)
+          if (y >= 380) {
+            const slot = Math.floor((x - 15) / 74);
+            if (slot >= 0 && slot < guns.length) {
+              gIdx = slot;
+              ammo = guns[gIdx].maxAmmo;
+              playSynth(520, 0.06, 'triangle');
+              triggerHaptic(14);
+              s.setStatus(`🔫 Equipped ${guns[gIdx].name}`);
+              return;
+            }
           }
+          if (ammo <= 0) {
+            ammo = guns[gIdx].maxAmmo;
+            playSynth(500, 0.06);
+            s.setStatus(`🔄 Magazine Reloaded (${ammo}/${ammo})`);
+            return;
+          }
+          ammo--;
+          recoil = 22;
+          flash = 5;
+          shells.push({
+            bulletSf: guns[gIdx].bullet,
+            x: 215,
+            y: 225,
+            vx: 3.5 + Math.random() * 2.5,
+            vy: -5.5 - Math.random() * 2,
+            rot: 0
+          });
+          playNoiseBurst(0.16, 0.35);
+          playSynth(145, 0.1, 'sawtooth', 60);
+          triggerHaptic(32);
+          // Muzzle flash particles at the LEFT barrel tip (x = 46, y = 232)
+          s.particles.burst(46, 232, '#FBBF24', 18, 6);
+          s.addMetric(1);
         };
         s.updateAndDraw = (ctx) => {
-          targetX += dir;
-          if (targetX > 320 || targetX < 80) dir = -dir;
-          if (recoil > 0) recoil -= 2;
-          s.drawSprite('DesertEagle_gunrack', 200, 240, 340, 360, 0, 0.35);
-          // Target bullseye
-          [42, 28, 14].forEach((r, idx) => {
-            ctx.fillStyle = idx % 2 === 0 ? '#EF4444' : '#FFF';
-            ctx.beginPath();
-            ctx.arc(targetX, 145, r, 0, Math.PI * 2);
-            ctx.fill();
-          });
-          // Firearm sprite
-          s.drawSprite(guns[gIdx].sf, 200, 335 - recoil, 220, 145, -recoil * 0.015);
-          // Ammo bullets
-          for (let i = 0; i < ammo; i++) {
-            s.drawSprite('DesertEagle_bullet', 65 + i * 24, 415, 16, 36);
+          if (recoil > 0) recoil = Math.max(0, recoil - 2.5);
+          if (flash > 0) flash--;
+          const gun = guns[gIdx];
+
+          // Top Ammo Counter bar using exact bullet sprites
+          for (let i = 0; i < gun.maxAmmo; i++) {
+            s.drawSprite(gun.bullet, 28 + i * 18, 78, 12, 26, 0, i < ammo ? 1 : 0.25);
           }
-          ctx.fillStyle = '#FFF';
-          ctx.font = 'bold 14px sans-serif';
-          ctx.textAlign = 'center';
-          ctx.fillText(`${guns[gIdx].name} • Ammo: ${ammo}/12`, 200, 455);
+
+          // Muzzle Flash on LEFT barrel tip when firing
+          if (flash > 0) {
+            const grad = ctx.createRadialGradient(44, 232, 4, 44, 232, 46);
+            grad.addColorStop(0, '#FFFFFF');
+            grad.addColorStop(0.4, '#FACC15');
+            grad.addColorStop(1, 'rgba(239, 68, 68, 0)');
+            ctx.fillStyle = grad;
+            ctx.beginPath();
+            ctx.arc(44, 232, 46, 0, Math.PI * 2);
+            ctx.fill();
+          }
+
+          // Full-size High-Res Firearm Sprite (faces LEFT in Cocos atlas, drawn preserving exact aspect ratio!)
+          s.drawSpriteAspect(gun.sf, 205 + recoil, 250, 340, 195, recoil * 0.014, 1);
+
+          // Ejecting brass shells
+          for (let i = shells.length - 1; i >= 0; i--) {
+            const sh = shells[i];
+            sh.x += sh.vx; sh.y += sh.vy; sh.vy += 0.45; sh.rot += 0.22;
+            s.drawSprite(sh.bulletSf, sh.x, sh.y, 12, 24, sh.rot, 0.9);
+            if (sh.y > 460) shells.splice(i, 1);
+          }
+
+          // Bottom 5 Weapon Selector Slots ('icon_bg_selected' / 'icon_bg_default' + 'desertEagle', 'akm', 'm416', 'p90', 'revolver')
+          guns.forEach((g, idx) => {
+            const sx = 52 + idx * 74, sy = 418;
+            s.drawSprite(idx === gIdx ? 'icon_bg_selected' : 'icon_bg_default', sx, sy, 68, 68);
+            s.drawSpriteAspect(g.icon, sx, sy, 56, 42);
+          });
         };
       }
     };
@@ -2566,6 +3107,8 @@
     playSynth,
     playRealAudioUrl,
     drawCocosSpriteFrame,
+    cropSpriteFrameToDataUrl,
+    hydrateUi2Sprites,
     getImage,
     triggerHaptic,
     loadSavedRecord,

@@ -52,3 +52,13 @@
 - **Context**: Requirements #2, #3, and #4 in `VAN-HANH/Task.txt` require complete removal of legacy brand strings and replacement of all ad keys with official test keys.
 - **Pattern**:
   - Automated regex gate scans all files in `CONVERT/` to forbid legacy studio/SDK strings and production AdMob publisher IDs, enforcing `com.nextai.technology.antistress` and Google AdMob Test App ID `ca-app-pub-3940256099942544~3347511713`.
+
+---
+
+## `ACQ-20261104-006` — 100% Cocos Creator 3.6.3 `cfg.paths` + `cfg.packs` Lossless Sprite Extraction & XML/Compose/HTML Redesign Kit Standardization
+- **Status**: `STANDARD`
+- **Owner**: Agent 11 (DESIGNER) & Agent 3 (FRONTEND)
+- **Context**: In Cocos Creator 3.6.3, UI scenes and prefabs (`main-UI2.scene`, `payShopPanel`, `collectionPanel`, `taskPanel`, `profilePanel`) embed many `cc.SpriteFrame` instances directly inside `cfg.packs` (`import/<subDir>/<packId>.json`) without listing them in `cfg.paths`.
+- **Pattern**:
+  1. Parse both `cfg.paths` (`542` named paths) and all `pData[5]` entries inside `import/*.json` packs (`225` packed prefab sprites) to produce the complete **`768`-sprite lossless PNG library** (`sprite_manifest.json`), automatically unrotating `rotated === true` atlas regions (`90° CCW` during crop).
+  2. Bind the exact same extracted PNGs, 9-patch frame metrics, `colors.xml` hex tokens, and `dimens.xml` layout dimensions across Android XML (`res/layout/layout_ui2_*.xml`), Android Jetpack Compose (`NextAiAssetLoader.loadUi2PackedSprite`), and the Designer Redesign Kit (`SOURCE/Redesign/index.html` & `CONVERT/design/index.html`).

@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/ui2_home_shelf_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/ui2_home_scroll_bg"
+    android:orientation="vertical">
+
+    <include layout="@layout/layout_ui2_top_hud" />
+
+    <!-- Top Slideshow Banner Carousel (pageViewNode) -->
+    <FrameLayout
+        android:id="@+id/ui2_home_banner_container"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/ui2_banner_height"
+        android:layout_marginHorizontal="@dimen/ui2_banner_margin_horizontal"
+        android:layout_marginTop="@dimen/ui2_banner_margin_top">
+        <ImageView
+            android:id="@+id/ui2_home_banner_img"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:scaleType="fitXY"
+            android:src="@drawable/ui2_banner_savedoge"
+            android:contentDescription="Banner Slide" />
+        <ImageView
+            android:id="@+id/ui2_home_banner_play_btn"
+            android:layout_width="96dp"
+            android:layout_height="38dp"
+            android:layout_gravity="bottom|end"
+            android:layout_margin="12dp"
+            android:src="@drawable/ui2_btn_yellow_normal"
+            android:contentDescription="Play Banner Game" />
+    </FrameLayout>
+
+    <!-- 4 Category Filter Tabs (ALL / LEVEL / RELAX / CHALLENGE) -->
+    <LinearLayout
+        android:id="@+id/ui2_home_classify_tabs"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/ui2_classify_bar_height"
+        android:layout_marginTop="8dp"
+        android:gravity="bottom"
+        android:orientation="horizontal"
+        android:paddingHorizontal="12dp">
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="@dimen/ui2_classify_tab_height"
+            android:layout_weight="1"
+            android:layout_marginHorizontal="2dp"
+            android:background="@drawable/bg_ui2_classify_tab_selected"
+            android:gravity="center"
+            android:text="ALL"
+            android:textColor="@color/ui2_classify_tab_selected_text"
+            android:textSize="12sp"
+            android:textStyle="bold" />
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="@dimen/ui2_classify_tab_height"
+            android:layout_weight="1"
+            android:layout_marginHorizontal="2dp"
+            android:background="@drawable/bg_ui2_classify_tab_unselected"
+            android:gravity="center"
+            android:text="LEVEL"
+            android:textColor="@color/ui2_classify_tab_unselected_text"
+            android:textSize="12sp"
+            android:textStyle="bold" />
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="@dimen/ui2_classify_tab_height"
+            android:layout_weight="1"
+            android:layout_marginHorizontal="2dp"
+            android:background="@drawable/bg_ui2_classify_tab_unselected"
+            android:gravity="center"
+            android:text="RELAX"
+            android:textColor="@color/ui2_classify_tab_unselected_text"
+            android:textSize="12sp"
+            android:textStyle="bold" />
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="@dimen/ui2_classify_tab_height"
+            android:layout_weight="1"
+            android:layout_marginHorizontal="2dp"
+            android:background="@drawable/bg_ui2_classify_tab_unselected"
+            android:gravity="center"
+            android:text="CHALLENGE"
+            android:textColor="@color/ui2_classify_tab_unselected_text"
+            android:textSize="12sp"
+            android:textStyle="bold" />
+    </LinearLayout>
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/ui2_classify_line_height"
+        android:background="@color/ui2_classify_tab_line" />
+
+    <!-- Main 2-Column Game Cards Area + Floating Check-In / Ad Reward / Random Buttons -->
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:paddingHorizontal="8dp"
+            android:paddingTop="8dp">
+            <FrameLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1">
+                <include layout="@layout/layout_ui2_item_game_card" />
+            </FrameLayout>
+            <FrameLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1">
+                <include layout="@layout/layout_ui2_item_game_card" />
+            </FrameLayout>
+        </LinearLayout>
+
+        <!-- Left Floating Check-In Button -->
+        <ImageView
+            android:id="@+id/ui2_btn_checkin"
+            android:layout_width="@dimen/ui2_floating_btn_size"
+            android:layout_height="@dimen/ui2_floating_btn_size"
+            android:layout_gravity="bottom|start"
+            android:layout_marginStart="12dp"
+            android:layout_marginBottom="80dp"
+            android:src="@drawable/ui2_icon_checkin"
+            android:contentDescription="Check-In Reward" />
+
+        <!-- Right Floating Ad Reward Chest Button -->
+        <ImageView
+            android:id="@+id/ui2_btn_ad_reward"
+            android:layout_width="@dimen/ui2_floating_btn_size"
+            android:layout_height="@dimen/ui2_floating_btn_size"
+            android:layout_gravity="bottom|end"
+            android:layout_marginEnd="12dp"
+            android:layout_marginBottom="80dp"
+            android:src="@drawable/ui2_icon_adreward"
+            android:contentDescription="Ad Reward" />
+    </FrameLayout>
+
+    <include layout="@layout/layout_ui2_bottom_nav" />
+</LinearLayout>

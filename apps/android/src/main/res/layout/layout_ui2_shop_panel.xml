@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/ui2_shop_panel_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/ui2_main_purple_bg"
+    android:orientation="vertical">
+
+    <include layout="@layout/layout_ui2_top_hud" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:padding="12dp">
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <!-- SPECIAL OFFER Ribbon -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/ui2_shop_ribbon_height"
+                android:background="@drawable/bg_ui2_btn_play_gold"
+                android:gravity="center"
+                android:text="SPECIAL OFFER"
+                android:textColor="@color/ui2_shop_section_ribbon_text"
+                android:textSize="16sp"
+                android:textStyle="bold" />
+
+            <!-- Weekly VIP Card -->
+            <ImageView
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/ui2_shop_vip_card_height"
+                android:layout_marginTop="10dp"
+                android:scaleType="fitXY"
+                android:src="@drawable/ui2_banner_vip"
+                android:contentDescription="VIP Subscription" />
+
+            <!-- GAMES Section Ribbon -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/ui2_shop_ribbon_height"
+                android:layout_marginTop="16dp"
+                android:background="@drawable/bg_ui2_btn_play_gold"
+                android:gravity="center"
+                android:text="GAMES"
+                android:textColor="@color/ui2_shop_section_ribbon_text"
+                android:textSize="16sp"
+                android:textStyle="bold" />
+
+            <!-- SUPPLY Section Ribbon -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/ui2_shop_ribbon_height"
+                android:layout_marginTop="16dp"
+                android:background="@drawable/bg_ui2_btn_play_gold"
+                android:gravity="center"
+                android:text="SUPPLY"
+                android:textColor="@color/ui2_shop_section_ribbon_text"
+                android:textSize="16sp"
+                android:textStyle="bold" />
+
+            <!-- CARDS Section Ribbon -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/ui2_shop_ribbon_height"
+                android:layout_marginTop="16dp"
+                android:background="@drawable/bg_ui2_btn_play_gold"
+                android:gravity="center"
+                android:text="CARDS"
+                android:textColor="@color/ui2_shop_section_ribbon_text"
+                android:textSize="16sp"
+                android:textStyle="bold" />
+        </LinearLayout>
+    </ScrollView>
+
+    <include layout="@layout/layout_ui2_bottom_nav" />
+</LinearLayout>

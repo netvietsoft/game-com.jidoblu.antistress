@@ -131,15 +131,27 @@ export async function createServerApp(): Promise<{ app: express.Express; activeP
 
   // Static routes for Android Assets, Web Games Hub, and 48 Standalone Games
   if (fs.existsSync(PATHS.androidAssetsDir)) {
+    app.use('/src', express.static(path.join(PATHS.androidAssetsDir, 'src')));
+    app.use('/assets', express.static(path.join(PATHS.androidAssetsDir, 'assets')));
     app.use('/assets', express.static(PATHS.androidAssetsDir));
+    app.use('/web-games/src', express.static(path.join(PATHS.androidAssetsDir, 'src')));
+    app.use('/web-games/assets', express.static(path.join(PATHS.androidAssetsDir, 'assets')));
   }
   if (fs.existsSync(PATHS.webGamesDir)) {
     app.use('/web-games', express.static(PATHS.webGamesDir));
     app.use('/apps/web', express.static(PATHS.webGamesDir));
   }
+  if (fs.existsSync(PATHS.androidAssetsDir)) {
+    app.use('/web-games', express.static(PATHS.androidAssetsDir));
+  }
   if (fs.existsSync(PATHS.standaloneGamesDir)) {
     app.use('/games', express.static(PATHS.standaloneGamesDir));
   }
+
+  // Favicon handler to prevent browser 404 console noise
+  app.get('/favicon.ico', (_req: Request, res: Response) => {
+    res.status(204).end();
+  });
 
   // Root & /cms -> HTML5 Admin CMS & OLAP Dashboard
   app.get('/', (_req: Request, res: Response) => {

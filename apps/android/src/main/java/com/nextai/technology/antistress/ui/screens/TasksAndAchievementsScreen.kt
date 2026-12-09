@@ -13,6 +13,8 @@ import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
 import androidx.compose.foundation.shape.RoundedCornerShape
@@ -28,11 +30,13 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.nextai.technology.antistress.data.local.NextAiUserState
 import com.nextai.technology.antistress.data.model.AntistressCatalog
+import com.nextai.technology.antistress.media.NextAiAssetImage
 import com.nextai.technology.antistress.ui.theme.NextAiPalette
 
 /**
@@ -51,14 +55,16 @@ fun TasksAndAchievementsScreen(
     var showAchievements by remember { mutableStateOf(false) }
 
     val milestoneBoxes = listOf(
-        2 to 6,
-        6 to 12,
-        10 to 21
+        Triple(2, 6, "ui2_extracted/ui2/res/texture/tasksPanel/box1.png"),
+        Triple(6, 12, "ui2_extracted/ui2/res/texture/tasksPanel/box2.png"),
+        Triple(10, 21, "ui2_extracted/ui2/res/texture/tasksPanel/box3.png"),
+        Triple(15, 30, "ui2_extracted/ui2/res/texture/tasksPanel/box4.png")
     )
 
     Column(
         modifier = Modifier
             .fillMaxSize()
+            .background(NextAiPalette.MainPurpleBg)
             .padding(12.dp)
     ) {
         // Sub-Tab Switcher: Daily Tasks (5) vs Achievements (29)
@@ -66,8 +72,7 @@ fun TasksAndAchievementsScreen(
             modifier = Modifier
                 .fillMaxWidth()
                 .clip(RoundedCornerShape(14.dp))
-                .background(Color.White)
-                .border(1.dp, Color(0xFFE2E8F0), RoundedCornerShape(14.dp))
+                .background(NextAiPalette.TopResourcePillBg)
                 .padding(4.dp),
             horizontalArrangement = Arrangement.spacedBy(6.dp)
         ) {
@@ -75,14 +80,14 @@ fun TasksAndAchievementsScreen(
                 modifier = Modifier
                     .weight(1f)
                     .clip(RoundedCornerShape(10.dp))
-                    .background(if (!showAchievements) NextAiPalette.PrimaryAccent else Color.Transparent)
+                    .background(if (!showAchievements) NextAiPalette.BottomNavActiveTabBg else Color.Transparent)
                     .clickable { showAchievements = false }
                     .padding(vertical = 8.dp),
                 contentAlignment = Alignment.Center
             ) {
                 Text(
-                    text = "📅 Daily Tasks (5)",
-                    color = if (!showAchievements) Color.White else NextAiPalette.TextPrimary,
+                    text = "Daily Tasks (5)",
+                    color = Color.White,
                     fontSize = 12.sp,
                     fontWeight = FontWeight.Black
                 )
@@ -91,14 +96,14 @@ fun TasksAndAchievementsScreen(
                 modifier = Modifier
                     .weight(1f)
                     .clip(RoundedCornerShape(10.dp))
-                    .background(if (showAchievements) NextAiPalette.ChallengePurple else Color.Transparent)
+                    .background(if (showAchievements) NextAiPalette.BottomNavActiveTabBg else Color.Transparent)
                     .clickable { showAchievements = true }
                     .padding(vertical = 8.dp),
                 contentAlignment = Alignment.Center
             ) {
                 Text(
-                    text = "🏅 Achievements (29)",
-                    color = if (showAchievements) Color.White else NextAiPalette.TextPrimary,
+                    text = "Achievements (29)",
+                    color = Color.White,
                     fontSize = 12.sp,
                     fontWeight = FontWeight.Black
                 )
@@ -108,48 +113,39 @@ fun TasksAndAchievementsScreen(
         Spacer(modifier = Modifier.height(10.dp))
 
         if (!showAchievements) {
-            // Milestone Chest Bar (2 -> 6 Keys, 6 -> 12 Keys, 10 -> 21 Keys)
+            // Milestone Chest Bar (box1.png..box4.png)
             Row(
                 modifier = Modifier
                     .fillMaxWidth()
-                    .clip(RoundedCornerShape(14.dp))
-                    .background(Color.White)
-                    .border(1.dp, Color(0xFFE2E8F0), RoundedCornerShape(14.dp))
-                    .padding(10.dp),
-                horizontalArrangement = Arrangement.SpaceBetween,
+                    .clip(RoundedCornerShape(16.dp))
+                    .background(NextAiPalette.TaskChestBarBg)
+                    .padding(12.dp),
+                horizontalArrangement = Arrangement.SpaceEvenly,
                 verticalAlignment = Alignment.CenterVertically
             ) {
-                Column {
-                    Text(
-                        text = "🎁 Task Chests (${userState.dailyTasksClaimedCount} Done)",
-                        fontSize = 12.sp,
-                        fontWeight = FontWeight.Black,
-                        color = NextAiPalette.TextPrimary
-                    )
-                    Text(
-                        text = "2->6🔑 • 6->12🔑 • 10->21🔑",
-                        fontSize = 10.sp,
-                        color = NextAiPalette.TextSecondary
-                    )
-                }
-                Row(horizontalArrangement = Arrangement.spacedBy(6.dp)) {
-                    for ((reqTasks, rewardKeys) in milestoneBoxes) {
-                        val claimed = reqTasks in userState.claimedTaskBoxes
-                        val canClaim = userState.dailyTasksClaimedCount >= reqTasks && !claimed
-                        Button(
-                            onClick = { onClaimMilestoneBox(reqTasks, rewardKeys) },
-                            enabled = canClaim,
-                            contentPadding = PaddingValues(horizontal = 8.dp, vertical = 4.dp),
-                            colors = ButtonDefaults.buttonColors(
-                                containerColor = if (claimed) NextAiPalette.SuccessGreen else NextAiPalette.SecondaryAccent
-                            )
-                        ) {
-                            Text(
-                                text = if (claimed) "✔ ${rewardKeys}🔑" else "${reqTasks}T:+${rewardKeys}🔑",
-                                fontSize = 10.sp,
-                                fontWeight = FontWeight.Bold
-                            )
-                        }
+                for ((reqTasks, rewardKeys, boxAsset) in milestoneBoxes) {
+                    val claimed = reqTasks in userState.claimedTaskBoxes
+                    val canClaim = userState.dailyTasksClaimedCount >= reqTasks && !claimed
+                    Column(
+                        modifier = Modifier
+                            .clip(RoundedCornerShape(12.dp))
+                            .clickable(enabled = canClaim) { onClaimMilestoneBox(reqTasks, rewardKeys) }
+                            .padding(6.dp),
+                        horizontalAlignment = Alignment.CenterHorizontally
+                    ) {
+                        NextAiAssetImage(
+                            assetPath = boxAsset,
+                            contentDescription = "Chest $reqTasks",
+                            modifier = Modifier.size(48.dp),
+                            contentScale = ContentScale.Fit
+                        )
+                        Spacer(modifier = Modifier.height(4.dp))
+                        Text(
+                            text = if (claimed) "Claimed" else "+${rewardKeys} Keys",
+                            fontSize = 10.sp,
+                            fontWeight = FontWeight.Black,
+                            color = if (claimed) NextAiPalette.SuccessGreen else NextAiPalette.SecondaryAccent
+                        )
                     }
                 }
             }
@@ -170,17 +166,23 @@ fun TasksAndAchievementsScreen(
                     Row(
                         modifier = Modifier
                             .fillMaxWidth()
-                            .clip(RoundedCornerShape(14.dp))
+                            .clip(RoundedCornerShape(16.dp))
                             .background(Color.White)
-                            .border(1.dp, Color(0xFFE2E8F0), RoundedCornerShape(14.dp))
                             .padding(12.dp),
                         horizontalArrangement = Arrangement.SpaceBetween,
                         verticalAlignment = Alignment.CenterVertically
                     ) {
+                        NextAiAssetImage(
+                            assetPath = "ui2_extracted/ui2/res/texture/tasksPanel/icon_coin.png",
+                            contentDescription = "Coin Reward",
+                            modifier = Modifier.size(42.dp),
+                            contentScale = ContentScale.Fit
+                        )
+                        Spacer(modifier = Modifier.width(10.dp))
                         Column(modifier = Modifier.weight(1f)) {
                             Text(title, fontSize = 13.sp, fontWeight = FontWeight.Black, color = NextAiPalette.TextPrimary)
                             Text(
-                                text = "Tier $tier/${chain.maxTier} • Reward: +$coinReward🪙 + 65% Card Draw",
+                                text = "Tier $tier/${chain.maxTier} • +$coinReward Coins + Card Draw",
                                 fontSize = 11.sp,
                                 color = NextAiPalette.TextSecondary
                             )
@@ -192,7 +194,7 @@ fun TasksAndAchievementsScreen(
                                 containerColor = if (isMaxed) NextAiPalette.LockShadow else NextAiPalette.SuccessGreen
                             )
                         ) {
-                            Text(if (isMaxed) "Completed" else "Claim +$coinReward🪙", fontSize = 11.sp, fontWeight = FontWeight.Bold)
+                            Text(if (isMaxed) "Done" else "Claim", fontSize = 11.sp, fontWeight = FontWeight.Black)
                         }
                     }
                 }
@@ -206,19 +208,25 @@ fun TasksAndAchievementsScreen(
                     val claimedTierIdx = userState.achievementClaimedTiers[ach.code] ?: 0
                     val isDone = claimedTierIdx >= ach.tiers.size
                     val targetVal = ach.tiers.getOrElse(claimedTierIdx) { ach.tiers.last() }
-                    val cardReward = ach.cardsReward.getOrElse(claimedTierIdx) { 1 }
+                    val cardReward = ach.cardsReward.getOrElse(claimedTierIdx) { 1 }.coerceIn(1, 3)
                     val formattedTitle = ach.titleEn.replace("{0}", targetVal.toString())
 
                     Row(
                         modifier = Modifier
                             .fillMaxWidth()
-                            .clip(RoundedCornerShape(14.dp))
+                            .clip(RoundedCornerShape(16.dp))
                             .background(Color.White)
-                            .border(1.dp, Color(0xFFE2E8F0), RoundedCornerShape(14.dp))
                             .padding(12.dp),
                         horizontalArrangement = Arrangement.SpaceBetween,
                         verticalAlignment = Alignment.CenterVertically
                     ) {
+                        NextAiAssetImage(
+                            assetPath = "ui2_extracted/ui2/res/texture/tasksPanel/icon_card_${cardReward}.png",
+                            contentDescription = "Card Reward",
+                            modifier = Modifier.size(42.dp),
+                            contentScale = ContentScale.Fit
+                        )
+                        Spacer(modifier = Modifier.width(10.dp))
                         Column(modifier = Modifier.weight(1f)) {
                             Text(
                                 text = "#${ach.id} • $formattedTitle",
@@ -227,7 +235,7 @@ fun TasksAndAchievementsScreen(
                                 color = NextAiPalette.TextPrimary
                             )
                             Text(
-                                text = "Tier ${claimedTierIdx + 1}/${ach.tiers.size} • Reward: +$cardReward Collectible Card(s)",
+                                text = "Tier ${claimedTierIdx + 1}/${ach.tiers.size} • +$cardReward Collectible Card(s)",
                                 fontSize = 11.sp,
                                 color = NextAiPalette.TextSecondary
                             )
@@ -236,10 +244,10 @@ fun TasksAndAchievementsScreen(
                             onClick = { onClaimAchievement(ach.code) },
                             enabled = !isDone,
                             colors = ButtonDefaults.buttonColors(
-                                containerColor = if (isDone) NextAiPalette.LockShadow else NextAiPalette.ChallengePurple
+                                containerColor = if (isDone) NextAiPalette.LockShadow else NextAiPalette.SuccessGreen
                             )
                         ) {
-                            Text(if (isDone) "Maxed" else "Claim +${cardReward}🃏", fontSize = 11.sp, fontWeight = FontWeight.Bold)
+                            Text(if (isDone) "Maxed" else "Claim +${cardReward}", fontSize = 11.sp, fontWeight = FontWeight.Black)
                         }
                     }
                 }

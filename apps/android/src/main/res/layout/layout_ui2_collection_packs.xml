@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/ui2_collection_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/ui2_main_purple_bg"
+    android:orientation="vertical">
+
+    <include layout="@layout/layout_ui2_top_hud" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:orientation="vertical"
+        android:padding="12dp">
+
+        <!-- 2-Column Pack Grid Sample Row -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+            <ImageView
+                android:layout_width="0dp"
+                android:layout_height="@dimen/ui2_pack_card_height"
+                android:layout_weight="1"
+                android:layout_margin="6dp"
+                android:scaleType="fitCenter"
+                android:src="@drawable/ui2_pack_puppet"
+                android:contentDescription="Puppet Pack" />
+            <ImageView
+                android:layout_width="0dp"
+                android:layout_height="@dimen/ui2_pack_card_height"
+                android:layout_weight="1"
+                android:layout_margin="6dp"
+                android:scaleType="fitCenter"
+                android:src="@drawable/ui2_pack_food"
+                android:contentDescription="Food Pack" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <include layout="@layout/layout_ui2_bottom_nav" />
+</LinearLayout>

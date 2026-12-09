@@ -1,112 +1,66 @@
 {
+  "$schema": "https://tr.designtokens.org/format/",
   "meta": {
-    "project_name": "NextAI Antistress Toy Shelf & Casual Puzzle Collection",
-    "apk_package": "com.nextai.technology.antistress",
-    "brand_ecosystem": [
-      "next",
-      "nextai",
-      "next.ai",
-      "nextai.solution",
-      "nextai.technology",
-      "nextai.global",
-      "nextaiglobal",
-      "nextaitechnology",
-      "nextaisolution"
-    ],
-    "version": "5.4.0-nextai (10400)",
-    "engine": "Kotlin + Jetpack Compose + NextAI Hybrid Simulation Canvas",
-    "design_resolution": {
-      "width": 1080,
-      "height": 1920,
-      "fitWidth": true,
-      "fitHeight": false,
-      "orientation": "portrait"
+    "design_id": "DESIGN-0001",
+    "project": "Antistress - relaxation toys (JindoBlu / NextAI)",
+    "engine_source": "Cocos Creator 3.6.3 UI_2 & UI2_collection (100% Exact Asset & Color Baseline)",
+    "reference_canvas": "1080x1920px (360x640dp Portrait)",
+    "status": "APPROVED",
+    "version": "2.0.0"
+  },
+  "color": {
+    "shell": {
+      "top_bar_bg": { "value": "#4114C5", "xml": "@color/ui2_top_bar_bg", "description": "Top resource HUD bar background" },
+      "res_pill_bg": { "value": "#280B82", "xml": "@color/ui2_res_pill_bg", "description": "Coin / Key / Card pill background" },
+      "res_pill_plus_green": { "value": "#1CE65A", "xml": "@color/ui2_res_pill_plus_green", "description": "Green plus button on HUD resource pills" },
+      "main_purple_bg": { "value": "#4318C9", "xml": "@color/ui2_main_purple_bg", "description": "Shop, Collection, and Tasks main purple background" },
+      "main_purple_dark": { "value": "#3B14B0", "xml": "@color/ui2_main_purple_dark", "description": "Deep purple panel container background" },
+      "home_scroll_bg": { "value": "#EFEFEF", "xml": "@color/ui2_home_scroll_bg", "description": "Home game list scroll area light background" },
+      "bottom_nav_bg": { "value": "#6D3DF2", "xml": "@color/ui2_bottom_nav_bg", "description": "Bottom 4-tab navigation bar background" },
+      "bottom_nav_active": { "value": "#8B5CF6", "xml": "@color/ui2_bottom_nav_active", "description": "Active bottom navigation tab highlight" }
     },
-    "custom_layers": {
-      "UI_AD": 32768,
-      "GAME_2D": 131072,
-      "UI_Top": 524288
+    "classify_tabs": {
+      "selected_bg": { "value": "#FFFFFF", "xml": "@color/ui2_classify_tab_selected_bg" },
+      "selected_text": { "value": "#7334DF", "xml": "@color/ui2_classify_tab_selected_text" },
+      "unselected_bg": { "value": "#7B3FE4", "xml": "@color/ui2_classify_tab_unselected_bg" },
+      "unselected_text": { "value": "#FFFFFF", "xml": "@color/ui2_classify_tab_unselected_text" }
+    },
+    "game_card_palette": {
+      "sort_order": [6, 0, 2, 4, 7, 3, 1, 5],
+      "0_cyan": { "value": "#31A4D9", "xml": "@color/ui2_card_bg_0_cyan", "sprite": "assets/ui2/res/texture/home/home_gameItem_bg_cyan.png" },
+      "1_turquoise": { "value": "#22B262", "xml": "@color/ui2_card_bg_1_turquoise", "sprite": "assets/ui2/res/texture/home/home_gameItem_bg_turquoise.png" },
+      "2_green": { "value": "#4C9F16", "xml": "@color/ui2_card_bg_2_green", "sprite": "assets/ui2/res/texture/home/home_gameItem_bg_green.png" },
+      "3_yellow": { "value": "#D78900", "xml": "@color/ui2_card_bg_3_yellow", "sprite": "assets/ui2/res/texture/home/home_gameItem_bg_yellow.png" },
+      "4_orange": { "value": "#CE6508", "xml": "@color/ui2_card_bg_4_orange", "sprite": "assets/ui2/res/texture/home/home_gameItem_bg_orange.png" },
+      "5_red": { "value": "#E84E68", "xml": "@color/ui2_card_bg_5_red", "sprite": "assets/ui2/res/texture/home/home_gameItem_bg_red.png" },
+      "6_pink": { "value": "#F656AD", "xml": "@color/ui2_card_bg_6_pink", "sprite": "assets/ui2/res/texture/home/home_gameItem_bg_pink.png" },
+      "7_purple": { "value": "#BF50DE", "xml": "@color/ui2_card_bg_7_purple", "sprite": "assets/ui2/res/texture/home/home_gameItem_bg_purple.png" },
+      "locked_grey": { "value": "#8D8D8D", "xml": "@color/lock_shadow", "sprite": "assets/ui2/res/texture/home/home_gameItem_bg_unlock.png" }
+    },
+    "card_packs": {
+      "PUPPET": { "value": "#69CCE4", "xml": "@color/pack_puppet", "sprite": "assets/collection/texture/packs/PUPPET.png" },
+      "FOOD": { "value": "#DB485E", "xml": "@color/pack_food", "sprite": "assets/collection/texture/packs/FOOD.png" },
+      "FURNITURE": { "value": "#09C64C", "xml": "@color/pack_furniture", "sprite": "assets/collection/texture/packs/FURNITURE.png" },
+      "MARINE_LIFE": { "value": "#E71BBA", "xml": "@color/pack_marine_life", "sprite": "assets/collection/texture/packs/MARINE_LIFE.png" },
+      "PLANT": { "value": "#D96F1A", "xml": "@color/pack_plant", "sprite": "assets/collection/texture/packs/PLANT.png" },
+      "CAR": { "value": "#EA765C", "xml": "@color/pack_car", "sprite": "assets/collection/texture/packs/CAR.png" },
+      "ANIMAL": { "value": "#D25A0E", "xml": "@color/pack_animal", "sprite": "assets/collection/texture/packs/ANIMAL.png" },
+      "PRODUCE": { "value": "#1BBF00", "xml": "@color/pack_produce", "sprite": "assets/collection/texture/packs/PRODUCE.png" },
+      "GUN": { "value": "#E1871D", "xml": "@color/pack_gun", "sprite": "assets/collection/texture/packs/GUN.png" },
+      "BALL": { "value": "#E43732", "xml": "@color/pack_ball", "sprite": "assets/collection/texture/packs/BALL.png" }
     }
   },
-  "colors": {
-    "nextai_ui2_palette": {
-      "shelf_bg_top": "#FFF9F0",
-      "shelf_bg_bottom": "#F3E8D8",
-      "header_bar": "#FFFFFF",
-      "bottom_nav_bg": "#FFFFFF",
-      "primary_accent": "#FF6B4A",
-      "secondary_accent": "#FFB800",
-      "relax_teal": "#2EC4B6",
-      "challenge_purple": "#8338EC",
-      "casual_blue": "#3A86FF",
-      "success_green": "#09C64C",
-      "coin_gold": "#FFC928",
-      "key_cyan": "#4CC9F0",
-      "vip_crown": "#FF9F1C",
-      "text_primary": "#2B2D42",
-      "text_secondary": "#6C757D",
-      "lock_shadow": "#8D8D8D"
-    },
-    "card_pack_shadows": {
-      "PUPPET": "#69CCE4",
-      "FOOD": "#DB485E",
-      "FURNITURE": "#09C64C",
-      "MARINE_LIFE": "#E71BBA",
-      "PLANT": "#D96F1A",
-      "CAR": "#EA765C",
-      "ANIMAL": "#D25A0E",
-      "PRODUCE": "#1BBF00",
-      "GUN": "#E1871D",
-      "BALL": "#E43732"
-    },
-    "game_card_color_sort": [
-      6,
-      0,
-      2,
-      4,
-      7,
-      3,
-      1,
-      5
-    ],
-    "android_native_ad_overlay": {
-      "card_background": "#FFFFFF",
-      "headline_text": "#212121",
-      "body_text": "#757575",
-      "badge_text": "#757575",
-      "cta_button_bg": "#1A73E8",
-      "cta_button_text": "#FFFFFF"
-    }
-  },
-  "typography": {
-    "primary_font": "NextAI Rounded Sans / System Bold Rounded",
-    "scale": {
-      "hero_title": "42px",
-      "panel_header": "34px",
-      "game_card_title": "26px",
-      "body_label": "22px",
-      "badge_caption": "18px",
-      "native_ad_headline": "15sp",
-      "native_ad_body": "12sp",
-      "native_ad_badge": "10sp"
-    }
-  },
-  "spacing_and_layout": {
-    "top_bar_height_px": 180,
-    "game_item_card_height_px": 450,
-    "game_item_gap_px": 35,
-    "new_user_end_space_px": 150,
-    "horizontal_swipe_threshold_ratio": 0.15,
-    "native_ad_icon_dp": 48,
-    "native_ad_cta_height_dp": 48,
-    "native_ad_close_btn_dp": 28
-  },
-  "animation_timings": {
-    "panel_open_fake_win10_quad_sec": 0.2,
-    "panel_close_fake_win10_sec": 0.3,
-    "tab_swipe_transition_sec": 0.2,
-    "list_stagger_delay_per_item_sec": 0.08,
-    "list_item_enter_duration_sec": 0.35,
-    "easing_curve": "backOut (overshoot s = 1.00158)"
+  "assets": {
+    "manifest": "assets/sprite_manifest.json",
+    "total_extracted_sprites": 542,
+    "ui2_game_icons_dir": "assets/ui2/gameIcon/",
+    "ui2_home_textures_dir": "assets/ui2/res/texture/home/",
+    "ui2_common_textures_dir": "assets/ui2/res/texture/common/",
+    "collection_packs_dir": "assets/collection/texture/packs/",
+    "collection_cards_dir": "assets/collection/texture/cards/",
+    "xml_colors": "colors.xml",
+    "xml_dimens": "dimens.xml",
+    "xml_drawables_dir": "drawable/",
+    "xml_layouts_dir": "xml_layouts/"
   }
 }

@@ -1,5 +1,7 @@
+import * as fs from 'fs';
+import * as path from 'path';
 import { queryAll } from './db';
-import { ADMOB_TEST_IDS, NEXTAI_BRAND } from './config';
+import { ADMOB_TEST_IDS, NEXTAI_BRAND, PATHS } from './config';
 
 export function renderCmsDashboardHtml(port: number): string {
   const games = queryAll<any>('SELECT * FROM toys_and_minigames ORDER BY play_id ASC');
@@ -9,6 +11,24 @@ export function renderCmsDashboardHtml(port: number): string {
   const iaps = queryAll<any>('SELECT * FROM iap_products ORDER BY product_id ASC');
   const ads = queryAll<any>('SELECT * FROM sdk_ad_placements ORDER BY id ASC');
   const remoteConfigs = queryAll<any>('SELECT * FROM remote_config_params ORDER BY param_key ASC');
+
+  const gameIconMap: Record<string, string> = {};
+  try {
+    const catalogPath = path.join(PATHS.standaloneGamesDir, 'catalog.json');
+    if (fs.existsSync(catalogPath)) {
+      const cat = JSON.parse(fs.readFileSync(catalogPath, 'utf8'));
+      if (Array.isArray(cat.games)) {
+        for (const item of cat.games) {
+          if (item && item.code && item.iconUrl) {
+            gameIconMap[item.code] = item.iconUrl;
+          }
+        }
+      }
+    }
+  } catch (_err) {
+    // Fallback handled per row
+  }
+  const defaultIconUrl = '/assets/assets/UI_2/native/f6/f68bbe15-5335-4998-a5bc-fc1ed97791da.25959.webp';
 
   const olapGameMetrics = queryAll<any>('SELECT * FROM olap_daily_game_metrics');
   const olapAdWaterfall = queryAll<any>('SELECT * FROM olap_ad_waterfall_revenue');
@@ -435,14 +455,18 @@ export function renderCmsDashboardHtml(port: number): string {
     </div>
     <table id="gamesTable">
       <thead>
-        <tr><th>ID</th><th>Code</th><th>Title (EN)</th><th>Bundle</th><th>Max Levels</th><th>Categories</th><th>Sort</th><th>Unlocked (Click để Đổi)</th><th>Weight</th><th>Thao Tác CMS / Chơi Thử</th></tr>
+        <tr><th>ID</th><th>Thumbnail</th><th>Code</th><th>Title (EN)</th><th>Bundle</th><th>Max Levels</th><th>Categories</th><th>Sort</th><th>Unlocked (Click để Đổi)</th><th>Weight</th><th>Thao Tác CMS / Chơi Thử</th></tr>
       </thead>
       <tbody>
         ${games
           .map(
-            (g) =>
-              `<tr data-search="${g.code.toLowerCase()} ${(g.title_en || '').toLowerCase()} ${(g.bundle || '').toLowerCase()}">
+            (g) => {
+              const iconSrc = gameIconMap[g.code] || g.icon_url || defaultIconUrl;
+              return `<tr data-search="${g.code.toLowerCase()} ${(g.title_en || '').toLowerCase()} ${(g.bundle || '').toLowerCase()}">
                 <td>${g.play_id}</td>
+                <td>
+                  <img class="cms-game-thumb" src="${iconSrc}" alt="${(g.title_en || g.code).replace(/"/g, '&quot;')}" width="44" height="44" style="width:44px;height:44px;border-radius:10px;object-fit:cover;border:1px solid var(--border);background:#0f172a;display:block" />
+                </td>
                 <td><code>${g.code}</code></td>
                 <td><strong>${g.title_en}</strong></td>
                 <td><code>${g.bundle}</code></td>
@@ -460,11 +484,12 @@ export function renderCmsDashboardHtml(port: number): string {
                   ${
                     g.play_id <= 48
                       ? `<button class="btn btn-primary btn-sm" onclick="openGameModal('${g.code}', '${(g.title_en || '').replace(/'/g, '')}')">▶ Chơi Ngay</button>
-                         <a class="btn btn-success btn-sm" href="/games/${g.code}/index.html" target="_blank">↗ Tab Mới</a>`
+                         <a class="btn btn-success btn-sm" href="/games/${g.code}/index.html" target="_blank">▶ Play</a>`
                       : '<span class="badge badge-gold">NextAI Promo</span>'
                   }
                 </td>
-              </tr>`
+              </tr>`;
+            }
           )
           .join('')}
       </tbody>

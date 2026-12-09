@@ -743,6 +743,36 @@
       "textureUrl": "/assets/assets/dart/native/17/178b37175.3d17d.webp"
     },
     {
+      "name": "0",
+      "rect": {
+        "x": 3,
+        "y": 3,
+        "width": 52,
+        "height": 289
+      },
+      "originalSize": {
+        "width": 52,
+        "height": 289
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/dart/native/17/17c26c898.b528b.webp"
+    },
+    {
+      "name": "1",
+      "rect": {
+        "x": 3,
+        "y": 61,
+        "width": 244,
+        "height": 244
+      },
+      "originalSize": {
+        "width": 244,
+        "height": 244
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/dart/native/17/17c26c898.b528b.webp"
+    },
+    {
       "name": "4",
       "rect": {
         "x": 253,
@@ -788,6 +818,51 @@
       "textureUrl": "/assets/assets/dart/native/17/17c26c898.b528b.webp"
     },
     {
+      "name": "0",
+      "rect": {
+        "x": 105,
+        "y": 265,
+        "width": 81,
+        "height": 260
+      },
+      "originalSize": {
+        "width": 86,
+        "height": 260
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/dart/native/18/180159617.0b466.webp"
+    },
+    {
+      "name": "4",
+      "rect": {
+        "x": 3,
+        "y": 3,
+        "width": 96,
+        "height": 256
+      },
+      "originalSize": {
+        "width": 96,
+        "height": 256
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/dart/native/18/180159617.0b466.webp"
+    },
+    {
+      "name": "2",
+      "rect": {
+        "x": 105,
+        "y": 3,
+        "width": 96,
+        "height": 256
+      },
+      "originalSize": {
+        "width": 96,
+        "height": 256
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/dart/native/18/180159617.0b466.webp"
+    },
+    {
       "name": "3",
       "rect": {
         "x": 3,
@@ -816,6 +891,21 @@
       },
       "rotated": false,
       "textureUrl": "/assets/assets/dart/native/18/180159617.0b466.webp"
+    },
+    {
+      "name": "2",
+      "rect": {
+        "x": 3,
+        "y": 3,
+        "width": 420,
+        "height": 258
+      },
+      "originalSize": {
+        "width": 420,
+        "height": 258
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/dart/native/19/197427dd4.74ede.webp"
     },
     {
       "name": "1",
@@ -878,10 +968,70 @@
       "textureUrl": "/assets/assets/dart/native/19/197427dd4.74ede.webp"
     },
     {
+      "name": "1",
+      "rect": {
+        "x": 3,
+        "y": 61,
+        "width": 244,
+        "height": 244
+      },
+      "originalSize": {
+        "width": 244,
+        "height": 244
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/dart/native/1c/1c17d163b.bd5f7.webp"
+    },
+    {
       "name": "3",
       "rect": {
         "x": 253,
         "y": 61,
+        "width": 244,
+        "height": 244
+      },
+      "originalSize": {
+        "width": 244,
+        "height": 244
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/dart/native/1c/1c17d163b.bd5f7.webp"
+    },
+    {
+      "name": "4",
+      "rect": {
+        "x": 3,
+        "y": 311,
+        "width": 244,
+        "height": 244
+      },
+      "originalSize": {
+        "width": 244,
+        "height": 244
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/dart/native/1c/1c17d163b.bd5f7.webp"
+    },
+    {
+      "name": "0",
+      "rect": {
+        "x": 3,
+        "y": 3,
+        "width": 52,
+        "height": 289
+      },
+      "originalSize": {
+        "width": 52,
+        "height": 289
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/dart/native/1c/1c17d163b.bd5f7.webp"
+    },
+    {
+      "name": "2",
+      "rect": {
+        "x": 253,
+        "y": 311,
         "width": 244,
         "height": 244
       },
@@ -906,6 +1056,66 @@
       },
       "rotated": false,
       "textureUrl": "/assets/assets/dart/native/39/399fabb5-3aef-4f05-bf93-bec604f20081.facbd.webp"
+    },
+    {
+      "name": "4",
+      "rect": {
+        "x": 3,
+        "y": 3,
+        "width": 420,
+        "height": 258
+      },
+      "originalSize": {
+        "width": 420,
+        "height": 258
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/dart/native/1e/1e801c3c6.ab92f.webp"
+    },
+    {
+      "name": "0",
+      "rect": {
+        "x": 429,
+        "y": 429,
+        "width": 245,
+        "height": 188
+      },
+      "originalSize": {
+        "width": 420,
+        "height": 258
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/dart/native/1e/1e801c3c6.ab92f.webp"
+    },
+    {
+      "name": "1",
+      "rect": {
+        "x": 429,
+        "y": 3,
+        "width": 420,
+        "height": 258
+      },
+      "originalSize": {
+        "width": 420,
+        "height": 258
+      },
+      "rotated": true,
+      "textureUrl": "/assets/assets/dart/native/1e/1e801c3c6.ab92f.webp"
+    },
+    {
+      "name": "3",
+      "rect": {
+        "x": 3,
+        "y": 267,
+        "width": 420,
+        "height": 258
+      },
+      "originalSize": {
+        "width": 420,
+        "height": 258
+      },
+      "rotated": false,
+      "textureUrl": "/assets/assets/dart/native/1e/1e801c3c6.ab92f.webp"
     },
     {
       "name": "2",

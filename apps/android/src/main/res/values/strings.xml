@@ -4,6 +4,7 @@
     <string name="nextai_brand_title">NextAI Technology &amp; Global Solutions</string>
     <string name="nextai_package_id">com.nextai.technology.antistress</string>
     <string name="nextai_channel_id">nextai_global_10393</string>
+    <string name="privacy_policy_url" translatable="false">https://sites.google.com/view/stikmangameoff/</string>
 
     <!-- Google AdMob Official Test IDs ONLY -->
     <string name="admob_test_app_id" translatable="false">ca-app-pub-3940256099942544~3347511713</string>

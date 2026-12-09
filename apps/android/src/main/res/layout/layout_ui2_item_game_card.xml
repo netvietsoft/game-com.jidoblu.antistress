@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/ui2_game_card_root"
+    android:layout_width="match_parent"
+    android:layout_height="@dimen/ui2_game_card_height"
+    android:layout_margin="5dp">
+
+    <!-- 9-Slice / Stretched UI_2 Card Background Sprite -->
+    <ImageView
+        android:id="@+id/ui2_game_card_bg"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:scaleType="fitXY"
+        android:src="@drawable/ui2_card_bg_pink"
+        android:contentDescription="Card Background" />
+
+    <!-- Top-Left Ribbon (HOT / NEW / LAST) -->
+    <ImageView
+        android:id="@+id/ui2_game_card_ribbon"
+        android:layout_width="@dimen/ui2_game_card_ribbon_width"
+        android:layout_height="@dimen/ui2_game_card_ribbon_height"
+        android:layout_gravity="top|start"
+        android:src="@drawable/ui2_tab_hot"
+        android:contentDescription="Ribbon" />
+
+    <!-- Top-Right Favorite Heart Button -->
+    <ImageView
+        android:id="@+id/ui2_game_card_collect"
+        android:layout_width="@dimen/ui2_game_card_collect_size"
+        android:layout_height="@dimen/ui2_game_card_collect_size"
+        android:layout_gravity="top|end"
+        android:layout_margin="8dp"
+        android:src="@drawable/ui2_icon_collect_off"
+        android:contentDescription="Collect" />
+
+    <!-- Center Game Icon, Title, and Bottom Info Pill -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:gravity="center_horizontal"
+        android:orientation="vertical"
+        android:padding="10dp">
+
+        <ImageView
+            android:id="@+id/ui2_game_card_icon"
+            android:layout_width="@dimen/ui2_game_card_icon_size"
+            android:layout_height="@dimen/ui2_game_card_icon_size"
+            android:layout_marginTop="4dp"
+            android:scaleType="fitCenter"
+            android:src="@drawable/ui2_game_savedoge"
+            android:contentDescription="Game Icon" />
+
+        <TextView
+            android:id="@+id/ui2_game_card_title"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:gravity="center"
+            android:maxLines="2"
+            android:shadowColor="@color/ui2_card_bg_6_pink"
+            android:shadowDx="0"
+            android:shadowDy="2"
+            android:shadowRadius="2"
+            android:text="Save Doge"
+            android:textColor="@color/text_primary"
+            android:textSize="15sp"
+            android:textStyle="bold" />
+
+        <LinearLayout
+            android:id="@+id/ui2_game_card_info_bar"
+            android:layout_width="wrap_content"
+            android:layout_height="@dimen/ui2_game_card_info_pill_height"
+            android:layout_marginTop="4dp"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:paddingHorizontal="8dp">
+            <ImageView
+                android:id="@+id/ui2_game_card_info_icon"
+                android:layout_width="14dp"
+                android:layout_height="14dp"
+                android:src="@drawable/ui2_info_icon_level"
+                android:contentDescription="Record Icon" />
+            <TextView
+                android:id="@+id/ui2_game_card_info_text"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="4dp"
+                android:text="level 1"
+                android:textColor="@color/text_primary"
+                android:textSize="11sp"
+                android:textStyle="bold" />
+        </LinearLayout>
+    </LinearLayout>
+</FrameLayout>
